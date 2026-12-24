@@ -63,6 +63,86 @@
       "node:5984601681": {
         "sourceTag": "name",
         "name": "Bamruk"
+      },
+      "node:5669356018": {
+        "sourceTag": "name",
+        "name": "Hans Pokhari"
+      },
+      "way:511789927": {
+        "sourceTag": "name",
+        "name": "Maghe Gaun"
+      },
+      "node:4115482189": {
+        "sourceTag": "name",
+        "name": "Chanpko Bot"
+      },
+      "way:340706389": {
+        "sourceTag": "name",
+        "name": "Bagam"
+      },
+      "way:342132652": {
+        "sourceTag": "name",
+        "name": "Chhagam"
+      },
+      "way:1168492352": {
+        "sourceTag": "name",
+        "name": "Kalitar"
+      },
+      "node:9647488999": {
+        "sourceTag": "name",
+        "name": "Karchepani"
+      },
+      "node:9647489000": {
+        "sourceTag": "name",
+        "name": "Dada Ghar"
+      },
+      "node:9647489001": {
+        "sourceTag": "name",
+        "name": "Gairi Gaun"
+      },
+      "node:9647489002": {
+        "sourceTag": "name",
+        "name": "Pari Ghar"
+      },
+      "node:9647489003": {
+        "sourceTag": "name",
+        "name": "Gairabari"
+      },
+      "node:9647489004": {
+        "sourceTag": "name",
+        "name": "Uplam"
+      },
+      "node:9647489005": {
+        "sourceTag": "name",
+        "name": "Dhingal Gam"
+      },
+      "node:9647489006": {
+        "sourceTag": "name",
+        "name": "Pandhram"
+      },
+      "node:9647489007": {
+        "sourceTag": "name",
+        "name": "Tiwari Ghar"
+      },
+      "node:9647489008": {
+        "sourceTag": "name",
+        "name": "Batomuni Ghar"
+      },
+      "node:9647489009": {
+        "sourceTag": "name",
+        "name": "Dhade Gaun"
+      },
+      "node:11414836889": {
+        "sourceTag": "name",
+        "name": "Jamdi"
+      },
+      "node:7020885403": {
+        "sourceTag": "name",
+        "name": "Gaga"
+      },
+      "node:14364942882": {
+        "sourceTag": "name",
+        "name": "Mahadewa"
       }
     }
   },

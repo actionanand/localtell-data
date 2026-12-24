@@ -32,16 +32,30 @@ def boundary(name, code, level, ring, osm_id):
 
 class NepalPipelineTests(unittest.TestCase):
     def test_draft_rejected_for_production(self):
-        with self.assertRaisesRegex(ValueError, "draft country"):
-            load_country(CONFIG)
-        cfg = load_country(CONFIG, allow_draft=True)
-        self.assertEqual("NP", cfg["countryCode"])
-        self.assertEqual([], cfg["packs"])
-        self.assertEqual("nepal", workspace(cfg).name)
-        for script in ("build_country", "validate_country", "package_country", "generate_country_manifest", "run_country_pipeline", "smoke_country"):
-            result = subprocess.run([sys.executable, str(ROOT / "scripts/countries" / (script+".py")), "--config", str(CONFIG)],capture_output=True,text=True)
-            self.assertNotEqual(0,result.returncode,script)
-            self.assertIn("draft country",result.stderr)
+        cfg = load_country(CONFIG)
+        cfg.update(status="draft",packs=[],requiredPackIds=[],coordinateTests=[],boundaryIdentityOverrides={})
+        cfg.pop("sourceSha256",None)
+        with tempfile.TemporaryDirectory() as temp:
+            draft=Path(temp)/"draft.json"; draft.write_text(json.dumps(cfg))
+            with self.assertRaisesRegex(ValueError, "draft country"):
+                load_country(draft)
+            self.assertEqual([],load_country(draft,allow_draft=True)["packs"])
+            self.assertEqual("NP", cfg["countryCode"])
+            self.assertEqual("nepal", workspace(cfg).name)
+            for script in ("build_country", "validate_country", "package_country", "generate_country_manifest", "run_country_pipeline", "smoke_country"):
+                result = subprocess.run([sys.executable, str(ROOT / "scripts/countries" / (script+".py")), "--config", str(draft)],capture_output=True,text=True)
+                self.assertNotEqual(0,result.returncode,script)
+                self.assertIn("draft country",result.stderr)
+
+    def test_curated_configuration(self):
+        cfg=load_country(CONFIG)
+        self.assertEqual("finalized",cfg["status"])
+        self.assertEqual([14,8,13,11,12,10,9],[len(p["districtCodes"]) for p in cfg["packs"]])
+        districts={c for p in cfg["packs"] for c in p["districtCodes"]}
+        self.assertEqual(77,len(districts))
+        self.assertEqual(districts,set(cfg["boundaryIdentityOverrides"].values()))
+        self.assertEqual(77,len(cfg["boundaryIdentityOverrides"]))
+        self.assertTrue(all(value=="NP-OSM-R"+key.split(":")[1] for key,value in cfg["boundaryIdentityOverrides"].items()))
 
     def test_dedicated_workspace(self):
         cfg = load_country(CONFIG, allow_draft=True)
@@ -51,6 +65,7 @@ class NepalPipelineTests(unittest.TestCase):
 
     def test_source_checksum_and_pin(self):
         cfg = load_country(CONFIG, allow_draft=True)
+        cfg.pop("sourceSha256",None)
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             data = b"synthetic source bytes, not OSM"
@@ -106,7 +121,7 @@ class NepalPipelineTests(unittest.TestCase):
 
     def fixture(self):
         cfg = load_country(CONFIG, allow_draft=True)
-        cfg.update(status="finalized", expectedPackCount=1, expectedDistrictCount=1, sourceSha256="a"*64,
+        cfg.update(boundaryIdentityOverrides={},status="finalized", expectedPackCount=1, expectedDistrictCount=1, sourceSha256="a"*64,
                    requiredPackIds=["NP-X"], packs=[{"id":"NP-X","name":"Example province","boundaryCode":"NP-X","districtCodes":["NP-XD"],"displayOrder":1,"packVersion":1,"enabled":True}],
                    coordinateTests=[{"lat":1.5,"lon":1.5,"expectedPackId":"NP-X","expectedDistrict":"Example district"},{"lat":9,"lon":9,"expectedPackId":None}])
         features = [boundary("Example province","NP-X","4",square(0,0,4,4),100),boundary("Example district","NP-XD","6",square(1,1,2,2),101),

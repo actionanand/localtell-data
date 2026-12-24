@@ -1,6 +1,6 @@
 # LocalTell Nepal geographic data build guide
 
-Status: implementation scaffold; **not released or geographically validated**.
+Status: configuration curated against the verified 2026-12-24 discovery snapshot; **production inspection, build, validation and release pending**.
 India stays the primary country. The India and Sri Lanka source/release paths are unchanged.
 
 ## Requirements
@@ -8,7 +8,7 @@ India stays the primary country. The India and Sri Lanka source/release paths ar
 Use the same Python environment as the existing data pipeline (Python 3.10+, SQLite with RTree, pyosmium via `python -m pip install osmium`, and npm).
 Run commands from the data repository root. Real OSM data is never committed.
 
-## 1. Download and discover (draft)
+## 1. Download and discover (initial or new snapshot)
 
 ```sh
 npm run data:np:test
@@ -16,7 +16,7 @@ npm run data:np:download
 npm run data:np:discover
 ```
 
-The download uses Geofabrik's Nepal latest PBF and MD5 checksum. A local verified file is reused.
+The download uses Geofabrik's Nepal latest PBF and MD5 checksum. A local verified file is reused. For this finalized snapshot, skip download/discovery if the verified PBF already exists. Do not force a new download.
 The discovery step verifies the local checksum again, records its SHA-256, and writes:
 
 ```text
@@ -37,18 +37,30 @@ npm run data:np:summary
 
 The compact report is a review aid, not proof of district coverage. Share it for manual curation. Keep the complete report locally.
 
-## 2. Finalize the configuration manually
+## 2. Curated configuration (completed for pinned snapshot)
 
-Edit `config/countries/nepal.json` only after reviewing the actual report:
+The discovery summary had 7 Nepal-coded province relations and 146 district candidates. All 77 selected district relations have one assembled outer ring, unique relation IDs and Wikidata tags, no reported geometry issue, and exactly one Nepal province parent candidate. The other 69 district candidates have incomplete geometry and no Nepal parent; they are not included. This is review of representative points, not proof of full containment or survey-grade boundaries.
 
-- Verify the candidate levels 4 (province) and 6 (district), expected seven provinces and 77 districts.
-- Resolve all names, IDs, district assignments, obsolete/foreign boundaries and border issues from actual data. Keep subdistricts disabled initially.
-- Supply the observed `sourceSha256`, enabled `packs`, ordered `requiredPackIds`, province/district identifiers, versions and display order; use globally unique country-prefixed IDs. Use actual source names consistent with the configured naming policy.
-- If a subdivision does not have ISO3166-2, a reviewed OSM object may be explicitly mapped with `boundaryIdentityOverrides` from `relation:<id>` or `way:<id>` to a stable country-prefixed **internal** identifier. Do not assert that an internal identifier is an ISO code.
-- Supply reviewed `coordinateTests`: each entry has `lat`, `lon`, `expectedPackId` (null means outside all Nepal packs), optional `label`, `expectedDistrict`, and `maxDistanceMetres`. Cover every province, major towns, rural/remote places and both sides of the India–Nepal border.
-- Only then set `status` to `finalized`. Build/inspect/validate/smoke/package/manifest/all commands reject draft configs, and the build/inspection require the pinned source checksum.
+Source bytes: `415586645`. Source SHA-256:
+`f5dda72d288cf552ec2fe362c74a83fdc00611c67c023434814d157e424e3ebc`.
 
-Do not force a new download after finalization. A newer extract requires new discovery and review of the source hash and hierarchy.
+Province distribution matches the [Nepal Post 2025 annual report, administrative division table](https://giwmscdnone.gov.np/media/pdf_upload/NEPAL%20POST%2C%20ANNUAL%20REPORT%2C%202025%20FINAL_if5i7jx.pdf#page=11).
+
+| Pack | District count | Districts in reviewed source |
+|---|---:|---|
+| NP-P1 | 14 | Bhojpur, Dhankuta, Ilam District, Jhapa, Khotang, Morang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Sunsari, Taplejung, Tehrathum, Udayapur |
+| NP-P2 | 8 | Bara, Dhanusha, Mahottari, Parsa, Rautahat, Saptari, Sarlahi, Siraha |
+| NP-P3 | 13 | Bhaktapur, Chitwan, Dhading, Dolakha, Kathmandu, Kavrepalanchok, Lalitpur, Makwanpur, Nuwakot, Ramechhap, Rasuwa, Sindhuli, Sindhupalchowk |
+| NP-P4 | 11 | Baglung, Gorkha, Kaski, Lamjung, Manang, Mustang, Myagdi, Nawalpur District, Parbat, Syangja, Tanahun |
+| NP-P5 | 12 | Arghakhanchi, Banke, Bardiya, Dang, Eastern Rukum, Gulmi, Kapilvastu, Nawalparasi W, Palpa, Pyuthan, Rolpa, Rupandehi |
+| NP-P6 | 10 | Dailekh, Dolpa, Humla, Jajarkot, Jumla, Kalikot, Mugu, Salyan, Surkhet, Western Rukum District |
+| NP-P7 | 9 | Achham, Baitadi, Bajhang, Bajura, Dadeldhura, Darchula District (Nepal), Doti, Kailali, Kanchanpur District |
+
+Districts lack ISO3166-2 in this snapshot. The 77 reviewed relation IDs are explicitly mapped to internal codes `NP-OSM-R<relation-id>` through `boundaryIdentityOverrides`. These codes are not ISO subdivision codes. The seven pack IDs use their observed ISO codes. Preserve source names. Subdistrict remains disabled.
+
+The 13 smoke tests cover all provinces, including representative points from ten reviewed districts (including remote and border districts), Kathmandu city and a Birgunj/Raxaul city pair on opposite sides of the India–Nepal border. City coordinates: [Kathmandu UNGEGN](https://ungegn.un.org/dashboard/cities/details?id=101), [Birgunj](https://mapcarta.com/Birgunj), [Raxaul](https://www.latlong.net/place/raxaul-bihar-india-16430.html). Exact border lines are deliberately not used as pass/fail points. The actual lookup must pass before release.
+
+For a newer PBF, return the config to draft, remove the old source pin and re-run discovery before updating the reviewed identities, coordinate tests and source SHA-256. Never bypass the pinned checksum or a failed quality gate.
 
 ## 3. Build and validate
 

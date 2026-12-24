@@ -1,17 +1,17 @@
 # LocalTell Nepal geographic pack guide
 
-This is a planned schema-v3 country; Nepal is not yet supported in a production release.
+Nepal configuration is finalized for the reviewed source snapshot; actual production build and validation are pending. Nepal is not yet supported in a production release.
 
-| Field | Initial candidate |
+| Field | Reviewed source mapping |
 |---|---|
 | Country | Nepal (NP) |
 | Pack type | Province |
-| Pack boundary | admin_level 4 (verify) |
-| District | admin_level 6 (verify) |
+| Pack boundary | admin_level 4 |
+| District | admin_level 6 |
 | Subdistrict | Disabled until independently verified |
 | Localities | Existing seven schema-v3 locality types |
 
-The expected seven provinces and 77 districts are hypotheses to verify using the actual source. The configuration contains no unverified pack IDs, district assignments or coordinate fixtures. Native settlement names are retained; administrative names prefer English where tagged, then use the source name. Review this policy against discovery results.
+The discovery summary confirms seven province candidates and 77 named district relations with usable outer-ring assembly and a single Nepal province parent candidate. Their district counts are 14, 8, 13, 11, 12, 10 and 9 in province order. The 77 relation IDs are mapped to internal codes, not fabricated ISO codes. The configuration pins the reviewed source SHA-256 and contains smoke test coordinates; production verification is still required. Native settlement names are retained; administrative names prefer English where tagged, then use the source name. Review this policy against discovery results.
 
 Settlement polygons use a configurable simplification tolerance of 0.00015 degrees (the existing Sri Lanka default); administrative boundaries remain unsimplified in Nepal strict mode. The offline schema retains the same seven locality types, and municipality/ward data is intentionally excluded until verified.
 

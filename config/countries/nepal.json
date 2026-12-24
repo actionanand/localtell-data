@@ -2,10 +2,18 @@
   "countryCode": "NP",
   "countryName": "Nepal",
   "packType": "province",
-  "status": "draft",
+  "status": "finalized",
   "expectedPackCount": 7,
   "expectedDistrictCount": 77,
-  "requiredPackIds": [],
+  "requiredPackIds": [
+    "NP-P1",
+    "NP-P2",
+    "NP-P3",
+    "NP-P4",
+    "NP-P5",
+    "NP-P6",
+    "NP-P7"
+  ],
   "workspace": "~/localtell-osm-work/countries/nepal",
   "source": {
     "url": "https://download.geofabrik.de/asia/nepal-latest.osm.pbf",
@@ -38,13 +46,333 @@
       "name"
     ]
   },
-  "boundaryIdentityOverrides": {},
+  "boundaryIdentityOverrides": {
+    "relation:4589467": "NP-OSM-R4589467",
+    "relation:4589466": "NP-OSM-R4589466",
+    "relation:4589476": "NP-OSM-R4589476",
+    "relation:7522458": "NP-OSM-R7522458",
+    "relation:4589464": "NP-OSM-R4589464",
+    "relation:4589468": "NP-OSM-R4589468",
+    "relation:4589463": "NP-OSM-R4589463",
+    "relation:4589479": "NP-OSM-R4589479",
+    "relation:4589469": "NP-OSM-R4589469",
+    "relation:4589473": "NP-OSM-R4589473",
+    "relation:4589472": "NP-OSM-R4589472",
+    "relation:4589478": "NP-OSM-R4589478",
+    "relation:4589465": "NP-OSM-R4589465",
+    "relation:4589462": "NP-OSM-R4589462",
+    "relation:4589414": "NP-OSM-R4589414",
+    "relation:4589412": "NP-OSM-R4589412",
+    "relation:4589416": "NP-OSM-R4589416",
+    "relation:4589413": "NP-OSM-R4589413",
+    "relation:4589418": "NP-OSM-R4589418",
+    "relation:4589470": "NP-OSM-R4589470",
+    "relation:4589419": "NP-OSM-R4589419",
+    "relation:4589471": "NP-OSM-R4589471",
+    "relation:4583251": "NP-OSM-R4583251",
+    "relation:4589410": "NP-OSM-R4589410",
+    "relation:4583249": "NP-OSM-R4583249",
+    "relation:4589411": "NP-OSM-R4589411",
+    "relation:4583247": "NP-OSM-R4583247",
+    "relation:4583248": "NP-OSM-R4583248",
+    "relation:4583253": "NP-OSM-R4583253",
+    "relation:4589415": "NP-OSM-R4589415",
+    "relation:4583250": "NP-OSM-R4583250",
+    "relation:4589417": "NP-OSM-R4589417",
+    "relation:4583252": "NP-OSM-R4583252",
+    "relation:4589420": "NP-OSM-R4589420",
+    "relation:4583254": "NP-OSM-R4583254",
+    "relation:4588144": "NP-OSM-R4588144",
+    "relation:4588150": "NP-OSM-R4588150",
+    "relation:4588149": "NP-OSM-R4588149",
+    "relation:4588153": "NP-OSM-R4588153",
+    "relation:4588152": "NP-OSM-R4588152",
+    "relation:4588145": "NP-OSM-R4588145",
+    "relation:4588146": "NP-OSM-R4588146",
+    "relation:10489606": "NP-OSM-R10489606",
+    "relation:4588143": "NP-OSM-R4588143",
+    "relation:5691338": "NP-OSM-R5691338",
+    "relation:4588151": "NP-OSM-R4588151",
+    "relation:4589557": "NP-OSM-R4589557",
+    "relation:4586364": "NP-OSM-R4586364",
+    "relation:4586363": "NP-OSM-R4586363",
+    "relation:4586360": "NP-OSM-R4586360",
+    "relation:10624408": "NP-OSM-R10624408",
+    "relation:4589559": "NP-OSM-R4589559",
+    "relation:4589558": "NP-OSM-R4589558",
+    "relation:4589560": "NP-OSM-R4589560",
+    "relation:4589561": "NP-OSM-R4589561",
+    "relation:4586362": "NP-OSM-R4586362",
+    "relation:4586367": "NP-OSM-R4586367",
+    "relation:4586049": "NP-OSM-R4586049",
+    "relation:12228031": "NP-OSM-R12228031",
+    "relation:4586359": "NP-OSM-R4586359",
+    "relation:4586370": "NP-OSM-R4586370",
+    "relation:4586357": "NP-OSM-R4586357",
+    "relation:15588737": "NP-OSM-R15588737",
+    "relation:4586361": "NP-OSM-R4586361",
+    "relation:4586365": "NP-OSM-R4586365",
+    "relation:4586368": "NP-OSM-R4586368",
+    "relation:4586369": "NP-OSM-R4586369",
+    "relation:10493724": "NP-OSM-R10493724",
+    "relation:4586285": "NP-OSM-R4586285",
+    "relation:4586293": "NP-OSM-R4586293",
+    "relation:4586291": "NP-OSM-R4586291",
+    "relation:4586292": "NP-OSM-R4586292",
+    "relation:4586288": "NP-OSM-R4586288",
+    "relation:4586290": "NP-OSM-R4586290",
+    "relation:4586289": "NP-OSM-R4586289",
+    "relation:4586287": "NP-OSM-R4586287",
+    "relation:4586286": "NP-OSM-R4586286"
+  },
   "release": {
     "repository": "actionanand/localtell-data",
     "tag": "country-np-v1",
     "manifestName": "manifest-NP.json"
   },
-  "packs": [],
-  "coordinateTests": [],
-  "settlementSimplificationTolerance": 0.00015
+  "packs": [
+    {
+      "id": "NP-P1",
+      "name": "Koshi Province",
+      "boundaryCode": "NP-P1",
+      "displayOrder": 1,
+      "packVersion": 1,
+      "enabled": true,
+      "districtCodes": [
+        "NP-OSM-R4589467",
+        "NP-OSM-R4589466",
+        "NP-OSM-R4589476",
+        "NP-OSM-R7522458",
+        "NP-OSM-R4589464",
+        "NP-OSM-R4589468",
+        "NP-OSM-R4589463",
+        "NP-OSM-R4589479",
+        "NP-OSM-R4589469",
+        "NP-OSM-R4589473",
+        "NP-OSM-R4589472",
+        "NP-OSM-R4589478",
+        "NP-OSM-R4589465",
+        "NP-OSM-R4589462"
+      ]
+    },
+    {
+      "id": "NP-P2",
+      "name": "Madhesh Province",
+      "boundaryCode": "NP-P2",
+      "displayOrder": 2,
+      "packVersion": 1,
+      "enabled": true,
+      "districtCodes": [
+        "NP-OSM-R4589414",
+        "NP-OSM-R4589412",
+        "NP-OSM-R4589416",
+        "NP-OSM-R4589413",
+        "NP-OSM-R4589418",
+        "NP-OSM-R4589470",
+        "NP-OSM-R4589419",
+        "NP-OSM-R4589471"
+      ]
+    },
+    {
+      "id": "NP-P3",
+      "name": "Bagamati Province",
+      "boundaryCode": "NP-P3",
+      "displayOrder": 3,
+      "packVersion": 1,
+      "enabled": true,
+      "districtCodes": [
+        "NP-OSM-R4583251",
+        "NP-OSM-R4589410",
+        "NP-OSM-R4583249",
+        "NP-OSM-R4589411",
+        "NP-OSM-R4583247",
+        "NP-OSM-R4583248",
+        "NP-OSM-R4583253",
+        "NP-OSM-R4589415",
+        "NP-OSM-R4583250",
+        "NP-OSM-R4589417",
+        "NP-OSM-R4583252",
+        "NP-OSM-R4589420",
+        "NP-OSM-R4583254"
+      ]
+    },
+    {
+      "id": "NP-P4",
+      "name": "Gandaki Province",
+      "boundaryCode": "NP-P4",
+      "displayOrder": 4,
+      "packVersion": 1,
+      "enabled": true,
+      "districtCodes": [
+        "NP-OSM-R4588144",
+        "NP-OSM-R4588150",
+        "NP-OSM-R4588149",
+        "NP-OSM-R4588153",
+        "NP-OSM-R4588152",
+        "NP-OSM-R4588145",
+        "NP-OSM-R4588146",
+        "NP-OSM-R10489606",
+        "NP-OSM-R4588143",
+        "NP-OSM-R5691338",
+        "NP-OSM-R4588151"
+      ]
+    },
+    {
+      "id": "NP-P5",
+      "name": "Lumbini Province",
+      "boundaryCode": "NP-P5",
+      "displayOrder": 5,
+      "packVersion": 1,
+      "enabled": true,
+      "districtCodes": [
+        "NP-OSM-R4589557",
+        "NP-OSM-R4586364",
+        "NP-OSM-R4586363",
+        "NP-OSM-R4586360",
+        "NP-OSM-R10624408",
+        "NP-OSM-R4589559",
+        "NP-OSM-R4589558",
+        "NP-OSM-R4589560",
+        "NP-OSM-R4589561",
+        "NP-OSM-R4586362",
+        "NP-OSM-R4586367",
+        "NP-OSM-R4586049"
+      ]
+    },
+    {
+      "id": "NP-P6",
+      "name": "Karnali Province",
+      "boundaryCode": "NP-P6",
+      "displayOrder": 6,
+      "packVersion": 1,
+      "enabled": true,
+      "districtCodes": [
+        "NP-OSM-R12228031",
+        "NP-OSM-R4586359",
+        "NP-OSM-R4586370",
+        "NP-OSM-R4586357",
+        "NP-OSM-R15588737",
+        "NP-OSM-R4586361",
+        "NP-OSM-R4586365",
+        "NP-OSM-R4586368",
+        "NP-OSM-R4586369",
+        "NP-OSM-R10493724"
+      ]
+    },
+    {
+      "id": "NP-P7",
+      "name": "Sudurpashchim Province",
+      "boundaryCode": "NP-P7",
+      "displayOrder": 7,
+      "packVersion": 1,
+      "enabled": true,
+      "districtCodes": [
+        "NP-OSM-R4586285",
+        "NP-OSM-R4586293",
+        "NP-OSM-R4586291",
+        "NP-OSM-R4586292",
+        "NP-OSM-R4586288",
+        "NP-OSM-R4586290",
+        "NP-OSM-R4586289",
+        "NP-OSM-R4586287",
+        "NP-OSM-R4586286"
+      ]
+    }
+  ],
+  "coordinateTests": [
+    {
+      "label": "Morang: discovery interior point",
+      "lat": 26.617428491894852,
+      "lon": 87.47009235509265,
+      "expectedPackId": "NP-P1",
+      "expectedDistrict": "Morang"
+    },
+    {
+      "label": "Parsa: discovery interior point",
+      "lat": 27.239903888000615,
+      "lon": 84.78010415681888,
+      "expectedPackId": "NP-P2",
+      "expectedDistrict": "Parsa"
+    },
+    {
+      "label": "Kathmandu: discovery interior point",
+      "lat": 27.728284017211244,
+      "lon": 85.34746157981557,
+      "expectedPackId": "NP-P3",
+      "expectedDistrict": "Kathmandu"
+    },
+    {
+      "label": "Kaski: discovery interior point",
+      "lat": 28.35500534402666,
+      "lon": 83.9972310781297,
+      "expectedPackId": "NP-P4",
+      "expectedDistrict": "Kaski"
+    },
+    {
+      "label": "Rupandehi: discovery interior point",
+      "lat": 27.5763579748642,
+      "lon": 83.38944697645329,
+      "expectedPackId": "NP-P5",
+      "expectedDistrict": "Rupandehi"
+    },
+    {
+      "label": "Surkhet: discovery interior point",
+      "lat": 28.641389525221996,
+      "lon": 81.5863281936107,
+      "expectedPackId": "NP-P6",
+      "expectedDistrict": "Surkhet"
+    },
+    {
+      "label": "Kailali: discovery interior point",
+      "lat": 28.741904267175045,
+      "lon": 80.8788535079352,
+      "expectedPackId": "NP-P7",
+      "expectedDistrict": "Kailali"
+    },
+    {
+      "label": "Humla: discovery interior point",
+      "lat": 30.03212942546174,
+      "lon": 81.8795411800122,
+      "expectedPackId": "NP-P6",
+      "expectedDistrict": "Humla"
+    },
+    {
+      "label": "Solukhumbu: discovery interior point",
+      "lat": 27.710682261476087,
+      "lon": 86.72027537592632,
+      "expectedPackId": "NP-P1",
+      "expectedDistrict": "Solukhumbu"
+    },
+    {
+      "label": "Darchula District (Nepal): discovery interior point",
+      "lat": 29.882657795612538,
+      "lon": 80.78651316870591,
+      "expectedPackId": "NP-P7",
+      "expectedDistrict": "Darchula District (Nepal)"
+    },
+    {
+      "label": "Kathmandu city (UNGEGN/Survey Department)",
+      "lat": 27.70877,
+      "lon": 85.32716,
+      "expectedPackId": "NP-P3",
+      "expectedDistrict": "Kathmandu"
+    },
+    {
+      "label": "Birgunj city (Nepal side)",
+      "lat": 27.0135,
+      "lon": 84.8764,
+      "expectedPackId": "NP-P2",
+      "expectedDistrict": "Parsa"
+    },
+    {
+      "label": "Raxaul city, Bihar (India side)",
+      "lat": 26.979769,
+      "lon": 84.851578,
+      "expectedPackId": null
+    }
+  ],
+  "settlementSimplificationTolerance": 0.00015,
+  "sourceSha256": "f5dda72d288cf552ec2fe362c74a83fdc00611c67c023434814d157e424e3ebc",
+  "sourceBytes": 415586645,
+  "sourceInspectedAt": "2026-12-24T19:19:14.811601+00:00"
 }

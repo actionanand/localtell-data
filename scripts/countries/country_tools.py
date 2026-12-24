@@ -37,6 +37,8 @@ def load_country(path=None, *, allow_draft=False):
     district_codes=[code for pack in packs if pack.get("enabled") for code in pack.get("districtCodes",[])]
     if (data.get("expectedDistrictCount") is not None and len(district_codes)!=data["expectedDistrictCount"]) or len(set(district_codes))!=len(district_codes) or any(not code.startswith(data["countryCode"]+"-") for code in district_codes): raise ValueError("configured district codes must have expected count, be unique, and country-prefixed")
     if data.get("strictGeometry"):
+        if not 0 <= data.get("settlementSimplificationTolerance",0) <= 0.00015:
+            raise ValueError("settlement simplification tolerance exceeds 0.00015 degrees")
         if [p["id"] for p in enabled(data)] != required:
             raise ValueError("requiredPackIds must follow enabled display order")
         for pack in enabled(data):
@@ -78,10 +80,16 @@ def safe_child(root, name):
     if root.resolve() not in path.parents: raise ValueError("path escapes country workspace")
     return path
 def enabled(config): return sorted((p for p in config["packs"] if p["enabled"]), key=lambda p:(p["displayOrder"],p["id"]))
-def sha256(path):
+def sha256(path, progress=False):
     digest=hashlib.sha256()
+    from country_progress import ByteProgress
+    meter=ByteProgress("SHA256 verification",path.stat().st_size) if progress else None
+    count=0
     with open(path,"rb") as f:
-        for block in iter(lambda:f.read(1024*1024),b""): digest.update(block)
+        for block in iter(lambda:f.read(1024*1024),b""):
+            digest.update(block); count+=len(block)
+            if meter: meter.update(count)
+    if meter: meter.finish(count)
     return digest.hexdigest()
 def verify_gzip(raw, compressed):
     digest=hashlib.sha256()
@@ -90,12 +98,18 @@ def verify_gzip(raw, compressed):
             for block in iter(lambda:data.read(1024*1024),b""): digest.update(block)
     except OSError as error: raise ValueError(f"invalid gzip: {error}") from error
     if digest.hexdigest()!=sha256(raw): raise ValueError("gzip contents do not match raw DB")
-def gzip_deterministic(source,target):
+def gzip_deterministic(source,target,progress=False):
+    from country_progress import ByteProgress
+    meter=ByteProgress("Compressing "+source.name,source.stat().st_size) if progress else None
+    count=0
     with open(source,"rb") as raw, open(target,"wb") as out:
         with gzip.GzipFile(filename="",mode="wb",fileobj=out,compresslevel=9,mtime=0) as gz:
-            for block in iter(lambda:raw.read(1024*1024),b""): gz.write(block)
+            for block in iter(lambda:raw.read(1024*1024),b""):
+                gz.write(block); count+=len(block)
+                if meter: meter.update(count)
+    if meter: meter.finish(count)
 
-def verified_source(config):
+def verified_source(config, progress=False):
     """Verify local checksum; strict production config pins the curated snapshot."""
     from download_country_source import expected_md5, md5sum
     _, source, _, _ = paths(config)
@@ -103,9 +117,9 @@ def verified_source(config):
     checksum = safe_child(source, config["source"]["checksumFileName"])
     if not pbf.is_file() or not checksum.is_file():
         raise ValueError("source PBF/checksum missing; run download first")
-    if md5sum(pbf) != expected_md5(checksum):
+    if md5sum(pbf,progress=progress) != expected_md5(checksum):
         raise ValueError("source checksum mismatch")
-    digest = sha256(pbf)
+    digest = sha256(pbf,progress=progress)
     if config.get("sourceSha256") and digest != config["sourceSha256"]:
         raise ValueError("source snapshot differs from curated configuration; rediscover before building")
     return pbf, digest

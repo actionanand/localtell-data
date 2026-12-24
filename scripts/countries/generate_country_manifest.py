@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse, datetime, json, sqlite3
+from country_progress import reporter
 from country_tools import SCHEMA_VERSION, enabled, load_country, paths, sha256, verify_gzip
 def main():
     args=argparse.ArgumentParser(); args.add_argument("--config"); args=args.parse_args(); config=load_country(args.config); _,_,output,release=paths(config); packs=enabled(config); entries=[]
@@ -7,10 +8,14 @@ def main():
         from smoke_country import run_smoke
         run_smoke(config)
     if [p["id"] for p in packs] != [p for p in config["requiredPackIds"]]: raise SystemExit("enabled packs do not match configured requiredPackIds")
-    for pack in enabled(config):
+    progress=reporter(config)
+    for index,pack in enumerate(packs,1):
+        print(f"Manifest: verifying {pack['id']} ({index}/{len(packs)})",flush=True)
         raw,gz=output/f"{pack['id']}.db",output/f"{pack['id']}.db.gz"
         if not raw.exists() or not gz.exists(): raise SystemExit(f"missing packaged asset: {pack['id']}")
-        try: verify_gzip(raw,gz)
+        try:
+            with progress.phase(f"Verifying {gz.name}"):
+                verify_gzip(raw,gz)
         except ValueError as error: raise SystemExit(f"invalid gzip asset {pack['id']}: {error}")
         meta=dict(sqlite3.connect(raw).execute("SELECT key,value FROM pack_meta"))
         expected={"schema_version":str(SCHEMA_VERSION),"pack_id":pack["id"],"pack_name":pack["name"],"pack_version":str(pack["packVersion"]),"country_code":config["countryCode"],"country_name":config["countryName"],"pack_type":config["packType"],"boundary_code":pack["boundaryCode"],"boundary_admin_level":config["hierarchy"]["packBoundaryAdminLevel"],"district_codes":",".join(sorted(pack["districtCodes"])),"subdistrict_admin_level":"" if config["hierarchy"].get("subDistrictAdminLevel") is None else str(config["hierarchy"]["subDistrictAdminLevel"])}

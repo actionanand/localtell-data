@@ -23,7 +23,7 @@ India remains the permanent primary country; its accuracy, coverage, release cad
 
 For destinations with combined source extracts or city-state boundaries, verify country extraction and pack-extent compatibility before making a configuration. Do not assume level 4 exists in every country.
 
-Nepal's draft-first procedure is documented in the [Nepal data build guide](localtell-nepal-data-build-guide.md). The country pipeline rejects draft configurations until real source discovery and manual curation are complete. The developer downloads and processes data, publishes releases and removes source files manually; script development and fixture tests must not download production data.
+Nepal's draft-first procedure is documented in the [Nepal data build guide](localtell-nepal-data-build-guide.md). The country pipeline rejects draft configurations until real source discovery and manual curation are complete. The developer downloads and processes data, publishes releases and removes source files manually; script development and fixture tests must not download production data. Country workflows should show measured byte/item percentages where possible, phase heartbeat when totals are unknown, and compact inspection summaries without hiding full diagnostics. Reuse the existing report rather than repeating a PBF scan for review.
 
 ---
 

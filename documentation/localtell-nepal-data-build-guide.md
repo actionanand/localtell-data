@@ -25,6 +25,18 @@ The discovery step verifies the local checksum again, records its SHA-256, and w
 
 Inspect the report for candidate administrative levels, OSM identifiers, duplicate codes, names, missing geometry, and candidate parent provinces. Counts include neighboring and obsolete features; they are not confirmed Nepal counts. Candidate parents are based on representative points, not complete topology or political boundary verification.
 
+### Progress and compact reports
+
+Country downloads and checksum verification report measured bytes/percentages (when the download server supplies Content-Length). PBF relation indexing and feature collection show start/completion and a heartbeat every 15 seconds; percentages are not fabricated when the parser has no total. Boundary review, pack filtering, SQLite place writing and gzip compression show measured item/byte completion. Individual pack validation, SQLite VACUUM and manifest checks show phases and elapsed time.
+
+The scanner retains the full diagnostic `discovery.json` and also emits a compact `discovery-summary.json` containing country-coded province candidates, other pack candidates and relevant district candidates. It does not print thousands of unnamed boundary member segments. For an existing report, generate the compact report without downloading or scanning again:
+
+```sh
+npm run data:np:summary
+```
+
+The compact report is a review aid, not proof of district coverage. Share it for manual curation. Keep the complete report locally.
+
 ## 2. Finalize the configuration manually
 
 Edit `config/countries/nepal.json` only after reviewing the actual report:
@@ -48,6 +60,8 @@ npm run data:np:smoke
 npm run data:np:package
 npm run data:np:manifest
 ```
+
+Nepal progress is enabled by default. The pack builder uses the same settlement polygon simplification tolerance as Sri Lanka (0.00015 degrees), but keeps Nepal province and district boundary rings unsimplified to protect cross-border and district accuracy. Verify database sizes and location results before publishing; this does not prove full topology correctness.
 
 Use `npm run data:np:build -- --force --progress` only when intentionally replacing existing Nepal output.
 Review all quality gates and smoke-test results before manually publishing. Run existing India and Sri Lanka regression tests independently.

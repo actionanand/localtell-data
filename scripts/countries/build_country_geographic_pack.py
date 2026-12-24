@@ -9,6 +9,7 @@ from build_geographic_pack import (  # Shared geometry primitives only.
     format_geometry, interior_point, osmium, point_in_feature, simplify_ring,
 )
 from country_tools import SCHEMA_VERSION
+from country_progress import ByteProgress, phase
 
 
 def _prepare(feature):
@@ -140,24 +141,33 @@ def collect_country_features(pbf, progress=None, config=None, discovery=False):
     if osmium is None:
         raise RuntimeError("missing dependency 'osmium'; install with: python3 -m pip install osmium")
     if progress: progress.line("Relation-index pass starting")
-    index = CountryRelationIndex(config, discovery); index.apply_file(pbf)
+    index = CountryRelationIndex(config, discovery)
+    with phase(progress,"Relation-index pass (total unknown)"):
+        index.apply_file(pbf)
     if progress:
         progress.line(f"Relation-index pass complete: {len(index.way_refs)} references")
         progress.line("Main feature/geometry collection pass starting")
     collector = CountryCollector(config, discovery); collector.needed_way_refs = index.way_refs
-    collector.apply_file(pbf, locations=True)
+    with phase(progress,"Feature/geometry collection (total unknown)"):
+        collector.apply_file(pbf, locations=True)
     if progress: progress.line(f"Collection complete: places={len(collector.places)}, ways={len(collector.way_features)}, relations={len(collector.relation_features)}")
     return collector.places + collector.way_features + collector.relation_features, collector.skipped_relation_rings
 
 
-def _filter(features, boundary_code, level):
+def _filter(features, boundary_code, level, progress=None):
     extents = [f for f in features if f["place_type"] == "administrative_boundary" and f.get("admin_level") == level and f.get("iso") == boundary_code and f["rings"]]
     if not extents: raise ValueError(f"province boundary not found or not assemblable: {boundary_code}")
     def included(feature):
         if feature in extents: return True
         if feature["place_type"] == "administrative_boundary" and feature.get("admin_level") == level: return False
         return bool(feature.get("point")) and any(point_in_feature(feature["point"], extent) for extent in extents)
-    return [feature for feature in features if included(feature)]
+    if not progress: return [feature for feature in features if included(feature)]
+    meter=ByteProgress("Filtering features",len(features),emit=lambda message,flush=True:progress.line(message),unit="features")
+    result=[]
+    for i,feature in enumerate(features,1):
+        if included(feature): result.append(feature)
+        meter.update(i)
+    return result
 
 
 def _hierarchy(point, admins, levels, district_codes, province_code):
@@ -171,7 +181,7 @@ def _hierarchy(point, admins, levels, district_codes, province_code):
     return result
 
 
-def _write_database(path, pack, config, features, tolerance=0.00015):
+def _write_database(path, pack, config, features, tolerance=0.00015, progress=None):
     connection = sqlite3.connect(path); cursor = connection.cursor()
     cursor.executescript("""PRAGMA journal_mode=OFF; PRAGMA synchronous=OFF;
 CREATE TABLE pack_meta (key TEXT PRIMARY KEY NOT NULL, value TEXT NOT NULL);
@@ -183,34 +193,43 @@ CREATE VIRTUAL TABLE place_geometry_rtree USING rtree(id, min_lat, max_lat, min_
         meta += [("source_sha256", config["sourceSha256"]), ("district_admin_level", config["hierarchy"]["districtAdminLevel"])]
     cursor.executemany("INSERT INTO pack_meta VALUES (?, ?)", meta)
     admins, geometry_id = [f for f in features if f["place_type"] == "administrative_boundary"], 1
+    meter=ByteProgress("Writing places",len(features),emit=lambda message,flush=True:progress.line(message),unit="places") if progress else None
     for place_id, feature in enumerate(features, 1):
         point = feature.get("point"); fields = _hierarchy(point, admins, config["hierarchy"], set(pack["districtCodes"]), pack["boundaryCode"])
         cursor.execute("INSERT INTO place VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", (place_id, feature["name"], feature["place_type"], feature.get("admin_level"), fields["sub_district"], fields["district"], fields["state"], fields["state_code"], point[0] if point else None, point[1] if point else None))
+        feature_tolerance = tolerance
+        if config.get("strictGeometry") and feature["place_type"] != "administrative_boundary":
+            feature_tolerance = config.get("settlementSimplificationTolerance", 0)
         for ring in feature["rings"]:
-            if not (ring := simplify_ring(ring, tolerance)): continue
+            if not (ring := simplify_ring(ring, feature_tolerance)): continue
             min_lat, max_lat, min_lng, max_lng = bbox(ring)
             cursor.execute("INSERT INTO place_geometry VALUES (?, ?, ?)", (geometry_id, place_id, format_geometry(ring)))
             cursor.execute("INSERT INTO place_geometry_rtree VALUES (?, ?, ?, ?, ?)", (geometry_id, min_lat, max_lat, min_lng, max_lng)); geometry_id += 1
-    connection.commit(); cursor.execute("VACUUM"); connection.close()
+        if meter: meter.update(place_id)
+    with phase(progress,"SQLite commit and VACUUM"):
+        connection.commit(); cursor.execute("VACUUM"); connection.close()
 
 
 def build_province(features, output, pack, config, progress=None):
     if progress: progress.line("Filtering start")
-    filtered = _filter(features, pack["boundaryCode"], config["hierarchy"]["packBoundaryAdminLevel"])
+    with phase(progress,"Filtering pack features"):
+        filtered = _filter(features, pack["boundaryCode"], config["hierarchy"]["packBoundaryAdminLevel"], progress)
     levels=config["hierarchy"]; allowed={levels["packBoundaryAdminLevel"]: {pack["boundaryCode"]}, levels["districtAdminLevel"]: set(pack["districtCodes"])}
     if levels.get("subDistrictAdminLevel"): allowed[levels["subDistrictAdminLevel"]]=None
     filtered=[feature for feature in filtered if feature["place_type"] != "administrative_boundary" or (feature.get("admin_level") in allowed and (allowed[feature.get("admin_level")] is None or feature.get("iso") in allowed[feature.get("admin_level")]))]
-    if config.get("strictGeometry"):
-        filtered = [f for f in filtered if f.get("point") and not f.get("geometry_issue")]
-        # The client extent gate prevents resolution outside a pack. For settlement areas,
-        # avoid storing polygons whose vertices extend outside that pack (conservative).
-        extents = [f for f in filtered if f.get("admin_level") == levels["packBoundaryAdminLevel"] and f.get("iso") == pack["boundaryCode"]]
-        filtered = [
-            dict(f, rings=[], bounds=[]) if f["place_type"] != "administrative_boundary" and
-            any(not any(point_in_feature(vertex, extent) for extent in extents) for ring in f["rings"] for vertex in ring)
-            else f for f in filtered
-        ]
+    with phase(progress,"Filtering approved hierarchy and geometry"):
+        if config.get("strictGeometry"):
+            filtered = [f for f in filtered if f.get("point") and not f.get("geometry_issue")]
+            # The client extent gate prevents resolution outside a pack. For settlement areas,
+            # avoid storing polygons whose vertices extend outside that pack (conservative).
+            extents = [f for f in filtered if f.get("admin_level") == levels["packBoundaryAdminLevel"] and f.get("iso") == pack["boundaryCode"]]
+            filtered = [
+                dict(f, rings=[], bounds=[]) if f["place_type"] != "administrative_boundary" and
+                any(not any(point_in_feature(vertex, extent) for extent in extents) for ring in f["rings"] for vertex in ring)
+                else f for f in filtered
+            ]
     if progress: progress.line(f"Filtering complete: retained features={len(filtered)}"); progress.line("DB writing start")
-    _write_database(output, pack, config, filtered, tolerance=0 if config.get("strictGeometry") else 0.00015)
+    with phase(progress,"Writing database"):
+        _write_database(output, pack, config, filtered, tolerance=0 if config.get("strictGeometry") else 0.00015, progress=progress)
     if progress: progress.line("DB completion")
     return len(filtered)

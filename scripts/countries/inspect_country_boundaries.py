@@ -3,6 +3,7 @@ import argparse
 from country_tools import enabled, load_country, paths, safe_child, verified_source
 from build_country_geographic_pack import collect_country_features
 from build_geographic_pack import interior_point, point_in_feature
+from country_progress import reporter
 
 def usable(feature): return bool(feature.get("name") and feature.get("rings") and not feature.get("geometry_issue"))
 def check_configured_boundaries(features, config):
@@ -38,10 +39,12 @@ def check_configured_boundaries(features, config):
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument("--config"); args=parser.parse_args(); config=load_country(args.config)
     if config.get("strictGeometry"):
-        pbf, _ = verified_source(config)
+        pbf, _ = verified_source(config,progress=True)
     else:
         _,source,_,_=paths(config); pbf=safe_child(source,config["source"]["fileName"])
     if not pbf.is_file(): raise SystemExit(f"source PBF missing: {pbf}")
-    features,_=collect_country_features(pbf, config=config)
-    check_configured_boundaries(features, config)
+    progress=reporter(config)
+    features,_=collect_country_features(pbf, progress=progress, config=config)
+    with progress.phase("Checking configured boundaries"):
+        check_configured_boundaries(features, config)
 if __name__=="__main__": main()

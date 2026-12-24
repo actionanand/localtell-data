@@ -5,6 +5,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+from country_progress import reporter
 from country_tools import enabled, load_country, paths
 
 
@@ -42,8 +43,11 @@ def run_smoke(config):
     for pack in packs:
         if not (output / f"{pack['id']}.db").is_file():
             raise ValueError(f"missing DB: {pack['id']}")
-    for test in tests:
-        results = {p["id"]: lookup(output / f"{p['id']}.db", test) for p in packs}
+    progress=reporter(config)
+    for index,test in enumerate(tests,1):
+        print(f"Smoke test {index}/{len(tests)}: {test.get('label', 'coordinate')}",flush=True)
+        with progress.phase("Resolving coordinate"):
+            results = {p["id"]: lookup(output / f"{p['id']}.db", test) for p in packs}
         actual = {key for key, result in results.items() if result.get("resolution_method") in {"polygon", "nearest_place_fallback"}}
         unexpected = {key for key, result in results.items() if result.get("resolution_method") not in {"polygon", "nearest_place_fallback", "outside_pack"}}
         expected = test["expectedPackId"]

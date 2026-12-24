@@ -45,5 +45,6 @@
     "manifestName": "manifest-NP.json"
   },
   "packs": [],
-  "coordinateTests": []
+  "coordinateTests": [],
+  "settlementSimplificationTolerance": 0.00015
 }

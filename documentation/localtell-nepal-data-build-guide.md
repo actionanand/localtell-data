@@ -1,6 +1,6 @@
 # LocalTell Nepal geographic data build guide
 
-Status: configuration curated against the verified 2026-12-24 discovery snapshot; **production inspection, build, validation and release pending**.
+Status: configuration curated against the verified 2026-12-24 discovery snapshot; local real-data inspection, build, validation and coordinate smoke tests passed on 2026-12-24; **additional polygon review, packaging and publication pending**.
 India stays the primary country. The India and Sri Lanka source/release paths are unchanged.
 
 ## Requirements
@@ -69,8 +69,6 @@ npm run data:np:inspect
 npm run data:np:build -- --progress
 npm run data:np:validate
 npm run data:np:smoke
-npm run data:np:package
-npm run data:np:manifest
 ```
 
 Nepal progress is enabled by default. The pack builder uses the same settlement polygon simplification tolerance as Sri Lanka (0.00015 degrees), but keeps Nepal province and district boundary rings unsimplified to protect cross-border and district accuracy. Verify database sizes and location results before publishing; this does not prove full topology correctness.
@@ -79,13 +77,138 @@ Use `npm run data:np:build -- --force --progress` only when intentionally replac
 Review all quality gates and smoke-test results before manually publishing. Run existing India and Sri Lanka regression tests independently.
 The strict checks reject incomplete outer rings and required boundaries with inner holes; schema-v3 does not encode holes. If any required boundary fails, stop: do not bypass the gate or invent geometry. The current lookup checks extent and hierarchy, not exhaustive polygon topology or boundary law; inspect border accuracy independently.
 
-## 4. Manual release
+## 4. Verify real coordinates and boundaries before packaging
+
+Run from the repository root after building all seven databases. The smoke command above tests each of the 13 configured coordinates against *every* province: 91 lookups (12 expected inside and 79 expected outside). It checks the expected province code, district when specified, a nonempty settlement name, and any configured maximum fallback distance. Missing databases, unexpected matches and incomplete results fail the command.
+
+For the pinned snapshot, the local WSL run reported all seven packs and all 77 districts inspected and validated, 45 Python unit tests passed, and all 13 smoke coordinates passed across the seven databases. All 12 positive examples resolved via nearest-place fallback; polygon lookup coverage on actual Nepal data still needs review.
+
+### Manual coordinate examples
+
+Use decimal degrees, latitude first and longitude second. The lookup script mimics the Android schema-v3 lookup without needing a device or another PBF download.
+
+```sh
+DB_DIR="$HOME/localtell-osm-work/countries/nepal/output"
+
+# Kathmandu, correct province (Bagamati).
+python3 scripts/test_locality_lookup.py "$DB_DIR/NP-P3.db" \
+  --lat 27.70877 --lon 85.32716
+
+# Same Kathmandu coordinate, wrong province (must be outside_pack).
+python3 scripts/test_locality_lookup.py "$DB_DIR/NP-P1.db" \
+  --lat 27.70877 --lon 85.32716
+
+# Birgunj, Nepal side of the international border.
+python3 scripts/test_locality_lookup.py "$DB_DIR/NP-P2.db" \
+  --lat 27.0135 --lon 84.8764
+
+# Raxaul, Bihar, India side (must be outside_pack).
+python3 scripts/test_locality_lookup.py "$DB_DIR/NP-P2.db" \
+  --lat 26.979769 --lon 84.851578
+
+# Verify that the India coordinate is rejected by every Nepal province.
+for db in "$DB_DIR"/NP-P{1..7}.db; do
+  printf '\n%s\n' "$(basename "$db")"
+  python3 scripts/test_locality_lookup.py "$db" \
+    --lat 26.979769 --lon 84.851578
+done
+```
+
+| Coordinate | Expected province/district | Observed result on pinned build |
+|---|---|---|
+| Kathmandu (27.70877, 85.32716), NP-P3 | Bagamati / Kathmandu | डिल्लीबजार, neighbourhood; fallback 204 m |
+| Kathmandu, NP-P1 | Outside wrong province | outside_pack |
+| Birgunj (27.0135, 84.8764), NP-P2 | Madhesh / Parsa | वीरगञ्ज, city; fallback 3 m |
+| Raxaul (26.979769, 84.851578), any Nepal pack | Outside Nepal | outside_pack in all seven |
+
+Interpret the output:
+
+- `polygon`: the coordinate lies in a stored settlement polygon and the lookup applies the configured settlement priority.
+- `nearest_place_fallback`: the coordinate is inside the province but no matching settlement polygon was found; the result is the closest named settlement with a stored coordinate. The distance is not an accuracy guarantee.
+- `outside_pack`: the coordinate is outside the stored province extent. Do not return a nearby locality from that pack.
+- An empty response or missing resolution method is a failure, not an outside-pack result.
+
+The district representative-point tests intentionally include rural/mountain locations; a fallback several kilometres away does not prove address accuracy. Check populated places separately. The city/border examples are not exact boundary-line tests, and these sampled tests cannot establish full border topology or official boundary accuracy. Review any disputed/mismatched border against authoritative sources; never change India boundaries to make Nepal pass.
+
+### Test stored settlement polygons
+
+This additional review samples a deterministic interior point from a real stored settlement polygon in each province that has a usable one within its extent. The returned name can be a higher-priority overlapping settlement rather than the source polygon name. It must resolve by polygon in the correct pack and be rejected by the other six packs. The script reports provinces without a testable settlement polygon explicitly; investigate missing coverage rather than claiming a pass for such provinces. It does not modify the databases.
+
+```sh
+PYTHONPATH=scripts:scripts/countries python3 - <<'PY'
+import sqlite3
+from pathlib import Path
+from build_geographic_pack import interior_point
+from test_locality_lookup import contains, parse_ring, SETTLEMENT_TYPES
+from smoke_country import lookup
+
+root = Path.home() / "localtell-osm-work/countries/nepal/output"
+packs = [root / f"NP-P{i}.db" for i in range(1, 8)]
+tested = 0
+for db in packs:
+    if not db.is_file():
+        raise FileNotFoundError(db)
+for db in packs:
+    with sqlite3.connect(db.resolve().as_uri() + "?mode=ro", uri=True) as conn:
+        extent = [
+            parse_ring(row[0]) for row in conn.execute("""
+                SELECT g.geometry FROM place_geometry g
+                JOIN place p ON p.id = g.place_id
+                WHERE p.place_type = 'administrative_boundary'
+                  AND p.admin_level = '4'
+            """)
+        ]
+        placeholders = ",".join("?" for _ in SETTLEMENT_TYPES)
+        rows = conn.execute(f"""
+            SELECT p.name, g.geometry FROM place_geometry g
+            JOIN place p ON p.id = g.place_id
+            WHERE p.place_type IN ({placeholders})
+            ORDER BY p.id, g.id
+        """, SETTLEMENT_TYPES)
+        sample = None
+        for name, geometry in rows:
+            point = interior_point(parse_ring(geometry))
+            if point and any(contains(ring, *point) for ring in extent):
+                sample = (name, *point)
+                break
+    if sample is None:
+        print(f"REVIEW {db.stem}: no testable settlement polygon")
+        continue
+    name, lat, lon = sample
+    for other in packs:
+        result = lookup(other, {"lat": lat, "lon": lon})
+        expected = "polygon" if db == other else "outside_pack"
+        if result.get("resolution_method") != expected:
+            raise SystemExit(f"FAIL {db.stem} -> {other.stem}: {result}")
+        if db == other and result.get("state_code") != db.stem:
+            raise SystemExit(f"FAIL incorrect state code: {result}")
+        if db == other:
+            print(f"PASS {db.stem}: ({lat}, {lon}) "
+                  f"{name} -> {result.get('name')} [polygon]")
+    print("  Other six packs: outside_pack")
+    tested += 1
+print(f"Polygon samples passed: {tested}/7 provinces")
+if tested == 0:
+    raise SystemExit("REVIEW: no real settlement polygon was tested")
+PY
+```
+
+If a test fails, retain the output and investigate before publication. If a province has no testable settlement polygon, review the source's settlement polygon availability and expected fallback behaviour. This is a sample check, not exhaustive coverage.
+
+### Package and generate the manifest only after review
+
+```sh
+npm run data:np:package
+npm run data:np:manifest
+```
+
+## 5. Manual release
 
 After successful build, validation and review, the output is under `~/localtell-osm-work/countries/nepal/output/`.
 The manifest and source provenance sidecar are under `~/localtell-osm-work/countries/nepal/release-test/`.
 Review `manifest-NP.json`, all seven gzip assets and their SHA-256 checksums; verify that the provenance revision corresponds to the reviewed source and retain inspection and validation results. Follow the existing manual GitHub Release process using tag `country-np-v1`. Do not deploy until the release assets and Android compatibility are verified. No command auto-publishes.
 
-## 5. Cleanup after successful publication
+## 6. Cleanup after successful publication
 
 After independently verifying every published asset and saving provenance, reports, manifest and checksum, remove only the Nepal raw PBF if desired:
 

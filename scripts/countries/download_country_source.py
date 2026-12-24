@@ -23,7 +23,7 @@ def fetch(url,target,finalize=True):
         part.unlink(missing_ok=True); raise
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument("--force",action="store_true"); parser.add_argument("--config"); args=parser.parse_args()
-    config=load_country(args.config); _,source,_,_=paths(config); source.mkdir(parents=True,exist_ok=True)
+    config=load_country(args.config, allow_draft=True); _,source,_,_=paths(config); source.mkdir(parents=True,exist_ok=True)
     pbf=safe_child(source,config["source"]["fileName"]); md5=safe_child(source,config["source"]["checksumFileName"])
     if pbf.exists() and md5.exists() and not args.force:
         expected=expected_md5(md5); actual=md5sum(pbf)

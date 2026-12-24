@@ -1,0 +1,49 @@
+{
+  "countryCode": "NP",
+  "countryName": "Nepal",
+  "packType": "province",
+  "status": "draft",
+  "expectedPackCount": 7,
+  "expectedDistrictCount": 77,
+  "requiredPackIds": [],
+  "workspace": "~/localtell-osm-work/countries/nepal",
+  "source": {
+    "url": "https://download.geofabrik.de/asia/nepal-latest.osm.pbf",
+    "checksumUrl": "https://download.geofabrik.de/asia/nepal-latest.osm.pbf.md5",
+    "fileName": "nepal-latest.osm.pbf",
+    "checksumFileName": "nepal-latest.osm.pbf.md5"
+  },
+  "hierarchy": {
+    "packBoundaryAdminLevel": "4",
+    "districtAdminLevel": "6",
+    "subDistrictAdminLevel": null
+  },
+  "discoveryAdminLevels": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "strictGeometry": true,
+  "naming": {
+    "administrative": [
+      "name:en",
+      "name"
+    ],
+    "settlement": [
+      "name"
+    ]
+  },
+  "boundaryIdentityOverrides": {},
+  "release": {
+    "repository": "actionanand/localtell-data",
+    "tag": "country-np-v1",
+    "manifestName": "manifest-NP.json"
+  },
+  "packs": [],
+  "coordinateTests": []
+}

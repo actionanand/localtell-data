@@ -19,6 +19,16 @@
     "data:lk:package": "python scripts/countries/package_country.py",
     "data:lk:manifest": "python scripts/countries/generate_country_manifest.py",
     "data:lk:all": "python scripts/countries/run_country_pipeline.py",
-    "data:lk:test": "python -m unittest discover -s tests -v"
+    "data:lk:test": "python -m unittest discover -s tests -v",
+    "data:np:download": "python scripts/countries/download_country_source.py --config config/countries/nepal.json",
+    "data:np:discover": "python scripts/countries/discover_country_boundaries.py --config config/countries/nepal.json",
+    "data:np:inspect": "python scripts/countries/inspect_country_boundaries.py --config config/countries/nepal.json",
+    "data:np:build": "python scripts/countries/build_country.py --config config/countries/nepal.json",
+    "data:np:validate": "python scripts/countries/validate_country.py --config config/countries/nepal.json",
+    "data:np:smoke": "python scripts/countries/smoke_country.py --config config/countries/nepal.json",
+    "data:np:package": "python scripts/countries/package_country.py --config config/countries/nepal.json",
+    "data:np:manifest": "python scripts/countries/generate_country_manifest.py --config config/countries/nepal.json",
+    "data:np:all": "python scripts/countries/run_country_pipeline.py --config config/countries/nepal.json",
+    "data:np:test": "python -m unittest discover -s tests -v"
   }
 }

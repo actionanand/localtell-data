@@ -12,6 +12,21 @@
 
 ---
 
+## Updated expansion priorities
+
+India remains the permanent primary country; its accuracy, coverage, release cadence and performance must not regress. Sri Lanka is already supported.
+
+- Initial expansion: Nepal, Bhutan, Bangladesh and Maldives.
+- Further expansion: UAE, Qatar, Singapore, Oman, Saudi Arabia, Kuwait, Bahrain, Malaysia, Thailand and Myanmar.
+- Long-term expansion: USA, UK, Canada and Australia.
+- China is not currently planned.
+
+For destinations with combined source extracts or city-state boundaries, verify country extraction and pack-extent compatibility before making a configuration. Do not assume level 4 exists in every country.
+
+Nepal's draft-first procedure is documented in the [Nepal data build guide](localtell-nepal-data-build-guide.md). The country pipeline rejects draft configurations until real source discovery and manual curation are complete. The developer downloads and processes data, publishes releases and removes source files manually; script development and fixture tests must not download production data.
+
+---
+
 ## 1. Why this guide exists
 
 LocalTell currently has a working geographic-data model for:

@@ -1,4 +1,4 @@
-"""Country-isolated schema-v3 writer for Sri Lanka province packs."""
+"""Country-isolated schema-v3 writer for geographic packs."""
 import sqlite3
 import sys
 from pathlib import Path
@@ -22,75 +22,129 @@ def _prepare(feature):
 _OSM_BASE = osmium.SimpleHandler if osmium else object
 
 
+def strict_outer_rings(refs, ways):
+    """Never close a missing chain with an invented straight boundary."""
+    if not refs or len(set(refs)) != len(refs) or any(ref not in ways or len(ways[ref]) < 2 for ref in refs):
+        return []
+    chains = [list(ways[ref]) for ref in refs]
+    rings = []
+    while chains:
+        chain = chains.pop(0)
+        while chain[0] != chain[-1]:
+            matches = [(i, c if c[0] == chain[-1] else list(reversed(c)))
+                       for i, c in enumerate(chains) if chain[-1] in (c[0], c[-1])]
+            if len(matches) != 1:
+                return []
+            i, candidate = matches[0]
+            chain.extend(candidate[1:])
+            chains.pop(i)
+        if len(set(chain[:-1])) < 3 or not interior_point(chain):
+            return []
+        rings.append(chain)
+    return rings
+
+
 class CountryCollector(_OSM_BASE):
-    """Collect generic OSM fields; never infer a code from ref:IN."""
-    def __init__(self):
+    """Collect country metadata and geometries, preserving legacy LK defaults."""
+    def __init__(self, config=None, discovery=False):
         super().__init__()
+        self.config = config or {}
+        self.discovery = discovery
         self.places, self.ways, self.way_features, self.relation_features = [], {}, [], []
         self.needed_way_refs, self.skipped_relation_rings = None, 0
 
     @staticmethod
-    def feature_tags(tags):
+    def feature_tags(tags, config=None, discovery=False):
+        config = config or {}
         place_type = tags.get("place")
-        is_admin = tags.get("boundary") == "administrative" and tags.get("admin_level") in ADMIN_LEVELS
-
-        # Sri Lanka administrative boundaries should use the English OSM name
-        # when available, while settlements retain their normal OSM name.
-        name = (tags.get("name:en") or tags.get("name")) if is_admin else tags.get("name")
-
-        if not name or (place_type not in SETTLEMENT_SET and not is_admin):
+        levels = set(config.get("discoveryAdminLevels", ADMIN_LEVELS)) if discovery else ADMIN_LEVELS
+        is_admin = tags.get("boundary") == "administrative" and tags.get("admin_level") in levels
+        if discovery and not is_admin:
             return None
+        naming = config.get("naming", {})
+        keys = naming.get("administrative", ["name:en", "name"]) if is_admin else naming.get("settlement", ["name"])
+        name = next((tags.get(key) for key in keys if tags.get(key)), None)
+        if (not name and not discovery) or (place_type not in SETTLEMENT_SET and not is_admin):
+            return None
+        kind = "administrative_boundary" if is_admin and (discovery or config.get("strictGeometry")) else (
+            place_type if place_type in SETTLEMENT_SET else "administrative_boundary")
+        result = {"name": name, "place_type": kind, "admin_level": tags.get("admin_level"), "iso": tags.get("ISO3166-2")}
+        if discovery:
+            result["tags"] = {t.k: t.v for t in tags} if not isinstance(tags, dict) else dict(tags)
+        return result
 
-        return {
-            "name": name,
-            "place_type": place_type if place_type in SETTLEMENT_SET else "administrative_boundary",
-            "admin_level": tags.get("admin_level"),
-            "iso": tags.get("ISO3166-2"),
-        }
+    def identify(self, feature, kind, osm_id):
+        if self.discovery or self.config.get("strictGeometry"):
+            feature["osm_type"] = kind
+            feature["osm_id"] = osm_id
+            feature["original_iso"] = feature.get("iso")
+            override = self.config.get("boundaryIdentityOverrides", {}).get(f"{kind}:{osm_id}")
+            if override is not None and feature["place_type"] == "administrative_boundary":
+                feature["iso"] = override
+        return feature
 
     def node(self, node):
-        if (feature := self.feature_tags(node.tags)) and node.location.valid():
+        if (feature := self.feature_tags(node.tags, self.config, self.discovery)) and node.location.valid():
             feature.update({"point": (node.location.lat, node.location.lon), "rings": []})
-            self.places.append(_prepare(feature))
+            self.places.append(_prepare(self.identify(feature, "node", node.id)))
 
     def way(self, way):
+        strict = self.discovery or self.config.get("strictGeometry")
+        feature = self.feature_tags(way.tags, self.config, self.discovery)
+        if strict and feature is None and self.needed_way_refs is not None and way.id not in self.needed_way_refs:
+            return
         points = [(node.location.lat, node.location.lon) for node in way.nodes if node.location.valid()]
+        complete = len(points) == len(way.nodes)
         if self.needed_way_refs is None or way.id in self.needed_way_refs:
-            self.ways[way.id] = points
-        if feature := self.feature_tags(way.tags):
-            feature.update({"point": None, "rings": [points]})
-            self.way_features.append(_prepare(feature))
+            if not strict or complete:
+                self.ways[way.id] = points
+        if feature:
+            rings = [points] if not strict or (complete and len(points) >= 4 and points[0] == points[-1] and interior_point(points)) else []
+            feature.update({"point": None, "rings": rings})
+            if strict:
+                feature["geometry_issue"] = None if rings else "open or incomplete way geometry"
+            self.way_features.append(_prepare(self.identify(feature, "way", way.id)))
 
     def relation(self, relation):
-        feature = self.feature_tags(relation.tags)
+        feature = self.feature_tags(relation.tags, self.config, self.discovery)
         if not feature or relation.tags.get("type") not in {"multipolygon", "boundary"}:
             return
+        strict = self.discovery or self.config.get("strictGeometry")
         refs = [member.ref for member in relation.members if member.type == "w" and member.role != "inner"]
-        rings = assemble_rings(refs, self.ways)
-        self.skipped_relation_rings += max(0, len(refs) - len(rings))
+        if strict:
+            holes = any(m.role == "inner" for m in relation.members)
+            unsupported = any(m.role in {"outer", "inner"} and m.type != "w" for m in relation.members)
+            refs = [m.ref for m in relation.members if m.type == "w" and m.role in {"", "outer"}]
+            rings = [] if holes or unsupported else strict_outer_rings(refs, self.ways)
+            feature["geometry_issue"] = ("inner rings unsupported by schema-v3" if holes else
+                "unsupported geometry member" if unsupported else None if rings else "missing or open outer rings")
+        else:
+            rings = assemble_rings(refs, self.ways)
+        self.skipped_relation_rings += int(not rings) if strict else max(0, len(refs) - len(rings))
         feature.update({"point": None, "rings": rings})
-        self.relation_features.append(_prepare(feature))
+        self.relation_features.append(_prepare(self.identify(feature, "relation", relation.id)))
 
 
 class CountryRelationIndex(_OSM_BASE):
-    def __init__(self):
+    def __init__(self, config=None, discovery=False):
         super().__init__()
+        self.config, self.discovery = config, discovery
         self.way_refs = set()
 
     def relation(self, relation):
-        if CountryCollector.feature_tags(relation.tags) and relation.tags.get("type") in {"multipolygon", "boundary"}:
+        if CountryCollector.feature_tags(relation.tags, self.config, self.discovery) and relation.tags.get("type") in {"multipolygon", "boundary"}:
             self.way_refs.update(member.ref for member in relation.members if member.type == "w" and member.role != "inner")
 
 
-def collect_country_features(pbf, progress=None):
+def collect_country_features(pbf, progress=None, config=None, discovery=False):
     if osmium is None:
         raise RuntimeError("missing dependency 'osmium'; install with: python3 -m pip install osmium")
     if progress: progress.line("Relation-index pass starting")
-    index = CountryRelationIndex(); index.apply_file(pbf)
+    index = CountryRelationIndex(config, discovery); index.apply_file(pbf)
     if progress:
         progress.line(f"Relation-index pass complete: {len(index.way_refs)} references")
         progress.line("Main feature/geometry collection pass starting")
-    collector = CountryCollector(); collector.needed_way_refs = index.way_refs
+    collector = CountryCollector(config, discovery); collector.needed_way_refs = index.way_refs
     collector.apply_file(pbf, locations=True)
     if progress: progress.line(f"Collection complete: places={len(collector.places)}, ways={len(collector.way_features)}, relations={len(collector.relation_features)}")
     return collector.places + collector.way_features + collector.relation_features, collector.skipped_relation_rings
@@ -125,6 +179,8 @@ CREATE TABLE place (id INTEGER PRIMARY KEY, name TEXT NOT NULL, place_type TEXT 
 CREATE TABLE place_geometry (id INTEGER PRIMARY KEY, place_id INTEGER NOT NULL, geometry TEXT NOT NULL, FOREIGN KEY(place_id) REFERENCES place(id));
 CREATE VIRTUAL TABLE place_geometry_rtree USING rtree(id, min_lat, max_lat, min_lng, max_lng);""")
     meta = [("schema_version", str(SCHEMA_VERSION)), ("pack_id", pack["id"]), ("pack_name", pack["name"]), ("pack_version", str(pack["packVersion"])), ("country_code", config["countryCode"]), ("country_name", config["countryName"]), ("pack_type", config["packType"]), ("boundary_code", pack["boundaryCode"]), ("boundary_admin_level", config["hierarchy"]["packBoundaryAdminLevel"]), ("district_codes", ",".join(sorted(pack["districtCodes"]))), ("subdistrict_admin_level", "" if config["hierarchy"].get("subDistrictAdminLevel") is None else str(config["hierarchy"]["subDistrictAdminLevel"]))]
+    if config.get("strictGeometry"):
+        meta += [("source_sha256", config["sourceSha256"]), ("district_admin_level", config["hierarchy"]["districtAdminLevel"])]
     cursor.executemany("INSERT INTO pack_meta VALUES (?, ?)", meta)
     admins, geometry_id = [f for f in features if f["place_type"] == "administrative_boundary"], 1
     for place_id, feature in enumerate(features, 1):
@@ -144,7 +200,17 @@ def build_province(features, output, pack, config, progress=None):
     levels=config["hierarchy"]; allowed={levels["packBoundaryAdminLevel"]: {pack["boundaryCode"]}, levels["districtAdminLevel"]: set(pack["districtCodes"])}
     if levels.get("subDistrictAdminLevel"): allowed[levels["subDistrictAdminLevel"]]=None
     filtered=[feature for feature in filtered if feature["place_type"] != "administrative_boundary" or (feature.get("admin_level") in allowed and (allowed[feature.get("admin_level")] is None or feature.get("iso") in allowed[feature.get("admin_level")]))]
+    if config.get("strictGeometry"):
+        filtered = [f for f in filtered if f.get("point") and not f.get("geometry_issue")]
+        # The client extent gate prevents resolution outside a pack. For settlement areas,
+        # avoid storing polygons whose vertices extend outside that pack (conservative).
+        extents = [f for f in filtered if f.get("admin_level") == levels["packBoundaryAdminLevel"] and f.get("iso") == pack["boundaryCode"]]
+        filtered = [
+            dict(f, rings=[], bounds=[]) if f["place_type"] != "administrative_boundary" and
+            any(not any(point_in_feature(vertex, extent) for extent in extents) for ring in f["rings"] for vertex in ring)
+            else f for f in filtered
+        ]
     if progress: progress.line(f"Filtering complete: retained features={len(filtered)}"); progress.line("DB writing start")
-    _write_database(output, pack, config, filtered)
+    _write_database(output, pack, config, filtered, tolerance=0 if config.get("strictGeometry") else 0.00015)
     if progress: progress.line("DB completion")
     return len(filtered)

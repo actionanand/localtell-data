@@ -38,13 +38,33 @@
   ],
   "strictGeometry": true,
   "naming": {
+    "requireLatin": true,
     "administrative": [
       "name:en",
-      "name"
+      "int_name",
+      "name",
+      "official_name:en",
+      "name:latin",
+      "alt_name:en"
     ],
     "settlement": [
-      "name"
-    ]
+      "name:en",
+      "int_name",
+      "name",
+      "official_name:en",
+      "name:latin",
+      "alt_name:en"
+    ],
+    "reviewedOverrides": {
+      "node:5984598655": {
+        "sourceTag": "name",
+        "name": "Chaurpani"
+      },
+      "node:5984601681": {
+        "sourceTag": "name",
+        "name": "Bamruk"
+      }
+    }
   },
   "boundaryIdentityOverrides": {
     "relation:4589467": "NP-OSM-R4589467",

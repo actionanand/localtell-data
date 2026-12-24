@@ -18,6 +18,11 @@ def load_country(path=None, *, allow_draft=False):
             raise ValueError("Nepal configuration must explicitly be draft or finalized")
         if data.get("strictGeometry") is not True:
             raise ValueError("Nepal requires strict geometry checks")
+    from country_names import enabled_policy, validate_config
+    if data.get("countryCode") == "NP" and not enabled_policy(data):
+        raise ValueError("Nepal requires source-backed Latin naming policy")
+    if enabled_policy(data):
+        validate_config(data)
     if data.get("status") == "draft":
         if not allow_draft:
             raise ValueError("draft country: run discovery and finalize the configuration before building")

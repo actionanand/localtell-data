@@ -5,6 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from build_geographic_pack import interior_point
 from country_tools import SCHEMA_VERSION
+from country_names import validate_db_names
 TYPES={"neighbourhood","suburb","locality","hamlet","village","town","city","administrative_boundary"}
 TABLES={"pack_meta","place","place_geometry","place_geometry_rtree"}
 PLACE={"id","name","place_type","admin_level","sub_district","district","state","state_code","latitude","longitude"}
@@ -21,7 +22,7 @@ def parse(geometry):
     if any(not(-90<=a<=90 and -180<=b<=180) for a,b in ring): raise ValueError("geometry coordinate outside range")
     return ring
 def main():
-    p=argparse.ArgumentParser(); p.add_argument("database"); p.add_argument("--id",required=True); p.add_argument("--name",required=True); p.add_argument("--version",required=True); p.add_argument("--boundary",required=True); p.add_argument("--boundary-level",default="4"); p.add_argument("--district-level",default="5"); p.add_argument("--source-sha256"); p.add_argument("--country-code",required=True); p.add_argument("--country-name",required=True); p.add_argument("--pack-type",required=True); p.add_argument("--district-code",action="append",default=[]); p.add_argument("--subdistrict-level",required=True); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument("database"); p.add_argument("--id",required=True); p.add_argument("--name",required=True); p.add_argument("--version",required=True); p.add_argument("--boundary",required=True); p.add_argument("--boundary-level",default="4"); p.add_argument("--district-level",default="5"); p.add_argument("--source-sha256"); p.add_argument("--naming-policy"); p.add_argument("--country-code",required=True); p.add_argument("--country-name",required=True); p.add_argument("--pack-type",required=True); p.add_argument("--district-code",action="append",default=[]); p.add_argument("--subdistrict-level",required=True); a=p.parse_args()
     db=sqlite3.connect(a.database); db.row_factory=sqlite3.Row
     if db.execute("PRAGMA integrity_check").fetchone()[0]!="ok": raise SystemExit("integrity_check failed")
     tables={r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type IN ('table','virtual table')")}
@@ -61,5 +62,12 @@ def main():
         ring=parse(row[0])
     ring=parse(extents[0][0]); point=interior_point(ring)
     if not point or not contains(ring,*point): raise SystemExit("province extent has no usable interior test point")
+    if a.country_code == "NP" and not a.naming_policy:
+        raise SystemExit("Nepal validation requires naming policy; use data:np:validate")
+    if a.naming_policy:
+        try:
+            validate_db_names(db, a.naming_policy)
+        except ValueError as error:
+            raise SystemExit(str(error))
     db.close(); print(f"VALID {a.id}")
 if __name__=="__main__": main()

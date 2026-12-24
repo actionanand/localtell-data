@@ -10,6 +10,7 @@ from build_geographic_pack import (  # Shared geometry primitives only.
 )
 from country_tools import SCHEMA_VERSION
 from country_progress import ByteProgress, phase
+from country_names import apply_override, choose, enabled_policy, policy_hash, write_report
 
 
 def _prepare(feature):
@@ -62,14 +63,25 @@ class CountryCollector(_OSM_BASE):
         is_admin = tags.get("boundary") == "administrative" and tags.get("admin_level") in levels
         if discovery and not is_admin:
             return None
+        if place_type not in SETTLEMENT_SET and not is_admin:
+            return None
         naming = config.get("naming", {})
         keys = naming.get("administrative", ["name:en", "name"]) if is_admin else naming.get("settlement", ["name"])
-        name = next((tags.get(key) for key in keys if tags.get(key)), None)
+        source_policy = enabled_policy(config) and not discovery
+        if source_policy:
+            name, name_source, candidates = choose(tags, keys)
+        else:
+            # Discovery preserves the prior administrative naming convention.
+            if discovery and enabled_policy(config):
+                keys = ["name:en", "name"]
+            name = next((tags.get(key) for key in keys if tags.get(key)), None)
         if (not name and not discovery) or (place_type not in SETTLEMENT_SET and not is_admin):
             return None
         kind = "administrative_boundary" if is_admin and (discovery or config.get("strictGeometry")) else (
             place_type if place_type in SETTLEMENT_SET else "administrative_boundary")
         result = {"name": name, "place_type": kind, "admin_level": tags.get("admin_level"), "iso": tags.get("ISO3166-2")}
+        if source_policy:
+            result.update(name_source=name_source, name_candidates=candidates)
         if discovery:
             result["tags"] = {t.k: t.v for t in tags} if not isinstance(tags, dict) else dict(tags)
         return result
@@ -82,6 +94,8 @@ class CountryCollector(_OSM_BASE):
             override = self.config.get("boundaryIdentityOverrides", {}).get(f"{kind}:{osm_id}")
             if override is not None and feature["place_type"] == "administrative_boundary":
                 feature["iso"] = override
+        if enabled_policy(self.config) and not self.discovery:
+            apply_override(feature, f"{kind}:{osm_id}", self.config)
         return feature
 
     def node(self, node):
@@ -191,11 +205,15 @@ CREATE VIRTUAL TABLE place_geometry_rtree USING rtree(id, min_lat, max_lat, min_
     meta = [("schema_version", str(SCHEMA_VERSION)), ("pack_id", pack["id"]), ("pack_name", pack["name"]), ("pack_version", str(pack["packVersion"])), ("country_code", config["countryCode"]), ("country_name", config["countryName"]), ("pack_type", config["packType"]), ("boundary_code", pack["boundaryCode"]), ("boundary_admin_level", config["hierarchy"]["packBoundaryAdminLevel"]), ("district_codes", ",".join(sorted(pack["districtCodes"]))), ("subdistrict_admin_level", "" if config["hierarchy"].get("subDistrictAdminLevel") is None else str(config["hierarchy"]["subDistrictAdminLevel"]))]
     if config.get("strictGeometry"):
         meta += [("source_sha256", config["sourceSha256"]), ("district_admin_level", config["hierarchy"]["districtAdminLevel"])]
+    if enabled_policy(config):
+        meta.append(("naming_policy", policy_hash(config)))
     cursor.executemany("INSERT INTO pack_meta VALUES (?, ?)", meta)
     admins, geometry_id = [f for f in features if f["place_type"] == "administrative_boundary"], 1
     meter=ByteProgress("Writing places",len(features),emit=lambda message,flush=True:progress.line(message),unit="places") if progress else None
     for place_id, feature in enumerate(features, 1):
         point = feature.get("point"); fields = _hierarchy(point, admins, config["hierarchy"], set(pack["districtCodes"]), pack["boundaryCode"])
+        if enabled_policy(config) and feature.get("name_source") == "unresolved":
+            feature["review_district"] = fields["district"]
         cursor.execute("INSERT INTO place VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", (place_id, feature["name"], feature["place_type"], feature.get("admin_level"), fields["sub_district"], fields["district"], fields["state"], fields["state_code"], point[0] if point else None, point[1] if point else None))
         feature_tolerance = tolerance
         if config.get("strictGeometry") and feature["place_type"] != "administrative_boundary":
@@ -231,5 +249,7 @@ def build_province(features, output, pack, config, progress=None):
     if progress: progress.line(f"Filtering complete: retained features={len(filtered)}"); progress.line("DB writing start")
     with phase(progress,"Writing database"):
         _write_database(output, pack, config, filtered, tolerance=0 if config.get("strictGeometry") else 0.00015, progress=progress)
+    if enabled_policy(config):
+        write_report(output, pack, config, filtered)
     if progress: progress.line("DB completion")
     return len(filtered)

@@ -13,6 +13,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/countries"))
 from country_tools import load_country, verified_source, workspace
+from country_names import policy_hash
 from build_country_geographic_pack import CountryCollector, _prepare, build_province, strict_outer_rings
 from discover_country_boundaries import summarize
 from inspect_country_boundaries import check_configured_boundaries
@@ -27,7 +28,7 @@ def square(a, b, c, d):
 
 def boundary(name, code, level, ring, osm_id):
     return _prepare({"name":name,"iso":code,"admin_level":level,"place_type":"administrative_boundary",
-                     "rings":[ring], "osm_type":"relation","osm_id":osm_id,"tags":{"name":name}})
+                     "rings":[ring], "osm_type":"relation","osm_id":osm_id,"tags":{"name":name},"name_source":"name"})
 
 
 class NepalPipelineTests(unittest.TestCase):
@@ -125,7 +126,7 @@ class NepalPipelineTests(unittest.TestCase):
                    requiredPackIds=["NP-X"], packs=[{"id":"NP-X","name":"Example province","boundaryCode":"NP-X","districtCodes":["NP-XD"],"displayOrder":1,"packVersion":1,"enabled":True}],
                    coordinateTests=[{"lat":1.5,"lon":1.5,"expectedPackId":"NP-X","expectedDistrict":"Example district"},{"lat":9,"lon":9,"expectedPackId":None}])
         features = [boundary("Example province","NP-X","4",square(0,0,4,4),100),boundary("Example district","NP-XD","6",square(1,1,2,2),101),
-                    _prepare({"name":"Example place","place_type":"village","admin_level":None,"iso":None,"rings":[],"point":(1.5,1.5)})]
+                    _prepare({"name":"Example place","name_source":"name","place_type":"village","admin_level":None,"iso":None,"rings":[],"point":(1.5,1.5)})]
         return cfg,features
 
     def test_unusable_configured_boundary_rejected(self):
@@ -148,7 +149,7 @@ class NepalPipelineTests(unittest.TestCase):
             cmd = [sys.executable,str(ROOT/"scripts/countries/validate_country_pack.py"),str(db),
                    "--id","NP-X","--name","Example province","--version","1","--boundary","NP-X",
                    "--boundary-level","4","--district-level","6","--district-code","NP-XD","--country-code","NP",
-                   "--country-name","Nepal","--pack-type","province","--subdistrict-level","","--source-sha256","a"*64]
+                   "--country-name","Nepal","--pack-type","province","--subdistrict-level","","--source-sha256","a"*64,"--naming-policy",policy_hash(cfg)]
             result = subprocess.run(cmd,capture_output=True,text=True)
             self.assertEqual(0,result.returncode,result.stderr)
             with patch("smoke_country.paths", return_value=(tmp,tmp,tmp,tmp)):

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse, datetime, json, sqlite3
 from country_progress import reporter
+from country_names import policy_hash, validate_db_names
 from country_tools import SCHEMA_VERSION, enabled, load_country, paths, sha256, verify_gzip
 def main():
     args=argparse.ArgumentParser(); args.add_argument("--config"); args=args.parse_args(); config=load_country(args.config); _,_,output,release=paths(config); packs=enabled(config); entries=[]
@@ -17,7 +18,13 @@ def main():
             with progress.phase(f"Verifying {gz.name}"):
                 verify_gzip(raw,gz)
         except ValueError as error: raise SystemExit(f"invalid gzip asset {pack['id']}: {error}")
-        meta=dict(sqlite3.connect(raw).execute("SELECT key,value FROM pack_meta"))
+        with sqlite3.connect(raw) as db:
+            meta=dict(db.execute("SELECT key,value FROM pack_meta"))
+            if policy_hash(config):
+                try:
+                    validate_db_names(db, policy_hash(config))
+                except ValueError as error:
+                    raise SystemExit(f"{pack['id']}: {error}")
         expected={"schema_version":str(SCHEMA_VERSION),"pack_id":pack["id"],"pack_name":pack["name"],"pack_version":str(pack["packVersion"]),"country_code":config["countryCode"],"country_name":config["countryName"],"pack_type":config["packType"],"boundary_code":pack["boundaryCode"],"boundary_admin_level":config["hierarchy"]["packBoundaryAdminLevel"],"district_codes":",".join(sorted(pack["districtCodes"])),"subdistrict_admin_level":"" if config["hierarchy"].get("subDistrictAdminLevel") is None else str(config["hierarchy"]["subDistrictAdminLevel"])}
         if config.get("strictGeometry"):
             expected.update(source_sha256=config["sourceSha256"], district_admin_level=config["hierarchy"]["districtAdminLevel"])

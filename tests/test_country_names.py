@@ -1,0 +1,75 @@
+import json
+import sqlite3
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts/countries"))
+from country_names import choose, is_latin, policy_hash, validate_db_names, apply_override, write_report
+from country_tools import load_country
+from build_country_geographic_pack import CountryCollector
+
+CONFIG = ROOT / "config/countries/nepal.json"
+
+
+class CountryNamingTests(unittest.TestCase):
+    def setUp(self):
+        self.cfg = load_country(CONFIG)
+        self.keys = self.cfg["naming"]["settlement"]
+
+    def test_priority_and_bad_english_tag(self):
+        self.assertEqual(("Birgunj", "name:en"), choose({"name":"वीरगञ्ज","name:en":"Birgunj","int_name":"Birganj"}, self.keys)[:2])
+        self.assertEqual(("Kavre", "int_name"), choose({"name":"काभ्रे","name:en":"काभ्रे","int_name":"Kavre"}, self.keys)[:2])
+        self.assertEqual(("Kaski", "name"), choose({"name":"Kaski"}, self.keys)[:2])
+        self.assertEqual(("Ramgram", "official_name:en"), choose({"name":"रामग्राम","official_name:en":"Ramgram"}, self.keys)[:2])
+        self.assertEqual(("रामग्राम", "unresolved"), choose({"name":"रामग्राम"}, self.keys)[:2])
+        self.assertEqual(("Chaurpani चौरपानी", "unresolved"), choose({"name":"Chaurpani चौरपानी"}, self.keys)[:2])
+        self.assertFalse(is_latin("काभ्रे"))
+        self.assertFalse(is_latin("Latin தமிழ்"))
+        self.assertFalse(is_latin("123"))
+        self.assertFalse(is_latin("Hans Pokhari ६६७"))
+        self.assertTrue(is_latin("São Paulo"))
+
+    def test_reviewed_override_must_exist_in_source(self):
+        collector = CountryCollector(self.cfg)
+        feature = collector.feature_tags({"name":"Chaurpani चौरपानी","place":"village"}, self.cfg)
+        feature = collector.identify(feature, "node", 5984598655)
+        self.assertEqual("Chaurpani", feature["name"])
+        self.assertEqual("reviewed:name", feature["name_source"])
+        feature = collector.feature_tags({"name":"Different","place":"village"}, self.cfg)
+        with self.assertRaisesRegex(ValueError, "absent from pinned source"):
+            collector.identify(feature, "node", 5984598655)
+
+    def test_unresolved_report_retains_source_and_coordinates(self):
+        feature = CountryCollector.feature_tags({"name":"रामग्राम","place":"town"}, self.cfg)
+        feature.update(osm_type="node", osm_id=1, point=(27.1,83.2))
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "NP-P1.db"
+            write_report(path, self.cfg["packs"][0], self.cfg, [feature])
+            report = json.loads((path.parent / "naming-review-NP-P1.json").read_text())
+            self.assertEqual(1, report["counts"]["unresolved"])
+            self.assertEqual("रामग्राम", report["unresolved"][0]["sourceTags"]["name"])
+            self.assertEqual([27.1,83.2], report["unresolved"][0]["coordinates"])
+
+    def test_old_and_non_latin_db_rejected(self):
+        with sqlite3.connect(":memory:") as db:
+            db.execute("CREATE TABLE pack_meta(key TEXT,value TEXT)")
+            db.execute("CREATE TABLE place(name TEXT,sub_district TEXT,district TEXT,state TEXT)")
+            db.execute("INSERT INTO place VALUES ('Example',NULL,'District','Province')")
+            with self.assertRaisesRegex(ValueError,"stale"):
+                validate_db_names(db, policy_hash(self.cfg))
+            db.execute("INSERT INTO pack_meta VALUES ('naming_policy',?)",(policy_hash(self.cfg),))
+            validate_db_names(db, policy_hash(self.cfg))
+            db.execute("UPDATE place SET district='रामग्राम'")
+            with self.assertRaisesRegex(ValueError,"district"):
+                validate_db_names(db, policy_hash(self.cfg))
+
+    def test_legacy_sri_lanka_settlement_unchanged(self):
+        lk = load_country()
+        tags = {"name":"Local Name","name:en":"English Name","place":"village"}
+        self.assertEqual("Local Name", CountryCollector.feature_tags(tags, lk)["name"])
+
+if __name__ == "__main__":
+    unittest.main()

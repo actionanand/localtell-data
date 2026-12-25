@@ -5144,6 +5144,79 @@
     },
     {
       "original": {
+        "id": 1851,
+        "name": "勒林",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Puchi Geko Circle",
+        "district": "Kamle",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.775498,
+        "longitude": 94.3147437
+      },
+      "name": "Rachrath",
+      "source": {
+        "osmType": "node",
+        "osmId": 13158133685,
+        "lat": 27.775498,
+        "lon": 94.3147437,
+        "tags": {
+          "name": "勒林",
+          "name:en": "Rachrath",
+          "place": "locality"
+        },
+        "officialReference": "https://iwai.nic.in/sites/default/files/2408691569NW-95%20Subansiri%20Final%20DPR_0.pdf#page=44",
+        "identityNote": "Exact OSM English tag; Inland Waterways Authority of India identifies Rachrath village near Kamla/Subansiri confluence. Central Water Commission report independently uses the same name.",
+        "additionalReference": "https://cwc.gov.in/sites/default/files/Vol-01-Final%20report.pdf#page=23"
+      }
+    },
+    {
+      "original": {
+        "id": 1896,
+        "name": "勒他寺",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Pidi Circle",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6732487,
+        "longitude": 94.3375749
+      },
+      "name": "Lhatsa Gompa",
+      "source": {
+        "osmType": "node",
+        "osmId": 13158966788,
+        "lat": 28.6732487,
+        "lon": 94.3375749,
+        "tags": {
+          "name": "勒他寺",
+          "name:en": "Lhatsa Gompa",
+          "place": "locality"
+        },
+        "method": "reviewed-gazetteer-name",
+        "reference": "https://www.geonames.org/1264943/",
+        "confirmedName": "Lhatsa Gompa",
+        "gazetteer": {
+          "geonameId": "1264943",
+          "name": "Lhatsa Gömpa",
+          "asciiName": "Lhatsa Goempa",
+          "alternateNames": "",
+          "lat": 28.68333,
+          "lon": 94.35,
+          "featureCode": "PPL",
+          "countryCode": "IN",
+          "admin1Code": "30",
+          "admin2Code": "785",
+          "distance_metres": 1651
+        },
+        "identityNote": "Exact OSM English name Lhatsa Gompa; GeoNames Lhatsa Gömpa is in the same Pidi Circle and Shi Yomi district, 1651 m away. Nearby PMGSY Jorong and Nutin are separate settlements.",
+        "identityKind": "exact-osm-alias"
+      }
+    },
+    {
+      "original": {
         "id": 1908,
         "name": "帕普",
         "place_type": "hamlet",
@@ -5332,6 +5405,54 @@
           "place": "locality"
         },
         "officialReference": "https://ceoarunachal.nic.in/archiverolls/EROLL2006/AC043/A0430033.pdf#page=1"
+      }
+    },
+    {
+      "original": {
+        "id": 2070,
+        "name": "打陇宗",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kalaktang ADC",
+        "district": "West Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.174991,
+        "longitude": 92.2013119
+      },
+      "name": "Talung Dzong",
+      "source": {
+        "osmType": "node",
+        "osmId": 13249851328,
+        "lat": 27.174991,
+        "lon": 92.2013119,
+        "tags": {
+          "name": "打陇宗",
+          "name:zh": "打陇宗",
+          "name:zh-Hans": "打陇宗",
+          "name:zh-Hant": "打隴宗",
+          "place": "hamlet"
+        },
+        "method": "reviewed-gazetteer-name",
+        "reference": "https://www.geonames.org/1255090/",
+        "confirmedName": "Talung Dzong",
+        "gazetteer": {
+          "geonameId": "1255090",
+          "name": "Talung Dzong",
+          "asciiName": "Talung Dzong",
+          "alternateNames": "",
+          "lat": 27.17434,
+          "lon": 92.20103,
+          "featureCode": "PPL",
+          "countryCode": "IN",
+          "admin1Code": "30",
+          "admin2Code": "246",
+          "distance_metres": 78
+        },
+        "identityNote": "Native name phonetically corresponds to Talung Dzong. Gazetteer locality is 78 m away. ICAR West Kameng map names Talung Dzong; ethnographic account independently locates the former post near Sanglem. Do not substitute nearby Morshing.",
+        "identityKind": "reviewed-historical-name",
+        "officialReference": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR13-West%20Kameng-01.07.2015.pdf#page=12",
+        "additionalReference": "https://www.asau.ru/files/pdf/2521522.pdf#page=120"
       }
     }
   ]

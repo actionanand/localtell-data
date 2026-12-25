@@ -101,7 +101,7 @@ def apply(before, after, mapping):
         require(row["place_type"] in SETTLEMENT_TYPES and kind in ("native-only", "mixed-script"),
                 f"Protected existing name: {rid}")
         require(name.strip() == name and name and name.isascii() and any(c.isalpha() for c in name)
-                and source["officialReference"].startswith("https://"),
+                and (source.get("officialReference") or source.get("reference", "")).startswith("https://"),
                 f"Unverified English replacement: {rid}")
         if source.get("method") == "retain-verified-latin-suffix":
             # Only strip a reviewed non-Latin prefix, preserving the entire
@@ -138,6 +138,34 @@ def apply(before, after, mapping):
                         source["tags"].get(source["osmAliasTag"]) == source["osmAlias"] and
                         source["osmAlias"].isascii() and bool(source["osmAlias"].strip()),
                         f"Missing exact OSM Latin alias: {rid}")
+            require(not any(r["id"] != rid and r["name"].casefold() == name.casefold() and
+                            r["place_type"] in SETTLEMENT_TYPES and
+                            metres(row["latitude"], row["longitude"], r["latitude"], r["longitude"]) <= 3000
+                            for r in original.values()
+                            if r["name"] and r["latitude"] is not None and r["longitude"] is not None),
+                    f"Nearby existing English name: {rid}")
+        elif source.get("method") == "reviewed-gazetteer-name":
+            gaz = source["gazetteer"]
+            require(kind == "native-only" and source["confirmedName"] == name and
+                    row["name"] in source["tags"].values() and
+                    (source["lat"], source["lon"]) == (row["latitude"], row["longitude"]) and
+                    source["osmType"] == "node" and isinstance(source["osmId"], int) and
+                    gaz["countryCode"] == "IN" and gaz["admin1Code"] == "30" and
+                    gaz["featureCode"] == "PPL" and gaz["geonameId"].isdigit() and
+                    source["reference"] == f"https://www.geonames.org/{gaz['geonameId']}/" and
+                    bool(source["identityNote"].strip()) and
+                    metres(row["latitude"], row["longitude"], gaz["lat"], gaz["lon"]) ==
+                    gaz["distance_metres"] <= 2000,
+                    f"Unverified gazetteer evidence: {rid}")
+            if source["identityKind"] == "exact-osm-alias":
+                require(source["tags"].get("name:en") == name,
+                        f"Missing exact OSM alias: {rid}")
+            else:
+                require(source["identityKind"] == "reviewed-historical-name" and
+                        gaz["asciiName"] == name and gaz["distance_metres"] <= 100 and
+                        source["officialReference"].startswith("https://") and
+                        source["additionalReference"].startswith("https://"),
+                        f"Unverified historical name: {rid}")
             require(not any(r["id"] != rid and r["name"].casefold() == name.casefold() and
                             r["place_type"] in SETTLEMENT_TYPES and
                             metres(row["latitude"], row["longitude"], r["latitude"], r["longitude"]) <= 3000

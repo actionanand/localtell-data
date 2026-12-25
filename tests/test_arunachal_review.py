@@ -135,6 +135,34 @@ class ArunachalReviewTests(unittest.TestCase):
             "originalName":"郎塔","confirmedName":"Londa","lat":28.5,"lon":95.5}
         self.assertEqual(self.apply()["nameChanges"], 1)
 
+    def gazetteer_evidence(self):
+        source = self.mapping["nameChanges"][0]["source"]
+        source.update(method="reviewed-gazetteer-name", confirmedName="Londa",
+                      osmType="node", osmId=123, identityKind="exact-osm-alias",
+                      identityNote="Exact alias and independent gazetteer",
+                      reference="https://www.geonames.org/123/",
+                      gazetteer={"countryCode":"IN","admin1Code":"30","featureCode":"PPL",
+                                 "geonameId":"123","asciiName":"Londa","lat":28.5,
+                                 "lon":95.5,"distance_metres":0})
+
+    def test_gazetteer_alias(self):
+        self.gazetteer_evidence()
+        self.assertEqual(self.apply()["nameChanges"], 1)
+
+    def test_gazetteer_wrong_distance(self):
+        self.gazetteer_evidence()
+        self.mapping["nameChanges"][0]["source"]["gazetteer"]["distance_metres"] = 99
+        with self.assertRaisesRegex(ValueError, "Unverified gazetteer evidence"):
+            self.apply()
+
+    def test_gazetteer_historical_name(self):
+        self.gazetteer_evidence()
+        source = self.mapping["nameChanges"][0]["source"]
+        source.update(identityKind="reviewed-historical-name",
+                      additionalReference="https://example.org/history")
+        source["tags"].pop("name:en")
+        self.assertEqual(self.apply()["nameChanges"], 1)
+
     def test_reject_wrong_circle(self):
         self.mapping["districtChanges"][0]["circleId"] = 99
         with self.assertRaisesRegex(ValueError, "Circle/state"):

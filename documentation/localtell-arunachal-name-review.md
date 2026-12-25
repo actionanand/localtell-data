@@ -6,7 +6,7 @@ a nearby settlement or transliterate a Chinese exonym as a guessed Indian name.
 Use exact OSM feature identity and Indian government/locality references; older
 Census references may use historical district boundaries.
 
-The reviewed AR v3 archive has 2,562 place records. This cumulative third pass approves 35
+The reviewed AR v3 archive has 2,562 place records. This cumulative fourth pass approves 38
 native-only locality names and two verified mixed-script names, 240 district field repairs (157 Dibang Valley, 82
 Upper Siang, 1 Upper Subansiri), and removal of one conflicting level-5 boundary
 (ID 2356) and only its geometry/index entries. District assignment requires the
@@ -21,7 +21,7 @@ From the repository root:
 ```sh
 AUDIT="$HOME/localtell-osm-work/india-name-review/20261225-200827"
 BASE="$AUDIT/arunachal-baseline-v3"
-OUT="$AUDIT/arunachal-review-3"
+OUT="$AUDIT/arunachal-review-4"
 mkdir -p "$BASE"
 gh release download cell-data-v3 --repo actionanand/localtell-data \
   --pattern manifest.json --pattern AR.db.gz --dir "$BASE" --skip-existing
@@ -37,8 +37,8 @@ Choose a fresh output directory for each run. The source archive hash, source
 row identity, spatial containment, all remaining rows/indexes and SQLite
 integrity are checked. The review produces `AR-review.db`, a report and
 `unresolved-names.json`; it deliberately produces no release manifest or gzip.
-On this third pass expect 2,561 rows (one removed non-settlement boundary), 37
-corrected names and 209 pending native-only name records. Both mixed-script
+On this fourth pass expect 2,561 rows (one removed non-settlement boundary), 40
+corrected names and 206 pending native-only name records. Both mixed-script
 records are corrected by retaining their existing verified English suffix.
 No release asset, catalog version, or client code changes are made.
 
@@ -119,3 +119,24 @@ different spellings requires manual review, not an automatic closest-point
 replacement. The validator checks the pinned evidence source, distances,
 explicit crosswalk or exact OSM alias, and rejects a nearby existing record
 with the proposed name. No remaining unresolved record is deleted or guessed.
+
+
+## Fourth pass: Survey of India candidate review
+
+Reference: https://nwdp.nwic.gov.in/dataset/village-boundary/resource/e47e23ab-7f6a-432a-8218-aa7e778e170c
+(Survey of India via National Water Data Portal, EPSG:7755; archive SHA-256
+`1eaa54b0b4e2ec9813d569d1ef50de98dd89ed9a38d4f25a63b03b1dd32a02db`).
+The user reviewed 5,803 features (5,799 valid polygons). All 205 containing
+polygons were placeholders, with four points outside. The named-polygon
+search found 82 records with a common nearby name in PMGSY, but only 32 had
+the same nearest name in both datasets; eight of those already had nearby
+English-name records. Even the remaining 24 are candidates, not exact
+identity matches. No nearest village name is applied automatically.
+
+Three additional names were reviewed with specific identity evidence:
+Rachrath (exact OSM alias and IWAI/CWC reports); Lhatsa Gompa (exact OSM alias
+and GeoNames same-circle reference 1.65 km away); Talung Dzong (GeoNames
+78 m away, historical/ICAR map evidence and corresponding native name).
+GeoNames is a corroborating gazetteer rather than an official Indian source.
+The latter two use a manually reviewed gazetteer evidence method, not
+nearest-point replacement. No geometry or other rows are modified.

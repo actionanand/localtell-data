@@ -8,7 +8,7 @@ export interface AdminCountry { countryCode: string; countryName: string; layout
 
 export function administrativeCatalog(state: CatalogState, installed: ReadonlyMap<string, { version: number }>, sources: readonly CountryManifestSource[], query = ''): AdminCountry[] {
   const remote = state.status === 'loaded' ? state.result.packs : [];
-  const countries = new Map(inventory.map((country) => [country.countryCode, { ...country, admins: [...country.admins] as AdminUnit[] }]));
+  const countries = new Map(inventory.filter((country) => !sources.length || sources.some((source) => source.countryCode === country.countryCode)).map((country) => [country.countryCode, { ...country, admins: [...country.admins] as AdminUnit[] }]));
   for (const source of sources) if (!countries.has(source.countryCode)) countries.set(source.countryCode, { ...source, admins: [] });
   for (const pack of remote) {
     const country = countries.get(pack.countryCode);

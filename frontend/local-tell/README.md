@@ -112,8 +112,7 @@ the checklist below. Automated success is not proof of a real account sign-in.
 | Storage | `core/storage/idb.ts` | Versioned IndexedDB with additive migrations. |
 | Features | `src/app/features/*` | Lazy-loaded standalone routes. |
 
-Configuration lives in `src/environments/` and `src/config/manifest-sources.json`. Nothing in browser
-configuration is secret.
+Configuration lives in `src/environments/`; `src/config/manifest-sources.json` is the bundled offline fallback. The authoritative source list is the shared data catalog. Nothing in browser configuration is secret.
 
 ## Requirements
 
@@ -168,7 +167,17 @@ The client re-verifies SHA-256, decompresses with size bounds, runs `PRAGMA inte
 schema-v3 contract, then activates the pack in one IndexedDB transaction, so a failed or cancelled
 update keeps the previous version. Only schema-v3 (geographic) packs are usable in a browser.
 
-Add a country by appending to `src/config/manifest-sources.json` (`layout` `FLAT`, or `REGIONS` for India).
+The Web app and mirror script both read the shared Android catalog at
+`https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/countries.json`.
+The runtime validates it, caches the last valid list in IndexedDB, and falls back to the bundled India/Sri Lanka sources on first launch offline. India stays first; only enabled sources are queried. Existing installed packs remain usable if a source is disabled. Dynamic flat countries derive their administrative inventory from their manifests.
+
+To add a country, publish and verify its data release and enable it in the shared catalog on master. No Web source-code change is needed. Browser downloads must still be mirrored to Pages because of GitHub Release CORS; run the existing deployment workflow after adding/updating data:
+
+```sh
+gh workflow run localtell-web.yml --repo actionanand/localtell-data --ref main-github -f deploy=true
+```
+
+The Pages build fails rather than replacing a valid deployment if the shared catalog cannot be loaded or a mirrored pack fails checksum verification. The runtime may discover a newly enabled country before the mirror is deployed; it reports its manifest unavailable rather than offering unverified downloads. The existing announcement feed is unchanged.
 
 ## Map tiles
 

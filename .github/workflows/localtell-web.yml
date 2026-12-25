@@ -86,7 +86,6 @@ jobs:
           test -s "$out/ngsw-worker.js"
           test -s "$out/assets/sqljs/sql-wasm-browser.wasm"
           test -s "$out/data-mirror/cell-data-v3/manifest.json"
-          test -s "$out/data-mirror/country-lk-v1/manifest-LK.json"
           test -s "$out/icons/icon-192.png"
 
       - name: Publish Angular build to gh-pages

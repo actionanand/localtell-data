@@ -2,9 +2,11 @@
 // Mirrors published manifests and SHA-256-verified packs into the static site, because
 // GitHub Release downloads do not send CORS headers and cannot be fetched by the browser.
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+
+import { fetchCountrySourceCatalog } from '../src/app/core/geographic-packs/country-source-catalog.ts';
 
 const RELEASE_PREFIX = 'https://github.com/actionanand/localtell-data/releases/download/';
 const SAFE_PATH = /^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/;
@@ -14,14 +16,16 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const positional = process.argv.slice(2).filter((arg) => !arg.startsWith('--'));
 const countryFilter = process.argv.slice(2).find((arg) => arg.startsWith('--countries='))?.slice('--countries='.length).split(',');
 const outDir = resolve(root, positional[0] ?? 'dist/local-tell/browser/data-mirror');
-const sources = JSON.parse(await readFile(join(root, 'src/config/manifest-sources.json'), 'utf8')).filter(
+// Fail deployment if the authoritative list is unavailable; never replace the live mirror with a partial fallback.
+const { sources: configuredSources } = await fetchCountrySourceCatalog();
+const sources = configuredSources.filter(
   (source) => !countryFilter || countryFilter.includes(source.countryCode),
 );
 
 function relativePath(url) {
   if (!url.startsWith(RELEASE_PREFIX)) throw new Error(`Not a mirrored release URL: ${url}`);
   const rest = url.slice(RELEASE_PREFIX.length);
-  if (!SAFE_PATH.test(rest)) throw new Error(`Unexpected release path: ${rest}`);
+  if (!SAFE_PATH.test(rest) || rest.split('/').some((part) => part === '.' || part === '..')) throw new Error(`Unexpected release path: ${rest}`);
   return rest;
 }
 

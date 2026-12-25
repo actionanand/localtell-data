@@ -33,6 +33,8 @@ export interface DropboxConfig {
 
 export interface AppConfig {
   readonly production: boolean;
+  /** Shared remote source list; bundled sources below are the offline fallback. */
+  readonly countryCatalogUrl?: string;
   readonly manifestSources: readonly Omit<CountryManifestSource, 'sourceOrder'>[];
   readonly downloadMirrors: readonly DownloadMirror[];
   readonly tiles: TileProviderConfig;
@@ -58,6 +60,7 @@ export function validateAppConfig(config: AppConfig): AppConfig {
   const problems: string[] = [];
   if (!(config.limits.maxSavedPlaces >= 1 && config.limits.maxSavedPlaces <= 200)) problems.push('limits.maxSavedPlaces must be 1-200');
   if (!(config.limits.maxJourneyPoints >= 1 && config.limits.maxJourneyPoints <= 1000)) problems.push('limits.maxJourneyPoints must be 1-1000');
+  if (config.countryCatalogUrl && !config.countryCatalogUrl.startsWith('https://')) problems.push('Country catalog URL must use HTTPS');
   for (const source of config.manifestSources) {
     if (!source.manifestUrl.startsWith('https://')) problems.push(`Manifest URL must use HTTPS: ${source.countryCode}`);
     if (source.layout === 'REGIONS' && source.countryCode !== 'IN') problems.push(`Regional layout is only defined for IN`);

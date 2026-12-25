@@ -111,3 +111,15 @@ assets, and synchronize the Web mirror under the existing release procedure.
 No production release, client changes or configuration version bump are
 performed by these scripts. Administrative label corrections require a
 separate reviewed hierarchy-consistency workflow.
+
+### Kerala follow-up
+
+The approved source mapping `config/name-corrections/IN-KL-v3.json` changes two
+native-only villages in Kasaragod using exact OSM node coordinates and
+`name:en`: Achikkanam and Thottinatt. The existing bilingual Nayathode row is
+preserved. Expected 9,503 rows, 2 changed, 9,501 unchanged, KL v3 → v4.
+After Tamil Nadu v4 was published, download the current India manifest and
+KL archive to a **new** baseline directory before applying the mapping.
+Run the same correction and lookup commands with the Kerala mapping; the
+lookup check includes Kerala/Tamil Nadu interior and outside-border samples.
+Never reuse the old India manifest when publishing a subsequent state.

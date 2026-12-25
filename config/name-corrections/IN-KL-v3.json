@@ -1,0 +1,63 @@
+{
+  "packId": "KL",
+  "sourceVersion": 3,
+  "sourceSha256": "0955754d085b1660f552c5eed3d673f36f4da5c18eeeceb0e63ea4a5f2bfa20e",
+  "sourceManifestSha256": "29d14e949607441db8a4149a8243acb443f13a4b96a2bec04fceea3b5503e4f4",
+  "expectedRecords": 9503,
+  "changes": [
+    {
+      "original": {
+        "id": 9046,
+        "name": "അച്ചിക്കാനം",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hosdurg",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 12.332252,
+        "longitude": 75.1499703
+      },
+      "romanized": "Achikkanam",
+      "source": {
+        "osmType": "node",
+        "osmId": 14089094726,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "അച്ചിക്കാനം",
+          "name:en": "Achikkanam",
+          "name:ml": "അച്ചിക്കാനം"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 9047,
+        "name": "തൊട്ടിനാട്ട്",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hosdurg",
+        "district": "Kasaragod",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 12.3259324,
+        "longitude": 75.1614564
+      },
+      "romanized": "Thottinatt",
+      "source": {
+        "osmType": "node",
+        "osmId": 14089094728,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "തൊട്ടിനാട്ട്",
+          "name:en": "Thottinatt",
+          "name:ml": "തൊട്ടിനാട്ട്"
+        }
+      }
+    }
+  ]
+}

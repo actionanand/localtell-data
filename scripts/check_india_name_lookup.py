@@ -21,6 +21,14 @@ TN_POINTS = [
     ("Andhra border 2", 13.58960, 80.03290),
 ]
 
+KL_POINTS = [
+    ("Kerala inside", 8.5241, 76.9366),
+    ("Kerala border inside 1", 8.34290, 77.15478),
+    ("Kerala border inside 2", 10.84350, 76.83911),
+    ("Tamil Nadu outside 1", 8.32278, 77.15389),
+    ("Tamil Nadu outside 2", 10.89068, 76.90829),
+]
+
 
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
@@ -52,6 +60,8 @@ def main():
         points.append((str(row["id"]), row["latitude"], row["longitude"]))
     if pack == "TN":
         points.extend(TN_POINTS)
+    elif pack == "KL":
+        points.extend(KL_POINTS)
     with tempfile.TemporaryDirectory(prefix="india-name-lookup-") as tmp:
         baseline = Path(tmp) / "baseline.db"
         with gzip.open(source, "rb") as inp, baseline.open("wb") as out:
@@ -63,7 +73,8 @@ def main():
             if first.startswith("name: "):
                 for spelling in names.get(first[6:], ()):
                     expected.add("name: " + spelling + old[len(first):])
-            if new not in expected or (label == "Kerala outside" and "resolution_method: outside_pack" not in new):
+            outside = "resolution_method: outside_pack" in new
+            if new not in expected or ("outside" in label and not outside) or ("inside" in label and outside):
                 raise SystemExit(f"FAIL {label}:\nBEFORE\n{old}\nAFTER\n{new}")
             print(f"[{100*i/len(points):5.1f}%] PASS {label} ({lat}, {lon})\n{new.strip()}", flush=True)
     print(f"PASS {len(points)}/{len(points)} coordinate regressions; no data modified", flush=True)

@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Compare approved India name candidate against published coordinate lookup."""
+import argparse
+import gzip
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+from state_tools import sha256
+
+TN_POINTS = [
+    ("Nagercoil", 8.1833, 77.4119), ("Chennai", 13.0827, 80.2707),
+    ("Kerala outside", 8.5241, 76.9366),
+    ("Kanyakumari border 1", 8.32278, 77.15389), ("Kerala border 2", 8.34290, 77.15478),
+    ("Kerala border 3", 8.38950, 77.17287), ("Coimbatore border 1", 10.89068, 76.90829),
+    ("Coimbatore border 2", 10.84350, 76.83911), ("Hosur border 1", 12.76840, 77.79143),
+    ("Hosur border 2", 12.77826, 77.77128), ("Andhra border 1", 13.54257, 80.06960),
+    ("Andhra border 2", 13.58960, 80.03290),
+]
+
+
+def lookup(database, lat, lon):
+    return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
+                                    str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for option in ("release-dir", "mapping", "candidate-dir"):
+        parser.add_argument("--"+option, required=True, type=Path)
+    args = parser.parse_args()
+    mapping = json.loads(args.mapping.read_text(encoding="utf-8"))
+    pack = mapping["packId"]
+    source = args.release_dir / f"{pack}.db.gz"
+    candidate = args.candidate_dir / f"{pack}.db"
+    report = json.loads((args.candidate_dir / "name-correction-report.json").read_text(encoding="utf-8"))
+    manifest = json.loads((args.candidate_dir / "manifest.json").read_text(encoding="utf-8"))
+    entry = next(x for x in manifest["packs"] if x["id"] == pack)
+    from state_tools import gzip_matches
+    archive = args.candidate_dir / f"{pack}.db.gz"
+    if (sha256(source) != mapping["sourceSha256"] or sha256(archive) != entry["sha256"]
+            or entry["sha256"] != report["candidateSha256"] or not gzip_matches(candidate, archive)):
+        raise SystemExit("Source/candidate checksum mismatch")
+    names = {}
+    points = []
+    for change in mapping["changes"]:
+        row = change["original"]
+        names.setdefault(row["name"], set()).add(f"{row['name']} ({change['romanized']})")
+        points.append((str(row["id"]), row["latitude"], row["longitude"]))
+    if pack == "TN":
+        points.extend(TN_POINTS)
+    with tempfile.TemporaryDirectory(prefix="india-name-lookup-") as tmp:
+        baseline = Path(tmp) / "baseline.db"
+        with gzip.open(source, "rb") as inp, baseline.open("wb") as out:
+            shutil.copyfileobj(inp, out)
+        for i, (label, lat, lon) in enumerate(points, 1):
+            old, new = lookup(baseline, lat, lon), lookup(candidate, lat, lon)
+            expected = {old}
+            first = old.splitlines()[0] if old else ""
+            if first.startswith("name: "):
+                for spelling in names.get(first[6:], ()):
+                    expected.add("name: " + spelling + old[len(first):])
+            if new not in expected or (label == "Kerala outside" and "resolution_method: outside_pack" not in new):
+                raise SystemExit(f"FAIL {label}:\nBEFORE\n{old}\nAFTER\n{new}")
+            print(f"[{100*i/len(points):5.1f}%] PASS {label} ({lat}, {lon})\n{new.strip()}", flush=True)
+    print(f"PASS {len(points)}/{len(points)} coordinate regressions; no data modified", flush=True)
+
+
+if __name__ == "__main__":
+    main()

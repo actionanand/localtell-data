@@ -43,3 +43,71 @@ First review the summary. Use the per-pack JSONL only for affected packs. Mixed-
 After reviewing actual counts, use exact OSM object identities from the relevant source snapshot when available. The India builder currently stores the plain name tag, not all alternate tags or a persistent OSM ID. Match by coordinate, type, hierarchy and original name, with ambiguity routed to manual review. Never replace a locality based on spelling alone. Prefer existing source English/Latin spellings over AI romanization; preserve original script verbatim. Stage modifications with a deterministic approved mapping and report all unresolved/ambiguous names.
 
 Before publishing a corrected pack, compare row, geometry, RTree, boundary, coordinate, hierarchy and identity inventories against the published baseline. Verify only reviewed names and expected metadata changed, no regressions in coordinate or border lookups, correct rejection by other packs, and representative polygon and nearest-place cases. Verify checksum and package size, increase only the changed pack versions, and publish with a consistent manifest after approval. Never overwrite a current release asset during preparation. Refresh the Web mirror after a release update. No client schema migration is proposed.
+
+## Stage 3: Tamil Nadu reviewed correction pilot
+
+The approved mapping `config/name-corrections/IN-TN-v3.json` is pinned to
+the exact published India manifest and TN v3 archive audited above. It has
+12 native-only settlement names (eight OSM name tags, four user-reviewed
+Romanizations). Eleven OSM nodes match the stored representative coordinates;
+the remaining OSM way has a reported centre about 15 m away. The correction
+checks the original full row and verifies that its stored polygon contains
+the stored representative point; it does not re-import or alter geometry.
+Existing English/mixed-script names, including the six flagged mixed Tamil
+labels, are not modified. District, state and subdistrict fields remain untouched.
+The source spelling `(North) Tsunami Nagar` is retained verbatim inside the
+native-first parentheses. Romanizations without source English tags are not
+represented as official names.
+
+Use the existing audited release folder, not a newly downloaded release
+with a different manifest. Set AUDIT to your actual audit directory:
+
+```sh
+AUDIT="$HOME/localtell-osm-work/india-name-review/<audit-timestamp>"
+python3 scripts/apply_india_name_corrections.py \
+  --release-dir "$AUDIT/published" \
+  --mapping config/name-corrections/IN-TN-v3.json \
+  --output-dir "$AUDIT/tn-candidate-v4"
+```
+
+The command creates a new directory only after validation succeeds. It
+verifies the source hash, size, schema and version, compares the exact
+reviewed rows, touches only approved native-only settlement names and pack
+version, compares every logical row of every table (including geometry,
+RTree and shadow tables), compares the schema, runs the geographic validator,
+and verifies deterministic gzip round-trip integrity. A failure discards
+temporary outputs; the source archive is never changed. Output:
+`TN.db`, `TN.db.gz`, candidate `manifest.json` and `name-correction-report.json`.
+The candidate manifest includes all existing India entries but only TN's
+version/hash/sizes change (plus the top-level generation timestamp).
+It is not deployed or a complete release folder.
+
+Expected: 22,692 records; 12 changed, 22,680 unchanged; TN v3 → v4.
+The other 35 manifest entries are unchanged. A native-script audit will
+still flag mixed-script names by design; use the correction report and
+exact comparisons to measure the success of this pilot.
+
+### Coordinate regression checks before release
+
+The following command exercises the approved positions and the known
+Tamil Nadu border samples from the Tamil Nadu build guide. It compares
+actual lookup output before/after, permitting only the approved name
+addition. The outside sample in Kerala must continue to be rejected.
+Temporary baseline database is removed automatically.
+
+```sh
+python3 scripts/check_india_name_lookup.py \
+  --release-dir "$AUDIT/published" \
+  --mapping config/name-corrections/IN-TN-v3.json \
+  --candidate-dir "$AUDIT/tn-candidate-v4"
+```
+
+Review the reported polygon or nearest-place resolution method and
+outside-pack results. Do not publish if any regression occurs. Additional
+coordinate fixtures and neighbouring pack checks may be added before
+release. Before a production release, update the config version to match
+the validated candidate, review the live manifest, preserve the 35 other
+assets, and synchronize the Web mirror under the existing release procedure.
+No production release, client changes or configuration version bump are
+performed by these scripts. Administrative label corrections require a
+separate reviewed hierarchy-consistency workflow.

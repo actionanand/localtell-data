@@ -1,0 +1,318 @@
+{
+  "packId": "TN",
+  "sourceVersion": 3,
+  "sourceSha256": "cd4829bec836159899c06428462b7683fda55a10b2003a20800bc8c8788df588",
+  "sourceManifestSha256": "f3bcbf5be7ac420e6629b8c24c31bbfb82175733938347ae0eb1a742882885ae",
+  "expectedRecords": 22692,
+  "changes": [
+    {
+      "original": {
+        "id": 279,
+        "name": "கண்ணன் நகர்",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Alandur",
+        "district": "Chennai",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 12.9699068,
+        "longitude": 80.1893164
+      },
+      "romanized": "Kannan Nagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 280510383,
+        "distanceMeters": 0.0,
+        "nameTag": "name",
+        "method": "osm-tag",
+        "names": {
+          "name": "Kannan Nagar",
+          "name:ta": "கண்ணன் நகர்"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2158,
+        "name": "குஞ்சுபலிகாடு",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sankari",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 11.4363451,
+        "longitude": 77.8655177
+      },
+      "romanized": "Kunjupalikadu",
+      "source": {
+        "osmType": "node",
+        "osmId": 3114727956,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "குஞ்சுபலிகாடு",
+          "name:en": "Kunjupalikadu"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2196,
+        "name": "வேங்கிபாளையம்",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sankari",
+        "district": "Salem",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 11.4232987,
+        "longitude": 77.8575298
+      },
+      "romanized": "Vengipalayam",
+      "source": {
+        "osmType": "node",
+        "osmId": 3145427782,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "வேங்கிபாளையம்",
+          "name:en": "Vengipalayam"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 5667,
+        "name": "வீரத்தின் அடையாளம் புதுப்பட்டி",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Melur",
+        "district": "Madurai",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 10.0080724,
+        "longitude": 78.4507083
+      },
+      "romanized": "Veerathin Adayalam Pudhupatty",
+      "source": {
+        "osmType": "node",
+        "osmId": 5434642693,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "வீரத்தின் அடையாளம் புதுப்பட்டி",
+          "name:en": "Veerathin Adayalam Pudhupatty"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7401,
+        "name": "சுனாமி நகர்",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Vilathikulam",
+        "district": "Thoothukudi",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 9.0752512,
+        "longitude": 78.3509517
+      },
+      "romanized": "(North) Tsunami Nagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 9088574925,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "சுனாமி நகர்",
+          "name:en": "(North) Tsunami Nagar"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 9519,
+        "name": "சத்திரப்பட்டி",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Srirangam",
+        "district": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 10.7451353,
+        "longitude": 78.5840678
+      },
+      "romanized": "Chathirapatty",
+      "source": {
+        "osmType": "node",
+        "osmId": 9422065576,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "alt_name": "பெரியநாயகி சத்திரம்",
+          "name": "சத்திரப்பட்டி"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 9535,
+        "name": "பாலிக்காடு",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kumarapalayam",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 11.415022,
+        "longitude": 77.8408873
+      },
+      "romanized": "Paalikadu",
+      "source": {
+        "osmType": "node",
+        "osmId": 9427175500,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "பாலிக்காடு",
+          "name:en": "Paalikadu"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 9542,
+        "name": "கருவேப்பம்பட்டி பிரிவு",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tiruchengode",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 11.4041553,
+        "longitude": 77.8818991
+      },
+      "romanized": "Karuveppampatti Pirivu",
+      "source": {
+        "osmType": "node",
+        "osmId": 9430569093,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "கருவேப்பம்பட்டி பிரிவு",
+          "name:en": "Karuveppampatti Pirivu"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 9545,
+        "name": "கடப்பங்காடு",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tiruchengode",
+        "district": "Namakkal",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 11.4059002,
+        "longitude": 77.8580745
+      },
+      "romanized": "Kadappankadu",
+      "source": {
+        "osmType": "node",
+        "osmId": 9430679875,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "கடப்பங்காடு",
+          "name:en": "Kadappankadu"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 20890,
+        "name": "நம்ம நக்கம்பாடி",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sendurai",
+        "district": "Ariyalur",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 11.2633342,
+        "longitude": 79.1571653
+      },
+      "romanized": "Namma Nakkampadi",
+      "source": {
+        "osmType": "node",
+        "osmId": 13245734416,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "நம்ம நக்கம்பாடி"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 21690,
+        "name": "நம்ம திப்பன்விடுதி",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Orathanadu",
+        "district": "Thanjavur",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 10.4486117,
+        "longitude": 79.1877556
+      },
+      "romanized": "Namma Thippanviduthi",
+      "source": {
+        "osmType": "node",
+        "osmId": 13871420223,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "நம்ம திப்பன்விடுதி"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 22284,
+        "name": "பெரியக்கோட்டை",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Needamangalam",
+        "district": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "state_code": "IN-TN",
+        "latitude": 10.761259245942696,
+        "longitude": 79.36583394931465
+      },
+      "romanized": "Periyakottai",
+      "source": {
+        "osmType": "way",
+        "osmId": 1087921617,
+        "distanceMeters": 15.16,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "பெரியக்கோட்டை"
+        }
+      }
+    }
+  ]
+}

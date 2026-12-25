@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Stage approved native-only settlement-name changes for one published India pack."""
+import argparse
+from contextlib import closing
+import datetime
+import gzip
+import itertools
+import json
+from pathlib import Path
+import re
+import shutil
+import sqlite3
+import subprocess
+import sys
+import tempfile
+
+from audit_india_names import COLUMNS, classify
+from state_tools import sha256, gzip_deterministic, gzip_matches
+from test_locality_lookup import SETTLEMENT_TYPES, contains, parse_ring
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def read_db(path):
+    return sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
+
+
+def progress(percent, message):
+    print(f"[{percent:3d}%] {message}", flush=True)
+
+
+def integrity(conn):
+    require(conn.execute("PRAGMA integrity_check").fetchall() == [("ok",)], "SQLite integrity check failed")
+    require(not conn.execute("PRAGMA foreign_key_check").fetchall(), "Foreign key check failed")
+
+
+def verify_unchanged(before, after, replacements, version):
+    """Compare schema and complete logical table contents, including RTree shadows."""
+    schema = "SELECT type,name,tbl_name,sql FROM sqlite_master ORDER BY type,name"
+    objects = before.execute(schema).fetchall()
+    require(objects == after.execute(schema).fetchall(), "Schema changed")
+    sentinel = object()
+    for kind, table, _, _ in objects:
+        if kind != "table":
+            continue
+        ident = '"' + table.replace('"', '""') + '"'
+        columns = [row[1] for row in before.execute(f"PRAGMA table_info({ident})")]
+        query = f"SELECT * FROM {ident} ORDER BY " + ",".join(str(i + 1) for i in range(len(columns)))
+        # place and metadata have unique first (key) columns; sort the unchanged
+        # tables by all columns so multiplicity and every value are compared.
+        for old, actual in itertools.zip_longest(before.execute(query), after.execute(query), fillvalue=sentinel):
+            require(old is not sentinel and actual is not sentinel, f"Row count changed: {table}")
+            expected = list(old)
+            if table == "place" and old[columns.index("id")] in replacements:
+                expected[columns.index("name")] = replacements[old[columns.index("id")]]
+            if table == "pack_meta" and old[columns.index("key")] == "pack_version":
+                expected[columns.index("value")] = str(version)
+            require(tuple(expected) == actual, f"Unexpected data change in {table}: key {old[0]}")
+
+
+def run(release_dir, mapping_path, output_dir):
+    release_dir, mapping_path, output_dir = (Path(p).resolve() for p in (release_dir, mapping_path, output_dir))
+    require(not output_dir.exists(), "Choose a new output directory")
+    mapping = json.loads(mapping_path.read_text(encoding="utf-8"))
+    pack = mapping["packId"]
+    require(re.fullmatch(r"[A-Z]{2}", pack) is not None, "Invalid India pack ID")
+    manifest_path = release_dir / "manifest.json"
+    require(sha256(manifest_path) == mapping["sourceManifestSha256"], "Source manifest differs from reviewed audit")
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    require(manifest.get("schemaVersion") == 2, "Expected India manifest schema 2")
+    entries = [entry for entry in manifest["packs"] if entry["id"] == pack]
+    require(len(entries) == 1, "Expected one manifest entry")
+    entry = entries[0]
+    version = mapping["sourceVersion"]
+    require(entry["version"] == version and entry["sha256"] == mapping["sourceSha256"], "Source pack version/hash differs from reviewed audit")
+    source = release_dir / f"{pack}.db.gz"
+    progress(0, f"Verifying published {pack} v{version}")
+    require(source.stat().st_size == entry["compressedBytes"] and sha256(source) == entry["sha256"], "Source archive mismatch")
+    require(mapping["changes"], "No approved changes")
+    output_dir.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix=".india-name-stage-", dir=output_dir.parent) as tmp:
+        root = Path(tmp)
+        stage = root / "candidate"
+        stage.mkdir()
+        original, candidate = root / "baseline.db", stage / f"{pack}.db"
+        with gzip.open(source, "rb") as inp, original.open("wb") as out:
+            shutil.copyfileobj(inp, out)
+        require(original.stat().st_size == entry["uncompressedBytes"], "Uncompressed size mismatch")
+        shutil.copyfile(original, candidate)
+        progress(15, "Checking source row identities and applying reviewed names")
+        replacements, audit = {}, []
+        with closing(read_db(original)) as before, closing(sqlite3.connect(candidate)) as after:
+            integrity(before)
+            meta = dict(before.execute("SELECT key,value FROM pack_meta"))
+            require(meta.get("schema_version") == "3" and meta.get("pack_id") == pack and meta.get("pack_version") == str(version), "Source metadata mismatch")
+            total = before.execute("SELECT COUNT(*) FROM place").fetchone()[0]
+            require(total == mapping["expectedRecords"], "Source record count mismatch")
+            with after:
+                for i, change in enumerate(mapping["changes"], 1):
+                    expected = change["original"]
+                    ident = expected["id"]
+                    require(type(ident) is int and ident not in replacements, "Duplicate/invalid row ID")
+                    row = before.execute("SELECT " + ",".join(COLUMNS) + " FROM place WHERE id=?", (ident,)).fetchone()
+                    require(row is not None and dict(zip(COLUMNS, row)) == expected, f"Reviewed row {ident} no longer matches")
+                    native, latin = expected["name"], change["romanized"]
+                    require(expected["place_type"] in SETTLEMENT_TYPES and expected["admin_level"] is None, f"Administrative name requires separate review: {ident}")
+                    require(expected["state_code"] == "IN-" + pack, f"Wrong state code: {ident}")
+                    require((classify(native) or {}).get("kind") == "native-only", f"Existing Latin/mixed name protected: {ident}")
+                    require(isinstance(latin, str) and latin == latin.strip() and any(c.isalpha() for c in latin) and classify(latin) is None and latin.isprintable(), f"Invalid Latin spelling: {ident}")
+                    evidence = change["source"]
+                    method = evidence["method"]
+                    require(method in ("osm-tag", "user-reviewed-romanization"), f"Unapproved source method: {ident}")
+                    require(evidence["osmType"] in ("node", "way", "relation") and type(evidence["osmId"]) is int, f"Missing source object: {ident}")
+                    require(native in evidence["names"].values(), f"Source native name mismatch: {ident}")
+                    if method == "osm-tag":
+                        require(evidence["names"].get(evidence["nameTag"]) == latin, f"Source tag mismatch: {ident}")
+                    geometry_count = 0
+                    if evidence["osmType"] != "node":
+                        rings = [parse_ring(r[0]) for r in before.execute("SELECT geometry FROM place_geometry WHERE place_id=?", (ident,))]
+                        geometry_count = len(rings)
+                        require(geometry_count and any(contains(ring, expected["latitude"], expected["longitude"]) for ring in rings), f"Stored polygon cannot confirm representative point: {ident}")
+                    new = f"{native} ({latin})"
+                    require(after.execute("UPDATE place SET name=? WHERE id=? AND name=?", (new, ident, native)).rowcount == 1, f"Unexpected write count: {ident}")
+                    replacements[ident] = new
+                    audit.append({"id": ident, "old": native, "new": new, "source": evidence, "storedPolygonCount": geometry_count})
+                    progress(15 + 35*i//len(mapping["changes"]), f"{i}/{len(mapping['changes'])} row {ident}: {new}")
+                require(after.execute("UPDATE pack_meta SET value=? WHERE key='pack_version' AND value=?", (str(version+1), str(version))).rowcount == 1, "Version update failed")
+            progress(55, "Comparing all rows, schema, geometry and spatial indexes")
+            integrity(after)
+            verify_unchanged(before, after, replacements, version+1)
+        progress(70, "Running existing geographic validator")
+        subprocess.run([sys.executable, str(Path(__file__).with_name("validate_geographic_pack.py")), str(candidate), "--expected-pack-id", pack, "--expected-state-code", "IN-" + pack], check=True)
+        # The validator reads data only; check schema and values again before packaging.
+        with closing(read_db(original)) as before, closing(read_db(candidate)) as after:
+            verify_unchanged(before, after, replacements, version+1)
+        progress(85, "Packaging candidate and verifying gzip")
+        archive = stage / f"{pack}.db.gz"
+        gzip_deterministic(candidate, archive)
+        require(gzip_matches(candidate, archive), "Gzip round-trip failed")
+        entry.update(version=version+1, sha256=sha256(archive), compressedBytes=archive.stat().st_size, uncompressedBytes=candidate.stat().st_size)
+        manifest["generatedAt"] = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        (stage / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+        report = {"packId": pack, "sourceVersion": version, "candidateVersion": version+1,
+                  "sourceSha256": mapping["sourceSha256"], "candidateSha256": entry["sha256"],
+                  "records": total, "changedRecords": len(replacements), "unchangedRecords": total-len(replacements),
+                  "schemaAndOtherRowsUnchanged": True, "geometryAndRTreeUnchanged": True,
+                  "geographicValidatorPassed": True, "changes": audit, "releasePublished": False}
+        (stage / "name-correction-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+        stage.rename(output_dir)
+    progress(100, f"Candidate ready: {output_dir}; nothing published")
+    return report
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--release-dir", required=True)
+    parser.add_argument("--mapping", required=True)
+    parser.add_argument("--output-dir", required=True)
+    args = parser.parse_args()
+    run(args.release_dir, args.mapping, args.output_dir)

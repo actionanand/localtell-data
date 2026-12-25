@@ -1,0 +1,96 @@
+import gzip
+import json
+from pathlib import Path
+import sqlite3
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from apply_arunachal_review import run, FOREIGN
+from audit_india_names import COLUMNS, sha256
+
+
+class ArunachalReviewTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.db = self.root / "source.db"
+        self.records = [
+            (1, "郎塔", "village", None, "Etalin Circle", FOREIGN),
+            (2, "English", "village", None, "Etalin Circle", FOREIGN),
+            (3, "未核实", "locality", None, "Etalin Circle", "Dibang Valley"),
+            (4, "Arunachal Pradesh", "administrative_boundary", "4", None, None),
+            (5, "Dibang Valley", "administrative_boundary", "5", None, None),
+            (6, "Etalin Circle", "administrative_boundary", "6", None, "Dibang Valley"),
+            (2356, FOREIGN, "administrative_boundary", "5", "Etalin Circle", FOREIGN),
+        ]
+        self.records = [dict(zip(COLUMNS, r + ("Arunachal Pradesh", "IN-AR", 28.5, 95.5))) for r in self.records]
+        with sqlite3.connect(self.db) as conn:
+            conn.executescript("""
+            CREATE TABLE pack_meta (key TEXT PRIMARY KEY, value TEXT);
+            INSERT INTO pack_meta VALUES ('schema_version','3'),('pack_id','AR'),('pack_version','3'),('pack_name','Arunachal Pradesh');
+            CREATE TABLE place (id INTEGER PRIMARY KEY, name TEXT, place_type TEXT, admin_level TEXT,
+              sub_district TEXT,district TEXT,state TEXT,state_code TEXT,latitude REAL,longitude REAL);
+            CREATE TABLE place_geometry (id INTEGER PRIMARY KEY, place_id INTEGER REFERENCES place(id), geometry TEXT);
+            CREATE VIRTUAL TABLE place_geometry_rtree USING rtree(id,min_lat,max_lat,min_lng,max_lng);
+            """)
+            conn.executemany("INSERT INTO place VALUES (?,?,?,?,?,?,?,?,?,?)", [tuple(r.values()) for r in self.records])
+            for i in [4, 5, 6, 2356]:
+                conn.execute("INSERT INTO place_geometry VALUES (?,?,?)", (i,i,"28,95;28,96;29,96;29,95;28,95"))
+                conn.execute("INSERT INTO place_geometry_rtree VALUES (?,28,29,95,96)", (i,))
+        archive = self.root / "AR.db.gz"
+        archive.write_bytes(gzip.compress(self.db.read_bytes()))
+        self.checksum = sha256(archive)
+        (self.root / "manifest.json").write_text(json.dumps({"schemaVersion":2,"packs":[
+            {"id":"AR","version":3,"sha256":self.checksum,"compressedBytes":archive.stat().st_size,
+             "uncompressedBytes":self.db.stat().st_size}]}))
+        self.mapping = {"packId":"AR","sourceVersion":3,"sourceSha256":self.checksum,
+                        "expectedRecords":7,"reviewOnly":True,"removeBoundary":self.records[-1],
+                        "districtReferences":{"Dibang Valley":"https://dibangvalley.nic.in/administrative-setup/"},
+                        "districtChanges":[{"original":r,"district":"Dibang Valley","districtId":5,"circleId":6}
+                                           for r in self.records[:2]],
+                        "nameChanges":[{"original":self.records[0],"name":"Londa","source":{
+                            "tags":{"name":"郎塔","name:en":"Londa"},"lat":28.5,"lon":95.5,
+                            "officialReference":"https://eastkameng.nic.in/village-panchayats/"}}]}
+
+    def apply(self):
+        path = self.root / "mapping.json"
+        path.write_text(json.dumps(self.mapping))
+        return run(self.root, path, self.root/"review")
+
+    def test_review_only_and_protected_names(self):
+        report = self.apply()
+        self.assertEqual(report["pendingRecords"], 1)
+        self.assertEqual(report["districtChanges"], 2)
+        self.assertEqual(report["removedGeometryCount"], 1)
+        self.assertFalse(report["releaseReady"])
+        self.assertEqual(sha256(self.root/"AR.db.gz"), self.checksum)
+        self.assertFalse((self.root/"review/manifest.json").exists())
+        self.assertFalse((self.root/"review/AR.db.gz").exists())
+        with sqlite3.connect(self.root/"review/AR-review.db") as conn:
+            self.assertEqual(conn.execute("SELECT name,district FROM place WHERE id<4 ORDER BY id").fetchall(),
+                             [("Londa","Dibang Valley"),("English","Dibang Valley"),("未核实","Dibang Valley")])
+            self.assertEqual(conn.execute("SELECT id FROM place_geometry ORDER BY id").fetchall(), [(4,),(5,),(6,)])
+            self.assertEqual(conn.execute("SELECT id FROM place_geometry_rtree ORDER BY id").fetchall(), [(4,),(5,),(6,)])
+
+    def test_reject_english_replacement(self):
+        self.mapping["nameChanges"][0]["original"] = self.records[1]
+        with self.assertRaisesRegex(ValueError, "Protected existing name"):
+            self.apply()
+        self.assertFalse((self.root/"review").exists())
+
+    def test_reject_wrong_circle(self):
+        self.mapping["districtChanges"][0]["circleId"] = 99
+        with self.assertRaisesRegex(ValueError, "Circle/state"):
+            self.apply()
+
+    def test_reject_partial_district_review(self):
+        self.mapping["districtChanges"].pop()
+        with self.assertRaisesRegex(ValueError, "exactly"):
+            self.apply()
+
+
+if __name__ == "__main__":
+    unittest.main()

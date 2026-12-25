@@ -1,0 +1,4620 @@
+{
+  "packId": "AR",
+  "sourceVersion": 3,
+  "sourceSha256": "e2d5c185cf142b2459633d3692a91cf8a7f861b65ba04f4059816ba3fc42fab1",
+  "expectedRecords": 2562,
+  "reviewOnly": true,
+  "districtReferences": {
+    "Dibang Valley": "https://dibangvalley.nic.in/administrative-setup/",
+    "Upper Siang": "https://uppersiang.nic.in/subdivision-blocks/",
+    "Upper Subansiri": "https://uppersubansiri.nic.in/administrative-setup/"
+  },
+  "removeBoundary": {
+    "id": 2356,
+    "name": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+    "place_type": "administrative_boundary",
+    "admin_level": "5",
+    "sub_district": "Etalin Circle",
+    "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+    "state": "Arunachal Pradesh",
+    "state_code": "IN-AR",
+    "latitude": 28.83532029214187,
+    "longitude": 95.46203933336014
+  },
+  "districtChanges": [
+    {
+      "original": {
+        "id": 17,
+        "name": "Angolin",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kronli (Arzoo circle)",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5238011,
+        "longitude": 95.8413625
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2506
+    },
+    {
+      "original": {
+        "id": 18,
+        "name": "Grage",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Jengging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6509,
+        "longitude": 95.0
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2501
+    },
+    {
+      "original": {
+        "id": 19,
+        "name": "且傍里",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.763645,
+        "longitude": 96.2347403
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 20,
+        "name": "Nyereng",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9574,
+        "longitude": 94.9011
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 21,
+        "name": "Bruini",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1545325,
+        "longitude": 96.1488625
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 22,
+        "name": "Bishing",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1107736,
+        "longitude": 95.0268102
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 23,
+        "name": "Gelling",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1345196,
+        "longitude": 94.9776827
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 77,
+        "name": "Kugging",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.95584,
+        "longitude": 94.99054
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 83,
+        "name": "Bomdo",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.75671,
+        "longitude": 94.89579
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 84,
+        "name": "Siang Dam Site",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Jengging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.77319,
+        "longitude": 94.85871
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2501
+    },
+    {
+      "original": {
+        "id": 85,
+        "name": "Janbo",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Palling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.79517,
+        "longitude": 94.85871
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2502
+    },
+    {
+      "original": {
+        "id": 86,
+        "name": "Mosing",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Palling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8091508,
+        "longitude": 94.7915356
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2502
+    },
+    {
+      "original": {
+        "id": 87,
+        "name": "Pango",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Migging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8870297,
+        "longitude": 94.7578559
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2503
+    },
+    {
+      "original": {
+        "id": 132,
+        "name": "Jengging",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Jengging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.54385,
+        "longitude": 95.0647
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2501
+    },
+    {
+      "original": {
+        "id": 133,
+        "name": "Gossang Landslide",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Jengging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.62625,
+        "longitude": 95.01114
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2501
+    },
+    {
+      "original": {
+        "id": 134,
+        "name": "Moying",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Jengging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6496,
+        "longitude": 95.00153
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2501
+    },
+    {
+      "original": {
+        "id": 135,
+        "name": "Ninging",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.953851,
+        "longitude": 94.8333181
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 136,
+        "name": "Naming",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9686342,
+        "longitude": 94.9381419
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 210,
+        "name": "Yingkiong",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6410598,
+        "longitude": 95.0276607
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 212,
+        "name": "Gobuk",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5802478,
+        "longitude": 95.1219404
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 215,
+        "name": "Anelih",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5173082,
+        "longitude": 95.7798363
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 284,
+        "name": "dian",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9488654,
+        "longitude": 95.6849583
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 302,
+        "name": "Angolin",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5664143,
+        "longitude": 95.8440254
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 303,
+        "name": "Maroli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8551403,
+        "longitude": 95.8604802
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 304,
+        "name": "Alombro",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8912928,
+        "longitude": 95.8139536
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 305,
+        "name": "Payendum",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.926458,
+        "longitude": 95.0315768
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 347,
+        "name": "Ahunli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8345474,
+        "longitude": 95.9597204
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 348,
+        "name": "Akolin",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8236778,
+        "longitude": 95.9416852
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 349,
+        "name": "Anini",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.796932,
+        "longitude": 95.9044795
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 358,
+        "name": "Angrim Valley Village",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8842816,
+        "longitude": 95.9786208
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 359,
+        "name": "Aropo",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8230901,
+        "longitude": 95.9397069
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 360,
+        "name": "埃巴尼",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0173756,
+        "longitude": 95.8081057
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 361,
+        "name": "嘎内生",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9650963,
+        "longitude": 95.7801859
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 362,
+        "name": "Brango",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9405604,
+        "longitude": 95.8173923
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 363,
+        "name": "Emoli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8871158,
+        "longitude": 95.8356573
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 364,
+        "name": "Amboli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7782095,
+        "longitude": 95.9006268
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 365,
+        "name": "Punli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6565904,
+        "longitude": 95.8520788
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 366,
+        "name": "Basam",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0406371,
+        "longitude": 95.8135986
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 415,
+        "name": "Yorlung",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Siyum ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6720499,
+        "longitude": 93.9704579
+      },
+      "district": "Upper Subansiri",
+      "districtId": 2348,
+      "circleId": 2453
+    },
+    {
+      "original": {
+        "id": 416,
+        "name": "Malinye",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6750197,
+        "longitude": 96.1532235
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 417,
+        "name": "Acheso",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9263772,
+        "longitude": 95.97448
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 418,
+        "name": "Karko",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5687025,
+        "longitude": 95.0570261
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 419,
+        "name": "Kapu",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.05073,
+        "longitude": 94.9103307
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 420,
+        "name": "Mayum",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0924208,
+        "longitude": 94.9597907
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 421,
+        "name": "Norbuling",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1263536,
+        "longitude": 94.9733788
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 461,
+        "name": "Simuge",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8399841,
+        "longitude": 95.1568258
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 462,
+        "name": "Migging",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Migging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8529247,
+        "longitude": 94.7729372
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2503
+    },
+    {
+      "original": {
+        "id": 463,
+        "name": "Palling",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Palling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.836535,
+        "longitude": 94.8097586
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2502
+    },
+    {
+      "original": {
+        "id": 466,
+        "name": "Tuting",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9922633,
+        "longitude": 94.8924779
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 467,
+        "name": "Mipi",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.950424,
+        "longitude": 95.8144355
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 468,
+        "name": "Anelih",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5181384,
+        "longitude": 95.7798171
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 566,
+        "name": "Etalin",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.608201,
+        "longitude": 95.8724711
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 576,
+        "name": "Gossang",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6136195,
+        "longitude": 95.0189173
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 577,
+        "name": "Simong",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6024298,
+        "longitude": 95.0696862
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 583,
+        "name": "Simuling",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8155203,
+        "longitude": 95.2010538
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 584,
+        "name": "Likor",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Palling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8267883,
+        "longitude": 94.8955464
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2502
+    },
+    {
+      "original": {
+        "id": 648,
+        "name": "Aningo",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6219963,
+        "longitude": 95.9172484
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 649,
+        "name": "Arope",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6313227,
+        "longitude": 95.9389968
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 650,
+        "name": "Angulin",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9748478,
+        "longitude": 95.8112262
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 651,
+        "name": "Jorging",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0668897,
+        "longitude": 94.4790622
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 652,
+        "name": "Mipi HQ",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9641685,
+        "longitude": 95.8081308
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 782,
+        "name": "Eranli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5961578,
+        "longitude": 95.8106212
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 783,
+        "name": "Arunli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6189587,
+        "longitude": 95.7506847
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 784,
+        "name": "Endalin",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6211013,
+        "longitude": 95.7336421
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 785,
+        "name": "Ambolin",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6524255,
+        "longitude": 95.7005746
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 786,
+        "name": "Aranli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6825618,
+        "longitude": 95.6565358
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 787,
+        "name": "Akhuli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6710533,
+        "longitude": 95.6700337
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 788,
+        "name": "Asunli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7090615,
+        "longitude": 95.6391851
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 789,
+        "name": "Apanli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6700204,
+        "longitude": 96.1056557
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 790,
+        "name": "Akhunli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6685127,
+        "longitude": 96.059513
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 791,
+        "name": "Athunli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6575175,
+        "longitude": 96.0218393
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 792,
+        "name": "Anose",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6322763,
+        "longitude": 96.0147489
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 793,
+        "name": "昂里",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6444365,
+        "longitude": 95.9929441
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 794,
+        "name": "Aruko",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6365123,
+        "longitude": 96.0073067
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 813,
+        "name": "Thathi",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0950477,
+        "longitude": 95.7294576
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 821,
+        "name": "Chanli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6033089,
+        "longitude": 96.0280734
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 822,
+        "name": "Dambuen",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.931081,
+        "longitude": 95.9752764
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 823,
+        "name": "Ilupu",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7766747,
+        "longitude": 95.8707591
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 828,
+        "name": "Jido",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9820594,
+        "longitude": 94.904882
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 829,
+        "name": "嘎尔布",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1217894,
+        "longitude": 95.029273
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 853,
+        "name": "Barchali",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7725591,
+        "longitude": 96.4328242
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 854,
+        "name": "Chulipi",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7556796,
+        "longitude": 96.2287921
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 855,
+        "name": "Tungkar Chudzom",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.855199,
+        "longitude": 96.428439
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 903,
+        "name": "Tenggo",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0668244,
+        "longitude": 94.478654
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 904,
+        "name": "Pekong",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9878787,
+        "longitude": 94.8919255
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 905,
+        "name": "Rishing Ongkong",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9984023,
+        "longitude": 94.8852907
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 906,
+        "name": "Lali",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0003932,
+        "longitude": 94.8912175
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 907,
+        "name": "Pokbir",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.963981,
+        "longitude": 94.9375517
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 908,
+        "name": "Nyering",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9360701,
+        "longitude": 95.0104597
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 909,
+        "name": "Nyokong",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.919363,
+        "longitude": 95.0271109
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 910,
+        "name": "Yortung",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8942055,
+        "longitude": 95.0642733
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 911,
+        "name": "Mankota",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8878329,
+        "longitude": 95.0759463
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 912,
+        "name": "Devkota",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8829865,
+        "longitude": 95.0820892
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 913,
+        "name": "Tashi Gaon",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8743385,
+        "longitude": 95.1028336
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 914,
+        "name": "Silipu",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8527517,
+        "longitude": 95.1306768
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 915,
+        "name": "Silage",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8331926,
+        "longitude": 95.1580815
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 916,
+        "name": "Singa Old",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8313255,
+        "longitude": 95.1691884
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 917,
+        "name": "Angachi",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8255056,
+        "longitude": 95.1704914
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 918,
+        "name": "Singa",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8204142,
+        "longitude": 95.1833642
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 919,
+        "name": "Echito",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9291593,
+        "longitude": 95.9752771
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 920,
+        "name": "Gipulin",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8479222,
+        "longitude": 95.9666253
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 921,
+        "name": "Achali",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8429461,
+        "longitude": 95.9704783
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 922,
+        "name": "Atalin",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8368966,
+        "longitude": 95.9659782
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 923,
+        "name": "Atoto",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8355826,
+        "longitude": 95.9647411
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 924,
+        "name": "Alinye",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8346828,
+        "longitude": 95.9628967
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 925,
+        "name": "Singo",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8257925,
+        "longitude": 95.9457494
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 926,
+        "name": "Ayongo",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8230669,
+        "longitude": 95.9418373
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 927,
+        "name": "Achengo",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8238506,
+        "longitude": 95.9428387
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 928,
+        "name": "Mihundo",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.829056,
+        "longitude": 95.9393137
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 929,
+        "name": "Awango",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8229616,
+        "longitude": 95.9359623
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 930,
+        "name": "Makuni",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8221427,
+        "longitude": 95.9310087
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 931,
+        "name": "Ahunli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8140704,
+        "longitude": 95.9419262
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 932,
+        "name": "Etabe",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8079186,
+        "longitude": 95.9351971
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 933,
+        "name": "阿尼库",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7993368,
+        "longitude": 95.9316524
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 934,
+        "name": "Baro",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7934003,
+        "longitude": 95.9284162
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 935,
+        "name": "Larango",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7880718,
+        "longitude": 95.918821
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 936,
+        "name": "Amuli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7875753,
+        "longitude": 95.9141519
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 937,
+        "name": "Nulombo",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8038974,
+        "longitude": 95.9147183
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 938,
+        "name": "Karu",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8049354,
+        "longitude": 95.8992688
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 939,
+        "name": "Tanga II",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8136293,
+        "longitude": 95.893295
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 940,
+        "name": "Angulin",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7972034,
+        "longitude": 95.8857247
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 941,
+        "name": "Charkilo",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8156575,
+        "longitude": 95.8773093
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 942,
+        "name": "Tapo",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8150846,
+        "longitude": 95.8784431
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 943,
+        "name": "Maro",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8314281,
+        "longitude": 95.8735957
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 944,
+        "name": "Moronli",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8953327,
+        "longitude": 95.8131211
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 945,
+        "name": "Ediya",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9638191,
+        "longitude": 95.8076515
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 946,
+        "name": "Kamuyi",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9926912,
+        "longitude": 95.8050502
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 947,
+        "name": "Beyanli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9959135,
+        "longitude": 95.8079275
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 948,
+        "name": "Abali",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.99724,
+        "longitude": 95.8076255
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 949,
+        "name": "Tyee Model Village",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5438701,
+        "longitude": 95.6306751
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 950,
+        "name": "Grinli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.508893,
+        "longitude": 95.8089724
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 951,
+        "name": "Akuli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5250693,
+        "longitude": 95.7761675
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 952,
+        "name": "Atali",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5340432,
+        "longitude": 95.7423786
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 953,
+        "name": "Awoka",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5607823,
+        "longitude": 95.5667994
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 954,
+        "name": "Cheppe",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6101412,
+        "longitude": 95.4963668
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 955,
+        "name": "Ipingo",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.598687,
+        "longitude": 95.5040199
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 956,
+        "name": "Ezuli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kronli (Arzoo circle)",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.4885103,
+        "longitude": 95.8266741
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2506
+    },
+    {
+      "original": {
+        "id": 957,
+        "name": "Ichigo",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kronli (Arzoo circle)",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5155155,
+        "longitude": 95.8937841
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2506
+    },
+    {
+      "original": {
+        "id": 958,
+        "name": "Wanli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5548152,
+        "longitude": 95.8240975
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1328,
+        "name": "Awalin",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7056681,
+        "longitude": 96.1699665
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1329,
+        "name": "Kapuda",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7488949,
+        "longitude": 96.5086039
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1330,
+        "name": "Baluwa",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7907179,
+        "longitude": 96.3618886
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1331,
+        "name": "Maukri",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7883346,
+        "longitude": 96.2720541
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1332,
+        "name": "Emopani",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7399073,
+        "longitude": 96.1973922
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1333,
+        "name": "Jarumo",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.2925994,
+        "longitude": 96.1180212
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1499,
+        "name": "Andrala Omkar",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0623725,
+        "longitude": 95.6169709
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 1500,
+        "name": "Bona",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0974164,
+        "longitude": 94.9475348
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 1590,
+        "name": "Singing",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Palling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8977681,
+        "longitude": 94.7841203
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2502
+    },
+    {
+      "original": {
+        "id": 1591,
+        "name": "安金",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9160336,
+        "longitude": 94.8211736
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 1592,
+        "name": "Gette",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6863056,
+        "longitude": 95.0089723
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 1620,
+        "name": "Ahu Cheko",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7371152,
+        "longitude": 96.6028925
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1623,
+        "name": "Namgay Domtho",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0815911,
+        "longitude": 95.2415923
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 1631,
+        "name": "Peki-Modi",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mariyang ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5754383,
+        "longitude": 95.2632507
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2498
+    },
+    {
+      "original": {
+        "id": 1647,
+        "name": "Doni Lipik",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9833862,
+        "longitude": 95.2382799
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 1658,
+        "name": "Bane",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.2055417,
+        "longitude": 94.7085463
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 1659,
+        "name": "Yongkir",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0039203,
+        "longitude": 94.8209628
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 1660,
+        "name": "Tamid Arung",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8998406,
+        "longitude": 94.5747584
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 1808,
+        "name": "贝空曲宗",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8020118,
+        "longitude": 96.3169181
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1809,
+        "name": "青宗",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7939785,
+        "longitude": 96.3096617
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1810,
+        "name": "恰帕",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6587596,
+        "longitude": 96.0107761
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1811,
+        "name": "Aprunli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.605487,
+        "longitude": 95.8592159
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1812,
+        "name": "Immli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7250516,
+        "longitude": 95.8683257
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1813,
+        "name": "Akunli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8111887,
+        "longitude": 95.8962517
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1814,
+        "name": "Rilley",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8599437,
+        "longitude": 95.9809166
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1815,
+        "name": "阿普衣",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0043871,
+        "longitude": 95.9701987
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1816,
+        "name": "Mawu",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0571162,
+        "longitude": 96.0144078
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1817,
+        "name": "阿进",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0685,
+        "longitude": 96.0265797
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1819,
+        "name": "Ihinli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5366994,
+        "longitude": 95.7000184
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 1820,
+        "name": "Ashalin",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5846339,
+        "longitude": 95.5293554
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 1833,
+        "name": "Idipo",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kronli (Arzoo circle)",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.504717,
+        "longitude": 95.8278962
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2506
+    },
+    {
+      "original": {
+        "id": 1944,
+        "name": "Pugging",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7438597,
+        "longitude": 94.9345829
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 1945,
+        "name": "Pekong",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.011104,
+        "longitude": 94.8923858
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 1946,
+        "name": "林里",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5419715,
+        "longitude": 95.6963726
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 1963,
+        "name": "阿南",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7063614,
+        "longitude": 95.8502835
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1964,
+        "name": "柯委",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7183921,
+        "longitude": 95.8681743
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1965,
+        "name": "恩嘎波",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5207496,
+        "longitude": 95.8110086
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 1966,
+        "name": "马德",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6146814,
+        "longitude": 95.8596497
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1967,
+        "name": "各兰里",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6627343,
+        "longitude": 95.8453398
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1968,
+        "name": "依米林",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6872919,
+        "longitude": 95.8365364
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1969,
+        "name": "岷东",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7733786,
+        "longitude": 95.8573956
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1970,
+        "name": "基塔巴尼",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9947721,
+        "longitude": 95.7460239
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 1971,
+        "name": "甘姆林",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0026336,
+        "longitude": 95.7407894
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 1972,
+        "name": "颇莎巴尼",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0294471,
+        "longitude": 95.6717427
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 1973,
+        "name": "安嘎邦",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9852541,
+        "longitude": 95.7753254
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 1974,
+        "name": "银宗里",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0999144,
+        "longitude": 95.8557189
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 1975,
+        "name": "阿达郎帕尼",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1889399,
+        "longitude": 95.8891619
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 1976,
+        "name": "勒空曲宗",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1965231,
+        "longitude": 96.1405294
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1980,
+        "name": "奇布尼",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6523051,
+        "longitude": 96.223737
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1981,
+        "name": "阿巴里",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6863086,
+        "longitude": 96.3218815
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 1982,
+        "name": "阿万里",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8718788,
+        "longitude": 96.0214046
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 1983,
+        "name": "学里",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8902804,
+        "longitude": 96.0561068
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 2001,
+        "name": "Ugeng",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6088405,
+        "longitude": 95.0291707
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 2002,
+        "name": "勒空曲宗",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9426222,
+        "longitude": 96.2784103
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2010,
+        "name": "扎林",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6608633,
+        "longitude": 96.2010682
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2022,
+        "name": "兴达",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Migging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8585346,
+        "longitude": 94.7302602
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2503
+    },
+    {
+      "original": {
+        "id": 2024,
+        "name": "成格尔",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7520504,
+        "longitude": 96.2177026
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2054,
+        "name": "Tuting Panikheti",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.973338,
+        "longitude": 94.8719848
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 2055,
+        "name": "Ramsing",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6636146,
+        "longitude": 94.990768
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 2064,
+        "name": "额填岗",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5330696,
+        "longitude": 95.7615088
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 2065,
+        "name": "支尼",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5076775,
+        "longitude": 95.7779902
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 2068,
+        "name": "加里房",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.969286,
+        "longitude": 95.8108639
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    },
+    {
+      "original": {
+        "id": 2075,
+        "name": "马尼",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.2529798,
+        "longitude": 94.6546688
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 2076,
+        "name": "马格兰",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1286044,
+        "longitude": 95.0811986
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 2077,
+        "name": "哈惹",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0691062,
+        "longitude": 96.26637
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2078,
+        "name": "阿约加",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0843093,
+        "longitude": 96.3087553
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2079,
+        "name": "杭里",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6329344,
+        "longitude": 96.1410942
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2080,
+        "name": "伊松河谷",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5694025,
+        "longitude": 96.3143625
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2103,
+        "name": "西登",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1329116,
+        "longitude": 94.9651923
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 2125,
+        "name": "Gujinboluo",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7553138,
+        "longitude": 94.9111952
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 2148,
+        "name": "Dalbuing",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mariyang ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5466076,
+        "longitude": 95.1867837
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2498
+    },
+    {
+      "original": {
+        "id": 2196,
+        "name": "Apanli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.670105711451892,
+        "longitude": 96.10577397056812
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2205,
+        "name": "Apunli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.589519954747047,
+        "longitude": 95.8415518999766
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2252,
+        "name": "Arunli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.618997675169656,
+        "longitude": 95.7507333168881
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2253,
+        "name": "Ambolin",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.652300161981824,
+        "longitude": 95.70033724504283
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2254,
+        "name": "Aranli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.68262427451919,
+        "longitude": 95.65638492144899
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2255,
+        "name": "Asunli",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.70919546919461,
+        "longitude": 95.63930329906583
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2256,
+        "name": "Malinye",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.674858619678623,
+        "longitude": 96.15388637444597
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2257,
+        "name": "Sunil",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.66304995625459,
+        "longitude": 96.0934355422602
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2258,
+        "name": "Aunli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.644395237192512,
+        "longitude": 95.99294410091754
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2269,
+        "name": "Singa",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.81821062369607,
+        "longitude": 95.18558808425679
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 2302,
+        "name": "Mosing",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Palling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.80935719632727,
+        "longitude": 94.79147299762454
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2502
+    },
+    {
+      "original": {
+        "id": 2337,
+        "name": "Tuting",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.995303129602036,
+        "longitude": 94.89266816065998
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 2339,
+        "name": "Apralo Atiyi",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.615830611856573,
+        "longitude": 95.7512845236848
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2340,
+        "name": "Etiyi",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.607518832541604,
+        "longitude": 95.86494370752916
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2341,
+        "name": "Hepuli",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.61198469148302,
+        "longitude": 95.88308330358198
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2342,
+        "name": "New Aropo",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.612195583046706,
+        "longitude": 95.8806085966164
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2351,
+        "name": "Upper Siang",
+        "place_type": "administrative_boundary",
+        "admin_level": "5",
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.815042186081456,
+        "longitude": 94.93602084077123
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 2353,
+        "name": "Dibang Valley",
+        "place_type": "administrative_boundary",
+        "admin_level": "5",
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8479725917591,
+        "longitude": 95.91090664038893
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 2498,
+        "name": "Mariyang ADC",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Mariyang ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.572134599158243,
+        "longitude": 95.27218337449573
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2498
+    },
+    {
+      "original": {
+        "id": 2499,
+        "name": "Singa Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Singa Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.827921038963716,
+        "longitude": 95.19313007092636
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2499
+    },
+    {
+      "original": {
+        "id": 2500,
+        "name": "Yingkiong Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Yingkiong Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.685515712401276,
+        "longitude": 95.04569187544666
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2500
+    },
+    {
+      "original": {
+        "id": 2501,
+        "name": "Jengging Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Jengging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.64113601551622,
+        "longitude": 94.8960990287725
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2501
+    },
+    {
+      "original": {
+        "id": 2502,
+        "name": "Palling Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Palling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.85101602631899,
+        "longitude": 94.84374039822599
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2502
+    },
+    {
+      "original": {
+        "id": 2503,
+        "name": "Migging Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Migging Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.802557982157285,
+        "longitude": 94.67550721037621
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2503
+    },
+    {
+      "original": {
+        "id": 2504,
+        "name": "Gelling Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.101027909658917,
+        "longitude": 94.93791035186416
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2504
+    },
+    {
+      "original": {
+        "id": 2505,
+        "name": "Tuting ADC",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.050504563268827,
+        "longitude": 94.72119593422842
+      },
+      "district": "Upper Siang",
+      "districtId": 2351,
+      "circleId": 2505
+    },
+    {
+      "original": {
+        "id": 2507,
+        "name": "Anelih",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Anelih",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.562851924359105,
+        "longitude": 95.5737093715134
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2507
+    },
+    {
+      "original": {
+        "id": 2508,
+        "name": "Etalin Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.48849435,
+        "longitude": 96.13440356621877
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2508
+    },
+    {
+      "original": {
+        "id": 2509,
+        "name": "Anini Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.98335885241726,
+        "longitude": 96.03666223570954
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2509
+    },
+    {
+      "original": {
+        "id": 2510,
+        "name": "Mipi Circle",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.100739167295146,
+        "longitude": 95.7875984859309
+      },
+      "district": "Dibang Valley",
+      "districtId": 2353,
+      "circleId": 2510
+    }
+  ],
+  "nameChanges": [
+    {
+      "original": {
+        "id": 371,
+        "name": "日崩",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Mechuka ADC",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5371108,
+        "longitude": 94.2592332
+      },
+      "name": "Rapum",
+      "source": {
+        "osmType": "node",
+        "osmId": 5329822681,
+        "lat": 28.5371108,
+        "lon": 94.2592332,
+        "tags": {
+          "name": "日崩",
+          "name:en": "Rapum",
+          "place": "locality"
+        },
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/192/download/418/DH_2011_1206_PART_A_DCHB_WEST_SIANG.pdf#page=9"
+      }
+    },
+    {
+      "original": {
+        "id": 391,
+        "name": "郎塔",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Bameng ADC",
+        "district": "East Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5140527,
+        "longitude": 93.0197364
+      },
+      "name": "Londa",
+      "source": {
+        "osmType": "node",
+        "osmId": 5411250783,
+        "lat": 27.5140527,
+        "lon": 93.0197364,
+        "tags": {
+          "alt_name": "隆达",
+          "name": "郎塔",
+          "name:en": "Londa",
+          "name:zh": "郎塔",
+          "name:zh-Hans": "郎塔",
+          "name:zh-Hant": "郎塔",
+          "place": "hamlet"
+        },
+        "officialReference": "https://eastkameng.nic.in/village-panchayats/"
+      }
+    },
+    {
+      "original": {
+        "id": 408,
+        "name": "赛探",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Damin Circle",
+        "district": "Kurung Kumey",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1191826,
+        "longitude": 93.3236259
+      },
+      "name": "Chate",
+      "source": {
+        "osmType": "node",
+        "osmId": 5432457399,
+        "lat": 28.1191826,
+        "lon": 93.3236259,
+        "tags": {
+          "alt_name": "Chartte",
+          "name": "赛探",
+          "name:en": "Chate",
+          "place": "hamlet"
+        },
+        "officialReference": "https://censusindia.mha.gov.in/nada/index.php/catalog/6447"
+      }
+    },
+    {
+      "original": {
+        "id": 413,
+        "name": "普东",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Dirang ADC",
+        "district": "West Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.4271211,
+        "longitude": 92.3182053
+      },
+      "name": "Phudung",
+      "source": {
+        "osmType": "node",
+        "osmId": 5432491195,
+        "lat": 27.4271211,
+        "lon": 92.3182053,
+        "tags": {
+          "alt_name": "得丁",
+          "alt_name:zh": "得丁",
+          "alt_name:zh-Hans": "得丁",
+          "alt_name:zh-Hant": "得丁",
+          "name": "普东",
+          "name:en": "Phudung",
+          "name:zh": "普东",
+          "name:zh-Hans": "普东",
+          "name:zh-Hant": "普東",
+          "name:zh-Latn-pinyin": "Pǔ dōng",
+          "place": "village"
+        },
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/27703/download/30872/DH_12_2001_WKAM.pdf#page=172"
+      }
+    },
+    {
+      "original": {
+        "id": 545,
+        "name": "帕让",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Parang Circle",
+        "district": "Papum Pare",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.3324492,
+        "longitude": 93.5050893
+      },
+      "name": "Parang",
+      "source": {
+        "osmType": "node",
+        "osmId": 7164488648,
+        "lat": 27.3324492,
+        "lon": 93.5050893,
+        "tags": {
+          "name": "帕让",
+          "name:en": "Parang",
+          "name:zh": "帕让",
+          "name:zh-Hans": "帕让",
+          "name:zh-Hant": "帕讓",
+          "place": "village"
+        },
+        "officialReference": "https://printing.arunachal.gov.in/uploads/pdf/6a2126d832c61_1780557528.pdf#page=121"
+      }
+    },
+    {
+      "original": {
+        "id": 557,
+        "name": "墨工",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mengio EAC",
+        "district": "Papum Pare",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5311072,
+        "longitude": 93.4894895
+      },
+      "name": "Mengio",
+      "source": {
+        "osmType": "node",
+        "osmId": 7164508039,
+        "lat": 27.5311072,
+        "lon": 93.4894895,
+        "tags": {
+          "addr:postcode": "791119",
+          "name": "Mengio",
+          "name:en": "Mengio",
+          "name:zh": "墨工",
+          "name:zh-Hans": "墨工",
+          "name:zh-Hant": "墨工",
+          "place": "village",
+          "postal_code": "791119"
+        },
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/6439"
+      }
+    },
+    {
+      "original": {
+        "id": 843,
+        "name": "邦乃",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Aalo HQ",
+        "district": "West Siang",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1991962,
+        "longitude": 94.7163471
+      },
+      "name": "Bene",
+      "source": {
+        "osmType": "node",
+        "osmId": 9570899792,
+        "lat": 28.1991962,
+        "lon": 94.7163471,
+        "tags": {
+          "name": "邦乃",
+          "name:en": "Bene",
+          "place": "village"
+        },
+        "officialReference": "https://westsiang.nic.in/villages-under-aalo-circle/"
+      }
+    },
+    {
+      "original": {
+        "id": 1129,
+        "name": "恰吐姆",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Sangram SDO",
+        "district": "Kurung Kumey",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.8448117,
+        "longitude": 93.5145294
+      },
+      "name": "Hatam",
+      "source": {
+        "osmType": "node",
+        "osmId": 10004851019,
+        "lat": 27.8448117,
+        "lon": 93.5145294,
+        "tags": {
+          "name": "恰吐姆",
+          "name:en": "Hatam",
+          "place": "hamlet"
+        },
+        "officialReference": "https://trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=186"
+      }
+    },
+    {
+      "original": {
+        "id": 1322,
+        "name": "胡巴",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Damin Circle",
+        "district": "Kurung Kumey",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1242982,
+        "longitude": 93.411274
+      },
+      "name": "Chulla",
+      "source": {
+        "osmType": "node",
+        "osmId": 10032306699,
+        "lat": 28.1242982,
+        "lon": 93.411274,
+        "tags": {
+          "name": "胡巴",
+          "name:en": "Chulla",
+          "place": "hamlet"
+        },
+        "officialReference": "https://trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=206"
+      }
+    },
+    {
+      "original": {
+        "id": 1326,
+        "name": "达尔巴",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Damin Circle",
+        "district": "Kurung Kumey",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1607522,
+        "longitude": 93.4195471
+      },
+      "name": "Tarba",
+      "source": {
+        "osmType": "node",
+        "osmId": 10032306927,
+        "lat": 28.1607522,
+        "lon": 93.4195471,
+        "tags": {
+          "alt_name": "Tarbu",
+          "name": "达尔巴",
+          "name:en": "Tarba",
+          "place": "hamlet"
+        },
+        "officialReference": "https://censusindia.mha.gov.in/nada/index.php/catalog/6447"
+      }
+    },
+    {
+      "original": {
+        "id": 1421,
+        "name": "塔木克",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tali ADC",
+        "district": "Kra Daadi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0167117,
+        "longitude": 93.7722858
+      },
+      "name": "Tamuk",
+      "source": {
+        "osmType": "node",
+        "osmId": 10082834738,
+        "lat": 28.0167117,
+        "lon": 93.7722858,
+        "tags": {
+          "name": "塔木克",
+          "name:en": "Tamuk",
+          "place": "hamlet"
+        },
+        "officialReference": "https://censusindia.mha.gov.in/nada/index.php/catalog/6447"
+      }
+    },
+    {
+      "original": {
+        "id": 1436,
+        "name": "约巴",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tali ADC",
+        "district": "Kra Daadi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.9565168,
+        "longitude": 93.7104331
+      },
+      "name": "Yorda",
+      "source": {
+        "osmType": "node",
+        "osmId": 10082834825,
+        "lat": 27.9565168,
+        "lon": 93.7104331,
+        "tags": {
+          "name": "约巴",
+          "name:en": "Yorda",
+          "place": "locality"
+        },
+        "officialReference": "https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=209"
+      }
+    },
+    {
+      "original": {
+        "id": 1538,
+        "name": "迪彬",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Nafra EAC",
+        "district": "Bichom",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.4444441,
+        "longitude": 92.5118485
+      },
+      "name": "Dibbin",
+      "source": {
+        "osmType": "node",
+        "osmId": 10917567962,
+        "lat": 27.4444441,
+        "lon": 92.5118485,
+        "tags": {
+          "name": "迪彬",
+          "name:en": "Dibbin",
+          "name:zh": "迪彬",
+          "name:zh-Hans": "迪彬",
+          "name:zh-Hant": "迪彬",
+          "place": "hamlet"
+        },
+        "officialReference": "https://www.arunachalplan.gov.in/wp-content/uploads/2024/06/list-of-identified-villagescovered-under-VVP.pdf#page=8"
+      }
+    },
+    {
+      "original": {
+        "id": 1591,
+        "name": "安金",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tuting ADC",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9160336,
+        "longitude": 94.8211736
+      },
+      "name": "Amging",
+      "source": {
+        "osmType": "node",
+        "osmId": 11398143942,
+        "lat": 28.9160336,
+        "lon": 94.8211736,
+        "tags": {
+          "name": "安金",
+          "name:en": "Amging",
+          "place": "locality"
+        },
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/40931"
+      }
+    },
+    {
+      "original": {
+        "id": 1652,
+        "name": "马林",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Nacho SDO",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.4255444,
+        "longitude": 93.8246165
+      },
+      "name": "Mosing",
+      "source": {
+        "osmType": "node",
+        "osmId": 13121497974,
+        "lat": 28.4255444,
+        "lon": 93.8246165,
+        "tags": {
+          "name": "马林",
+          "name:en": "Mosing",
+          "place": "locality"
+        },
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/6440"
+      }
+    },
+    {
+      "original": {
+        "id": 1908,
+        "name": "帕普",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Damin Circle",
+        "district": "Kurung Kumey",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1632499,
+        "longitude": 93.405407
+      },
+      "name": "Bamo",
+      "source": {
+        "osmType": "node",
+        "osmId": 13159007170,
+        "lat": 28.1632499,
+        "lon": 93.405407,
+        "tags": {
+          "name": "帕普",
+          "name:en": "Bamo",
+          "name:zh": "巴布",
+          "place": "hamlet"
+        },
+        "officialReference": "https://censusindia.mha.gov.in/nada/index.php/catalog/6447"
+      }
+    },
+    {
+      "original": {
+        "id": 1909,
+        "name": "哈德",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Damin Circle",
+        "district": "Kurung Kumey",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1661506,
+        "longitude": 93.419094
+      },
+      "name": "Hirik",
+      "source": {
+        "osmType": "node",
+        "osmId": 13159007171,
+        "lat": 28.1661506,
+        "lon": 93.419094,
+        "tags": {
+          "name": "哈德",
+          "name:en": "Hirik",
+          "place": "hamlet"
+        },
+        "officialReference": "https://censusindia.mha.gov.in/nada/index.php/catalog/6447"
+      }
+    },
+    {
+      "original": {
+        "id": 1921,
+        "name": "舒普兴",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Boleng ADC",
+        "district": "Siang",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.4523186,
+        "longitude": 94.9045052
+      },
+      "name": "Supsing",
+      "source": {
+        "osmType": "node",
+        "osmId": 13159127059,
+        "lat": 28.4523186,
+        "lon": 94.9045052,
+        "tags": {
+          "name": "舒普兴",
+          "name:en": "Supsing",
+          "place": "village"
+        },
+        "officialReference": "https://www.arunachalplan.gov.in/wp-content/uploads/2026/03/43.-Rural-Works-Department.pdf#page=75"
+      }
+    }
+  ]
+}

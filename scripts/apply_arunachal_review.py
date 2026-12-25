@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""Apply explicitly reviewed AR v3 changes to a non-release SQLite preview."""
+import argparse
+from collections import Counter
+from contextlib import closing
+import gzip
+import json
+from pathlib import Path
+import shutil
+import sqlite3
+import subprocess
+import sys
+import tempfile
+
+from audit_india_names import COLUMNS, FIELDS, classify, sha256
+from apply_india_name_corrections import require, progress, read_db, integrity
+from test_locality_lookup import contains, parse_ring, SETTLEMENT_TYPES
+
+FOREIGN = "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།"
+
+
+def rows(conn):
+    return {r[0]: dict(zip(COLUMNS, r)) for r in
+            conn.execute("SELECT " + ",".join(COLUMNS) + " FROM place")}
+
+
+def boundaries(conn, lat, lon):
+    query = """SELECT p.id,p.name,p.admin_level,g.geometry
+        FROM place_geometry_rtree r JOIN place_geometry g ON r.id=g.id
+        JOIN place p ON p.id=g.place_id
+        WHERE p.place_type='administrative_boundary'
+        AND r.min_lat<=? AND r.max_lat>=? AND r.min_lng<=? AND r.max_lng>=?"""
+    return {(i, n, level) for i, n, level, geom in
+            conn.execute(query, (lat, lat, lon, lon))
+            if contains(parse_ring(geom), lat, lon)}
+
+
+def verify(before, after, expected, removed):
+    integrity(after)
+    require(after.execute("SELECT rtreecheck('place_geometry_rtree')").fetchone() == ("ok",),
+            "RTree integrity failed")
+    schema = "SELECT type,name,tbl_name,sql FROM sqlite_master ORDER BY type,name"
+    objects = before.execute(schema).fetchall()
+    require(objects == after.execute(schema).fetchall(), "Schema changed")
+    require(rows(after) == expected, "Unexpected place changes")
+    for kind, table, _, _ in objects:
+        if kind != "table" or table == "place" or table.startswith("place_geometry_rtree_"):
+            continue  # RTree shadow layout can change when deleting entries.
+        ident = '"' + table.replace('"', '""') + '"'
+        old = before.execute(f"SELECT * FROM {ident}").fetchall()
+        new = after.execute(f"SELECT * FROM {ident}").fetchall()
+        if table in ("place_geometry", "place_geometry_rtree"):
+            old = [row for row in old if row[0] not in removed]
+        require(Counter(old) == Counter(new), f"Unexpected change in {table}")
+
+
+def apply(before, after, mapping):
+    original = rows(before)
+    require(len(original) == mapping["expectedRecords"], "Unexpected source row count")
+    require(dict(before.execute("SELECT key,value FROM pack_meta")).get("pack_id") == "AR",
+            "Wrong pack")
+    expected = {i: dict(r) for i, r in original.items()}
+    boundary = mapping["removeBoundary"]
+    bid = boundary["id"]
+    require(bid == 2356 and original.get(bid) == boundary and
+            boundary["name"] == boundary["district"] == FOREIGN and
+            boundary["admin_level"] == "5" and boundary["place_type"] == "administrative_boundary",
+            "Conflicting boundary identity mismatch")
+    district_changes = mapping["districtChanges"]
+    name_changes = mapping["nameChanges"]
+    district_ids = [c["original"]["id"] for c in district_changes]
+    require(len(set(district_ids)) == len(district_ids) and bid not in district_ids and
+            set(district_ids) | {bid} == {i for i, r in original.items() if r["district"] == FOREIGN},
+            "District review does not cover exactly the conflicting rows")
+    for i, change in enumerate(district_changes, 1):
+        row = change["original"]
+        rid = row["id"]
+        require(original.get(rid) == row, f"District row mismatch: {rid}")
+        target = change["district"]
+        require(target in ("Dibang Valley", "Upper Siang", "Upper Subansiri") and
+                target in mapping["districtReferences"], f"Unapproved district: {target}")
+        hits = boundaries(before, row["latitude"], row["longitude"])
+        require({x for x in hits if x[2] == "5"} == {
+            (bid, FOREIGN, "5"), (change["districtId"], target, "5")},
+            f"Ambiguous district polygon: {rid}")
+        require((change["circleId"], row["sub_district"], "6") in hits and
+                any(x[1:] == ("Arunachal Pradesh", "4") for x in hits),
+                f"Circle/state polygon mismatch: {rid}")
+        expected[rid]["district"] = target
+        if i % 20 == 0 or i == len(district_changes):
+            progress(15 + int(40*i/len(district_changes)), f"District polygons verified {i}/{len(district_changes)}")
+    seen = set()
+    for change in name_changes:
+        row = change["original"]
+        rid = row["id"]
+        name, source = change["name"], change["source"]
+        require(rid not in seen and original.get(rid) == row, f"Name row mismatch: {rid}")
+        seen.add(rid)
+        require(row["place_type"] in SETTLEMENT_TYPES and
+                (classify(row["name"]) or {}).get("kind") == "native-only",
+                f"Protected existing name: {rid}")
+        require(name.strip() == name and name and name.isascii() and any(c.isalpha() for c in name)
+                and source["tags"].get("name:en") == name and
+                row["name"] in source["tags"].values() and
+                (source["lat"], source["lon"]) == (row["latitude"], row["longitude"]) and
+                source["officialReference"].startswith("https://"),
+                f"Unverified English replacement: {rid}")
+        expected[rid]["name"] = name
+    removed = {r[0] for r in before.execute("SELECT id FROM place_geometry WHERE place_id=?", (bid,))}
+    require(bool(removed), "Conflicting boundary has no geometry")
+    del expected[bid]
+    progress(60, f"Applying {len(district_changes)} districts and {len(name_changes)} English names")
+    with after:
+        after.execute("PRAGMA foreign_keys=ON")
+        for rid in district_ids:
+            after.execute("UPDATE place SET district=? WHERE id=?", (expected[rid]["district"], rid))
+        for rid in seen:
+            after.execute("UPDATE place SET name=? WHERE id=?", (expected[rid]["name"], rid))
+        after.executemany("DELETE FROM place_geometry_rtree WHERE id=?", [(i,) for i in removed])
+        after.execute("DELETE FROM place_geometry WHERE place_id=?", (bid,))
+        after.execute("DELETE FROM place WHERE id=?", (bid,))
+    verify(before, after, expected, removed)
+    pending = []
+    for row in expected.values():
+        findings = {f: classify(row[f]) for f in FIELDS if classify(row[f])}
+        if findings:
+            pending.append({**row, "findings": findings})
+    return {"packId": "AR", "sourceVersion": 3, "reviewOnly": True,
+            "releasePublished": False, "sourceRecords": len(original),
+            "records": len(expected), "districtChanges": len(district_ids),
+            "districtCounts": dict(Counter(c["district"] for c in district_changes)),
+            "nameChanges": len(seen), "removedBoundaryId": bid,
+            "removedGeometryCount": len(removed), "existingEnglishNamesUnchanged": True,
+            "otherRowsAndGeometryUnchanged": True, "pendingRecords": len(pending),
+            "pendingFields": dict(Counter(f for p in pending for f in p["findings"])),
+            "releaseReady": False}, pending
+
+
+def run(release_dir, mapping_path, output_dir):
+    release_dir, mapping_path, output_dir = map(lambda p: Path(p).resolve(),
+                                               (release_dir, mapping_path, output_dir))
+    require(not output_dir.exists(), "Choose a new output directory")
+    mapping = json.loads(mapping_path.read_text(encoding="utf-8"))
+    require(mapping["packId"] == "AR" and mapping["sourceVersion"] == 3 and mapping["reviewOnly"],
+            "Expected AR v3 review mapping")
+    progress(0, "Checking original published AR v3 archive")
+    manifest = json.loads((release_dir / "manifest.json").read_text())
+    entries = [p for p in manifest["packs"] if p["id"] == "AR"]
+    require(manifest.get("schemaVersion") == 2 and len(entries) == 1, "Invalid India manifest")
+    entry = entries[0]
+    archive = release_dir / "AR.db.gz"
+    require(entry["version"] == 3 and entry["sha256"] == mapping["sourceSha256"] ==
+            sha256(archive) and archive.stat().st_size == entry["compressedBytes"], "Source archive mismatch")
+    output_dir.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=output_dir.parent, prefix=".ar-review-") as temp:
+        root = Path(temp)
+        baseline = root / "baseline.db"
+        with gzip.open(archive, "rb") as src, baseline.open("wb") as dst:
+            shutil.copyfileobj(src, dst)
+        require(baseline.stat().st_size == entry["uncompressedBytes"], "Source size mismatch")
+        stage = root / "review"
+        stage.mkdir()
+        db = stage / "AR-review.db"
+        shutil.copyfile(baseline, db)
+        with closing(read_db(baseline)) as before, closing(sqlite3.connect(db)) as after:
+            integrity(before)
+            meta = dict(before.execute("SELECT key,value FROM pack_meta"))
+            require(meta.get("schema_version") == "3" and meta.get("pack_version") == "3",
+                    "Source metadata mismatch")
+            report, pending = apply(before, after, mapping)
+        progress(85, "Running geographic validator")
+        subprocess.run([sys.executable, str(Path(__file__).with_name("validate_geographic_pack.py")),
+                        str(db), "--expected-pack-id", "AR", "--expected-state-code", "IN-AR"], check=True)
+        report["geographicValidatorPassed"] = True
+        report["sourceSha256"] = mapping["sourceSha256"]
+        (stage / "review-report.json").write_text(json.dumps(report, indent=2) + "\n")
+        (stage / "unresolved-names.json").write_text(json.dumps(pending, ensure_ascii=False, indent=2) + "\n")
+        stage.rename(output_dir)
+    progress(100, f"Review only: {report['pendingRecords']} unresolved records. No release assets generated.")
+    print(json.dumps(report, indent=2))
+    return report
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--release-dir", required=True)
+    parser.add_argument("--mapping", required=True)
+    parser.add_argument("--output-dir", required=True)
+    args = parser.parse_args()
+    run(args.release_dir, args.mapping, args.output_dir)

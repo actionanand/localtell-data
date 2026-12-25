@@ -20,6 +20,24 @@
         "sa": "श्रीलङ्कायाः सर्वेषां नवप्रान्तानां कृते अन्तर्जालरहित-स्थानीयस्थानदत्तांशः अधुना उपलब्धः अस्ति।"
       },
       "action": "offline_data"
+    },
+    {
+      "id": "nepal-support-2026-12",
+      "enabled": false,
+      "type": "feature",
+      "revision": 1,
+      "repeatPolicy": "every_launch",
+      "priority": 110,
+      "title": {
+        "en": "Nepal is now supported",
+        "ta": "நேபாள ஆதரவு இப்போது கிடைக்கிறது",
+        "sa": "नेपालस्य समर्थनम् अधुना उपलब्धम्"
+      },
+      "message": {
+        "en": "Offline locality data is now available for all 7 provinces and 77 districts of Nepal.",
+        "ta": "நேபாளத்தின் 7 மாகாணங்களுக்கும் 77 மாவட்டங்களுக்கும் இணையமில்லா பகுதி தரவு இப்போது கிடைக்கிறது."
+      },
+      "action": "offline_data"
     }
   ]
 }

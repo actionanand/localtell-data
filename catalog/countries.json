@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "countries": [
+    {
+      "countryCode": "IN",
+      "countryName": "India",
+      "packType": "state_ut",
+      "layout": "regions",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/manifest.json",
+      "enabled": true
+    },
+    {
+      "countryCode": "LK",
+      "countryName": "Sri Lanka",
+      "packType": "province",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-lk-v1/manifest-LK.json",
+      "enabled": true
+    },
+    {
+      "countryCode": "NP",
+      "countryName": "Nepal",
+      "packType": "province",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/manifest-NP.json",
+      "enabled": false
+    }
+  ]
+}

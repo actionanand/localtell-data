@@ -1,0 +1,54 @@
+"""Validate static runtime country sources before publishing (no network calls)."""
+import json
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def validate_catalog(doc):
+    if type(doc.get("schemaVersion")) is not int or doc["schemaVersion"] != 1:
+        raise ValueError("unsupported schemaVersion")
+    entries = doc.get("countries")
+    if not isinstance(entries, list) or not 1 <= len(entries) <= 250:
+        raise ValueError("invalid country count")
+    codes, urls = set(), set()
+    for item in entries:
+        code, name, kind, layout, url, enabled = (
+            item[key] for key in ("countryCode", "countryName", "packType", "layout", "manifestUrl", "enabled")
+        )
+        if not re.fullmatch(r"[A-Z]{2}", code) or code in codes:
+            raise ValueError(f"invalid or duplicate country: {code}")
+        if not name.strip() or len(name.strip()) > 100 or any(ord(ch) < 32 or 127 <= ord(ch) <= 159 for ch in name):
+            raise ValueError(f"invalid country name: {code}")
+        if not re.fullmatch(r"[a-z][a-z0-9_]{0,31}", kind) or type(enabled) is not bool:
+            raise ValueError(f"invalid pack type or enabled flag: {code}")
+        manifest = "manifest.json" if code == "IN" else f"manifest-{code}.json"
+        parts = urlsplit(url)
+        if (parts.scheme != "https" or parts.netloc != "github.com" or parts.query or parts.fragment
+                or not re.fullmatch(r"/actionanand/localtell-data/releases/download/[A-Za-z0-9][A-Za-z0-9._-]{0,100}/" + re.escape(manifest), parts.path)
+                or url in urls or "?" in url or "#" in url):
+            raise ValueError(f"untrusted or duplicate manifest URL: {code}")
+        if code == "IN":
+            if not enabled or name.strip() != "India" or kind != "state_ut" or layout != "regions":
+                raise ValueError("India must remain enabled and regional")
+        elif layout != "flat":
+            raise ValueError(f"only India supports regions: {code}")
+        codes.add(code)
+        urls.add(url)
+    if "IN" not in codes:
+        raise ValueError("India source is required")
+    return [item["countryCode"] for item in entries if item["enabled"]]
+
+
+def main():
+    path = ROOT / "catalog/countries.json"
+    if path.stat().st_size > 64 * 1024:
+        raise ValueError("catalog exceeds client limit")
+    enabled = validate_catalog(json.loads(path.read_text(encoding="utf-8")))
+    print("Valid country catalog; enabled:", ", ".join(enabled))
+
+
+if __name__ == "__main__":
+    main()

@@ -36,7 +36,7 @@
       "region": "south",
       "displayOrder": 3,
       "source": "southern-zone",
-      "packVersion": 3,
+      "packVersion": 4,
       "enabled": true
     },
     {

@@ -4186,6 +4186,48 @@
     },
     {
       "original": {
+        "id": 101,
+        "name": "嘎波",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tato EAC",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.53561,
+        "longitude": 94.32038
+      },
+      "name": "Gapo",
+      "source": {
+        "osmType": "node",
+        "osmId": 342099885,
+        "lat": 28.53561,
+        "lon": 94.32038,
+        "tags": {
+          "name": "嘎波",
+          "name:hi": "Gapo",
+          "place": "locality"
+        },
+        "officialReference": "https://shiyomi.nic.in/village-panchayats/",
+        "method": "reviewed-indian-name",
+        "confirmedName": "Gapo",
+        "identityNote": "Exact OSM object has Latin Gapo in name:hi; PMGSY and Shi Yomi government village list confirm Gapo. Historical Mechuka circle differs from stored Tato polygon.",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333110",
+          "HAB_NAME": "Gapo",
+          "lat": 28.539787,
+          "lon": 94.313735,
+          "distance_metres": 798
+        },
+        "osmAliasTag": "name:hi",
+        "osmAlias": "Gapo",
+        "additionalReference": "https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=165"
+      }
+    },
+    {
+      "original": {
         "id": 118,
         "name": "哈瓦",
         "place_type": "locality",
@@ -4249,6 +4291,38 @@
           "lon": 95.057101,
           "distance_metres": 528
         }
+      }
+    },
+    {
+      "original": {
+        "id": 247,
+        "name": "打吝",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Monigong EAC",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.9042397,
+        "longitude": 94.2247757
+      },
+      "name": "Henkar",
+      "source": {
+        "osmType": "node",
+        "osmId": 4476225019,
+        "lat": 28.9042397,
+        "lon": 94.2247757,
+        "tags": {
+          "alt_name": "林卡，林嘎尔",
+          "ele": "3000",
+          "name": "打吝",
+          "name:en": "Henkar",
+          "name:zh": "打吝",
+          "name:zh-Hans": "打吝",
+          "name:zh-Hant": "打吝",
+          "place": "locality"
+        },
+        "officialReference": "https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=270"
       }
     },
     {
@@ -4465,6 +4539,48 @@
           "postal_code": "791119"
         },
         "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/6439"
+      }
+    },
+    {
+      "original": {
+        "id": 624,
+        "name": "列邦",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Monigong EAC",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.8233407,
+        "longitude": 94.299977
+      },
+      "name": "Labukar",
+      "source": {
+        "osmType": "node",
+        "osmId": 8320642119,
+        "lat": 28.8233407,
+        "lon": 94.299977,
+        "tags": {
+          "name": "列邦",
+          "name:en": "Lebukar",
+          "place": "locality"
+        },
+        "officialReference": "https://shiyomi.nic.in/village-panchayats/",
+        "method": "reviewed-indian-name",
+        "confirmedName": "Labukar",
+        "identityNote": "Exact OSM Lebukar and PMGSY Libukar are spelling variants; official Monigong village list uses Labukar. VVP list also confirms Census code 263367.",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333167",
+          "HAB_NAME": "Libukar",
+          "lat": 28.824345,
+          "lon": 94.301483,
+          "distance_metres": 184
+        },
+        "osmAliasTag": "name:en",
+        "osmAlias": "Lebukar",
+        "additionalReference": "https://www.arunachalplan.gov.in/wp-content/uploads/2024/06/list-of-identified-villagescovered-under-VVP.pdf#page=8"
       }
     },
     {
@@ -4975,6 +5091,59 @@
     },
     {
       "original": {
+        "id": 1697,
+        "name": "李错",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Dirang ADC",
+        "district": "West Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.3784586,
+        "longitude": 92.223121
+      },
+      "name": "Lish",
+      "source": {
+        "osmType": "node",
+        "osmId": 13155911617,
+        "lat": 27.3784586,
+        "lon": 92.223121,
+        "tags": {
+          "alt_name": "黎错",
+          "alt_name:zh": "黎错",
+          "alt_name:zh-Hans": "黎错",
+          "alt_name:zh-Hant": "黎錯",
+          "name": "李错",
+          "name:zh": "李错",
+          "name:zh-Hans": "李错",
+          "name:zh-Hant": "李錯",
+          "place": "village"
+        },
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/190/download/410/DH_2011_1202_PART_A_DCHB_WEST_KAMENG.pdf#page=114",
+        "method": "reviewed-indian-name",
+        "confirmedName": "Lish",
+        "identityNote": "FNVA issue brief page 12 explicitly maps Licuo to Lish village, Dirang; published coordinates approximately 320 m away and PMGSY Lish 22 m away.",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "627590",
+          "HAB_NAME": "Lish",
+          "lat": 27.378464,
+          "lon": 92.2229,
+          "distance_metres": 22
+        },
+        "crosswalk": {
+          "reference": "https://fnvaworld.org/wp-content/uploads/2024/05/FNVA-CCSST-Issue-Brief-April.pdf#page=12",
+          "originalName": "李错",
+          "publishedRomanization": "Licuo",
+          "confirmedName": "Lish",
+          "lat": 27.378888888888888,
+          "lon": 92.22
+        }
+      }
+    },
+    {
+      "original": {
         "id": 1908,
         "name": "帕普",
         "place_type": "hamlet",
@@ -5093,6 +5262,49 @@
           "lon": 93.963027,
           "distance_metres": 56
         }
+      }
+    },
+    {
+      "original": {
+        "id": 1941,
+        "name": "尼杜克",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Raga ADC",
+        "district": "Kamle",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.8026734,
+        "longitude": 94.0831753
+      },
+      "name": "Dukum",
+      "source": {
+        "osmType": "node",
+        "osmId": 13162275142,
+        "lat": 27.8026734,
+        "lon": 94.0831753,
+        "tags": {
+          "name": "Dakum",
+          "name:zh": "尼杜克",
+          "name:zh-Hans": "尼杜克",
+          "name:zh-Hant": "尼杜克",
+          "place": "village"
+        },
+        "officialReference": "https://censusindia.mha.gov.in/nada/index.php/catalog/6446",
+        "method": "reviewed-indian-name",
+        "confirmedName": "Dukum",
+        "identityNote": "Exact OSM object now has Dakum; PMGSY and Census code 265164 use Dukum.",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333407",
+          "HAB_NAME": "Dukum",
+          "lat": 27.80293889,
+          "lon": 94.08296944,
+          "distance_metres": 36
+        },
+        "osmAliasTag": "name",
+        "osmAlias": "Dakum"
       }
     },
     {

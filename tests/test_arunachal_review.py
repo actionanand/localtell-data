@@ -102,6 +102,39 @@ class ArunachalReviewTests(unittest.TestCase):
         with sqlite3.connect(self.root / "review/AR-review.db") as conn:
             self.assertEqual(conn.execute("SELECT name FROM place WHERE id=3").fetchone(), ("Pistana",))
 
+    def reviewed_evidence(self):
+        from review_arunachal_pmgsy import BLOB, SOURCE
+        self.mapping["nameChanges"][0]["source"].update(
+            method="reviewed-indian-name", confirmedName="Londa",
+            osmType="node", osmId=123, osmAliasTag="name:en", osmAlias="Londa",
+            identityNote="Reviewed exact alias and matching independent reference",
+            pmgsyCorroboration={"reference":SOURCE,"datasetGitBlob":BLOB,
+                "HAB_ID":"123","HAB_NAME":"Londa","lat":28.5,"lon":95.5,
+                "distance_metres":0})
+
+    def test_reviewed_indian_name(self):
+        self.reviewed_evidence()
+        self.assertEqual(self.apply()["nameChanges"], 1)
+
+    def test_reviewed_indian_name_rejects_bad_distance(self):
+        self.reviewed_evidence()
+        self.mapping["nameChanges"][0]["source"]["pmgsyCorroboration"]["distance_metres"] = 1
+        with self.assertRaisesRegex(ValueError, "Unverified Indian name evidence"):
+            self.apply()
+
+    def test_reviewed_indian_name_requires_identity(self):
+        self.reviewed_evidence()
+        self.mapping["nameChanges"][0]["source"]["osmAlias"] = "Different"
+        with self.assertRaisesRegex(ValueError, "Missing exact OSM Latin alias"):
+            self.apply()
+
+    def test_crosswalk_identity(self):
+        self.reviewed_evidence()
+        source = self.mapping["nameChanges"][0]["source"]
+        source["crosswalk"] = {"reference":"https://example.org/crosswalk",
+            "originalName":"郎塔","confirmedName":"Londa","lat":28.5,"lon":95.5}
+        self.assertEqual(self.apply()["nameChanges"], 1)
+
     def test_reject_wrong_circle(self):
         self.mapping["districtChanges"][0]["circleId"] = 99
         with self.assertRaisesRegex(ValueError, "Circle/state"):

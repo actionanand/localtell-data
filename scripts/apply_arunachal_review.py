@@ -15,6 +15,7 @@ import tempfile
 from audit_india_names import COLUMNS, FIELDS, classify, sha256
 from apply_india_name_corrections import require, progress, read_db, integrity
 from test_locality_lookup import contains, parse_ring, SETTLEMENT_TYPES
+from review_arunachal_pmgsy import BLOB, SOURCE, metres
 
 FOREIGN = "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།"
 
@@ -110,6 +111,39 @@ def apply(before, after, mapping):
                     (classify(prefix) or {}).get("kind") == "native-only" and
                     source.get("confirmedName") == name,
                     f"Protected mixed-script name: {rid}")
+        elif source.get("method") == "reviewed-indian-name":
+            # The external evidence is manually reviewed, never inferred merely
+            # from the nearest reference point. Recheck row and evidence identity.
+            pm = source["pmgsyCorroboration"]
+            require(kind == "native-only" and source["confirmedName"] == name and
+                    row["name"] in source["tags"].values() and
+                    (source["lat"], source["lon"]) == (row["latitude"], row["longitude"]) and
+                    source["osmType"] == "node" and isinstance(source["osmId"], int) and
+                    pm["reference"] == SOURCE and pm["datasetGitBlob"] == BLOB and
+                    pm["HAB_ID"].isdigit() and pm["HAB_NAME"].isascii() and
+                    bool(source["identityNote"].strip()) and
+                    metres(row["latitude"], row["longitude"], pm["lat"], pm["lon"]) ==
+                    pm["distance_metres"] <= 1000,
+                    f"Unverified Indian name evidence: {rid}")
+            if "crosswalk" in source:
+                cross = source["crosswalk"]
+                require(cross["reference"].startswith("https://") and
+                        cross["originalName"] == row["name"] and
+                        cross["confirmedName"] == name == pm["HAB_NAME"] and
+                        metres(row["latitude"], row["longitude"], cross["lat"], cross["lon"]) <= 500 and
+                        pm["distance_metres"] <= 100,
+                        f"Invalid explicit name crosswalk: {rid}")
+            else:
+                require(source["osmAliasTag"] in ("name", "name:en", "name:hi") and
+                        source["tags"].get(source["osmAliasTag"]) == source["osmAlias"] and
+                        source["osmAlias"].isascii() and bool(source["osmAlias"].strip()),
+                        f"Missing exact OSM Latin alias: {rid}")
+            require(not any(r["id"] != rid and r["name"].casefold() == name.casefold() and
+                            r["place_type"] in SETTLEMENT_TYPES and
+                            metres(row["latitude"], row["longitude"], r["latitude"], r["longitude"]) <= 3000
+                            for r in original.values()
+                            if r["name"] and r["latitude"] is not None and r["longitude"] is not None),
+                    f"Nearby existing English name: {rid}")
         else:
             require(kind == "native-only" and
                     source["tags"].get("name:en") == name and

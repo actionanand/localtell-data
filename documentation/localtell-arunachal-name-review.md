@@ -6,7 +6,7 @@ a nearby settlement or transliterate a Chinese exonym as a guessed Indian name.
 Use exact OSM feature identity and Indian government/locality references; older
 Census references may use historical district boundaries.
 
-The reviewed AR v3 archive has 2,562 place records. This cumulative second pass approves 30
+The reviewed AR v3 archive has 2,562 place records. This cumulative third pass approves 35
 native-only locality names and two verified mixed-script names, 240 district field repairs (157 Dibang Valley, 82
 Upper Siang, 1 Upper Subansiri), and removal of one conflicting level-5 boundary
 (ID 2356) and only its geometry/index entries. District assignment requires the
@@ -21,7 +21,7 @@ From the repository root:
 ```sh
 AUDIT="$HOME/localtell-osm-work/india-name-review/20261225-200827"
 BASE="$AUDIT/arunachal-baseline-v3"
-OUT="$AUDIT/arunachal-review-2"
+OUT="$AUDIT/arunachal-review-3"
 mkdir -p "$BASE"
 gh release download cell-data-v3 --repo actionanand/localtell-data \
   --pattern manifest.json --pattern AR.db.gz --dir "$BASE" --skip-existing
@@ -37,8 +37,8 @@ Choose a fresh output directory for each run. The source archive hash, source
 row identity, spatial containment, all remaining rows/indexes and SQLite
 integrity are checked. The review produces `AR-review.db`, a report and
 `unresolved-names.json`; it deliberately produces no release manifest or gzip.
-On this second pass expect 2,561 rows (one removed non-settlement boundary), 32
-corrected names and 214 pending native-only name records. Both mixed-script
+On this third pass expect 2,561 rows (one removed non-settlement boundary), 37
+corrected names and 209 pending native-only name records. Both mixed-script
 records are corrected by retaining their existing verified English suffix.
 No release asset, catalog version, or client code changes are made.
 
@@ -98,3 +98,24 @@ python3 scripts/review_arunachal_pmgsy.py \
 
 No new names are automatically applied by the candidate report. No source
 geometry or population counts are imported into the LocalTell database.
+
+
+## Third pass: corroborated names
+
+The second preview had 214 unresolved names, with 73 PMGSY candidates within
+500 metres and 126 within 2 km. Counts indicate candidate coverage, not verified
+settlement identity. Five additional names were independently reviewed:
+
+| Row | English name | Evidence |
+| --- | --- | --- |
+| 101 | Gapo | Exact OSM Latin alias, PMGSY 798 m, Shi Yomi village list and TRAI village table |
+| 247 | Henkar | Exact OSM English tag; TRAI locality reference |
+| 624 | Labukar | Exact OSM Lebukar, PMGSY Libukar 184 m, official Monigong village list and VVP census code 263367 |
+| 1697 | Lish | Explicit FNVA crosswalk Licuo to Lish, PMGSY 22 m, Census Dirang village list |
+| 1941 | Dukum | Exact OSM Dakum, PMGSY Dukum 36 m, Census code 265164 |
+
+The mapping retains original row identities and references. Evidence with
+different spellings requires manual review, not an automatic closest-point
+replacement. The validator checks the pinned evidence source, distances,
+explicit crosswalk or exact OSM alias, and rejects a nearby existing record
+with the proposed name. No remaining unresolved record is deleted or guessed.

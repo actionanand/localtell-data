@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T15:04:55Z",
+  "generatedAt": "2026-12-25T15:27:08Z",
   "packs": [
     {
       "id": "MP",
@@ -280,12 +280,12 @@
     {
       "id": "KL",
       "name": "Kerala",
-      "version": 3,
+      "version": 4,
       "region": "south",
       "displayOrder": 2,
       "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/KL.db.gz",
-      "sha256": "0955754d085b1660f552c5eed3d673f36f4da5c18eeeceb0e63ea4a5f2bfa20e",
-      "compressedBytes": 761295,
+      "sha256": "5a0f00dc7b2de9663286b5ff2ec06da461c2dc77ee1e3c7ac8a38dc3377346ae",
+      "compressedBytes": 760192,
       "uncompressedBytes": 2220032
     },
     {

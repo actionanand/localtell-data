@@ -140,3 +140,18 @@ and GeoNames same-circle reference 1.65 km away); Talung Dzong (GeoNames
 GeoNames is a corroborating gazetteer rather than an official Indian source.
 The latter two use a manually reviewed gazetteer evidence method, not
 nearest-point replacement. No geometry or other rows are modified.
+
+## Fifth pass: historic OSM names
+
+The user queried 206 pending locality records; 14 yielded Latin-script
+historical candidates, 192 yielded none, and no request failed.
+Ebalin (row 360) is accepted as a historic hamlet name: versions 1–5 of OSM
+node 5187607459 show the same original name, and version 6 retains the English
+alias. The 2006 Mathun Valley expedition map and Indian Lepidoptera catalogue
+independently record the name. This is not a claim that Ebalin is the official
+Census spelling (nearby Abali is Census code 265919). The validator requires
+consistent history, same-object coordinates within 25 m, two external references
+and no nearby existing English duplicate. Other candidates are withheld:
+conflicting names, duplicate same-name objects, unverified aliases, distant
+namesakes, or potentially Chinese romanization. Expected review: 41 corrected
+names, 205 pending. No release assets are generated.

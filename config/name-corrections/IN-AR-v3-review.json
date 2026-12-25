@@ -5454,6 +5454,105 @@
         "officialReference": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Arunachal%20Pradesh/AR13-West%20Kameng-01.07.2015.pdf#page=12",
         "additionalReference": "https://www.asau.ru/files/pdf/2521522.pdf#page=120"
       }
+    },
+    {
+      "original": {
+        "id": 360,
+        "name": "埃巴尼",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Mipi Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.0173756,
+        "longitude": 95.8081057
+      },
+      "name": "Ebalin",
+      "source": {
+        "method": "reviewed-osm-history-name",
+        "confirmedName": "Ebalin",
+        "osmType": "node",
+        "osmId": 5187607459,
+        "lat": 29.0173756,
+        "lon": 95.8081057,
+        "tags": {
+          "name": "埃巴尼",
+          "name:en": "Ebalin",
+          "place": "hamlet"
+        },
+        "reference": "https://www.harishkapadia.com/wp-content/uploads/2020/09/2006-Dibang-Valley-Report-Text.pdf#page=9",
+        "additionalReference": "https://lepidopteraofindia.in/catalouge-details/2334",
+        "historyReference": "https://api.openstreetmap.org/api/0.6/node/5187607459/history",
+        "historicalVersions": [
+          {
+            "osmType": "node",
+            "osmId": 5187607459,
+            "version": "1",
+            "timestamp": "2017-10-25T03:33:45Z",
+            "latitude": "29.0173021",
+            "longitude": "95.8081307",
+            "names": {
+              "name": "Ebalin",
+              "name:en": "Ebalin"
+            },
+            "source": "https://api.openstreetmap.org/api/0.6/node/5187607459/history"
+          },
+          {
+            "osmType": "node",
+            "osmId": 5187607459,
+            "version": "2",
+            "timestamp": "2021-07-03T20:06:14Z",
+            "latitude": "29.0173021",
+            "longitude": "95.8081307",
+            "names": {
+              "name": "Ebalin",
+              "name:en": "Ebalin"
+            },
+            "source": "https://api.openstreetmap.org/api/0.6/node/5187607459/history"
+          },
+          {
+            "osmType": "node",
+            "osmId": 5187607459,
+            "version": "3",
+            "timestamp": "2021-07-11T14:57:12Z",
+            "latitude": "29.0173756",
+            "longitude": "95.8081057",
+            "names": {
+              "name": "Ebalin",
+              "name:en": "Ebalin"
+            },
+            "source": "https://api.openstreetmap.org/api/0.6/node/5187607459/history"
+          },
+          {
+            "osmType": "node",
+            "osmId": 5187607459,
+            "version": "4",
+            "timestamp": "2021-11-24T14:15:44Z",
+            "latitude": "29.0173756",
+            "longitude": "95.8081057",
+            "names": {
+              "name": "Ebalin",
+              "name:en": "Ebalin"
+            },
+            "source": "https://api.openstreetmap.org/api/0.6/node/5187607459/history"
+          },
+          {
+            "osmType": "node",
+            "osmId": 5187607459,
+            "version": "5",
+            "timestamp": "2023-12-06T16:16:05Z",
+            "latitude": "29.0173756",
+            "longitude": "95.8081057",
+            "names": {
+              "name": "Ebalin",
+              "name:en": "Ebalin"
+            },
+            "source": "https://api.openstreetmap.org/api/0.6/node/5187607459/history"
+          }
+        ],
+        "identityNote": "Original OSM name and English tag Ebalin persisted over versions 1–5, with less than 10 m movement, and version 6 retains the English tag. The 2006 Mathun Valley expedition map and Indian Lepidoptera catalogue independently name Ebalin in Dibang Valley. This is a corroborated historical hamlet name, not a claim of official Census spelling. Nearby SOI Abali polygon (396 m) and Census code 265919 do not establish identical locality; do not substitute Abali."
+      }
     }
   ]
 }

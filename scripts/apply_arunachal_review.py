@@ -144,6 +144,35 @@ def apply(before, after, mapping):
                             for r in original.values()
                             if r["name"] and r["latitude"] is not None and r["longitude"] is not None),
                     f"Nearby existing English name: {rid}")
+        elif source.get("method") == "reviewed-osm-history-name":
+            # History identifies the same object; independent regional references
+            # corroborate the name. This does not certify a Census spelling.
+            require(kind == "native-only" and source["confirmedName"] == name and
+                    source["tags"].get("name:en") == name and
+                    row["name"] in source["tags"].values() and
+                    (source["lat"], source["lon"]) == (row["latitude"], row["longitude"]) and
+                    source["osmType"] == "node" and isinstance(source["osmId"], int) and
+                    source["historyReference"] ==
+                    f"https://api.openstreetmap.org/api/0.6/node/{source['osmId']}/history" and
+                    source["additionalReference"].startswith("https://") and
+                    source["reference"] != source["additionalReference"] and
+                    bool(source["identityNote"].strip()),
+                    f"Unverified OSM history evidence: {rid}")
+            versions = source["historicalVersions"]
+            require(len({v["version"] for v in versions}) >= 2 and
+                    all(v["osmType"] == "node" and v["osmId"] == source["osmId"] and
+                        v["source"] == source["historyReference"] and
+                        v["names"].get("name") == name and
+                        metres(row["latitude"], row["longitude"],
+                               float(v["latitude"]), float(v["longitude"])) <= 25
+                        for v in versions),
+                    f"Historical name or coordinates mismatch: {rid}")
+            require(not any(r["id"] != rid and r["name"].casefold() == name.casefold() and
+                            r["place_type"] in SETTLEMENT_TYPES and
+                            metres(row["latitude"], row["longitude"], r["latitude"], r["longitude"]) <= 3000
+                            for r in original.values()
+                            if r["name"] and r["latitude"] is not None and r["longitude"] is not None),
+                    f"Nearby existing English name: {rid}")
         elif source.get("method") == "reviewed-gazetteer-name":
             gaz = source["gazetteer"]
             require(kind == "native-only" and source["confirmedName"] == name and

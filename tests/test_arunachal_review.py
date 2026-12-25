@@ -163,6 +163,34 @@ class ArunachalReviewTests(unittest.TestCase):
         source["tags"].pop("name:en")
         self.assertEqual(self.apply()["nameChanges"], 1)
 
+    def history_evidence(self):
+        source = self.mapping["nameChanges"][0]["source"]
+        ref = "https://api.openstreetmap.org/api/0.6/node/123/history"
+        source.update(method="reviewed-osm-history-name", confirmedName="Londa",
+                      osmType="node", osmId=123, historyReference=ref,
+                      reference="https://example.org/map", additionalReference="https://example.org/catalog",
+                      identityNote="Independent map and catalog confirm historical name",
+                      historicalVersions=[
+                          {"osmType":"node", "osmId":123, "version":str(v), "source":ref,
+                           "names":{"name":"Londa"}, "latitude":"28.5", "longitude":"95.5"}
+                          for v in (1,2)])
+
+    def test_history_name(self):
+        self.history_evidence()
+        self.assertEqual(self.apply()["nameChanges"], 1)
+
+    def test_history_rejects_moved_object(self):
+        self.history_evidence()
+        self.mapping["nameChanges"][0]["source"]["historicalVersions"][0]["latitude"] = "28.6"
+        with self.assertRaisesRegex(ValueError, "Historical name or coordinates mismatch"):
+            self.apply()
+
+    def test_history_rejects_conflicting_name(self):
+        self.history_evidence()
+        self.mapping["nameChanges"][0]["source"]["historicalVersions"][0]["names"]["name"] = "Other"
+        with self.assertRaisesRegex(ValueError, "Historical name or coordinates mismatch"):
+            self.apply()
+
     def test_reject_wrong_circle(self):
         self.mapping["districtChanges"][0]["circleId"] = 99
         with self.assertRaisesRegex(ValueError, "Circle/state"):

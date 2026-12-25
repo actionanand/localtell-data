@@ -152,3 +152,22 @@ polygon containment gate must pass for each before writing any candidate.
 Two mixed-script names remain untouched. The regression checker tests
 all 15 corrected coordinates, three Maharashtra city points, and two
 Karnataka outside-state points from the validated Karnataka pack.
+
+### Gujarat follow-up
+
+Use `config/name-corrections/IN-GJ-v3.json`, pinned to the live India
+manifest after Maharashtra v4. Expected: 4,063 rows, 1,082 changed,
+2,981 unchanged, GJ v3 → v4. All names are OSM `name:en` tags,
+not machine Romanizations. The 1,069 node rows match the exact stored
+coordinates, name and settlement type. For 13 way rows (12 Baladiya
+sectors and Antroli), the stored representative point was uniquely
+contained in the corresponding OSM polygon, with the native name
+and settlement type matching; the existing stored-polygon gate must
+also pass at build time. Eight mixed-script names remain untouched.
+The two Kharadiya nodes have different English spellings and must not
+be deduplicated by name. All other values, geometry and indexes must
+remain unchanged. Run the same candidate build and coordinate checks
+against a fresh India manifest and GJ archive. The lookup check
+includes all 1,082 changed coordinates, Ahmedabad, Bhuj, Vapi, and
+outside points at Silvassa, Udaipur and Mumbai. Do not publish if any
+check fails, and do not reuse a stale manifest.

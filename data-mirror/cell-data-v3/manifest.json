@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T15:27:08Z",
+  "generatedAt": "2026-12-25T15:49:23Z",
   "packs": [
     {
       "id": "MP",
@@ -291,13 +291,13 @@
     {
       "id": "KA",
       "name": "Karnataka",
-      "version": 3,
+      "version": 4,
       "region": "south",
       "displayOrder": 3,
       "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/KA.db.gz",
-      "sha256": "2361a02efb852c4988bf7faa010d7e3b3d2b56ba1c7c8290cb72e6b9f4020888",
-      "compressedBytes": 1955886,
-      "uncompressedBytes": 5758976
+      "sha256": "50714ef902fb182eae329a66066efde97162ed356c24d293e318483878472d01",
+      "compressedBytes": 1957506,
+      "uncompressedBytes": 5775360
     },
     {
       "id": "AP",

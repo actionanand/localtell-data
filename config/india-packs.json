@@ -96,7 +96,7 @@
       "region": "west",
       "displayOrder": 1,
       "source": "western-zone",
-      "packVersion": 3,
+      "packVersion": 4,
       "enabled": true
     },
     {

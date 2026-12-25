@@ -144,6 +144,1840 @@
         "sourceTag": "name",
         "name": "Mahadewa"
       }
+    },
+    "bilingualOverrides": {
+      "node:6353523017": {
+        "latinName": "Thulo Phedi",
+        "originalName": "ठूलोफेदी",
+        "packId": "NP-P1",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.4156847,
+          87.7616769
+        ],
+        "method": "ai-romanization"
+      },
+      "node:8692283570": {
+        "latinName": "Hillary Step",
+        "originalName": "希拉里台阶",
+        "packId": "NP-P1",
+        "placeType": "locality",
+        "coordinates": [
+          27.9857291,
+          86.9253258
+        ],
+        "method": "source-supported",
+        "evidence": {
+          "tag": "wikipedia",
+          "value": "de:Hillary Step",
+          "url": "https://www.wikidata.org/wiki/Q15114831",
+          "osmVersion": "8",
+          "osmTimestamp": "2026-08-30T08:48:00Z",
+          "osmUrl": "https://www.openstreetmap.org/node/8692283570"
+        }
+      },
+      "node:13536377798": {
+        "latinName": "Suntale Gaun",
+        "originalName": "सुन्तले गाउँ",
+        "packId": "NP-P1",
+        "placeType": "village",
+        "coordinates": [
+          26.8926509,
+          88.0100063
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13536396606": {
+        "latinName": "Mathillo Kerabari Gaun",
+        "originalName": "माथिल्लो केराबारी गाउँ",
+        "packId": "NP-P1",
+        "placeType": "village",
+        "coordinates": [
+          26.8988139,
+          88.0411014
+        ],
+        "method": "ai-romanization"
+      },
+      "node:4664208799": {
+        "latinName": "Bharattolko Pipal Chautari",
+        "originalName": "भरतटोलको पिपलचौतारी",
+        "packId": "NP-P2",
+        "placeType": "locality",
+        "coordinates": [
+          27.0609143,
+          85.7792016
+        ],
+        "method": "ai-romanization"
+      },
+      "node:2313807806": {
+        "latinName": "Kabhre",
+        "originalName": "काभ्रे",
+        "packId": "NP-P3",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.5780169,
+          85.2831771
+        ],
+        "method": "ai-romanization"
+      },
+      "node:3198263833": {
+        "latinName": "Mathillo Chaur",
+        "originalName": "माथिल्लो चौर",
+        "packId": "NP-P3",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.9251624,
+          85.3096911
+        ],
+        "method": "ai-romanization"
+      },
+      "node:3502903352": {
+        "latinName": "Kaphalpani",
+        "originalName": "काफलपानी",
+        "packId": "NP-P3",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.95293,
+          84.8487423
+        ],
+        "method": "ai-romanization"
+      },
+      "node:5009275814": {
+        "latinName": "Nagre Gagarche",
+        "originalName": "नाग्रेगगर्चे",
+        "packId": "NP-P3",
+        "placeType": "suburb",
+        "coordinates": [
+          27.6027343,
+          85.8555288
+        ],
+        "method": "source-supported",
+        "evidence": {
+          "tag": "wikipedia",
+          "value": "en:Nagre Gagarche",
+          "url": "https://en.wikipedia.org/wiki/Nagre_Gagarche",
+          "osmVersion": "4",
+          "osmTimestamp": "2025-10-28T22:58:08Z",
+          "osmUrl": "https://www.openstreetmap.org/node/5009275814"
+        }
+      },
+      "node:5013514903": {
+        "latinName": "Saping",
+        "originalName": "सापिङ",
+        "packId": "NP-P3",
+        "placeType": "suburb",
+        "coordinates": [
+          27.6564551,
+          85.7360131
+        ],
+        "method": "ai-romanization"
+      },
+      "node:5710888015": {
+        "latinName": "Kharchung",
+        "originalName": "खार्चुङ",
+        "packId": "NP-P3",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.9871338,
+          85.5358694
+        ],
+        "method": "ai-romanization"
+      },
+      "node:8749300177": {
+        "latinName": "Kafle Tol",
+        "originalName": "काफ्ले टोल",
+        "packId": "NP-P3",
+        "placeType": "neighbourhood",
+        "coordinates": [
+          27.8929495,
+          85.6597956
+        ],
+        "method": "ai-romanization"
+      },
+      "node:8760259550": {
+        "latinName": "Dalle Pokhari",
+        "originalName": "डल्ले पोखरी",
+        "packId": "NP-P3",
+        "placeType": "neighbourhood",
+        "coordinates": [
+          27.8944111,
+          85.7924529
+        ],
+        "method": "ai-romanization"
+      },
+      "node:3480241536": {
+        "latinName": "Shishaghat",
+        "originalName": "शिशाघाट",
+        "packId": "NP-P4",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.094509,
+          84.231174
+        ],
+        "method": "ai-romanization"
+      },
+      "node:3489078356": {
+        "latinName": "Bhuk",
+        "originalName": "भुक",
+        "packId": "NP-P4",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.3233336,
+          83.7339563
+        ],
+        "method": "ai-romanization"
+      },
+      "node:4903258257": {
+        "latinName": "Simjung",
+        "originalName": "शिमजुनग",
+        "packId": "NP-P4",
+        "placeType": "village",
+        "coordinates": [
+          28.1620699,
+          84.7036638
+        ],
+        "method": "ai-romanization"
+      },
+      "node:6058237648": {
+        "latinName": "Ambot",
+        "originalName": "अम्बाेट",
+        "packId": "NP-P4",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.2566589,
+          83.7193756
+        ],
+        "method": "ai-romanization"
+      },
+      "node:8318468119": {
+        "latinName": "Turlungkot Gaun",
+        "originalName": "तुर्लुंगकोट गाउँ",
+        "packId": "NP-P4",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.172007,
+          84.3339099
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10794903795": {
+        "latinName": "Sahid Suresh Wagle (Basu) Smriti Pratishthan Nepal",
+        "originalName": "सहिद सुरेश वाग्ले (वासु) स्मृति प्रतिष्ठान नेपाल",
+        "packId": "NP-P4",
+        "placeType": "locality",
+        "coordinates": [
+          28.0614246,
+          84.5435472
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10872945017": {
+        "latinName": "Hat Danda",
+        "originalName": "हात डाँडा",
+        "packId": "NP-P4",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.852879,
+          84.7529125
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10873361312": {
+        "latinName": "Danda Gaun",
+        "originalName": "डाँडा गाउँ",
+        "packId": "NP-P4",
+        "placeType": "village",
+        "coordinates": [
+          27.8497723,
+          84.7516197
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10873361313": {
+        "latinName": "Rana Gaun",
+        "originalName": "राणा गाउँ",
+        "packId": "NP-P4",
+        "placeType": "village",
+        "coordinates": [
+          27.8568819,
+          84.7361004
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10873361314": {
+        "latinName": "Rauthok",
+        "originalName": "रौथोक",
+        "packId": "NP-P4",
+        "placeType": "village",
+        "coordinates": [
+          27.858172,
+          84.7387075
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10873361315": {
+        "latinName": "Saumure Gaun",
+        "originalName": "सौमुरे गाउँ",
+        "packId": "NP-P4",
+        "placeType": "village",
+        "coordinates": [
+          27.8569483,
+          84.7328764
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11462519919": {
+        "latinName": "Naubise",
+        "originalName": "नौबिसे",
+        "packId": "NP-P4",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0343965,
+          84.0980609
+        ],
+        "method": "source-supported",
+        "evidence": {
+          "tag": "description",
+          "value": "Naubise\nनौबिसे",
+          "osmVersion": "1",
+          "osmTimestamp": "2023-12-28T11:37:53Z",
+          "osmUrl": "https://www.openstreetmap.org/node/11462519919"
+        }
+      },
+      "node:11496674712": {
+        "latinName": "Kamana Tol",
+        "originalName": "कामना टोल",
+        "packId": "NP-P4",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.979706,
+          84.4171004
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12039024459": {
+        "latinName": "Kothi Gaun",
+        "originalName": "काेठी गाउ",
+        "packId": "NP-P4",
+        "placeType": "village",
+        "coordinates": [
+          28.2011573,
+          83.7935064
+        ],
+        "method": "ai-romanization"
+      },
+      "node:3480018174": {
+        "latinName": "Ramgram",
+        "originalName": "रामग्राम",
+        "packId": "NP-P5",
+        "placeType": "town",
+        "coordinates": [
+          27.5328566,
+          83.6665482
+        ],
+        "method": "source-supported",
+        "evidence": {
+          "tag": "name:de",
+          "value": "Ramgram",
+          "url": "https://ramgrammun.gov.np/local-level-profile/",
+          "osmVersion": "7",
+          "osmTimestamp": "2025-11-09T22:03:27Z",
+          "osmUrl": "https://www.openstreetmap.org/node/3480018174"
+        }
+      },
+      "node:3693965409": {
+        "latinName": "Jakhera Tal",
+        "originalName": "जखेरा ताल",
+        "packId": "NP-P5",
+        "placeType": "village",
+        "coordinates": [
+          27.8745092,
+          82.5725808
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9289922338": {
+        "latinName": "Patthar Gadhwa Gaun",
+        "originalName": "पथ्थर गढवा गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.8391629,
+          82.6334621
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9289940240": {
+        "latinName": "Sangrapur Gaun",
+        "originalName": "सगंरापुर गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.8341186,
+          82.632874
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9289962821": {
+        "latinName": "Bangrapur Gaun",
+        "originalName": "बगंरापुर गाउँ",
+        "packId": "NP-P5",
+        "placeType": "village",
+        "coordinates": [
+          27.8278409,
+          82.6351827
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9289981995": {
+        "latinName": "Majheriya Gaun",
+        "originalName": "मझेरिया गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.8381884,
+          82.6182598
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9289990229": {
+        "latinName": "Bhagawanpur Gaun",
+        "originalName": "भगवानपुर गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.8366601,
+          82.6217294
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9525900291": {
+        "latinName": "Rawat Gaun",
+        "originalName": "रावत गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.1007622,
+          82.1886456
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9525900309": {
+        "latinName": "Naya Basti",
+        "originalName": "नयाँ बस्ती",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.1052493,
+          82.1660238
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9525929717": {
+        "latinName": "Bikas Nagar",
+        "originalName": "बिकास नगर",
+        "packId": "NP-P5",
+        "placeType": "neighbourhood",
+        "coordinates": [
+          28.1134458,
+          82.2121149
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9527774404": {
+        "latinName": "Purba Jyamire",
+        "originalName": "पुर्व ज्यामिरे",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.1282567,
+          82.4509871
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9527774405": {
+        "latinName": "Pashchim Jyamire",
+        "originalName": "पश्चिम ज्यामिरे",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.1303785,
+          82.4438095
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10943634299": {
+        "latinName": "Traffic Chok",
+        "originalName": "ट्राफिक चोक",
+        "packId": "NP-P5",
+        "placeType": "neighbourhood",
+        "coordinates": [
+          28.0364034,
+          82.4914013
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12620472482": {
+        "latinName": "Bhalwari",
+        "originalName": "भलवारी",
+        "packId": "NP-P5",
+        "placeType": "neighbourhood",
+        "coordinates": [
+          27.6008431,
+          83.4727049
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848338182": {
+        "latinName": "Cherneta",
+        "originalName": "चेर्नेटा",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.079519,
+          82.8126953
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848377135": {
+        "latinName": "Mandavi Gaunpalika 2 Ratapaniko Gaun",
+        "originalName": "माण्डवी गाउँपालिका २ रातापानीको गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0181396,
+          82.724933
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848400354": {
+        "latinName": "Jabune",
+        "originalName": "जाबुने",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0605437,
+          82.7925918
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848400355": {
+        "latinName": "Bagaicha",
+        "originalName": "बगैचा",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0556733,
+          82.7878637
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848400357": {
+        "latinName": "Bhalway Tol",
+        "originalName": "भलवायटोल",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0752833,
+          82.7965759
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523047": {
+        "latinName": "Devisthan",
+        "originalName": "देविस्थान",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0379043,
+          82.7892296
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523049": {
+        "latinName": "Aapchaur",
+        "originalName": "आपचौर",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0733161,
+          82.785393
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523050": {
+        "latinName": "Nayagaun",
+        "originalName": "नयागाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0797411,
+          82.795982
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523051": {
+        "latinName": "Tar",
+        "originalName": "टार",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0829995,
+          82.7946714
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523052": {
+        "latinName": "Ripa",
+        "originalName": "रिपा",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0836584,
+          82.793468
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523053": {
+        "latinName": "Sallibesi",
+        "originalName": "सल्लीबेसी",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0903321,
+          82.7823078
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523054": {
+        "latinName": "Syaulighari",
+        "originalName": "स्याउलीघारी",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0885809,
+          82.7856207
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523055": {
+        "latinName": "Sallikot",
+        "originalName": "सल्लीकोट",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.081074,
+          82.7639494
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523056": {
+        "latinName": "Lamachaur",
+        "originalName": "लामाचौर",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0967619,
+          82.7825428
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523057": {
+        "latinName": "Marsibang",
+        "originalName": "मार्सीबांग",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0975775,
+          82.7754876
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848523058": {
+        "latinName": "Battar",
+        "originalName": "बट्टार",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.1006876,
+          82.7745515
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848525171": {
+        "latinName": "Kalbot Khelmaidan",
+        "originalName": "कल्बोट खेलमैदान",
+        "packId": "NP-P5",
+        "placeType": "locality",
+        "coordinates": [
+          28.0528982,
+          82.7912333
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848525172": {
+        "latinName": "Ekchote Gaun",
+        "originalName": "एकचोटे गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0280879,
+          82.7865153
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848525174": {
+        "latinName": "Kalikhola Gaun",
+        "originalName": "कालीखोला गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0165833,
+          82.7989797
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848525175": {
+        "latinName": "Ghatte Dada Gaun",
+        "originalName": "घट्टे डाडा गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0704467,
+          82.8057593
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848525177": {
+        "latinName": "Ramdi Besi",
+        "originalName": "रम्दी बेसी",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0639585,
+          82.8150161
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848525178": {
+        "latinName": "Tigra Gaun",
+        "originalName": "तिग्रा गाउँ",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0420082,
+          82.8292055
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848528567": {
+        "latinName": "Jaspurkot",
+        "originalName": "जस्पुरकोट",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0542564,
+          82.7790078
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848552183": {
+        "latinName": "Mandavi Gaunpalika Wada No. 2 Markawang Tol Pyuthan",
+        "originalName": "माण्डवी गाउँपालिका वडा नं.२ मर्कावाङ टोल प्यूठान",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0146306,
+          82.7116467
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848552184": {
+        "latinName": "Mandavi Gaunpalika Wada No. 2 Pukruk Tol Pyuthan",
+        "originalName": "माण्डवी गाउँपालिका वडा नं.२ पुक्रुक टोल प्यूठान",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0261036,
+          82.7082902
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12848552185": {
+        "latinName": "Mandavi Gaunpalika Wada No. 2 Khuklichaur Tol Pyuthan",
+        "originalName": "माण्डवी गाउँपालिका वडा नं.२ खुक्लीचौर टोल प्यूठान",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.0154134,
+          82.6990687
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12854643329": {
+        "latinName": "Saurakot",
+        "originalName": "सौराकोट",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.9587685,
+          82.7826601
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12854653441": {
+        "latinName": "Jhilibang",
+        "originalName": "झिलिबांग",
+        "packId": "NP-P5",
+        "placeType": "hamlet",
+        "coordinates": [
+          27.9099692,
+          82.8793297
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12916790966": {
+        "latinName": "Gairikhutta",
+        "originalName": "गैरीखुट्टा",
+        "packId": "NP-P5",
+        "placeType": "village",
+        "coordinates": [
+          27.9542798,
+          83.3204773
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12916845469": {
+        "latinName": "Daungha",
+        "originalName": "दौंघा",
+        "packId": "NP-P5",
+        "placeType": "village",
+        "coordinates": [
+          27.9417509,
+          83.3203193
+        ],
+        "method": "ai-romanization"
+      },
+      "node:14506472712": {
+        "latinName": "Padsari",
+        "originalName": "पडसरी",
+        "packId": "NP-P5",
+        "placeType": "town",
+        "coordinates": [
+          27.5509629,
+          83.4630211
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9372728517": {
+        "latinName": "Kaphal Takura",
+        "originalName": "काफलटाकुरा",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.6443477,
+          81.7042977
+        ],
+        "method": "ai-romanization"
+      },
+      "node:9372847538": {
+        "latinName": "Adarsh Tol",
+        "originalName": "आदर्श टोल",
+        "packId": "NP-P6",
+        "placeType": "neighbourhood",
+        "coordinates": [
+          28.6276491,
+          81.7214385
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11433093968": {
+        "latinName": "Kil Thok",
+        "originalName": "किल थोक",
+        "packId": "NP-P6",
+        "placeType": "locality",
+        "coordinates": [
+          28.5251048,
+          82.4304467
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318751389": {
+        "latinName": "Byakada",
+        "originalName": "ब्याकाडा",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9019213,
+          82.5008782
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318758456": {
+        "latinName": "Bagmare",
+        "originalName": "बागमारे",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8051894,
+          82.2735723
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318772775": {
+        "latinName": "Guhara",
+        "originalName": "गुहारा",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8055006,
+          82.2811036
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318774613": {
+        "latinName": "Awalgurta",
+        "originalName": "अवलगुर्ता",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.913838,
+          82.5043875
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318777587": {
+        "latinName": "Khalchaur",
+        "originalName": "खाल्चौर",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8135776,
+          82.2612153
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318779340": {
+        "latinName": "Kamli",
+        "originalName": "काम्ली",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8073907,
+          82.2814974
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318786725": {
+        "latinName": "Bahun Gaun",
+        "originalName": "बाहुन गाउँ",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8778776,
+          82.477213
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318787133": {
+        "latinName": "Basnet Gaun",
+        "originalName": "बस्नेत गाउँ",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.879393,
+          82.4753288
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318788177": {
+        "latinName": "Pipalchaur",
+        "originalName": "पिपल्चौर",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8033494,
+          82.2867983
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318797742": {
+        "latinName": "Hauri",
+        "originalName": "हाउरी",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8019169,
+          82.2864423
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318798678": {
+        "latinName": "Aul",
+        "originalName": "अउल",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.80737,
+          82.2584279
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318803834": {
+        "latinName": "Sadhanmura",
+        "originalName": "साधनमुरा",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8051244,
+          82.2671678
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318807285": {
+        "latinName": "Sima",
+        "originalName": "सिमा",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8092626,
+          82.2587245
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318913212": {
+        "latinName": "Thapla",
+        "originalName": "थाप्ला",
+        "packId": "NP-P6",
+        "placeType": "village",
+        "coordinates": [
+          28.8205855,
+          82.2476626
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318917289": {
+        "latinName": "Siun",
+        "originalName": "सिउन",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9803371,
+          82.5228139
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318927909": {
+        "latinName": "Bhar Gaun",
+        "originalName": "भारगाँउ",
+        "packId": "NP-P6",
+        "placeType": "village",
+        "coordinates": [
+          28.8402251,
+          82.2520289
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13318930167": {
+        "latinName": "Tharbata",
+        "originalName": "थरबाटा",
+        "packId": "NP-P6",
+        "placeType": "village",
+        "coordinates": [
+          28.7949107,
+          82.2983323
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13319218570": {
+        "latinName": "Ranikhet",
+        "originalName": "रानिखेत",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.7979742,
+          82.2930061
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13319248086": {
+        "latinName": "Garekhola",
+        "originalName": "गारेखोला",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.8006642,
+          82.2894808
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321473974": {
+        "latinName": "Ogareni",
+        "originalName": "ओगरेनी",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9780946,
+          82.2372479
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321473975": {
+        "latinName": "Meleni",
+        "originalName": "मेलेनी",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9752623,
+          82.2377509
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321473976": {
+        "latinName": "Taredhunga",
+        "originalName": "तारेढुङ्गा",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9777045,
+          82.2415526
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321488221": {
+        "latinName": "Tali Agar",
+        "originalName": "तली आगर",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9329271,
+          82.2424263
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321488222": {
+        "latinName": "Mathi Agar",
+        "originalName": "माथि आगर",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9344963,
+          82.2446015
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321516564": {
+        "latinName": "Sirpchaur Basti",
+        "originalName": "सिर्पचौर बस्ती",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9205064,
+          82.2514903
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321516565": {
+        "latinName": "Sinakot",
+        "originalName": "सिनाकोट",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9339716,
+          82.264527
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321516567": {
+        "latinName": "Bayala Barekot 01",
+        "originalName": "बयाला बारेकोट 01",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9268141,
+          82.2738647
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321516570": {
+        "latinName": "Dhaulakot",
+        "originalName": "धौलाकोट",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9298874,
+          82.2323174
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321542032": {
+        "latinName": "Maina",
+        "originalName": "मैना",
+        "packId": "NP-P6",
+        "placeType": "village",
+        "coordinates": [
+          28.9619644,
+          82.2701648
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321542035": {
+        "latinName": "Jumk",
+        "originalName": "जुम्क",
+        "packId": "NP-P6",
+        "placeType": "village",
+        "coordinates": [
+          28.9635955,
+          82.2789597
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321542036": {
+        "latinName": "Thakuri Jiri",
+        "originalName": "ठकुरी जिरी",
+        "packId": "NP-P6",
+        "placeType": "village",
+        "coordinates": [
+          28.9697166,
+          82.2753862
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321542037": {
+        "latinName": "Rawat Jiri",
+        "originalName": "रावत जिरी",
+        "packId": "NP-P6",
+        "placeType": "village",
+        "coordinates": [
+          28.9740825,
+          82.2737326
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321542039": {
+        "latinName": "Limk",
+        "originalName": "लिम्क",
+        "packId": "NP-P6",
+        "placeType": "village",
+        "coordinates": [
+          28.9884108,
+          82.2800146
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321576621": {
+        "latinName": "Deuti Bajyai Mandir",
+        "originalName": "देउती बज्यै  मन्दिर",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9459033,
+          82.2476306
+        ],
+        "method": "ai-romanization"
+      },
+      "node:13321587004": {
+        "latinName": "Sat Salle Bhaiyar Mandir",
+        "originalName": "सात सल्ले भैयार मन्दिर",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.9451676,
+          82.2497546
+        ],
+        "method": "ai-romanization"
+      },
+      "node:14411852199": {
+        "latinName": "Chhinkhet",
+        "originalName": "छिनखेत",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.6734948,
+          82.4590203
+        ],
+        "method": "ai-romanization"
+      },
+      "node:14411852200": {
+        "latinName": "Machhmi",
+        "originalName": "माछमी",
+        "packId": "NP-P6",
+        "placeType": "hamlet",
+        "coordinates": [
+          28.6366676,
+          82.4309537
+        ],
+        "method": "ai-romanization"
+      },
+      "node:3382520756": {
+        "latinName": "Nwali",
+        "originalName": "न्वाली",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.609196,
+          80.485962
+        ],
+        "method": "source-supported",
+        "evidence": {
+          "tag": "wikipedia",
+          "value": "en:Nwali",
+          "url": "https://en.wikipedia.org/wiki/Nwali",
+          "osmVersion": "4",
+          "osmTimestamp": "2024-07-16T03:21:36Z",
+          "osmUrl": "https://www.openstreetmap.org/node/3382520756"
+        }
+      },
+      "node:5965729892": {
+        "latinName": "Kandachaur",
+        "originalName": "काँडाचाैर",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.5629119,
+          80.9327288
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10596386400": {
+        "latinName": "Sittad",
+        "originalName": "सित्तड",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.6118302,
+          80.5189661
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10603315838": {
+        "latinName": "Malli Salan",
+        "originalName": "मल्ली सलान",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.2722759,
+          80.9244441
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10603315839": {
+        "latinName": "Tallo Salan",
+        "originalName": "तल्लो सलान",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.2720208,
+          80.9266857
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10603315840": {
+        "latinName": "Saltada",
+        "originalName": "साल्तडा",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.2692689,
+          80.9264032
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10603315841": {
+        "latinName": "Kholi",
+        "originalName": "खोली",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.267647,
+          80.9255194
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10603315842": {
+        "latinName": "Patkani",
+        "originalName": "पट्कानी",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.2670729,
+          80.9218654
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10603790477": {
+        "latinName": "Totiwada Ediwada",
+        "originalName": "तोतिवाडा एदिवादा",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.4253758,
+          80.9481946
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10805106563": {
+        "latinName": "Dumali",
+        "originalName": "दुमाली",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.5520417,
+          80.9531925
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10805233883": {
+        "latinName": "Sarmauli",
+        "originalName": "सर्माेली",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6547978,
+          80.492034
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10805233894": {
+        "latinName": "Bittad",
+        "originalName": "बित्तड",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.631954,
+          80.4923803
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10805233896": {
+        "latinName": "Khetgaradi",
+        "originalName": "खेतगराडी",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6257852,
+          80.4817739
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10805233897": {
+        "latinName": "Binkhali",
+        "originalName": "बिन्खाली",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6254208,
+          80.469181
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10805233898": {
+        "latinName": "Sungarkhali",
+        "originalName": "सुङर्खाली",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6336033,
+          80.459577
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10805233899": {
+        "latinName": "Bitara",
+        "originalName": "बिटरा",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6357537,
+          80.4555495
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10805239112": {
+        "latinName": "Kuskada",
+        "originalName": "कुस्काडा",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6308515,
+          80.4403143
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10808234046": {
+        "latinName": "Banga Bagar",
+        "originalName": "बङा बगर",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.6506792,
+          80.5161717
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10808234049": {
+        "latinName": "Durkana",
+        "originalName": "दुर्काणा",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6475264,
+          80.4993236
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10808234053": {
+        "latinName": "Garadi",
+        "originalName": "गराडी",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6467747,
+          80.4786758
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10808234082": {
+        "latinName": "Pipalkot",
+        "originalName": "पिपलकोट",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.6391753,
+          80.4788034
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10808234083": {
+        "latinName": "Kuni",
+        "originalName": "कुणी",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.6373757,
+          80.4693998
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10808242762": {
+        "latinName": "Dharamghar",
+        "originalName": "धरमघर",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6336926,
+          80.4799934
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10808983817": {
+        "latinName": "Chaipata",
+        "originalName": "चैपाता",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.6791906,
+          80.4674771
+        ],
+        "method": "ai-romanization"
+      },
+      "node:10808983818": {
+        "latinName": "Ritha",
+        "originalName": "रिठा",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6776507,
+          80.4749399
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11799463614": {
+        "latinName": "Chhanaa Pali",
+        "originalName": "छना (Chhanaa) पाली",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.3362919,
+          80.5712431
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11799463615": {
+        "latinName": "God-Pali",
+        "originalName": "गोड-पाली",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.3371059,
+          80.5732466
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11799463616": {
+        "latinName": "Simal-Pali",
+        "originalName": "सिमल-पाली",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.33882,
+          80.5737042
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11799463617": {
+        "latinName": "Mallagaun-Pali",
+        "originalName": "मल्लागाउँ-पाली",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.340836,
+          80.5723005
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11799463618": {
+        "latinName": "Khaltukra-Pali",
+        "originalName": "खलटुक्रा-पाली",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.3401892,
+          80.570563
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11799463619": {
+        "latinName": "Wakayal",
+        "originalName": "वकायल",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.3322391,
+          80.5777647
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11846361543": {
+        "latinName": "Chakki Bazar",
+        "originalName": "चक्की बजार",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          28.9322598,
+          80.087877
+        ],
+        "method": "ai-romanization"
+      },
+      "node:11846427775": {
+        "latinName": "Reshmi Tol",
+        "originalName": "रेशमी टोल",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          28.888113,
+          80.09046
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12048389411": {
+        "latinName": "Girthali",
+        "originalName": "गिर्थली",
+        "packId": "NP-P7",
+        "placeType": "village",
+        "coordinates": [
+          29.6410145,
+          80.4855012
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12511809454": {
+        "latinName": "Debasthali",
+        "originalName": "देबस्थली",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.4617598,
+          81.0479148
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12511809455": {
+        "latinName": "Pipal Chautara",
+        "originalName": "पिपल चौतारा",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.4748278,
+          81.0297276
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12511827192": {
+        "latinName": "Anjada",
+        "originalName": "अन्जाडा",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.5092595,
+          81.0127358
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12511832076": {
+        "latinName": "D C Gaun",
+        "originalName": "डि सि गाऊँ",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.4534259,
+          81.0516238
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12511889678": {
+        "latinName": "Gadnauli Gaun",
+        "originalName": "गडनाउलि गाऊँ",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.4528338,
+          81.0581477
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12517738287": {
+        "latinName": "Bhamchaur",
+        "originalName": "भामचाैर",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.5449878,
+          80.9325159
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12517744086": {
+        "latinName": "Rojgar Sewa Kendra",
+        "originalName": "रोजगार सेवा केन्द्र",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.4556225,
+          80.9102533
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12517770546": {
+        "latinName": "Kailapal",
+        "originalName": "कैलापाल",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6333497,
+          80.8230551
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12517770547": {
+        "latinName": "Bagad",
+        "originalName": "बगड",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6340606,
+          80.8243596
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12517770548": {
+        "latinName": "Masani Bagad",
+        "originalName": "मसानी बगड",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.6345334,
+          80.8228552
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12517792498": {
+        "latinName": "Densayal Gaun",
+        "originalName": "देनसायल गाउ",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.381206,
+          81.3367843
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12525943478": {
+        "latinName": "Navajyoti A Vi Tyadi Gaun",
+        "originalName": "नवज्योती आ.वि. त्याडिगाँउ",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.53593,
+          80.9131364
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12526030224": {
+        "latinName": "Chandrodaya Ma Vi Bhadsain",
+        "originalName": "चन्द्रोदय मा.वि. भाड्सैन",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.5358357,
+          80.9223777
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12526065259": {
+        "latinName": "Kedar A Vi Thapa Gaun",
+        "originalName": "केदार आ.वि. थापागाँउ",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.5268441,
+          80.9366732
+        ],
+        "method": "ai-romanization"
+      },
+      "node:12901838976": {
+        "latinName": "Bhandra Tol",
+        "originalName": "भंद्र टोल",
+        "packId": "NP-P7",
+        "placeType": "hamlet",
+        "coordinates": [
+          29.4762914,
+          80.9197427
+        ],
+        "method": "ai-romanization"
+      },
+      "way:1230851123": {
+        "latinName": "Tappar Gaun",
+        "originalName": "तप्पर गाउ",
+        "packId": "NP-P4",
+        "placeType": "village",
+        "coordinates": [
+          28.05643650440344,
+          84.10531241282325
+        ],
+        "method": "ai-romanization"
+      },
+      "way:1537659938": {
+        "latinName": "Hidden Valley",
+        "originalName": "Нidden Valley",
+        "packId": "NP-P4",
+        "placeType": "locality",
+        "coordinates": [
+          28.796791322473776,
+          83.55418582277852
+        ],
+        "method": "ai-romanization"
+      }
     }
   },
   "boundaryIdentityOverrides": {

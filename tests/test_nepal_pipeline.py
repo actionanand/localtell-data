@@ -34,6 +34,7 @@ def boundary(name, code, level, ring, osm_id):
 class NepalPipelineTests(unittest.TestCase):
     def test_draft_rejected_for_production(self):
         cfg = load_country(CONFIG)
+        cfg["naming"]["bilingualOverrides"] = {}
         cfg.update(status="draft",packs=[],requiredPackIds=[],coordinateTests=[],boundaryIdentityOverrides={})
         cfg.pop("sourceSha256",None)
         with tempfile.TemporaryDirectory() as temp:
@@ -122,6 +123,7 @@ class NepalPipelineTests(unittest.TestCase):
 
     def fixture(self):
         cfg = load_country(CONFIG, allow_draft=True)
+        cfg["naming"]["bilingualOverrides"] = {}
         cfg.update(boundaryIdentityOverrides={},status="finalized", expectedPackCount=1, expectedDistrictCount=1, sourceSha256="a"*64,
                    requiredPackIds=["NP-X"], packs=[{"id":"NP-X","name":"Example province","boundaryCode":"NP-X","districtCodes":["NP-XD"],"displayOrder":1,"packVersion":1,"enabled":True}],
                    coordinateTests=[{"lat":1.5,"lon":1.5,"expectedPackId":"NP-X","expectedDistrict":"Example district"},{"lat":9,"lon":9,"expectedPackId":None}])

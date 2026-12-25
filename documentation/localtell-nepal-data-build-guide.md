@@ -1,6 +1,6 @@
 # LocalTell Nepal geographic data build guide
 
-Status: configuration curated against the verified 2026-12-24 discovery snapshot; the original real-data inspection, build, validation, smoke tests and packaging passed on 2026-12-24, but the original databases contain native-script names. **English naming rebuild, unresolved-name and polygon review, repackaging and publication pending**.
+Status: configuration curated against the verified 2026-12-24 discovery snapshot; the original real-data inspection, build, validation, smoke tests and packaging passed on 2026-12-24, but the original databases contain native-script names. **English-first bilingual naming rebuild, remaining non-name review, polygon review, repackaging and publication pending**.
 India stays the primary country. The India and Sri Lanka source/release paths are unchanged.
 
 ## Requirements
@@ -62,11 +62,11 @@ The 13 smoke tests cover all provinces, including representative points from ten
 
 For a newer PBF, return the config to draft, remove the old source pin and re-run discovery before updating the reviewed identities, coordinate tests and source SHA-256. Never bypass the pinned checksum or a failed quality gate.
 
-### Source-backed English naming
+### Source-backed English naming and narrowly scoped bilingual fallback
 
-Published geographic names must be Latin-script names already present in the pinned OSM source. No automatic translation or transliteration is performed. Prefer valid `name:en`, then `int_name`, then `name`; secondary source tags are `official_name:en`, `name:latin` and a single `alt_name:en`. Invalid English tags containing non-Latin characters are rejected. Native or mixed-script names without a suitable source tag remain in the **local review database**, not a publishable pack. A reviewed override keyed by OSM object type and ID may select a complete Latin-script name or contiguous Latin-script fragment already present in the specified source tag. The source is checked again during build.
+Prefer valid existing Latin-script names in the pinned OSM source: `name:en`, then `int_name`, then `name`; secondary source tags are `official_name:en`, `name:latin` and a single `alt_name:en`. Invalid English tags containing non-Latin characters are rejected. A source-backed override keyed by OSM object type and ID may select an existing Latin fragment. The source is checked again during build. For Nepal only, the approved policy now permits explicit bilingual settlement labels when no valid Latin source name exists: `Latin name (exact original OSM name)`. The original is retained verbatim, and AI-assisted romanizations are approximate readings, not verified official English spellings. No bulk translation or automatic guessing of other names is performed.
 
-The raw PBF audit reported 19,335 named candidates: 6,780 valid `name:en`, 5 valid `int_name`, 12,309 Latin `name`, and 241 requiring review (98.75% source-level coverage). Counts include neighboring and other non-retained features; the final pack reports are authoritative for retained features. The first two reviewed examples from the pinned source are node 5984598655 (Chaurpani) and node 5984601681 (Bamruk); both use existing Latin fragments of their mixed-script `name` tags. The subsequent real-data rebuild retained 19,092 entries, of which 185 required review. Twenty more source-backed Latin fragments from the per-pack reports are now configured (for example Maghe Gaun, Kalitar, Karchepani, Jamdi and Mahadewa). The remaining report contains 161 native-script-only names, two ambiguous mixed-script names (a Cyrillic initial in `Нidden Valley` and an incomplete Latin fragment in `छना (Chhanaa) पाली`), and two non-name placeholders (`?` and `3820`). Do not infer a missing name, silently drop valid localities, or publish before the naming gate passes. Rebuild to confirm the expected reduction to 165 unresolved entries. No source names are invented.
+The raw PBF audit reported 19,335 named candidates: 6,780 valid `name:en`, 5 valid `int_name`, 12,309 Latin `name`, and 241 requiring review (98.75% source-level coverage). Counts include neighboring and other non-retained features; the final pack reports are authoritative for retained features. The first two reviewed examples from the pinned source are node 5984598655 (Chaurpani) and node 5984601681 (Bamruk); both use existing Latin fragments of their mixed-script `name` tags. The subsequent real-data rebuild retained 19,092 entries, of which 185 required review. Twenty more source-backed Latin fragments from the per-pack reports are now configured (for example Maghe Gaun, Kalitar, Karchepani, Jamdi and Mahadewa). The remaining report contains 161 native-script-only names, two ambiguous mixed-script names (a Cyrillic initial in `Нidden Valley` and an incomplete Latin fragment in `छना (Chhanaa) पाली`), and two non-name placeholders (`?` and `3820`). The latest object and GeoNames checks resolved no additional exact-ID or native-name matches in standard tags. The user approved English-first bilingual labels for the 163 native/mixed-script entries: 158 AI-assisted romanizations and five source-supported Latin labels (Hillary Step, Nagre Gagarche, Nwali, Naubise and Ramgram). They are explicitly recorded in `naming.bilingualOverrides` with original name, type, point, pack, method and supporting source evidence where applicable. The mapping changes only unresolved source identities; already-resolved names, including the 22 source-fragment overrides, are unchanged. The two non-name placeholders remain unresolved until a separate decision. Rebuild to confirm the expected 163 bilingual entries and two unresolved entries. No geometry or administrative hierarchy is changed.
 
 Reuse the pinned PBF. Run:
 
@@ -75,7 +75,7 @@ npm run data:np:test
 npm run data:np:build -- --force --progress
 ```
 
-Each pack emits `naming-review-NP-P*.json` under the Nepal output directory, with source counts, unresolved OSM IDs, representative coordinates, district and available naming tags. To summarize:
+Each pack emits `naming-review-NP-P*.json` under the Nepal output directory, with source counts, approved bilingual labels, unresolved OSM IDs, representative coordinates, district and available naming tags. To summarize:
 
 ```sh
 python3 - <<'PY'
@@ -94,7 +94,7 @@ print(f"Retained entries: {total}; unresolved: {unresolved}")
 PY
 ```
 
-Review the full report if unresolved entries remain. Only source-backed reviewed overrides are accepted in `naming.reviewedOverrides` in the config, for example:
+Review the full report if unresolved entries remain. Source-backed fragment overrides remain in `naming.reviewedOverrides`, for example:
 
 ```json
 {
@@ -105,7 +105,7 @@ Review the full report if unresolved entries remain. Only source-backed reviewed
 }
 ```
 
-Never guess a spelling, discard a valid locality solely to pass the naming gate, or bypass the validator. If no suitable source name exists, keep the report and decide on verified source correction before release. After any override change, rebuild and revalidate. The validation, packaging and manifest commands check the naming policy fingerprint and every non-null geographic name field. Old pre-naming databases are rejected. Existing previously generated archives and manifests are stale until regenerated; do not upload them. The naming check enforces Latin script, not semantic correctness of every English spelling.
+The bilingual fallback is separate from source-fragment overrides. Example: node 10873361315 stores `Saumure Gaun (सौमुरे गाउँ)`, with the exact original in parentheses. An approved fallback cannot replace a valid source English name. The validator allows only the exact configured label at the approved place type, pack and representative coordinate; districts and provinces remain Latin-script only. Missing, duplicate or unauthorized bilingual names fail validation. A new source snapshot requires reviewing both types of overrides again. Never invent a name or discard a valid locality solely to pass the gate. After any override change, rebuild and revalidate. Validation, packaging and manifest generation check the naming fingerprint and every non-null name field. Old databases, archives and manifests are stale; do not upload them. The gate proves configured label consistency, not official spelling accuracy. The two non-name placeholders require separate review.
 
 ## 3. Build and validate
 
@@ -166,7 +166,7 @@ done
 | Birgunj (27.0135, 84.8764), NP-P2 | Madhesh / Parsa | वीरगञ्ज, city; fallback 3 m |
 | Raxaul (26.979769, 84.851578), any Nepal pack | Outside Nepal | outside_pack in all seven |
 
-These observed names describe the original pre-naming build; the rebuilt pack must return existing Latin-script source names. Do not assume a particular English spelling until the new lookup is run.
+These observed names describe the original pre-naming build; the rebuilt pack must return existing Latin names or explicitly approved bilingual settlement labels. Do not assume a particular English spelling until the new lookup is run.
 
 Interpret the output:
 

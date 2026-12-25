@@ -18,7 +18,7 @@ def main():
         if config.get("strictGeometry"):
             command.extend(["--source-sha256",config["sourceSha256"]])
         if policy_hash(config):
-            command.extend(["--naming-policy", policy_hash(config)])
+            command.extend(["--naming-policy", policy_hash(config), "--naming-config", str(Path(args.config).resolve())])
         with progress.phase(f"Validating {pack['id']}"):
             subprocess.run(command,check=True)
         gzip_deterministic(raw,gz,progress=True)

@@ -22,7 +22,7 @@ def main():
             meta=dict(db.execute("SELECT key,value FROM pack_meta"))
             if policy_hash(config):
                 try:
-                    validate_db_names(db, policy_hash(config))
+                    validate_db_names(db, policy_hash(config), config)
                 except ValueError as error:
                     raise SystemExit(f"{pack['id']}: {error}")
         expected={"schema_version":str(SCHEMA_VERSION),"pack_id":pack["id"],"pack_name":pack["name"],"pack_version":str(pack["packVersion"]),"country_code":config["countryCode"],"country_name":config["countryName"],"pack_type":config["packType"],"boundary_code":pack["boundaryCode"],"boundary_admin_level":config["hierarchy"]["packBoundaryAdminLevel"],"district_codes":",".join(sorted(pack["districtCodes"])),"subdistrict_admin_level":"" if config["hierarchy"].get("subDistrictAdminLevel") is None else str(config["hierarchy"]["subDistrictAdminLevel"])}

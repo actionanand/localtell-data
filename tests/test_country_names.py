@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/countries"))
-from country_names import choose, is_latin, policy_hash, validate_db_names, apply_override, write_report
+from country_names import choose, is_latin, policy_hash, validate_db_names, apply_override, write_report, bilingual_label
 from country_tools import load_country
 from build_country_geographic_pack import CountryCollector
 
@@ -65,6 +65,53 @@ class CountryNamingTests(unittest.TestCase):
             db.execute("UPDATE place SET district='रामग्राम'")
             with self.assertRaisesRegex(ValueError,"district"):
                 validate_db_names(db, policy_hash(self.cfg))
+
+    def test_bilingual_fallback_preserves_source_and_leaves_english_unchanged(self):
+        collector = CountryCollector(self.cfg)
+        source = "सौमुरे गाउँ"
+        feature = collector.feature_tags({"name":source, "place":"village"}, self.cfg)
+        feature = collector.identify(feature, "node", 10873361315)
+        self.assertEqual("Saumure Gaun (सौमुरे गाउँ)", feature["name"])
+        self.assertEqual("reviewed:bilingual:ai-romanization", feature["name_source"])
+        with self.assertRaisesRegex(ValueError, "no longer matches"):
+            collector.identify(collector.feature_tags({"name":source,"name:en":"Existing English","place":"village"}, self.cfg), "node", 10873361315)
+        unchanged = collector.identify(collector.feature_tags({"name":source,"name:en":"Existing English","place":"village"}, self.cfg), "node", 100)
+        self.assertEqual("Existing English", unchanged["name"])
+
+    def test_bilingual_validator_accepts_only_exact_reviewed_name_and_coordinates(self):
+        import copy
+        cfg = copy.deepcopy(self.cfg)
+        entry = cfg["naming"]["bilingualOverrides"]["node:10873361315"]
+        cfg["naming"]["bilingualOverrides"] = {"node:10873361315": entry}
+        with sqlite3.connect(":memory:") as db:
+            db.execute("CREATE TABLE pack_meta(key TEXT,value TEXT)")
+            db.executemany("INSERT INTO pack_meta VALUES (?,?)", [("naming_policy",policy_hash(cfg)),("pack_id",entry["packId"])])
+            db.execute("CREATE TABLE place(name TEXT,sub_district TEXT,district TEXT,state TEXT,place_type TEXT,latitude REAL,longitude REAL,state_code TEXT)")
+            db.execute("INSERT INTO place VALUES (?,NULL,'District','Province',?,?,?,?)", (bilingual_label(entry),entry["placeType"],*entry["coordinates"],entry["packId"]))
+            validate_db_names(db, policy_hash(cfg), cfg)
+            db.execute("UPDATE place SET latitude = latitude + 0.001")
+            with self.assertRaisesRegex(ValueError, "unresolved"):
+                validate_db_names(db,policy_hash(cfg),cfg)
+            db.execute("UPDATE place SET latitude = ?", (entry["coordinates"][0],))
+            db.execute("UPDATE place SET district = 'सौमुरे गाउँ'")
+            with self.assertRaisesRegex(ValueError,"district"):
+                validate_db_names(db, policy_hash(cfg), cfg)
+            db.execute("UPDATE place SET district='District'")
+            db.execute("DELETE FROM place")
+            with self.assertRaisesRegex(ValueError, "missing or duplicate"):
+                validate_db_names(db, policy_hash(cfg), cfg)
+
+    def test_bilingual_report_counts_approved_label(self):
+        feature = CountryCollector.feature_tags({"name":"सौमुरे गाउँ","place":"village"}, self.cfg)
+        feature = CountryCollector(self.cfg).identify(feature, "node", 10873361315)
+        feature["point"] = (27.8569483, 84.7328764)
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "NP-P4.db"
+            write_report(path,self.cfg["packs"][3],self.cfg,[feature])
+            report=json.loads((path.parent / "naming-review-NP-P4.json").read_text())
+            self.assertEqual([],report["unresolved"])
+            self.assertEqual(1,report["counts"]["reviewed:bilingual:ai-romanization"])
+            self.assertEqual("Saumure Gaun (सौमुरे गाउँ)", report["bilingual"][0]["name"])
 
     def test_legacy_sri_lanka_settlement_unchanged(self):
         lk = load_country()

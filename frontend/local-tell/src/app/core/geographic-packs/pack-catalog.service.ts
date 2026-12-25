@@ -2,6 +2,7 @@ import { computed, DestroyRef, inject, InjectionToken, Service, signal } from '@
 import { APP_CONFIG, manifestSources } from '../config/app-config';
 import { describeStorageError, getAll, getSetting, isQuotaError, putSetting, requestToPromise, transaction } from '../storage/idb';
 import { fetchManifestSources, MAX_MANIFEST_BYTES, PackCatalog, parseManifest, type CountryManifestSource, type ManifestFetchResult, type RemoteManifest, type RemotePack } from './pack-manifest';
+import { fetchCountrySourceCatalog, parseCountrySourceCatalog } from './country-source-catalog';
 import { resolveDownloadUrl } from './download-mirror';
 import type { InstalledPackRecord, InstallWorkerRequest, InstallWorkerResponse, PackFileRecord } from './pack-records';
 import type { InstallPhase } from './prepare-pack';
@@ -33,6 +34,7 @@ export interface StorageEstimateState {
 interface CachedManifest {
   readonly text: string;
   readonly fetchedAt: number;
+  readonly sourceUrl?: string;
 }
 
 const STORAGE_MARGIN_BYTES = 32 * 1024 * 1024;
@@ -65,6 +67,9 @@ export class PackCatalogService {
   private readonly createWorker = inject(PACK_INSTALL_WORKER_FACTORY);
   private readonly resolver = inject(OfflineLocalityService);
   private readonly selection = inject(LocationSelectionService);
+  private readonly sourceState = signal<CountryManifestSource[]>(manifestSources(this.config));
+  private sourceRefresh: Promise<void> | null = null;
+  private sourceCacheLoaded = false;
   private readonly catalogState = signal<CatalogState>({ status: 'idle' });
   private readonly installedState = signal<readonly InstalledPackRecord[]>([]);
   private readonly jobsState = signal<ReadonlyMap<string, PackJob>>(new Map());
@@ -87,7 +92,31 @@ export class PackCatalogService {
   }
 
   sources(): CountryManifestSource[] {
-    return manifestSources(this.config);
+    return this.sourceState();
+  }
+
+  /** Fetch the shared source list without blocking startup or discarding installed packs. */
+  refreshSources(): Promise<void> {
+    const url = this.config.countryCatalogUrl;
+    if (!url) return Promise.resolve();
+    this.sourceRefresh ??= this.refreshSourceList(url).finally(() => { this.sourceRefresh = null; });
+    return this.sourceRefresh;
+  }
+
+  private async refreshSourceList(url: string): Promise<void> {
+    const key = `country-source-catalog:${url}`;
+    if (!this.sourceCacheLoaded) {
+      this.sourceCacheLoaded = true;
+      try {
+        const cached = await getSetting<string>(key);
+        if (cached) this.sourceState.set(parseCountrySourceCatalog(cached));
+      } catch { /* Keep bundled sources when stored data is invalid or unavailable. */ }
+    }
+    try {
+      const { text, sources } = await fetchCountrySourceCatalog(url);
+      this.sourceState.set(sources);
+      await putSetting(key, text).catch(() => undefined);
+    } catch { /* Keep the last validated source list on network or validation failure. */ }
   }
 
   async loadInstalled(): Promise<void> {
@@ -115,12 +144,13 @@ export class PackCatalogService {
     this.catalogState.set({ status: 'loading' });
     const cachedSources: string[] = [];
     try {
+      await this.refreshSources();
       const result = await fetchManifestSources(this.sources(), async (source) => {
         try {
           return await this.fetchManifest(source);
         } catch (error) {
           const cached = await getSetting<CachedManifest>(`manifest-cache:${source.countryCode}`).catch(() => undefined);
-          if (!cached) throw error;
+          if (!cached || (cached.sourceUrl ? cached.sourceUrl !== source.manifestUrl : !this.config.manifestSources.some((bundled) => bundled.countryCode === source.countryCode && bundled.manifestUrl === source.manifestUrl))) throw error;
           cachedSources.push(`${source.countryName} (saved ${new Date(cached.fetchedAt).toLocaleString()})`);
           return parseManifest(cached.text, source);
         }
@@ -141,7 +171,7 @@ export class PackCatalogService {
     const text = await response.text();
     if (text.length > MAX_MANIFEST_BYTES) throw new Error(`${source.countryName} catalog is too large`);
     const manifest = parseManifest(text, source);
-    await putSetting<CachedManifest>(`manifest-cache:${source.countryCode}`, { text, fetchedAt: Date.now() }).catch(() => undefined);
+    await putSetting<CachedManifest>(`manifest-cache:${source.countryCode}`, { text, fetchedAt: Date.now(), sourceUrl: source.manifestUrl }).catch(() => undefined);
     return manifest;
   }
 

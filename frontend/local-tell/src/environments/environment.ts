@@ -1,5 +1,6 @@
 import type { AppConfig } from '../app/core/config/app-config';
 import manifestSources from '../config/manifest-sources.json';
+import { COUNTRY_CATALOG_URL } from '../app/core/geographic-packs/country-source-catalog';
 
 /**
  * Production (GitHub Pages) configuration. Everything here is public: never add secrets.
@@ -7,6 +8,7 @@ import manifestSources from '../config/manifest-sources.json';
  */
 export const environment: AppConfig = {
   production: true,
+  countryCatalogUrl: COUNTRY_CATALOG_URL,
   manifestSources: manifestSources as AppConfig['manifestSources'],
   // GitHub Release downloads do not send CORS headers; the Pages workflow mirrors verified files here.
   downloadMirrors: [{ from: 'https://github.com/actionanand/localtell-data/releases/download/', to: 'data-mirror/' }],

@@ -33,6 +33,7 @@ export class StartupService {
     this.theme.apply();
     void this.announcements.start();
     void this.loadLocal();
+    void this.packs.refreshSources();
     if (!window.location.pathname.endsWith('/dropbox/callback')) void this.startDropbox();
     this.connectivity.onReconnect(() => {
       if (this.preferences.preferences().dropboxCheckOnReconnect && this.dropboxAuth.connected()) {

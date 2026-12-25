@@ -134,3 +134,31 @@ describe('PackCatalogService installation queue', () => {
     expect(service.jobs().has('TN')).toBe(false);
   });
 });
+
+
+describe('PackCatalogService remote country sources', () => {
+  it('discovers Nepal and retains the validated catalog when the network fails', async () => {
+    const url = 'https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/countries.json';
+    TestBed.configureTestingModule({
+      providers: [
+        { provide: APP_CONFIG, useValue: { ...TEST_CONFIG, countryCatalogUrl: url } },
+        { provide: PACK_INSTALL_WORKER_FACTORY, useValue: () => new FakeInstallWorker() as unknown as Worker },
+      ],
+    });
+    await resetDatabase();
+    const service = TestBed.inject(PackCatalogService);
+    const india = { ...TEST_CONFIG.manifestSources[0], layout: 'regions', enabled: true };
+    const nepal = { countryCode: 'NP', countryName: 'Nepal', packType: 'province', layout: 'flat', manifestUrl: 'https://github.com/actionanand/localtell-data/releases/download/country-np-v1/manifest-NP.json', enabled: true };
+    const fetchMock = vi.spyOn(globalThis, 'fetch').mockResolvedValueOnce(new Response(JSON.stringify({ schemaVersion: 1, countries: [india, nepal] })))
+      .mockRejectedValueOnce(new Error('offline'));
+    try {
+      expect(service.sources().map((source) => source.countryCode)).toEqual(['IN']);
+      await service.refreshSources();
+      expect(service.sources().map((source) => source.countryCode)).toEqual(['IN', 'NP']);
+      await service.refreshSources();
+      expect(service.sources().map((source) => source.countryCode)).toEqual(['IN', 'NP']);
+    } finally {
+      fetchMock.mockRestore();
+    }
+  });
+});

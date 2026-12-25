@@ -4106,6 +4106,153 @@
   "nameChanges": [
     {
       "original": {
+        "id": 49,
+        "name": "木拉盖木",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Thembang Circle",
+        "district": "West Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.33536,
+        "longitude": 92.32636
+      },
+      "name": "Munna",
+      "source": {
+        "osmType": "node",
+        "osmId": 342098106,
+        "lat": 27.33536,
+        "lon": 92.32636,
+        "tags": {
+          "name": "木拉盖木",
+          "name:en": "Munna",
+          "place": "locality"
+        },
+        "officialReference": "https://www.arunachalpwd.org/pdf/09032021/Basic_Road_Statistic_PWD.pdf#page=18",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "726529",
+          "STATE_ID": "3",
+          "DISTRICT_I": "592",
+          "BLOCK_ID": "1645",
+          "HAB_NAME": "Munna camp",
+          "TOT_POPULA": "301",
+          "lat": 27.335278,
+          "lon": 92.3275,
+          "distance_metres": 113
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 98,
+        "name": "牙普衣克",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tato EAC",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5109,
+        "longitude": 94.47968
+      },
+      "name": "Yapik",
+      "source": {
+        "osmType": "node",
+        "osmId": 342099822,
+        "lat": 28.5109,
+        "lon": 94.47968,
+        "tags": {
+          "name": "牙普衣克",
+          "name:en": "Yapik",
+          "place": "locality"
+        },
+        "officialReference": "https://shiyomi.nic.in/village-panchayats/",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333144",
+          "STATE_ID": "3",
+          "DISTRICT_I": "678",
+          "BLOCK_ID": "7662",
+          "HAB_NAME": "Yapik",
+          "TOT_POPULA": "220",
+          "lat": 28.511764,
+          "lon": 94.476222,
+          "distance_metres": 351
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 118,
+        "name": "哈瓦",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Kimin SDO",
+        "district": "Papum Pare",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.35321,
+        "longitude": 93.9386
+      },
+      "name": "Hawa Camp",
+      "source": {
+        "osmType": "node",
+        "osmId": 342100492,
+        "lat": 27.35321,
+        "lon": 93.9386,
+        "tags": {
+          "name": "哈瓦",
+          "name:en": "Hawa Camp",
+          "place": "locality"
+        },
+        "officialReference": "https://locator.iocl.com/indianoil-krt-filling-station-petrol-pump-hawa-camp-papum-pare-239007/Home"
+      }
+    },
+    {
+      "original": {
+        "id": 126,
+        "name": "希塘",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Riga EAC",
+        "district": "Siang",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.38867,
+        "longitude": 95.05509
+      },
+      "name": "Sitang",
+      "source": {
+        "osmType": "node",
+        "osmId": 342100692,
+        "lat": 28.38867,
+        "lon": 95.05509,
+        "tags": {
+          "name": "希塘",
+          "name:en": "Sitang",
+          "place": "locality"
+        },
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/170/download/330/DH_2011_1207_PART_A_DCHB_EAST_SIANG.pdf#page=127",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333904",
+          "STATE_ID": "3",
+          "DISTRICT_I": "672",
+          "BLOCK_ID": "7678",
+          "HAB_NAME": "Sitang",
+          "TOT_POPULA": "432",
+          "lat": 28.384261,
+          "lon": 95.057101,
+          "distance_metres": 528
+        }
+      }
+    },
+    {
+      "original": {
         "id": 371,
         "name": "日崩",
         "place_type": "locality",
@@ -4257,6 +4404,39 @@
     },
     {
       "original": {
+        "id": 552,
+        "name": "皮鲁 Pistana",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Pistana Circle",
+        "district": "Keyi Panyor",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5050075,
+        "longitude": 93.6537373
+      },
+      "name": "Pistana",
+      "source": {
+        "method": "retain-verified-latin-suffix",
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/178/download/362/DH_2011_1211_PART_A_DCHB_LOWER_SUBANSIRI.pdf#page=196",
+        "confirmedName": "Pistana",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "857285",
+          "STATE_ID": "3",
+          "DISTRICT_I": "337",
+          "BLOCK_ID": "6488",
+          "HAB_NAME": "Pistana Hq.",
+          "TOT_POPULA": "119",
+          "lat": 27.504886,
+          "lon": 93.653411,
+          "distance_metres": 35
+        }
+      }
+    },
+    {
+      "original": {
         "id": 557,
         "name": "墨工",
         "place_type": "village",
@@ -4289,6 +4469,100 @@
     },
     {
       "original": {
+        "id": 793,
+        "name": "昂里",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Etalin Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6444365,
+        "longitude": 95.9929441
+      },
+      "name": "Aunli",
+      "source": {
+        "osmType": "node",
+        "osmId": 9161594225,
+        "lat": 28.6444365,
+        "lon": 95.9929441,
+        "tags": {
+          "name": "昂里",
+          "name:en": "Aunli",
+          "place": "village",
+          "population": "46"
+        },
+        "officialReference": "https://dibangvalley.nic.in/etalin-maliney-panchayat/",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "53118",
+          "STATE_ID": "3",
+          "DISTRICT_I": "155",
+          "BLOCK_ID": "1749",
+          "HAB_NAME": "Aunli",
+          "TOT_POPULA": "46",
+          "lat": 28.644264,
+          "lon": 95.99339,
+          "distance_metres": 48
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 799,
+        "name": "弄 Bidak",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Limeking Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.4851077,
+        "longitude": 93.4621565
+      },
+      "name": "Bidak",
+      "source": {
+        "method": "retain-verified-latin-suffix",
+        "officialReference": "https://printing.arunachal.gov.in/uploads/pdf/6a2906e953ef9_1781073641.pdf#page=1",
+        "confirmedName": "Bidak"
+      }
+    },
+    {
+      "original": {
+        "id": 829,
+        "name": "嘎尔布",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Gelling Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 29.1217894,
+        "longitude": 95.029273
+      },
+      "name": "Korbo",
+      "source": {
+        "osmType": "node",
+        "osmId": 9433599083,
+        "lat": 29.1217894,
+        "lon": 95.029273,
+        "tags": {
+          "name": "嘎尔布",
+          "name:en": "Korbo",
+          "name:zh": "果波",
+          "place": "locality"
+        },
+        "officialReference": "https://pahar.in/pahar/Books%20and%20Articles/Indian%20Subcontinent/2001The%20Brahmaputra--India%20the%20Land%20and%20People%20by%20Dutta%20s.pdf#page=72",
+        "geoNamesCorroboration": {
+          "id": 1266121,
+          "distanceMetres": 1207,
+          "reference": "https://www.geonames.org/1266121/korbo.html"
+        }
+      }
+    },
+    {
+      "original": {
         "id": 843,
         "name": "邦乃",
         "place_type": "village",
@@ -4312,6 +4586,131 @@
           "place": "village"
         },
         "officialReference": "https://westsiang.nic.in/villages-under-aalo-circle/"
+      }
+    },
+    {
+      "original": {
+        "id": 872,
+        "name": "惹英",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Pidi Circle",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.6565108,
+        "longitude": 94.3343277
+      },
+      "name": "Roing",
+      "source": {
+        "osmType": "node",
+        "osmId": 9760691579,
+        "lat": 28.6565108,
+        "lon": 94.3343277,
+        "tags": {
+          "name": "惹英",
+          "name:en": "Roing",
+          "name:zh": "惹英",
+          "place": "hamlet"
+        },
+        "officialReference": "https://shiyomi.nic.in/village-panchayats/",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333180",
+          "STATE_ID": "3",
+          "DISTRICT_I": "678",
+          "BLOCK_ID": "7663",
+          "HAB_NAME": "Roing",
+          "TOT_POPULA": "44",
+          "lat": 28.656396,
+          "lon": 94.333587,
+          "distance_metres": 73
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 888,
+        "name": "岗龙",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Monigong EAC",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7552523,
+        "longitude": 94.2694877
+      },
+      "name": "Ganglong",
+      "source": {
+        "osmType": "node",
+        "osmId": 9760763997,
+        "lat": 28.7552523,
+        "lon": 94.2694877,
+        "tags": {
+          "name": "岗龙",
+          "name:en": "Ganglong",
+          "name:zh": "岗龙",
+          "name:zh-Hans": "岗龙",
+          "name:zh-Hant": "崗龍",
+          "place": "locality"
+        },
+        "officialReference": "https://shiyomi.nic.in/village-panchayats/",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333154",
+          "STATE_ID": "3",
+          "DISTRICT_I": "678",
+          "BLOCK_ID": "7663",
+          "HAB_NAME": "Ganglong",
+          "TOT_POPULA": "35",
+          "lat": 28.75243,
+          "lon": 94.269297,
+          "distance_metres": 314
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 933,
+        "name": "阿尼库",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7993368,
+        "longitude": 95.9316524
+      },
+      "name": "Akunli Konggo",
+      "source": {
+        "osmType": "node",
+        "osmId": 9762932924,
+        "lat": 28.7993368,
+        "lon": 95.9316524,
+        "tags": {
+          "name": "阿尼库",
+          "name:en": "Akunli Konggo",
+          "name:zh": "阿尼库",
+          "place": "locality"
+        },
+        "officialReference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "22905",
+          "STATE_ID": "3",
+          "DISTRICT_I": "155",
+          "BLOCK_ID": "195",
+          "HAB_NAME": "Akunli Konggo",
+          "TOT_POPULA": "5",
+          "lat": 28.799431,
+          "lon": 95.931568,
+          "distance_metres": 13
+        }
       }
     },
     {
@@ -4394,6 +4793,46 @@
           "place": "hamlet"
         },
         "officialReference": "https://censusindia.mha.gov.in/nada/index.php/catalog/6447"
+      }
+    },
+    {
+      "original": {
+        "id": 1393,
+        "name": "海马西",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Pipsorang Circle",
+        "district": "Kra Daadi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.2122563,
+        "longitude": 93.6474944
+      },
+      "name": "Haimachi",
+      "source": {
+        "osmType": "node",
+        "osmId": 10082834549,
+        "lat": 28.2122563,
+        "lon": 93.6474944,
+        "tags": {
+          "name": "海马西",
+          "name:en": "Haimachi",
+          "place": "hamlet"
+        },
+        "officialReference": "https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=206",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333698",
+          "STATE_ID": "3",
+          "DISTRICT_I": "673",
+          "BLOCK_ID": "7674",
+          "HAB_NAME": "Haimachi",
+          "TOT_POPULA": "49",
+          "lat": 28.2095562783188,
+          "lon": 93.6484890266827,
+          "distance_metres": 316
+        }
       }
     },
     {
@@ -4614,6 +5053,73 @@
           "place": "village"
         },
         "officialReference": "https://www.arunachalplan.gov.in/wp-content/uploads/2026/03/43.-Rural-Works-Department.pdf#page=75"
+      }
+    },
+    {
+      "original": {
+        "id": 1936,
+        "name": "内永",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chetam Peer Yapu Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.055384,
+        "longitude": 93.9635622
+      },
+      "name": "Nilling",
+      "source": {
+        "osmType": "node",
+        "osmId": 13162275137,
+        "lat": 28.055384,
+        "lon": 93.9635622,
+        "tags": {
+          "name": "内永",
+          "name:en": "Nilling",
+          "place": "village"
+        },
+        "officialReference": "https://censusindia.gov.in/nada/index.php/catalog/9547",
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "783444",
+          "STATE_ID": "3",
+          "DISTRICT_I": "570",
+          "BLOCK_ID": "1951",
+          "HAB_NAME": "Nilling",
+          "TOT_POPULA": "118",
+          "lat": 28.0552,
+          "lon": 93.963027,
+          "distance_metres": 56
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2007,
+        "name": "库隆",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Desali Circle",
+        "district": "Lower Dibang Valley",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.3342021,
+        "longitude": 96.1020255
+      },
+      "name": "Koro",
+      "source": {
+        "osmType": "node",
+        "osmId": 13188301534,
+        "lat": 28.3342021,
+        "lon": 96.1020255,
+        "tags": {
+          "name": "库隆",
+          "name:en": "Koro",
+          "place": "locality"
+        },
+        "officialReference": "https://ceoarunachal.nic.in/archiverolls/EROLL2006/AC043/A0430033.pdf#page=1"
       }
     }
   ]

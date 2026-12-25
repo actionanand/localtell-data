@@ -81,6 +81,27 @@ class ArunachalReviewTests(unittest.TestCase):
             self.apply()
         self.assertFalse((self.root/"review").exists())
 
+    def test_retain_verified_mixed_suffix(self):
+        # Rebuild the synthetic baseline with a mixed-script settlement.
+        self.records[2]["name"] = "皮鲁 Pistana"
+        with sqlite3.connect(self.db) as conn:
+            conn.execute("UPDATE place SET name=? WHERE id=3", ("皮鲁 Pistana",))
+        archive = self.root / "AR.db.gz"
+        archive.write_bytes(gzip.compress(self.db.read_bytes()))
+        self.mapping["sourceSha256"] = sha256(archive)
+        manifest_path = self.root / "manifest.json"
+        manifest = json.loads(manifest_path.read_text())
+        manifest["packs"][0].update(sha256=sha256(archive), compressedBytes=archive.stat().st_size,
+                                    uncompressedBytes=self.db.stat().st_size)
+        manifest_path.write_text(json.dumps(manifest))
+        self.mapping["nameChanges"].append({"original":self.records[2],"name":"Pistana",
+            "source":{"method":"retain-verified-latin-suffix","confirmedName":"Pistana",
+                      "officialReference":"https://example.gov.in/villages"}})
+        report = self.apply()
+        self.assertEqual(report["pendingRecords"], 0)
+        with sqlite3.connect(self.root / "review/AR-review.db") as conn:
+            self.assertEqual(conn.execute("SELECT name FROM place WHERE id=3").fetchone(), ("Pistana",))
+
     def test_reject_wrong_circle(self):
         self.mapping["districtChanges"][0]["circleId"] = 99
         with self.assertRaisesRegex(ValueError, "Circle/state"):

@@ -6,8 +6,8 @@ a nearby settlement or transliterate a Chinese exonym as a guessed Indian name.
 Use exact OSM feature identity and Indian government/locality references; older
 Census references may use historical district boundaries.
 
-The reviewed AR v3 archive has 2,562 place records. This first pass approves 18
-native-only locality names, 240 district field repairs (157 Dibang Valley, 82
+The reviewed AR v3 archive has 2,562 place records. This cumulative second pass approves 30
+native-only locality names and two verified mixed-script names, 240 district field repairs (157 Dibang Valley, 82
 Upper Siang, 1 Upper Subansiri), and removal of one conflicting level-5 boundary
 (ID 2356) and only its geometry/index entries. District assignment requires the
 stored Indian state, district and matching circle polygons to contain the point.
@@ -21,10 +21,10 @@ From the repository root:
 ```sh
 AUDIT="$HOME/localtell-osm-work/india-name-review/20261225-200827"
 BASE="$AUDIT/arunachal-baseline-v3"
-OUT="$AUDIT/arunachal-review-1"
+OUT="$AUDIT/arunachal-review-2"
 mkdir -p "$BASE"
 gh release download cell-data-v3 --repo actionanand/localtell-data \
-  --pattern manifest.json --pattern AR.db.gz --dir "$BASE"
+  --pattern manifest.json --pattern AR.db.gz --dir "$BASE" --skip-existing
 python3 scripts/apply_arunachal_review.py \
   --release-dir "$BASE" \
   --mapping config/name-corrections/IN-AR-v3-review.json \
@@ -37,8 +37,9 @@ Choose a fresh output directory for each run. The source archive hash, source
 row identity, spatial containment, all remaining rows/indexes and SQLite
 integrity are checked. The review produces `AR-review.db`, a report and
 `unresolved-names.json`; it deliberately produces no release manifest or gzip.
-On this first pass expect 2,561 rows (one removed non-settlement boundary), 18
-corrected names and 228 pending name records (226 native-only and two mixed).
+On this second pass expect 2,561 rows (one removed non-settlement boundary), 32
+corrected names and 214 pending native-only name records. Both mixed-script
+records are corrected by retaining their existing verified English suffix.
 No release asset, catalog version, or client code changes are made.
 
 ## Continue review
@@ -46,8 +47,8 @@ No release asset, catalog version, or client code changes are made.
 Check exact coordinates and OSM object tags for each unresolved record. Seek
 official corroboration from government village lists, Census, Survey of India
 or other appropriately licensed sources. Record original row identity, coordinates,
-OSM object, and evidence for each approved English name. Do not guess. The two
-mixed-script records also require source review before removal of foreign text.
+OSM object, and evidence for each approved English name. Do not guess. The two mixed-script records have now been resolved. All remaining candidates
+require identity review before changing the original name.
 Use the original v3 archive as the immutable baseline for the next mapping.
 Before any v4 release, resolve the remaining records, perform complete Unicode
 audit and coordinate/border regression tests, and verify unchanged English names
@@ -65,3 +66,35 @@ Automated tests:
 ```sh
 python3 -m unittest discover -s tests -p 'test_arunachal_review.py'
 ```
+
+## Open PMGSY habitation reference (second pass)
+
+Attribution: Ministry of Rural Development, 2022. PMGSY Rural Connectivity
+Datasets, https://geosadak-pmgsy.nic.in/opendata/, Government Open Data License -
+India (https://data.gov.in/government-open-data-license-india). Mirror:
+https://github.com/datameet/pmgsy-geosadak. Verified archive Git blob
+`a7639d86e0c647894d6ee1694817fce264c6635b`.
+
+The reference archive contains 5,205 habitation points. In the 228-record first
+preview, 82 unresolved coordinates had a reference point within 500 metres.
+A nearby point is not evidence of identity by itself: some names are already
+represented by a different English-named feature, and some sources disagree.
+The second pass adds 12 corroborated native-only names and preserves the
+existing English suffix of two mixed-script names (Pistana and Bidak).
+
+Use the following read-only candidate report to continue verification. The
+report includes nearby already-English settlement rows and any English record
+with the same PMGSY name nearby, helping prevent duplicate or false renames:
+
+```sh
+curl --fail --location --retry 2 \
+  https://raw.githubusercontent.com/datameet/pmgsy-geosadak/master/data/Habitation/ArunachalPradesh.zip \
+  -o "$AUDIT/arunachal-pmgsy-habitation.zip"
+python3 scripts/review_arunachal_pmgsy.py \
+  --database "$OUT/AR-review.db" \
+  --pmgsy-zip "$AUDIT/arunachal-pmgsy-habitation.zip" \
+  --output "$OUT/pmgsy-candidate-review.json"
+```
+
+No new names are automatically applied by the candidate report. No source
+geometry or population counts are imported into the LocalTell database.

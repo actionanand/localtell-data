@@ -96,15 +96,26 @@ def apply(before, after, mapping):
         name, source = change["name"], change["source"]
         require(rid not in seen and original.get(rid) == row, f"Name row mismatch: {rid}")
         seen.add(rid)
-        require(row["place_type"] in SETTLEMENT_TYPES and
-                (classify(row["name"]) or {}).get("kind") == "native-only",
+        kind = (classify(row["name"]) or {}).get("kind")
+        require(row["place_type"] in SETTLEMENT_TYPES and kind in ("native-only", "mixed-script"),
                 f"Protected existing name: {rid}")
         require(name.strip() == name and name and name.isascii() and any(c.isalpha() for c in name)
-                and source["tags"].get("name:en") == name and
-                row["name"] in source["tags"].values() and
-                (source["lat"], source["lon"]) == (row["latitude"], row["longitude"]) and
-                source["officialReference"].startswith("https://"),
+                and source["officialReference"].startswith("https://"),
                 f"Unverified English replacement: {rid}")
+        if source.get("method") == "retain-verified-latin-suffix":
+            # Only strip a reviewed non-Latin prefix, preserving the entire
+            # original English portion verbatim. Never rewrite a mixed name.
+            prefix, separator, suffix = row["name"].rpartition(" ")
+            require(kind == "mixed-script" and separator and suffix == name and
+                    (classify(prefix) or {}).get("kind") == "native-only" and
+                    source.get("confirmedName") == name,
+                    f"Protected mixed-script name: {rid}")
+        else:
+            require(kind == "native-only" and
+                    source["tags"].get("name:en") == name and
+                    row["name"] in source["tags"].values() and
+                    (source["lat"], source["lon"]) == (row["latitude"], row["longitude"]),
+                    f"Unverified English replacement: {rid}")
         expected[rid]["name"] = name
     removed = {r[0] for r in before.execute("SELECT id FROM place_geometry WHERE place_id=?", (bid,))}
     require(bool(removed), "Conflicting boundary has no geometry")

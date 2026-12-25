@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-28T18:49:53Z",
+  "generatedAt": "2026-12-25T15:04:55Z",
   "packs": [
     {
       "id": "MP",
@@ -269,13 +269,13 @@
     {
       "id": "TN",
       "name": "Tamil Nadu",
-      "version": 3,
+      "version": 4,
       "region": "south",
       "displayOrder": 1,
       "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/TN.db.gz",
-      "sha256": "cd4829bec836159899c06428462b7683fda55a10b2003a20800bc8c8788df588",
-      "compressedBytes": 1988105,
-      "uncompressedBytes": 5976064
+      "sha256": "8594dfea84d5fac052fe018f30441fbdd76ad36e3c436e6da96f79dc1c4c9967",
+      "compressedBytes": 1984588,
+      "uncompressedBytes": 5988352
     },
     {
       "id": "KL",

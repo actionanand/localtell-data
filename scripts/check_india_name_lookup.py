@@ -37,6 +37,14 @@ KA_POINTS = [
     ("Kerala outside", 12.332252, 75.1499703),
 ]
 
+MH_POINTS = [
+    ("Mumbai inside", 19.0760, 72.8777),
+    ("Pune inside", 18.5204, 73.8567),
+    ("Kolhapur inside", 16.7050, 74.2433),
+    ("Karnataka Bidar outside 1", 18.2910329, 77.2686481),
+    ("Karnataka Bidar outside 2", 18.2040774, 77.5269207),
+]
+
 
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
@@ -72,6 +80,8 @@ def main():
         points.extend(KL_POINTS)
     elif pack == "KA":
         points.extend(KA_POINTS)
+    elif pack == "MH":
+        points.extend(MH_POINTS)
     with tempfile.TemporaryDirectory(prefix="india-name-lookup-") as tmp:
         baseline = Path(tmp) / "baseline.db"
         with gzip.open(source, "rb") as inp, baseline.open("wb") as out:

@@ -137,3 +137,18 @@ unchanged. Expected: 25,632 rows, 49 changed, 25,583 unchanged,
 KA v3 → v4. Use a new baseline with the current India manifest (after
 Kerala v4). The lookup regression check includes all 49 reviewed coordinates,
 Bengaluru, Mysuru, both sides of the Hosur border, and a Kerala outside point.
+
+### Maharashtra follow-up
+
+Use `config/name-corrections/IN-MH-v3.json`, pinned to the live manifest
+after Karnataka v4. Expected: 34,577 rows, 15 changed, 34,562 unchanged,
+MH v3 → v4. Eleven exact OSM English tags, two externally corroborated
+spellings (Vanjarwadi, Shevgaon) and two proposed Romanizations
+(Namdev Nagar, Shindewadi Shahunagar). Review the non-OSM spellings before
+running the correction; execution is the review gate. Thirteen nodes match
+exact coordinates; Vanjarwadi and Shevgaon are OSM ways whose reported
+centres differ slightly from the stored representative point. The existing
+polygon containment gate must pass for each before writing any candidate.
+Two mixed-script names remain untouched. The regression checker tests
+all 15 corrected coordinates, three Maharashtra city points, and two
+Karnataka outside-state points from the validated Karnataka pack.

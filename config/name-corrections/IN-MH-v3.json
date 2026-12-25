@@ -1,0 +1,410 @@
+{
+  "packId": "MH",
+  "sourceVersion": 3,
+  "sourceSha256": "a337ebb8b72da8a7534197e4dfab98890a704e638efb638bcf509b10df9048d5",
+  "sourceManifestSha256": "02de053f60208a8059314be589bf15a78554f130383dc420ee173c2f3659486d",
+  "expectedRecords": 34577,
+  "changes": [
+    {
+      "original": {
+        "id": 664,
+        "name": "माळीवाडा गणपती",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Nagar Subdistrict",
+        "district": "Ahilyanagar District",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 19.0875345,
+        "longitude": 74.7368313
+      },
+      "romanized": "Maliwada Ganpati",
+      "source": {
+        "osmType": "node",
+        "osmId": 342117461,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "माळीवाडा गणपती",
+          "name:en": "Maliwada Ganpati",
+          "name:mr": "माळीवाडा गणपती"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 3529,
+        "name": "नामदेव नगर",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Parbhani",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 19.196497,
+        "longitude": 76.6396414
+      },
+      "romanized": "Namdev Nagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 3285242727,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "नामदेव नगर"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7542,
+        "name": "खारोशी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Jaoli",
+        "district": "Satara",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 17.8057767,
+        "longitude": 73.6470115
+      },
+      "romanized": "Kharoshi",
+      "source": {
+        "osmType": "node",
+        "osmId": 8390168476,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "खारोशी",
+          "name:en": "Kharoshi",
+          "name:mr": "खारोशी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7544,
+        "name": "वळिवडे",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Karvir",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 16.7192417,
+        "longitude": 74.3129305
+      },
+      "romanized": "Valivade",
+      "source": {
+        "osmType": "node",
+        "osmId": 8411103189,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "वळिवडे",
+          "name:en": "Valivade",
+          "name:mr": "वळिवडे"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 21166,
+        "name": "रत्नदीप कॉलनी",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Mulshi Subdistrict",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 18.6130798,
+        "longitude": 73.7645679
+      },
+      "romanized": "Ratnadeep Colony",
+      "source": {
+        "osmType": "node",
+        "osmId": 9958533624,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "रत्नदीप कॉलनी",
+          "name:en": "Ratnadeep Colony",
+          "name:mr": "रत्नदीप कॉलनी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 26384,
+        "name": "वालूर",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Selu",
+        "district": "Parbhani",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 19.4854646,
+        "longitude": 76.5589261
+      },
+      "romanized": "Walur",
+      "source": {
+        "osmType": "node",
+        "osmId": 10025720667,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "वालूर",
+          "name:en": "Walur",
+          "name:hi": "वालूर"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 32580,
+        "name": "राधाकृष्ण कोलोनी",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Mulshi Subdistrict",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 18.5978844,
+        "longitude": 73.7647637
+      },
+      "romanized": "Radhakrushna colony",
+      "source": {
+        "osmType": "node",
+        "osmId": 10727010718,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "राधाकृष्ण कोलोनी",
+          "name:en": "Radhakrushna colony",
+          "name:mr": "राधाकृष्ण कोलोनी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 32703,
+        "name": "वनदेवनगर",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Mulshi Subdistrict",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 18.6160254,
+        "longitude": 73.7703722
+      },
+      "romanized": "Vanadeva nagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 10895486279,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "वनदेवनगर",
+          "name:en": "Vanadeva nagar",
+          "name:mr": "वनदेवनगर"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 32704,
+        "name": "आनंद पार्क",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Mulshi Subdistrict",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 18.617052,
+        "longitude": 73.769384
+      },
+      "romanized": "Anand park",
+      "source": {
+        "osmType": "node",
+        "osmId": 10895534114,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "आनंद पार्क",
+          "name:en": "Anand park",
+          "name:mr": "आनंद पार्क"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 32757,
+        "name": "पवनेश्वर कॉलनी",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Mulshi Subdistrict",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 18.61628,
+        "longitude": 73.7806584
+      },
+      "romanized": "Pavaneshwar colony",
+      "source": {
+        "osmType": "node",
+        "osmId": 11019039923,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "पवनेश्वर कॉलनी",
+          "name:en": "Pavaneshwar colony",
+          "name:mr": "पवनेश्वर कॉलनी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 32758,
+        "name": "जगतापनगर",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Mulshi Subdistrict",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 18.6151858,
+        "longitude": 73.7815806
+      },
+      "romanized": "Jagtap nagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 11019058725,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "जगतापनगर",
+          "name:en": "Jagtap nagar",
+          "name:mr": "जगतापनगर"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 32772,
+        "name": "शिंदेवाडी शाहूनगर",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kagal",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 16.391857,
+        "longitude": 74.202689
+      },
+      "romanized": "Shindewadi Shahunagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 11062252265,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "शिंदेवाडी शाहूनगर"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 32773,
+        "name": "संगाडे",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Roha Taluka",
+        "district": "Raigad",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 18.4457725,
+        "longitude": 73.1475795
+      },
+      "romanized": "Sangade",
+      "source": {
+        "osmType": "node",
+        "osmId": 11062846156,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "संगाडे",
+          "name:en": "Sangade",
+          "name:mr": "संगाडे"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 34072,
+        "name": "वंजारवाडी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Georai",
+        "district": "Beed",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 19.175066746810074,
+        "longitude": 75.72939116067491
+      },
+      "romanized": "Vanjarwadi",
+      "source": {
+        "osmType": "way",
+        "osmId": 1102603523,
+        "distanceMeters": 8.35,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "वंजारवाडी"
+        },
+        "corroborationUrl": "https://bricks.curioussouls.in/mhvillage/6793",
+        "corroborationNote": "Census-derived village record in Georai, Beed; spelling corroboration."
+      }
+    },
+    {
+      "original": {
+        "id": 34100,
+        "name": "शेवगाव",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Shevgaon",
+        "district": "Ahilyanagar District",
+        "state": "Maharashtra",
+        "state_code": "IN-MH",
+        "latitude": 19.3514463460408,
+        "longitude": 75.21650063302006
+      },
+      "romanized": "Shevgaon",
+      "source": {
+        "osmType": "way",
+        "osmId": 1275754035,
+        "distanceMeters": 154.83,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "शेवगाव"
+        },
+        "corroborationUrl": "https://ahilyanagar.maharashtra.gov.in/en/public-utility/shevgaon-2/",
+        "corroborationNote": "District government English name, with separately retrieved matching town way 1275754035."
+      }
+    }
+  ]
+}

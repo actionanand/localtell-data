@@ -33,7 +33,7 @@
   <div class="group-head">
     <h2 id="catalog-title">Available packs</h2>
     <div class="row">
-      <button type="button" class="btn btn-small" (click)="packs.loadCatalog()" [disabled]="packs.catalog().status === 'loading'">
+      <button type="button" class="btn btn-small" (click)="refresh()" [disabled]="packs.catalog().status === 'loading'">
         <app-icon name="refresh" /> Check for updates
       </button>
       <button
@@ -95,6 +95,14 @@
         </li>
       }
     </ul>
+  }
+</section>
+
+<section class="card mb" aria-labelledby="coverage-title">
+  <h2 id="coverage-title">{{ coverage().title }}</h2>
+  <p>{{ coverage().message }}</p>
+  @if (coverage().contactEmail; as email) {
+    <p>{{ email }}</p>
   }
 </section>
 

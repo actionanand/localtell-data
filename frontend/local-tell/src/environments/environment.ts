@@ -9,6 +9,7 @@ import { COUNTRY_CATALOG_URL } from '../app/core/geographic-packs/country-source
 export const environment: AppConfig = {
   production: true,
   countryCatalogUrl: COUNTRY_CATALOG_URL,
+  coverageInfoUrl: 'https://raw.githubusercontent.com/actionanand/localtell-data/master/coverage/info.json',
   manifestSources: manifestSources as AppConfig['manifestSources'],
   // GitHub Release downloads do not send CORS headers; the Pages workflow mirrors verified files here.
   downloadMirrors: [{ from: 'https://github.com/actionanand/localtell-data/releases/download/', to: 'data-mirror/' }],

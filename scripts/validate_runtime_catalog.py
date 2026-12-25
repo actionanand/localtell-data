@@ -1,4 +1,4 @@
-"""Validate static runtime country sources before publishing (no network calls)."""
+"""Validate static runtime country sources and coverage before publishing (no network calls)."""
 import json
 import re
 from pathlib import Path
@@ -42,12 +42,42 @@ def validate_catalog(doc):
     return [item["countryCode"] for item in entries if item["enabled"]]
 
 
+def validate_coverage(doc):
+    if not isinstance(doc, dict) or type(doc.get("schemaVersion")) is not int or doc["schemaVersion"] != 1:
+        raise ValueError("unsupported coverage schemaVersion")
+    if type(doc.get("enabled")) is not bool:
+        raise ValueError("invalid coverage enabled flag")
+    if not doc["enabled"]:
+        return
+    for field, limit in (("title", 120), ("message", 1200)):
+        localized = doc.get(field)
+        if not isinstance(localized, dict) or not isinstance(localized.get("en"), str) or not localized["en"].strip():
+            raise ValueError(f"missing English coverage {field}")
+        for language in ("en", "ta", "sa"):
+            value = localized.get(language)
+            if value is None or value == "":
+                continue
+            if not isinstance(value, str) or not value.strip() or len(value.encode("utf-16-le")) // 2 > limit:
+                raise ValueError(f"invalid coverage {field}/{language}")
+    email = doc.get("contactEmail")
+    if email is not None and email != "" and (
+        not isinstance(email, str) or len(email) > 254
+        or not re.fullmatch(r"[A-Za-z0-9._+\-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,63}", email)
+    ):
+        raise ValueError("invalid optional coverage email")
+
+
 def main():
     path = ROOT / "catalog/countries.json"
     if path.stat().st_size > 64 * 1024:
         raise ValueError("catalog exceeds client limit")
     enabled = validate_catalog(json.loads(path.read_text(encoding="utf-8")))
     print("Valid country catalog; enabled:", ", ".join(enabled))
+    coverage = ROOT / "coverage/info.json"
+    if coverage.stat().st_size > 64 * 1024:
+        raise ValueError("coverage exceeds client limit")
+    validate_coverage(json.loads(coverage.read_text(encoding="utf-8")))
+    print("Valid coverage information")
 
 
 if __name__ == "__main__":

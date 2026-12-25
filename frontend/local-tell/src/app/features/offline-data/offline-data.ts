@@ -1,4 +1,6 @@
-import { Component, computed, inject, input, OnInit, signal } from '@angular/core';
+import { Component, computed, effect, inject, input, OnInit, signal } from '@angular/core';
+import { APP_CONFIG } from '../../core/config/app-config';
+import { DEFAULT_COVERAGE_MESSAGE, fetchCoverageInfo, localizeCoverageText, type CoverageInfo } from '../../core/geographic-packs/coverage-info';
 import { DatePipe } from '@angular/common';
 import { form, FormField } from '@angular/forms/signals';
 import { PackCatalogService } from '../../core/geographic-packs/pack-catalog.service';
@@ -34,6 +36,14 @@ export class OfflineData implements OnInit {
   protected readonly packs = inject(PackCatalogService);
   private readonly notifications = inject(NotificationService);
   protected readonly online = inject(ConnectivityService).online;
+  private readonly coverageUrl = inject(APP_CONFIG).coverageInfoUrl;
+  private readonly remoteCoverage = signal<CoverageInfo | null>(null);
+  private readonly coverageRefresh = signal(0);
+  protected readonly coverage = computed(() => {
+    const info = this.online() ? this.remoteCoverage() : null;
+    return info ? { title: localizeCoverageText(info.title, navigator.language), message: localizeCoverageText(info.message, navigator.language), contactEmail: info.contactEmail }
+      : { title: 'Coverage', message: DEFAULT_COVERAGE_MESSAGE, contactEmail: null };
+  });
 
   protected readonly searchModel = signal({ query: '' });
   protected readonly searchForm = form(this.searchModel);
@@ -68,6 +78,26 @@ export class OfflineData implements OnInit {
     const pending = this.confirmDownload();
     return pending ? PackCatalog.requiredPacks(pending.packs, this.packs.installedById()).length : 0;
   });
+
+  constructor() {
+    effect((onCleanup) => {
+      this.coverageRefresh();
+      this.remoteCoverage.set(null);
+      if (!this.online() || !this.coverageUrl) return;
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 10000);
+      onCleanup(() => { controller.abort(); clearTimeout(timer); });
+      void fetchCoverageInfo(this.coverageUrl, controller.signal)
+        .then((info) => { if (!controller.signal.aborted) this.remoteCoverage.set(info); })
+        .catch(() => undefined)
+        .finally(() => clearTimeout(timer));
+    });
+  }
+
+  protected refresh(): void {
+    this.coverageRefresh.update((count) => count + 1);
+    void this.packs.loadCatalog();
+  }
 
   ngOnInit(): void {
     if (this.query()) this.searchModel.set({ query: this.query() });

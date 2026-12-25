@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "title": {
+    "en": "Coverage",
+    "ta": "சேவைப் பரப்பு",
+    "sa": "सेवाक्षेत्रम्"
+  },
+  "message": {
+    "en": "LocalTell currently provides offline locality coverage for India, Sri Lanka and Nepal. We are gradually expanding our coverage to additional countries, with a continued focus on data quality and geographic accuracy. If your country is not yet supported, please stay tuned for future updates.",
+    "ta": "LocalTell தற்போது இந்தியா, இலங்கை மற்றும் நேபாளத்தில் இணையமில்லா உள்ளூர் இடத் தகவல்களை வழங்குகிறது. தரவு தரம் மற்றும் புவியியல் துல்லியத்திற்கு முன்னுரிமை அளித்து, மேலும் பல நாடுகளுக்கு படிப்படியாக சேவையை விரிவுபடுத்துகிறோம். உங்கள் நாட்டிற்கு இன்னும் ஆதரவு கிடைக்கவில்லை என்றால், எதிர்கால புதுப்பிப்புகளுக்காகக் காத்திருக்கவும்.",
+    "sa": "LocalTell अधुना भारतस्य, श्रीलङ्कायाः, नेपालस्य च अन्तर्जालरहितां स्थानीयस्थानसूचनां प्रददाति। दत्तांशगुणवत्तायै भौगोलिकशुद्धतायै च प्राथमिकतां दत्त्वा अन्येषु देशेषु क्रमशः सेवां विस्तारयामः। यदि भवतः देशः अद्यापि समर्थितः नास्ति, तर्हि भाविसंस्करणानां प्रतीक्षां करोतु।"
+  },
+  "contactEmail": "anand.official.in@gmail.com"
+}

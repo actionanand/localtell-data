@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from validate_runtime_catalog import validate_catalog
+from validate_runtime_catalog import validate_catalog, validate_coverage
 
 
 class RuntimeCatalogTests(unittest.TestCase):
@@ -44,6 +44,25 @@ class RuntimeCatalogTests(unittest.TestCase):
         if nepal is not None:
             self.assertEqual("feature", nepal["type"])
             self.assertEqual("offline_data", nepal["action"])
+
+    def test_coverage_contract(self):
+        doc = json.loads((ROOT / "coverage/info.json").read_text(encoding="utf-8"))
+        validate_coverage(doc)
+        for email in (None, ""):
+            validate_coverage({**doc, "contactEmail": email})
+        without_email = dict(doc)
+        without_email.pop("contactEmail", None)
+        validate_coverage(without_email)
+        validate_coverage({"schemaVersion": 1, "enabled": False})
+        for change in (
+            {"schemaVersion": 2},
+            {"enabled": "true"},
+            {"title": {"en": " "}},
+            {"message": {"en": "x" * 1201}},
+            {"contactEmail": "https://example.com"},
+        ):
+            with self.assertRaises(ValueError):
+                validate_coverage({**doc, **change})
 
 
 if __name__ == "__main__":

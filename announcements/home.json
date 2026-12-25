@@ -27,7 +27,7 @@
       "type": "feature",
       "revision": 1,
       "repeatPolicy": "every_launch",
-      "priority": 110,
+      "priority": 101,
       "title": {
         "en": "Nepal is now supported",
         "ta": "நேபாள ஆதரவு இப்போது கிடைக்கிறது",
@@ -39,7 +39,6 @@
       },
       "action": "offline_data",
       "publishedAt": "2026-12-25T00:00:00Z",
-      "expiresAt": "2027-03-25T00:00:00Z",
       "minVersionCode": 50
     }
   ]

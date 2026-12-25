@@ -541,3 +541,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+### Shared Coverage information
+
+Offline Data displays the shared live-only Coverage document at `https://raw.githubusercontent.com/actionanand/localtell-data/master/coverage/info.json`. Offline, during loading, on disabled/invalid responses or request failure, the bundled default message is shown. The optional email is plain text. Reopening Offline Data, reconnecting or checking for updates refreshes the remote message independently of downloads. See [`documentation/remote-coverage-info.md`](../../documentation/remote-coverage-info.md).

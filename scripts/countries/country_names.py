@@ -77,6 +77,50 @@ def validate_config(config):
         if entry["method"] == "source-supported" and not isinstance(entry.get("evidence"), dict):
             raise ValueError(f"missing source evidence: {identity}")
 
+    exclusions = naming.get("excludedNonNames", {})
+    if not isinstance(exclusions, dict) or (exclusions and config.get("countryCode") != "NP"):
+        raise ValueError("non-name exclusions are currently Nepal-only")
+    for identity, entry in exclusions.items():
+        if (not re.fullmatch(r"node:[1-9][0-9]*", identity)
+                or identity in overrides or identity in bilingual or not isinstance(entry, dict)
+                or not isinstance(entry.get("originalName"), str)
+                or not re.fullmatch(r"[?0-9]+", entry["originalName"])
+                or entry.get("placeType") != "locality"
+                or entry.get("packId") not in config.get("requiredPackIds", [])
+                or not is_latin(entry.get("district")) or not entry.get("reason")):
+            raise ValueError(f"invalid non-name exclusion: {identity}")
+        coords = entry.get("coordinates")
+        if (not isinstance(coords, list) or len(coords) != 2
+                or not all(isinstance(v, (int, float)) and math.isfinite(v) for v in coords)
+                or not (-90 <= coords[0] <= 90 and -180 <= coords[1] <= 180)):
+            raise ValueError(f"invalid non-name exclusion coordinates: {identity}")
+
+
+def exclude_non_names(features, pack, config):
+    """Retain only reviewed, exact non-name exceptions; fail closed on source drift."""
+    exclusions = config.get("naming", {}).get("excludedNonNames", {})
+    expected = {identity for identity, entry in exclusions.items() if entry["packId"] == pack["id"]}
+    retained, excluded, seen = [], [], set()
+    for feature in features:
+        identity = f"{feature.get('osm_type')}:{feature.get('osm_id')}"
+        entry = exclusions.get(identity)
+        if entry is None:
+            retained.append(feature)
+            continue
+        point = feature.get("point")
+        if (identity not in expected or identity in seen
+                or feature.get("place_type") != entry["placeType"]
+                or feature.get("name_source") != "unresolved"
+                or feature.get("name") != entry["originalName"]
+                or feature.get("name_candidates", {}).get("name") != entry["originalName"]
+                or not point or any(abs(a-b) > 1e-7 for a,b in zip(point, entry["coordinates"]))):
+            raise ValueError(f"non-name exclusion no longer matches source or pack: {identity}")
+        seen.add(identity)
+        excluded.append({"osmType": feature["osm_type"], "osmId": feature["osm_id"], **entry})
+    if seen != expected:
+        raise ValueError(f"missing reviewed non-name exclusions in {pack['id']}: {sorted(expected-seen)}")
+    return retained, excluded
+
 
 def choose(tags, keys):
     """Reject mixed or non-Latin names; preserve unresolved source text for review."""
@@ -112,7 +156,7 @@ def apply_override(feature, identity, config):
     feature["name_source"] = "reviewed:" + override["sourceTag"]
 
 
-def write_report(output, pack, config, features):
+def write_report(output, pack, config, features, excluded=()):
     counts = Counter()
     unresolved = []
     bilingual = []
@@ -135,7 +179,7 @@ def write_report(output, pack, config, features):
             counts[source] += 1
     report = {"packId": pack["id"], "sourceSha256": config["sourceSha256"],
               "namingPolicy": policy_hash(config), "total": len(features),
-              "counts": dict(sorted(counts.items())), "unresolved": unresolved, "bilingual": bilingual}
+              "counts": dict(sorted(counts.items())), "unresolved": unresolved, "bilingual": bilingual, "excludedNonNames": list(excluded)}
     path = output.parent / f"naming-review-{pack['id']}.json"
     path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Naming {pack['id']}: {dict(counts)}; report={path}", flush=True)

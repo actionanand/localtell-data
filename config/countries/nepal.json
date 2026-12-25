@@ -1978,6 +1978,30 @@
         ],
         "method": "ai-romanization"
       }
+    },
+    "excludedNonNames": {
+      "node:11677633904": {
+        "originalName": "?",
+        "packId": "NP-P4",
+        "placeType": "locality",
+        "coordinates": [
+          29.0414714,
+          83.9884356
+        ],
+        "district": "Mustang",
+        "reason": "Question-mark placeholder; no verified locality name."
+      },
+      "node:11711526294": {
+        "originalName": "3820",
+        "packId": "NP-P4",
+        "placeType": "locality",
+        "coordinates": [
+          28.8075495,
+          83.8269626
+        ],
+        "district": "Mustang",
+        "reason": "Numeric-only placeholder; no verified locality name."
+      }
     }
   },
   "boundaryIdentityOverrides": {
@@ -2303,6 +2327,20 @@
       "lat": 26.979769,
       "lon": 84.851578,
       "expectedPackId": null
+    },
+    {
+      "label": "Excluded non-name node:11677633904 (Mustang)",
+      "lat": 29.0414714,
+      "lon": 83.9884356,
+      "expectedPackId": "NP-P4",
+      "expectedDistrict": "Mustang"
+    },
+    {
+      "label": "Excluded non-name node:11711526294 (Mustang)",
+      "lat": 28.8075495,
+      "lon": 83.8269626,
+      "expectedPackId": "NP-P4",
+      "expectedDistrict": "Mustang"
     }
   ],
   "settlementSimplificationTolerance": 0.00015,

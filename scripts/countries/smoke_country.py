@@ -62,7 +62,12 @@ def run_smoke(config):
                 raise ValueError(f"incorrect district: {test}")
             if "maxDistanceMetres" in test and float(result.get("distance_metres", 0)) > test["maxDistanceMetres"]:
                 raise ValueError(f"nearest settlement too far: {test}")
-        print(f"PASS {test.get('label', 'coordinate')} ({test['lat']}, {test['lon']}): {expected or 'outside_pack'}")
+        detail = ""
+        if expected:
+            detail = f" / {result['name']} [{result['resolution_method']}]"
+            if "distance_metres" in result:
+                detail += f" / {result['distance_metres']} m"
+        print(f"PASS {test.get('label', 'coordinate')} ({test['lat']}, {test['lon']}): {expected or 'outside_pack'}{detail}", flush=True)
 
 
 def main():

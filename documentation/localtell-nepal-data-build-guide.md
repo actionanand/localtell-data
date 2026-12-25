@@ -1,6 +1,6 @@
 # LocalTell Nepal geographic data build guide
 
-Status: configuration curated against the verified 2026-12-24 discovery snapshot; the original real-data inspection, build, validation, smoke tests and packaging passed on 2026-12-24, but the original databases contain native-script names. **English-first bilingual naming rebuild, remaining non-name review, polygon review, repackaging and publication pending**.
+Status: configuration curated against the verified 2026-12-24 discovery snapshot; the original real-data inspection, build, validation, smoke tests and packaging passed on 2026-12-24, but the original databases contain native-script names. **English-first bilingual naming rebuild, two reviewed non-name exclusions, polygon review, repackaging and publication pending**.
 India stays the primary country. The India and Sri Lanka source/release paths are unchanged.
 
 ## Requirements
@@ -58,7 +58,7 @@ Province distribution matches the [Nepal Post 2025 annual report, administrative
 
 Districts lack ISO3166-2 in this snapshot. The 77 reviewed relation IDs are explicitly mapped to internal codes `NP-OSM-R<relation-id>` through `boundaryIdentityOverrides`. These codes are not ISO subdivision codes. The seven pack IDs use their observed ISO codes. Preserve source-backed names according to the naming policy below. Subdistrict remains disabled.
 
-The 13 smoke tests cover all provinces, including representative points from ten reviewed districts (including remote and border districts), Kathmandu city and a Birgunj/Raxaul city pair on opposite sides of the India–Nepal border. City coordinates: [Kathmandu UNGEGN](https://ungegn.un.org/dashboard/cities/details?id=101), [Birgunj](https://mapcarta.com/Birgunj), [Raxaul](https://www.latlong.net/place/raxaul-bihar-india-16430.html). Exact border lines are deliberately not used as pass/fail points. The actual lookup must pass before release.
+The original 13 smoke tests cover all provinces, including representative points from ten reviewed districts (including remote and border districts), Kathmandu city and a Birgunj/Raxaul city pair on opposite sides of the India–Nepal border. City coordinates: [Kathmandu UNGEGN](https://ungegn.un.org/dashboard/cities/details?id=101), [Birgunj](https://mapcarta.com/Birgunj), [Raxaul](https://www.latlong.net/place/raxaul-bihar-india-16430.html). Exact border lines are deliberately not used as pass/fail points. The actual lookup must pass before release.
 
 For a newer PBF, return the config to draft, remove the old source pin and re-run discovery before updating the reviewed identities, coordinate tests and source SHA-256. Never bypass the pinned checksum or a failed quality gate.
 
@@ -66,7 +66,7 @@ For a newer PBF, return the config to draft, remove the old source pin and re-ru
 
 Prefer valid existing Latin-script names in the pinned OSM source: `name:en`, then `int_name`, then `name`; secondary source tags are `official_name:en`, `name:latin` and a single `alt_name:en`. Invalid English tags containing non-Latin characters are rejected. A source-backed override keyed by OSM object type and ID may select an existing Latin fragment. The source is checked again during build. For Nepal only, the approved policy now permits explicit bilingual settlement labels when no valid Latin source name exists: `Latin name (exact original OSM name)`. The original is retained verbatim, and AI-assisted romanizations are approximate readings, not verified official English spellings. No bulk translation or automatic guessing of other names is performed.
 
-The raw PBF audit reported 19,335 named candidates: 6,780 valid `name:en`, 5 valid `int_name`, 12,309 Latin `name`, and 241 requiring review (98.75% source-level coverage). Counts include neighboring and other non-retained features; the final pack reports are authoritative for retained features. The first two reviewed examples from the pinned source are node 5984598655 (Chaurpani) and node 5984601681 (Bamruk); both use existing Latin fragments of their mixed-script `name` tags. The subsequent real-data rebuild retained 19,092 entries, of which 185 required review. Twenty more source-backed Latin fragments from the per-pack reports are now configured (for example Maghe Gaun, Kalitar, Karchepani, Jamdi and Mahadewa). The remaining report contains 161 native-script-only names, two ambiguous mixed-script names (a Cyrillic initial in `Нidden Valley` and an incomplete Latin fragment in `छना (Chhanaa) पाली`), and two non-name placeholders (`?` and `3820`). The latest object and GeoNames checks resolved no additional exact-ID or native-name matches in standard tags. The user approved English-first bilingual labels for the 163 native/mixed-script entries: 158 AI-assisted romanizations and five source-supported Latin labels (Hillary Step, Nagre Gagarche, Nwali, Naubise and Ramgram). They are explicitly recorded in `naming.bilingualOverrides` with original name, type, point, pack, method and supporting source evidence where applicable. The mapping changes only unresolved source identities; already-resolved names, including the 22 source-fragment overrides, are unchanged. The two non-name placeholders remain unresolved until a separate decision. Rebuild to confirm the expected 163 bilingual entries and two unresolved entries. No geometry or administrative hierarchy is changed.
+The raw PBF audit reported 19,335 named candidates: 6,780 valid `name:en`, 5 valid `int_name`, 12,309 Latin `name`, and 241 requiring review (98.75% source-level coverage). Counts include neighboring and other non-retained features; the final pack reports are authoritative for retained features. The first two reviewed examples from the pinned source are node 5984598655 (Chaurpani) and node 5984601681 (Bamruk); both use existing Latin fragments of their mixed-script `name` tags. The subsequent real-data rebuild retained 19,092 entries, of which 185 required review. Twenty more source-backed Latin fragments from the per-pack reports are now configured (for example Maghe Gaun, Kalitar, Karchepani, Jamdi and Mahadewa). The remaining report contains 161 native-script-only names, two ambiguous mixed-script names (a Cyrillic initial in `Нidden Valley` and an incomplete Latin fragment in `छना (Chhanaa) पाली`), and two non-name placeholders (`?` and `3820`). The latest object and GeoNames checks resolved no additional exact-ID or native-name matches in standard tags. The user approved English-first bilingual labels for the 163 native/mixed-script entries: 158 AI-assisted romanizations and five source-supported Latin labels (Hillary Step, Nagre Gagarche, Nwali, Naubise and Ramgram). They are explicitly recorded in `naming.bilingualOverrides` with original name, type, point, pack, method and supporting source evidence where applicable. The mapping changes only unresolved source identities; already-resolved names, including the 22 source-fragment overrides, are unchanged. The two non-name placeholders are explicitly excluded with user approval. Rebuild to confirm the expected 19,090 retained entries, 163 bilingual entries, two audited exclusions and zero unresolved entries. No geometry or administrative hierarchy is changed.
 
 Reuse the pinned PBF. Run:
 
@@ -75,7 +75,7 @@ npm run data:np:test
 npm run data:np:build -- --force --progress
 ```
 
-Each pack emits `naming-review-NP-P*.json` under the Nepal output directory, with source counts, approved bilingual labels, unresolved OSM IDs, representative coordinates, district and available naming tags. To summarize:
+Each pack emits `naming-review-NP-P*.json` under the Nepal output directory, with source counts, approved bilingual labels, unresolved OSM IDs, representative coordinates, district and available naming tags, and `excludedNonNames` with reason and original coordinates. To summarize:
 
 ```sh
 python3 - <<'PY'
@@ -84,13 +84,18 @@ from pathlib import Path
 root = Path.home() / "localtell-osm-work/countries/nepal/output"
 total = 0
 unresolved = 0
+excluded = 0
+bilingual = 0
 for index in range(1, 8):
     path = root / f"naming-review-NP-P{index}.json"
     report = json.loads(path.read_text(encoding="utf-8"))
     total += report["total"]
     unresolved += len(report["unresolved"])
+    excluded += len(report["excludedNonNames"])
+    bilingual += len(report["bilingual"])
     print(report["packId"], report["counts"])
-print(f"Retained entries: {total}; unresolved: {unresolved}")
+print(f"Retained entries: {total}; unresolved: {unresolved}; excluded: {excluded}; bilingual: {bilingual}")
+assert (total, unresolved, excluded, bilingual) == (19090, 0, 2, 163)
 PY
 ```
 
@@ -105,7 +110,24 @@ Review the full report if unresolved entries remain. Source-backed fragment over
 }
 ```
 
-The bilingual fallback is separate from source-fragment overrides. Example: node 10873361315 stores `Saumure Gaun (सौमुरे गाउँ)`, with the exact original in parentheses. An approved fallback cannot replace a valid source English name. The validator allows only the exact configured label at the approved place type, pack and representative coordinate; districts and provinces remain Latin-script only. Missing, duplicate or unauthorized bilingual names fail validation. A new source snapshot requires reviewing both types of overrides again. Never invent a name or discard a valid locality solely to pass the gate. After any override change, rebuild and revalidate. Validation, packaging and manifest generation check the naming fingerprint and every non-null name field. Old databases, archives and manifests are stale; do not upload them. The gate proves configured label consistency, not official spelling accuracy. The two non-name placeholders require separate review.
+The bilingual fallback is separate from source-fragment overrides. Example: node 10873361315 stores `Saumure Gaun (सौमुरे गाउँ)`, with the exact original in parentheses. An approved fallback cannot replace a valid source English name. The validator allows only the exact configured label at the approved place type, pack and representative coordinate; districts and provinces remain Latin-script only. Missing, duplicate or unauthorized bilingual names fail validation. A new source snapshot requires reviewing both types of overrides again. Never invent a name or discard a valid locality solely to pass the gate. After any override change, rebuild and revalidate. Validation, packaging and manifest generation check the naming fingerprint and every non-null name field. Old databases, archives and manifests are stale; do not upload them. The gate proves configured label consistency, not official spelling accuracy. ### Reviewed exclusions and nearby-place resolution
+
+Only these two pinned OSM nodes may be omitted, because neither contains a meaningful locality name:
+
+| OSM node | Original name | Coordinates | Province / district |
+|---|---|---|---|
+| [11677633904](https://www.openstreetmap.org/node/11677633904) | `?` | 29.0414714, 83.9884356 | NP-P4 / Mustang |
+| [11711526294](https://www.openstreetmap.org/node/11711526294) | `3820` | 28.8075495, 83.8269626 | NP-P4 / Mustang |
+
+The build requires the exact source identity, unresolved name, locality type, representative point and pack. Missing, duplicate or changed exceptions stop the build; no generic deletion rule is used. The excluded nodes are audited in the NP-P4 naming report. No synthetic nearby names or Google Maps-derived names enter the database. The lookup already checks stored province extent, then settlement polygons, then the nearest valid named settlement. The two coordinates are now smoke tests against all seven provinces (expected NP-P4 / Mustang, six wrong packs must reject). Review the actual name, resolution method and distance; do not claim either is Surkhang or Muktinath until the lookup proves it. A nearest result is approximate, not the exact name of the excluded location. Client UI wording is unchanged.
+
+```sh
+DB_DIR="$HOME/localtell-osm-work/countries/nepal/output"
+python3 scripts/test_locality_lookup.py "$DB_DIR/NP-P4.db" --lat 29.0414714 --lon 83.9884356
+python3 scripts/test_locality_lookup.py "$DB_DIR/NP-P4.db" --lat 28.8075495 --lon 83.8269626
+```
+
+The 13 original smoke coordinates remain unchanged; the two exclusion coordinates add 14 lookups.
 
 ## 3. Build and validate
 
@@ -124,7 +146,7 @@ The strict checks reject incomplete outer rings and required boundaries with inn
 
 ## 4. Verify real coordinates and boundaries before packaging
 
-Run from the repository root after building all seven databases. The smoke command above tests each of the 13 configured coordinates against *every* province: 91 lookups (12 expected inside and 79 expected outside). It checks the expected province code, district when specified, a nonempty settlement name, and any configured maximum fallback distance. Missing databases, unexpected matches and incomplete results fail the command.
+Run from the repository root after building all seven databases. The smoke command above tests each of the 15 configured coordinates against *every* province: 105 lookups (14 expected inside and 91 expected outside). It checks the expected province code, district when specified, a nonempty settlement name, and any configured maximum fallback distance. Missing databases, unexpected matches and incomplete results fail the command.
 
 For the original pinned-snapshot build, the local WSL run reported all seven packs and all 77 districts inspected and validated, 45 Python unit tests passed, and all 13 smoke coordinates passed across the seven databases. All 12 positive examples resolved via nearest-place fallback. Repeat all checks after the naming rebuild; polygon lookup coverage on actual Nepal data still needs review.
 

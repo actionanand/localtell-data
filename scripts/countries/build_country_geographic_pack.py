@@ -10,7 +10,7 @@ from build_geographic_pack import (  # Shared geometry primitives only.
 )
 from country_tools import SCHEMA_VERSION
 from country_progress import ByteProgress, phase
-from country_names import apply_override, choose, enabled_policy, policy_hash, write_report
+from country_names import apply_override, choose, enabled_policy, policy_hash, write_report, exclude_non_names
 
 
 def _prepare(feature):
@@ -246,10 +246,15 @@ def build_province(features, output, pack, config, progress=None):
                 any(not any(point_in_feature(vertex, extent) for extent in extents) for ring in f["rings"] for vertex in ring)
                 else f for f in filtered
             ]
+    excluded = []
+    if enabled_policy(config):
+        filtered, excluded = exclude_non_names(filtered, pack, config)
+        for entry in excluded:
+            print(f"Excluded reviewed non-name {entry['osmType']}:{entry['osmId']} from {pack['id']}: {entry['originalName']!r}", flush=True)
     if progress: progress.line(f"Filtering complete: retained features={len(filtered)}"); progress.line("DB writing start")
     with phase(progress,"Writing database"):
         _write_database(output, pack, config, filtered, tolerance=0 if config.get("strictGeometry") else 0.00015, progress=progress)
     if enabled_policy(config):
-        write_report(output, pack, config, filtered)
+        write_report(output, pack, config, filtered, excluded)
     if progress: progress.line("DB completion")
     return len(filtered)

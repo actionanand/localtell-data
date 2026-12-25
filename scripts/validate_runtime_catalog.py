@@ -1,4 +1,4 @@
-"""Validate static runtime country sources and coverage before publishing (no network calls)."""
+"""Validate static runtime country sources, coverage and translations before publishing."""
 import json
 import re
 from pathlib import Path
@@ -42,6 +42,29 @@ def validate_catalog(doc):
     return [item["countryCode"] for item in entries if item["enabled"]]
 
 
+def validate_localized_text(doc, field, limit):
+    localized = doc.get(field)
+    if not isinstance(localized, dict):
+        raise ValueError(f"missing localized {field}")
+    for language in ("en", "ta", "sa"):
+        value = localized.get(language)
+        if not isinstance(value, str) or not value.strip() or len(value.encode("utf-16-le")) // 2 > limit:
+            raise ValueError(f"missing or invalid {field}/{language}")
+
+
+def validate_announcement_translations(doc):
+    if not isinstance(doc, dict) or type(doc.get("schemaVersion")) is not int or doc["schemaVersion"] != 1:
+        raise ValueError("unsupported announcement schemaVersion")
+    if not isinstance(doc.get("announcements"), list):
+        raise ValueError("missing announcements")
+    for item in doc["announcements"]:
+        if not isinstance(item, dict) or type(item.get("enabled")) is not bool:
+            raise ValueError("invalid announcement")
+        if item["enabled"]:
+            validate_localized_text(item, "title", 120)
+            validate_localized_text(item, "message", 600)
+
+
 def validate_coverage(doc):
     if not isinstance(doc, dict) or type(doc.get("schemaVersion")) is not int or doc["schemaVersion"] != 1:
         raise ValueError("unsupported coverage schemaVersion")
@@ -49,16 +72,8 @@ def validate_coverage(doc):
         raise ValueError("invalid coverage enabled flag")
     if not doc["enabled"]:
         return
-    for field, limit in (("title", 120), ("message", 1200)):
-        localized = doc.get(field)
-        if not isinstance(localized, dict) or not isinstance(localized.get("en"), str) or not localized["en"].strip():
-            raise ValueError(f"missing English coverage {field}")
-        for language in ("en", "ta", "sa"):
-            value = localized.get(language)
-            if value is None or value == "":
-                continue
-            if not isinstance(value, str) or not value.strip() or len(value.encode("utf-16-le")) // 2 > limit:
-                raise ValueError(f"invalid coverage {field}/{language}")
+    validate_localized_text(doc, "title", 120)
+    validate_localized_text(doc, "message", 1200)
     email = doc.get("contactEmail")
     if email is not None and email != "" and (
         not isinstance(email, str) or len(email) > 254
@@ -77,7 +92,12 @@ def main():
     if coverage.stat().st_size > 64 * 1024:
         raise ValueError("coverage exceeds client limit")
     validate_coverage(json.loads(coverage.read_text(encoding="utf-8")))
-    print("Valid coverage information")
+    print("Valid coverage information (en, ta, sa)")
+    announcements = ROOT / "announcements/home.json"
+    if announcements.stat().st_size > 64 * 1024:
+        raise ValueError("announcements exceed client limit")
+    validate_announcement_translations(json.loads(announcements.read_text(encoding="utf-8")))
+    print("Valid enabled announcement translations (en, ta, sa)")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { parseCoverageInfo, localizeCoverageText, fetchCoverageInfo } from '../src/app/core/geographic-packs/coverage-info.ts';
+import { parseCoverageInfo, localizeCoverageText, fetchCoverageInfo, defaultCoverage } from '../src/app/core/geographic-packs/coverage-info.ts';
 
 const doc = { schemaVersion: 1, enabled: true, title: { en: 'Coverage', ta: 'சேவைப் பரப்பு' }, message: { en: 'Offline coverage' } };
 const parse = (changes = {}) => parseCoverageInfo(JSON.stringify({ ...doc, ...changes }));
@@ -32,4 +32,14 @@ test('successful fetch parses the remote document and uses no-store', async (t) 
   const result = await fetchCoverageInfo('https://example.com/coverage.json', new AbortController().signal);
   assert.equal(result.title.en, 'Coverage');
   assert.equal(fetchMock.mock.calls[0].arguments[1].cache, 'no-store');
+});
+
+test('bundled offline coverage is localized in English, Tamil and Sanskrit', () => {
+  assert.equal(defaultCoverage('en').title, 'Coverage');
+  assert.equal(defaultCoverage('ta-IN').title, 'ஆதரவு பரப்பு');
+  assert.equal(defaultCoverage('sa-IN').title, 'आवरणम्');
+  assert.match(defaultCoverage('ta').message, /இந்தியா/);
+  assert.match(defaultCoverage('sa').message, /भारत/);
+  assert.equal(defaultCoverage('fr').message, defaultCoverage('en').message);
+  assert.equal(defaultCoverage('ta').contactEmail, null);
 });

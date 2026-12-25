@@ -6,7 +6,16 @@ export interface CoverageInfo {
 
 const MAX_BYTES = 64 * 1024;
 const EMAIL = /^[A-Za-z0-9._+\-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,63}$/;
-export const DEFAULT_COVERAGE_MESSAGE = 'LocalTell currently supports India and selected nearby countries. More countries are planned for future updates. If your country is not listed yet, please check again after a future update.';
+const DEFAULT_TITLE = { en: 'Coverage', ta: 'ஆதரவு பரப்பு', sa: 'आवरणम्' };
+const DEFAULT_MESSAGE = {
+  en: 'LocalTell currently supports India and selected nearby countries. More countries are planned for future updates. If your country is not listed yet, please check again after a future update.',
+  ta: 'LocalTell தற்போது இந்தியாவையும் ஆதரிக்கப்படும் சில அண்டை நாடுகளையும் ஆதரிக்கிறது. மேலும் நாடுகளுக்கான ஆதரவு எதிர்காலப் புதுப்பிப்புகளில் சேர்க்கப்படும். உங்கள் நாடு இன்னும் பட்டியலில் இல்லையெனில், எதிர்காலப் புதுப்பிப்புக்குப் பிறகு மீண்டும் பார்க்கவும்.',
+  sa: 'LocalTell सम्प्रति भारतं तथा समर्थितान् कतिपयान् समीपवर्तिदेशान् समर्थयति। अधिकदेशानां समर्थनं भविष्यत्-अद्यतनीकरणेषु योजयिष्यते। यदि तव देशः अद्यापि सूच्यां नास्ति, भविष्यत्-अद्यतनीकरणानन्तरं पुनः परीक्षस्व।',
+};
+
+export function defaultCoverage(language: string): { title: string; message: string; contactEmail: null } {
+  return { title: localizeCoverageText(DEFAULT_TITLE, language), message: localizeCoverageText(DEFAULT_MESSAGE, language), contactEmail: null };
+}
 
 function record(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);

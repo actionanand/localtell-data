@@ -1,6 +1,6 @@
 import { Component, computed, effect, inject, input, OnInit, signal } from '@angular/core';
 import { APP_CONFIG } from '../../core/config/app-config';
-import { DEFAULT_COVERAGE_MESSAGE, fetchCoverageInfo, localizeCoverageText, type CoverageInfo } from '../../core/geographic-packs/coverage-info';
+import { defaultCoverage, fetchCoverageInfo, localizeCoverageText, type CoverageInfo } from '../../core/geographic-packs/coverage-info';
 import { DatePipe } from '@angular/common';
 import { form, FormField } from '@angular/forms/signals';
 import { PackCatalogService } from '../../core/geographic-packs/pack-catalog.service';
@@ -42,7 +42,7 @@ export class OfflineData implements OnInit {
   protected readonly coverage = computed(() => {
     const info = this.online() ? this.remoteCoverage() : null;
     return info ? { title: localizeCoverageText(info.title, navigator.language), message: localizeCoverageText(info.message, navigator.language), contactEmail: info.contactEmail }
-      : { title: 'Coverage', message: DEFAULT_COVERAGE_MESSAGE, contactEmail: null };
+      : defaultCoverage(navigator.language);
   });
 
   protected readonly searchModel = signal({ query: '' });

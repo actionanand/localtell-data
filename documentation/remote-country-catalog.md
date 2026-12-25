@@ -15,7 +15,7 @@ For each future country:
 
 ## Announcements
 
-The existing announcements/home.json is the separate, authoritative source for Home and Easy notices. No app republish is needed for content edits. The Nepal notice is enabled with priority 101, its existing minVersionCode 50 and no expiry. Expiry is optional; use it for time-limited notices. Do not modify version bounds without checking actual compatibility. The title and message are plain text; unsupported/missing translations fall back to English. Use unique IDs for new subjects and revision increments for revised subjects.
+The existing announcements/home.json is the separate, authoritative source for Home and Easy notices. No app republish is needed for content edits. The Nepal notice is enabled with priority 101, its existing minVersionCode 50 and expiry 2027-03-25T00:00:00Z. Expiry is optional; use it for time-limited notices. Do not modify version bounds without checking actual compatibility. Supply nonblank English, Tamil and Sanskrit in every published title and message. The client retains English fallback for legacy documents or other locales. Use unique IDs for new subjects and revision increments for revised subjects.
 
 Supported existing types: general, feature, maintenance, downtime, migration, critical. For example, to stage an outage, add the following object to announcements (replace the date/text with real information and enable only when needed):
 
@@ -27,8 +27,16 @@ Supported existing types: general, feature, maintenance, downtime, migration, cr
   "revision": 1,
   "repeatPolicy": "every_launch",
   "priority": 1000,
-  "title": { "en": "Pack downloads temporarily unavailable" },
-  "message": { "en": "We are working to restore downloads. Installed offline data remains usable." },
+  "title": {
+    "en": "Pack downloads temporarily unavailable",
+    "ta": "தொகுப்புப் பதிவிறக்கங்கள் தற்காலிகமாகக் கிடைக்கவில்லை",
+    "sa": "सञ्चयावरोहणम् अस्थायिरूपेण अनुपलब्धम्"
+  },
+  "message": {
+    "en": "We are working to restore downloads. Installed offline data remains usable.",
+    "ta": "பதிவிறக்கங்களை மீண்டும் செயல்படுத்தி வருகிறோம். ஏற்கெனவே நிறுவிய இணையமில்லா தரவைப் பயன்படுத்தலாம்.",
+    "sa": "अवरोहणसेवां पुनः स्थापयितुं वयं प्रयतामहे। संस्थापिताः अन्तर्जालरहितदत्तांशाः उपयोक्तुं शक्यन्ते।"
+  },
   "action": "none"
 }
 ```

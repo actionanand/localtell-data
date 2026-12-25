@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from validate_runtime_catalog import validate_catalog, validate_coverage
+from validate_runtime_catalog import validate_catalog, validate_coverage, validate_announcement_translations
 
 
 class RuntimeCatalogTests(unittest.TestCase):
@@ -36,6 +36,7 @@ class RuntimeCatalogTests(unittest.TestCase):
 
     def test_nepal_announcement_contract(self):
         doc = json.loads((ROOT / "announcements/home.json").read_text(encoding="utf-8"))
+        validate_announcement_translations(doc)
         entries = doc["announcements"]
         self.assertEqual(len(entries), len({item["id"] for item in entries}))
         for item in entries:
@@ -44,6 +45,16 @@ class RuntimeCatalogTests(unittest.TestCase):
         if nepal is not None:
             self.assertEqual("feature", nepal["type"])
             self.assertEqual("offline_data", nepal["action"])
+
+    def test_missing_announcement_translation_rejected(self):
+        doc = json.loads((ROOT / "announcements/home.json").read_text(encoding="utf-8"))
+        for field in ("title", "message"):
+            for language in ("en", "ta", "sa"):
+                bad = copy.deepcopy(doc)
+                item = next(item for item in bad["announcements"] if item["enabled"])
+                item[field].pop(language, None)
+                with self.assertRaises(ValueError):
+                    validate_announcement_translations(bad)
 
     def test_coverage_contract(self):
         doc = json.loads((ROOT / "coverage/info.json").read_text(encoding="utf-8"))
@@ -54,6 +65,12 @@ class RuntimeCatalogTests(unittest.TestCase):
         without_email.pop("contactEmail", None)
         validate_coverage(without_email)
         validate_coverage({"schemaVersion": 1, "enabled": False})
+        for field in ("title", "message"):
+            for language in ("en", "ta", "sa"):
+                bad = copy.deepcopy(doc)
+                bad[field].pop(language, None)
+                with self.assertRaises(ValueError):
+                    validate_coverage(bad)
         for change in (
             {"schemaVersion": 2},
             {"enabled": "true"},

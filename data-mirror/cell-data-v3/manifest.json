@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T15:49:23Z",
+  "generatedAt": "2026-12-25T16:45:12Z",
   "packs": [
     {
       "id": "MP",
@@ -357,13 +357,13 @@
     {
       "id": "MH",
       "name": "Maharashtra",
-      "version": 3,
+      "version": 4,
       "region": "west",
       "displayOrder": 1,
       "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/MH.db.gz",
-      "sha256": "a337ebb8b72da8a7534197e4dfab98890a704e638efb638bcf509b10df9048d5",
-      "compressedBytes": 3173321,
-      "uncompressedBytes": 9486336
+      "sha256": "cde6cb19f1ffda7b19345208389fdacb7c08fc2e08d03960f2a5617a0af56ebf",
+      "compressedBytes": 3174770,
+      "uncompressedBytes": 9502720
     },
     {
       "id": "GJ",

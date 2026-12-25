@@ -23,7 +23,7 @@
     },
     {
       "id": "nepal-support-2026-12",
-      "enabled": false,
+      "enabled": true,
       "type": "feature",
       "revision": 1,
       "repeatPolicy": "every_launch",
@@ -37,7 +37,10 @@
         "en": "Offline locality data is now available for all 7 provinces and 77 districts of Nepal.",
         "ta": "நேபாளத்தின் 7 மாகாணங்களுக்கும் 77 மாவட்டங்களுக்கும் இணையமில்லா பகுதி தரவு இப்போது கிடைக்கிறது."
       },
-      "action": "offline_data"
+      "action": "offline_data",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "expiresAt": "2027-03-25T00:00:00Z",
+      "minVersionCode": 50
     }
   ]
 }

@@ -23,7 +23,7 @@
       "packType": "province",
       "layout": "flat",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/manifest-NP.json",
-      "enabled": false
+      "enabled": true
     }
   ]
 }

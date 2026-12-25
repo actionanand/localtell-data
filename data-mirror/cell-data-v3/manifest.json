@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T16:45:12Z",
+  "generatedAt": "2026-12-25T17:39:00Z",
   "packs": [
     {
       "id": "MP",
@@ -368,13 +368,13 @@
     {
       "id": "GJ",
       "name": "Gujarat",
-      "version": 3,
+      "version": 4,
       "region": "west",
       "displayOrder": 2,
       "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/GJ.db.gz",
-      "sha256": "a7f7f3e1ebd36afc8a309425ed24a34b75ffb3b70c39b95122efc8fd8502060b",
-      "compressedBytes": 1565814,
-      "uncompressedBytes": 4648960
+      "sha256": "1c7712238efcb28bd081c06a8df1e4ee2268e3270d177ab1447d780782eafd9c",
+      "compressedBytes": 1576820,
+      "uncompressedBytes": 4710400
     },
     {
       "id": "GA",

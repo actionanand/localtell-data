@@ -5,7 +5,7 @@ export interface CoverageInfo {
 }
 
 const MAX_BYTES = 64 * 1024;
-const EMAIL = /^[A-Za-z0-9._+\-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,63}$/;
+const EMAIL = /^[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,63}$/;
 const DEFAULT_TITLE = { en: 'Coverage', ta: 'ஆதரவு பரப்பு', sa: 'आवरणम्' };
 const DEFAULT_MESSAGE = {
   en: 'LocalTell currently supports India and selected nearby countries. More countries are planned for future updates. If your country is not listed yet, please check again after a future update.',

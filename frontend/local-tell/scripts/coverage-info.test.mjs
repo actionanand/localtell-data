@@ -11,6 +11,7 @@ test('coverage accepts optional email, and missing translations fall back to Eng
   assert.equal(localizeCoverageText(info.title, 'ta-IN'), 'சேவைப் பரப்பு');
   assert.equal(localizeCoverageText(info.title, 'sa'), 'Coverage');
   assert.equal(parse({ contactEmail: 'anand.official.in@gmail.com' }).contactEmail, 'anand.official.in@gmail.com');
+  assert.equal(parse({ contactEmail: 'local-tell+coverage@example.com' }).contactEmail, 'local-tell+coverage@example.com');
   assert.equal(parse({ contactEmail: 'https://example.com' }).contactEmail, null);
 });
 

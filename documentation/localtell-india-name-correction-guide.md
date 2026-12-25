@@ -123,3 +123,17 @@ KL archive to a **new** baseline directory before applying the mapping.
 Run the same correction and lookup commands with the Kerala mapping; the
 lookup check includes Kerala/Tamil Nadu interior and outside-border samples.
 Never reuse the old India manifest when publishing a subsequent state.
+
+### Karnataka follow-up
+
+Use the approved source mapping `config/name-corrections/IN-KA-v3.json`.
+All 49 original native-only names matched OSM nodes at identical stored
+coordinates. Two have OSM English tags, two spellings are corroborated
+by government village listings in the matching taluk, and 45 are
+user-approved Romanizations (not guaranteed official spellings).
+The existing local script is kept verbatim, including the hamlet Kunda,
+which is not replaced by a nearby peak name. Two mixed-script rows are
+unchanged. Expected: 25,632 rows, 49 changed, 25,583 unchanged,
+KA v3 → v4. Use a new baseline with the current India manifest (after
+Kerala v4). The lookup regression check includes all 49 reviewed coordinates,
+Bengaluru, Mysuru, both sides of the Hosur border, and a Kerala outside point.

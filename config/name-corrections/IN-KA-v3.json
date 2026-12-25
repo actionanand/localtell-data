@@ -1,0 +1,1286 @@
+{
+  "packId": "KA",
+  "sourceVersion": 3,
+  "sourceSha256": "2361a02efb852c4988bf7faa010d7e3b3d2b56ba1c7c8290cb72e6b9f4020888",
+  "sourceManifestSha256": "acd4987dd1984ee21e778b800d45caa467a7ed007b42241dcfd4fc080f4a21d3",
+  "expectedRecords": 25632,
+  "changes": [
+    {
+      "original": {
+        "id": 2178,
+        "name": "ಲಿಂಗನೂರ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Jamakhandi taluku",
+        "district": "Bagalkote",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 16.4802379,
+        "longitude": 75.3917995
+      },
+      "romanized": "Linganur",
+      "source": {
+        "osmType": "node",
+        "osmId": 1415891454,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಲಿಂಗನೂರ",
+          "name:kn": "ಲಿಂಗನೂರ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2431,
+        "name": "ಮೊಕಿಹಾಳ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Talakoti Taluku",
+        "district": "Vijayapura",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 16.4381921,
+        "longitude": 76.2776849
+      },
+      "romanized": "Mokihal",
+      "source": {
+        "osmType": "node",
+        "osmId": 1480373213,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಮೊಕಿಹಾಳ",
+          "name:kn": "ಮೊಕಿಹಾಳ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 5922,
+        "name": "ಗೋನಾಲ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Wadagera taluku",
+        "district": "Yadgir",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 16.4313775,
+        "longitude": 77.2200026
+      },
+      "romanized": "Gonal",
+      "source": {
+        "osmType": "node",
+        "osmId": 2640697696,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಗೋನಾಲ",
+          "name:kn": "ಗೋನಾಲ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 6440,
+        "name": "ಕಮತಗ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Khanapura taluku",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 15.5118034,
+        "longitude": 74.4969074
+      },
+      "romanized": "Kamatage",
+      "source": {
+        "osmType": "node",
+        "osmId": 2787974211,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕಮತಗ",
+          "name:kn": "ಕಾಮತಗೆ"
+        },
+        "corroborationUrl": "https://censusindia.gov.in/nada/index.php/catalog/28822/download/32004/24904_1971_BEL.pdf#page=104",
+        "corroborationNote": "Census lists Kamatage in Khanapur taluk; administrative context, not coordinate verification."
+      }
+    },
+    {
+      "original": {
+        "id": 11568,
+        "name": "ಹೊಸಮನೆಗಳು",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Bangarapet taluk",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.8942565,
+        "longitude": 78.1846651
+      },
+      "romanized": "Hosamanegalu",
+      "source": {
+        "osmType": "node",
+        "osmId": 3316175223,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಹೊಸಮನೆಗಳು",
+          "name:kn": "ಹೊಸಮನೆಗಳು"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 19519,
+        "name": "ಯಾಗವಪಾಪಿಶೆಟ್ಟಿಪಲ್ಲಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Srinivasapura taluku",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.5230473,
+        "longitude": 78.2041954
+      },
+      "romanized": "Yagavapapishettipalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 4142585130,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಯಾಗವಪಾಪಿಶೆಟ್ಟಿಪಲ್ಲಿ",
+          "name:kn": "ಯಾಗವಪಾಪಿಶೆಟ್ಟಿಪಲ್ಲಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 20099,
+        "name": "ನೀಲನ ಕೊಪ್ಪಲು",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Srirangapattana taluk",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.4348432,
+        "longitude": 76.7573875
+      },
+      "romanized": "Neelana Koppalu",
+      "source": {
+        "osmType": "node",
+        "osmId": 4329444754,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ನೀಲನ ಕೊಪ್ಪಲು",
+          "name:kn": "ನೀಲನ ಕೊಪ್ಪಲು"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 21220,
+        "name": "ಹಾಲಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gundlupet taluk",
+        "district": "Chamarajanagar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 11.9528025,
+        "longitude": 76.6961461
+      },
+      "romanized": "Halahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 4715571704,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಹಾಲಹಳ್ಳಿ",
+          "name:kn": "ಹಾಲಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 21862,
+        "name": "ಬಾಳನಕೊಪ್ಪಲು",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Nagamangala taluk",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.8033873,
+        "longitude": 76.7156383
+      },
+      "romanized": "Balanakoppalu",
+      "source": {
+        "osmType": "node",
+        "osmId": 4882026948,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಬಾಳನಕೊಪ್ಪಲು",
+          "name:kn": "ಬಾಳನಕೊಪ್ಪಲು"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 22294,
+        "name": "ಚೌಡದೇನಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kolar taluk",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.1116428,
+        "longitude": 78.0938083
+      },
+      "romanized": "Chowdadenahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 5228761515,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ಚೌಡದೇನಹಳ್ಳಿ",
+          "name:en": "Chowdadenahalli",
+          "name:kn": "ಚೌಡದೇನಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 22420,
+        "name": "ಭೀಮರಾಜ ಕ್ಯಾಂಪ್",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sindhanuru taluku",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 15.6707466,
+        "longitude": 76.7035389
+      },
+      "romanized": "Bhimaraja Camp",
+      "source": {
+        "osmType": "node",
+        "osmId": 5425284772,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಭೀಮರಾಜ ಕ್ಯಾಂಪ್"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 22657,
+        "name": "ಘೋಶೆ ಕೆಎಚ್",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Khanapura taluku",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 15.4814748,
+        "longitude": 74.5048141
+      },
+      "romanized": "Ghoshe KH",
+      "source": {
+        "osmType": "node",
+        "osmId": 5818723826,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಘೋಶೆ ಕೆಎಚ್",
+          "name:kn": "ಘೋಶೆ ಕೆಎಚ್"
+        },
+        "corroborationUrl": "https://belagavi.nic.in/en/villages-panchayats/",
+        "corroborationNote": "District village list includes GHOSHE KH in Khanapur; administrative context, not coordinate verification."
+      }
+    },
+    {
+      "original": {
+        "id": 23192,
+        "name": "ಮಹಾರಾಜ ವಾಡಿ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Aurad taluku",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 18.1099404,
+        "longitude": 77.5477052
+      },
+      "romanized": "Maharaja Wadi",
+      "source": {
+        "osmType": "node",
+        "osmId": 6633151441,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಮಹಾರಾಜ ವಾಡಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23193,
+        "name": "ಡೋಣಗಾಂವ ವಾಡಿ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kamalnagar taluku",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 18.2910329,
+        "longitude": 77.2686481
+      },
+      "romanized": "Donagaon Wadi",
+      "source": {
+        "osmType": "node",
+        "osmId": 6633151442,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಡೋಣಗಾಂವ ವಾಡಿ",
+          "name:kn": "ಡೋಣಗಾಂವ ವಾಡಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23237,
+        "name": "ಉಕ್ಕುಂದ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Bangarapet taluk",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.913406,
+        "longitude": 78.1118488
+      },
+      "romanized": "Ukkunda",
+      "source": {
+        "osmType": "node",
+        "osmId": 6702874723,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಉಕ್ಕುಂದ",
+          "name:kn": "ಉಕ್ಕುಂದ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23244,
+        "name": "ಮಾದಮಂಗಲ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Bangarapet taluk",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.0397946,
+        "longitude": 78.124187
+      },
+      "romanized": "Madamangala",
+      "source": {
+        "osmType": "node",
+        "osmId": 6713023011,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಮಾದಮಂಗಲ",
+          "name:kn": "ಮಾದಮಂಗಲ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23249,
+        "name": "ಯಾಚಮಾನಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Bangarapet taluk",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.8905946,
+        "longitude": 78.1222612
+      },
+      "romanized": "Yachamanahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 6716304982,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಯಾಚಮಾನಹಳ್ಳಿ",
+          "name:kn": "ಯಾಚಮಾನಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23269,
+        "name": "ಪಲ್ಲಿಗಡ್ಡೆ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chintamani taluk",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.5303553,
+        "longitude": 78.1704926
+      },
+      "romanized": "Palligadde",
+      "source": {
+        "osmType": "node",
+        "osmId": 6745523186,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಪಲ್ಲಿಗಡ್ಡೆ",
+          "name:kn": "ಪಲ್ಲಿಗಡ್ಡೆ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23276,
+        "name": "ನಾಗನಾಯಕನಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kolar taluk",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.2600174,
+        "longitude": 78.1945467
+      },
+      "romanized": "Naganayakanahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 6762120177,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ನಾಗನಾಯಕನಹಳ್ಳಿ",
+          "name:kn": "ನಾಗನಾಯಕನಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23284,
+        "name": "ಕೊಟಾಲದಿನ್ನೆ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gauribidanuru taluk",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.5977617,
+        "longitude": 77.4380457
+      },
+      "romanized": "Kotaladinne",
+      "source": {
+        "osmType": "node",
+        "osmId": 6796455288,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕೊಟಾಲದಿನ್ನೆ",
+          "name:kn": "ಕೊಟಾಲದಿನ್ನೆ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23288,
+        "name": "ಹುದೂತಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gauribidanuru taluk",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.6429711,
+        "longitude": 77.5044867
+      },
+      "romanized": "Hudooti",
+      "source": {
+        "osmType": "node",
+        "osmId": 6796455557,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಹುದೂತಿ",
+          "name:kn": "ಹುದೂತಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23292,
+        "name": "ಕೋಡಿಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Doddaballapura taluk",
+        "district": "Bengaluru North",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.30972,
+        "longitude": 77.5887001
+      },
+      "romanized": "Kodihalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 6800069776,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ಕೋಡಿಹಳ್ಳಿ",
+          "name:en": "Kodihalli",
+          "name:kn": "ಕೋಡಿಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23294,
+        "name": "ವಡ್ಡರಪಾಳ್ಯ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Doddaballapura taluk",
+        "district": "Bengaluru North",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.3292015,
+        "longitude": 77.5538689
+      },
+      "romanized": "Vaddarapalya",
+      "source": {
+        "osmType": "node",
+        "osmId": 6800069778,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ವಡ್ಡರಪಾಳ್ಯ",
+          "name:kn": "ವಡ್ಡರಪಾಳ್ಯ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23308,
+        "name": "ಕೋಲಕಾರನ ದೊಡ್ಡಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mandya taluk",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.4951997,
+        "longitude": 76.9504308
+      },
+      "romanized": "Kolakarana Doddi",
+      "source": {
+        "osmType": "node",
+        "osmId": 6838658736,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕೋಲಕಾರನ ದೊಡ್ಡಿ",
+          "name:kn": "ಕೋಲಕಾರನ ದೊಡ್ಡಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23313,
+        "name": "ಜವನಗಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Malavalli taluk",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.263595,
+        "longitude": 77.1353316
+      },
+      "romanized": "Javanagahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 6848628067,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಜವನಗಹಳ್ಳಿ",
+          "name:kn": "ಜವನಗಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23340,
+        "name": "ಹೊಸಯರಗನಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Pandavapura taluk",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.5043963,
+        "longitude": 76.5257191
+      },
+      "romanized": "Hosayaraganahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 6871870169,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಹೊಸಯರಗನಹಳ್ಳಿ",
+          "name:kn": "ಹೊಸಯರಗನಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23342,
+        "name": "ಕೃಷ್ಣಾಪುರ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Krishnarajapete taluk",
+        "district": "Mandya",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.7235229,
+        "longitude": 76.4455023
+      },
+      "romanized": "Krishnapura",
+      "source": {
+        "osmType": "node",
+        "osmId": 6872728081,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕೃಷ್ಣಾಪುರ",
+          "name:kn": "ಕೃಷ್ಣಾಪುರ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23351,
+        "name": "ಕೃಷ್ಣರಾಜಪುರ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chintamani taluk",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.4338745,
+        "longitude": 78.0785519
+      },
+      "romanized": "Krishnarajapura",
+      "source": {
+        "osmType": "node",
+        "osmId": 6938133481,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕೃಷ್ಣರಾಜಪುರ",
+          "name:kn": "ಕೃಷ್ಣರಾಜಪುರ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23374,
+        "name": "ಗೊಳ್ಳರಹಟ್ಟಿ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Pavagada taluk",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 14.0566218,
+        "longitude": 77.1399866
+      },
+      "romanized": "Gollarahatti",
+      "source": {
+        "osmType": "node",
+        "osmId": 6982333185,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಗೊಳ್ಳರಹಟ್ಟಿ",
+          "name:kn": "ಗೊಳ್ಳರಹಟ್ಟಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23438,
+        "name": "ಕಲ್ಲೇಗೌಡನಪಾಳ್ಯ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tipaturu taluk",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.2775502,
+        "longitude": 76.5023088
+      },
+      "romanized": "Kallegowdanapalya",
+      "source": {
+        "osmType": "node",
+        "osmId": 7176007005,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕಲ್ಲೇಗೌಡನಪಾಳ್ಯ",
+          "name:kn": "ಕಲ್ಲೇಗೌಡನಪಾಳ್ಯ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23456,
+        "name": "ಉಜ್ಜನಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chikkamagaluru taluku",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.3941285,
+        "longitude": 75.5375719
+      },
+      "romanized": "Ujjani",
+      "source": {
+        "osmType": "node",
+        "osmId": 7256107602,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಉಜ್ಜನಿ",
+          "name:kn": "ಉಜ್ಜನಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23529,
+        "name": "ಕಾಟಿಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sakaleshapura taluk",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.982165,
+        "longitude": 75.8201265
+      },
+      "romanized": "Katihalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 7329967524,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕಾಟಿಹಳ್ಳಿ",
+          "name:kn": "ಕಾಟಿಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23534,
+        "name": "ಬೂಮರಹಳ್ಳಿ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Sakaleshapura taluk",
+        "district": "Hassan",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.832044,
+        "longitude": 75.7882297
+      },
+      "romanized": "Boomerahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 7330195613,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಬೂಮರಹಳ್ಳಿ",
+          "name:kn": "ಬೂಮರಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23555,
+        "name": "ಕುಮಾರಹಳ್ಳಿ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Somawarpet taluk",
+        "district": "Kodagu",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.6685763,
+        "longitude": 75.7446116
+      },
+      "romanized": "Kumarahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 7372935956,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕುಮಾರಹಳ್ಳಿ",
+          "name:kn": "ಕುಮಾರಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23593,
+        "name": "ಕೊಚ್ಚವಳ್ಳಿ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Sringeri taluku",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.375482,
+        "longitude": 75.2428883
+      },
+      "romanized": "Kochchavalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 7444493238,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕೊಚ್ಚವಳ್ಳಿ",
+          "name:kn": "ಕೊಚ್ಚವಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23664,
+        "name": "ವಿಠಲಮಕ್ಕಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Koppa taluk",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.5490157,
+        "longitude": 75.4111326
+      },
+      "romanized": "Vithalamakki",
+      "source": {
+        "osmType": "node",
+        "osmId": 7563565782,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ವಿಠಲಮಕ್ಕಿ",
+          "name:kn": "ವಿಠಲಮಕ್ಕಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23668,
+        "name": "ದೊಡ್ಡಗದ್ದೆ",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Koppa taluk",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.5144161,
+        "longitude": 75.2644586
+      },
+      "romanized": "Doddagadde",
+      "source": {
+        "osmType": "node",
+        "osmId": 7563859845,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ದೊಡ್ಡಗದ್ದೆ",
+          "name:kn": "ದೊಡ್ಡಗದ್ದೆ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23674,
+        "name": "ಕುಂಬರಕೊಪ್ಪ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Koppa taluk",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.5607182,
+        "longitude": 75.3405154
+      },
+      "romanized": "Kumbarakoppa",
+      "source": {
+        "osmType": "node",
+        "osmId": 7566783053,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕುಂಬರಕೊಪ್ಪ",
+          "name:kn": "ಕುಂಬರಕೊಪ್ಪ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23688,
+        "name": "ಜಲದುರ್ಗ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Koppa taluk",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.3936118,
+        "longitude": 75.3769559
+      },
+      "romanized": "Jaladurga",
+      "source": {
+        "osmType": "node",
+        "osmId": 7570013469,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಜಲದುರ್ಗ",
+          "name:kn": "ಜಲದುರ್ಗ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23724,
+        "name": "ಕೆರೆಹರ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chikkamagaluru taluku",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.4114637,
+        "longitude": 75.6027818
+      },
+      "romanized": "Kerehara",
+      "source": {
+        "osmType": "node",
+        "osmId": 7700062433,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕೆರೆಹರ",
+          "name:kn": "ಕೆರೆಹರ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23740,
+        "name": "ಸತಿಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chikkamagaluru taluku",
+        "district": "Chikkamagaluru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.2073905,
+        "longitude": 75.6469738
+      },
+      "romanized": "Satihalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 7711500256,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಸತಿಹಳ್ಳಿ",
+          "name:kn": "ಸತಿಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23836,
+        "name": "ಕುಂದಾ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tirthahalli taluk",
+        "district": "Shimoga",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.5541083,
+        "longitude": 75.1871735
+      },
+      "romanized": "Kunda",
+      "source": {
+        "osmType": "node",
+        "osmId": 8131880291,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕುಂದಾ",
+          "name:kn": "ಕುಂದಾದ್ರಿ"
+        },
+        "corroborationUrl": "https://mapcarta.com/N1703079281",
+        "corroborationNote": "Kundadri is a separate nearby peak. Retain stored hamlet name Kunda."
+      }
+    },
+    {
+      "original": {
+        "id": 23838,
+        "name": "ನಂಟೂರು",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tirthahalli taluk",
+        "district": "Shimoga",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.5463612,
+        "longitude": 75.1522082
+      },
+      "romanized": "Nanturu",
+      "source": {
+        "osmType": "node",
+        "osmId": 8150831040,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ನಂಟೂರು",
+          "name:kn": "ನಂಟೂರು"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23849,
+        "name": "ಅಶೋಕನಗರ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Aurad taluku",
+        "district": "Bidar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 18.2040774,
+        "longitude": 77.5269207
+      },
+      "romanized": "Ashokanagara",
+      "source": {
+        "osmType": "node",
+        "osmId": 8199842836,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಅಶೋಕನಗರ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 23872,
+        "name": "ಮರಲಾಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Maluru taluk",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.9902306,
+        "longitude": 78.1240743
+      },
+      "romanized": "Maralahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 8370555717,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಮರಲಾಹಳ್ಳಿ",
+          "name:kn": "ಮರಲಾಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 24472,
+        "name": "ಕಾರಗಹಳ್ಳಿ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Maluru taluk",
+        "district": "Kolar",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.8623447,
+        "longitude": 78.0751106
+      },
+      "romanized": "Karagahalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 11961236402,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಕಾರಗಹಳ್ಳಿ",
+          "name:kn": "ಕಾರಗಹಳ್ಳಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 24916,
+        "name": "ಬೆಸ್ತರಮೋರೆ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Sira taluk",
+        "district": "Tumakuru",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.8804021,
+        "longitude": 76.9298637
+      },
+      "romanized": "Bestaramore",
+      "source": {
+        "osmType": "node",
+        "osmId": 13167224745,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ಬೆಸ್ತರಮೋರೆ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 24948,
+        "name": "ವೆಂಕಟರೆಡ್ಡಿಪಲ್ಲಿ",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Bagepalli taluk",
+        "district": "Chikkaballapura",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 13.8221772,
+        "longitude": 78.1178677
+      },
+      "romanized": "Venkatareddipalli",
+      "source": {
+        "osmType": "node",
+        "osmId": 13208257535,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ವೆಂಕಟರೆಡ್ಡಿಪಲ್ಲಿ",
+          "name:kn": "ವೆಂಕಟರೆಡ್ಡಿಪಲ್ಲಿ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 25070,
+        "name": "ದಾಮಜಗರ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Rayachuru taluku",
+        "district": "Raichur",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 15.9628042,
+        "longitude": 77.3837364
+      },
+      "romanized": "Damajagara",
+      "source": {
+        "osmType": "node",
+        "osmId": 13442312810,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ದಾಮಜಗರ"
+        }
+      }
+    }
+  ]
+}

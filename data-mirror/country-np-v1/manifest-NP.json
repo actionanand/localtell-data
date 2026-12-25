@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NP",
+  "countryName": "Nepal",
+  "packType": "province",
+  "generatedAt": "2026-12-25T08:59:09Z",
+  "packs": [
+    {
+      "id": "NP-P1",
+      "name": "Koshi Province",
+      "adminCode": "NP-P1",
+      "version": 1,
+      "displayOrder": 1,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/NP-P1.db.gz",
+      "sha256": "d86ae554c286d19b335ec413a2cabf7ea8626815d253eff76fe3b90f05138e21",
+      "compressedBytes": 370355,
+      "uncompressedBytes": 1060864
+    },
+    {
+      "id": "NP-P2",
+      "name": "Madhesh Province",
+      "adminCode": "NP-P2",
+      "version": 1,
+      "displayOrder": 2,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/NP-P2.db.gz",
+      "sha256": "5fc95d4e88d4766621e5f3a9c10e399032d0cbd042b6e24289b40833ffd9a530",
+      "compressedBytes": 207934,
+      "uncompressedBytes": 614400
+    },
+    {
+      "id": "NP-P3",
+      "name": "Bagamati Province",
+      "adminCode": "NP-P3",
+      "version": 1,
+      "displayOrder": 3,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/NP-P3.db.gz",
+      "sha256": "ea37c689460fd0b8a0fe21c739f2dd5e16c11ecc7253db15b94d6e0a7298b393",
+      "compressedBytes": 422213,
+      "uncompressedBytes": 1204224
+    },
+    {
+      "id": "NP-P4",
+      "name": "Gandaki Province",
+      "adminCode": "NP-P4",
+      "version": 1,
+      "displayOrder": 4,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/NP-P4.db.gz",
+      "sha256": "bcd552cd5cd97db13eb1afc189df8add01060a4061a80623206ba14e7e692608",
+      "compressedBytes": 200185,
+      "uncompressedBytes": 581632
+    },
+    {
+      "id": "NP-P5",
+      "name": "Lumbini Province",
+      "adminCode": "NP-P5",
+      "version": 1,
+      "displayOrder": 5,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/NP-P5.db.gz",
+      "sha256": "eed96b440a6dbe696f3a2bab1e7bf0a3a20159745a703f7c416d7930a250ab5e",
+      "compressedBytes": 303577,
+      "uncompressedBytes": 880640
+    },
+    {
+      "id": "NP-P6",
+      "name": "Karnali Province",
+      "adminCode": "NP-P6",
+      "version": 1,
+      "displayOrder": 6,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/NP-P6.db.gz",
+      "sha256": "533a63e17b1c9313c8942c5ab2b174df2a562231e8155bd7d3123eac7a9736b8",
+      "compressedBytes": 218253,
+      "uncompressedBytes": 634880
+    },
+    {
+      "id": "NP-P7",
+      "name": "Sudurpashchim Province",
+      "adminCode": "NP-P7",
+      "version": 1,
+      "displayOrder": 7,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/NP-P7.db.gz",
+      "sha256": "6bb4c3953ace3974db2d9aa1ddf8dd1bd886b0f172c1f1531d5cf56bb09f519d",
+      "compressedBytes": 224473,
+      "uncompressedBytes": 700416
+    }
+  ]
+}

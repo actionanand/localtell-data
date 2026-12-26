@@ -17,6 +17,16 @@ from apply_india_name_corrections import require, progress, read_db, integrity
 from test_locality_lookup import contains, parse_ring, SETTLEMENT_TYPES
 from review_arunachal_pmgsy import BLOB, SOURCE, metres
 
+LGD_REFERENCE = "https://ramseraph.github.io/opendata/lgd/"
+LGD_SHA256 = "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c"
+SOI_REFERENCE = "https://nwdp.nwic.gov.in/dataset/village-boundary/resource/e47e23ab-7f6a-432a-8218-aa7e778e170c"
+APPROXIMATE_PREFIX = "Approximate nearby: "
+
+
+def normalized_admin(value):
+    return "".join(c for c in value.lower() if c.isalnum())
+
+
 FOREIGN = "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།"
 
 
@@ -91,6 +101,7 @@ def apply(before, after, mapping):
         if i % 20 == 0 or i == len(district_changes):
             progress(15 + int(40*i/len(district_changes)), f"District polygons verified {i}/{len(district_changes)}")
     seen = set()
+    approximate = []
     for change in name_changes:
         row = change["original"]
         rid = row["id"]
@@ -111,6 +122,47 @@ def apply(before, after, mapping):
                     (classify(prefix) or {}).get("kind") == "native-only" and
                     source.get("confirmedName") == name,
                     f"Protected mixed-script name: {rid}")
+        elif source.get("method") == "reviewed-approximate-nearby":
+            # This is a display label for a nearby registered settlement, not
+            # an assertion that the original feature has that exact name.
+            nearby = source["nearbyName"]
+            lgd = source["lgd"]
+            pm = source["pmgsyCorroboration"]
+            require(kind == "native-only" and name == APPROXIMATE_PREFIX + nearby and
+                    nearby == lgd["villageName"] == pm["HAB_NAME"] and
+                    lgd["reference"] == LGD_REFERENCE and lgd["sha256"] == LGD_SHA256 and
+                    lgd["stateCode"] == "12" and lgd["villageCode"].isdigit() and
+                    normalized_admin(lgd["district"]) == normalized_admin(expected[rid]["district"]) and
+                    normalized_admin(lgd["subdistrict"]) == normalized_admin(row["sub_district"]) and
+                    pm["reference"] == SOURCE and pm["datasetGitBlob"] == BLOB and
+                    pm["HAB_ID"].isdigit() and
+                    metres(row["latitude"], row["longitude"], pm["lat"], pm["lon"]) ==
+                    pm["distance_metres"] <= 150 and
+                    source["identityNote"].strip() and source["exactIdentityVerified"] is False,
+                    f"Unverified approximate nearby evidence: {rid}")
+            corroboration = source["additionalEvidence"]
+            if corroboration["kind"] == "bharatmaps-marker":
+                require(corroboration["reference"] == "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map" and
+                        corroboration["name"] == nearby and
+                        metres(row["latitude"], row["longitude"],
+                               corroboration["lat"], corroboration["lon"]) ==
+                        corroboration["distance_metres"] <= 150,
+                        f"Invalid Bharatmaps nearby evidence: {rid}")
+            else:
+                require(corroboration["kind"] == "soi-polygon" and
+                        corroboration["reference"] == SOI_REFERENCE and
+                        corroboration["name"] == nearby and
+                        corroboration["villageCode"] == lgd["villageCode"] and
+                        0 <= corroboration["distance_metres"] <= 150,
+                        f"Invalid SOI nearby evidence: {rid}")
+            require(not any(r["id"] != rid and r["name"].casefold() == nearby.casefold() and
+                            r["place_type"] in SETTLEMENT_TYPES and
+                            metres(row["latitude"], row["longitude"], r["latitude"], r["longitude"]) <= 3000
+                            for r in original.values()
+                            if r["name"] and r["latitude"] is not None and r["longitude"] is not None),
+                    f"Nearby existing English name: {rid}")
+            approximate.append({"id": rid, "label": name, "nearbyName": nearby,
+                                "exactIdentityVerified": False})
         elif source.get("method") == "reviewed-indian-name":
             # The external evidence is manually reviewed, never inferred merely
             # from the nearest reference point. Recheck row and evidence identity.
@@ -231,7 +283,9 @@ def apply(before, after, mapping):
             "releasePublished": False, "sourceRecords": len(original),
             "records": len(expected), "districtChanges": len(district_ids),
             "districtCounts": dict(Counter(c["district"] for c in district_changes)),
-            "nameChanges": len(seen), "removedBoundaryId": bid,
+            "nameChanges": len(seen), "exactNameChanges": len(seen) - len(approximate),
+            "approximateNameChanges": len(approximate), "approximateNames": approximate,
+            "identityReviewPendingRecords": len(pending) + len(approximate), "removedBoundaryId": bid,
             "removedGeometryCount": len(removed), "existingEnglishNamesUnchanged": True,
             "otherRowsAndGeometryUnchanged": True, "pendingRecords": len(pending),
             "pendingFields": dict(Counter(f for p in pending for f in p["findings"])),

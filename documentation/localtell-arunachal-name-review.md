@@ -638,3 +638,41 @@ gate or publish its SQLite file directly.
   commit and validation evidence. Keep the pending ledger for subsequent
   research and future pack versions.
 
+
+### v4 coverage-impact preflight (2026-12-26)
+
+The proposed removal policy was evaluated against the validated 69-name
+preview. All 177 unresolved rows are settlement features (52 hamlets,
+96 localities, 29 villages); one has stored settlement geometry (row 2333,
+geometry 152). Removing these rows would reduce the pack from 2,561 to
+2,384 places and from 380 to 379 geometry rows. The state and district
+boundary polygons would be retained, but the removed settlement polygon
+would no longer resolve a locality by polygon.
+
+As a coverage diagnostic, compute the great-circle distance from each
+unresolved representative coordinate to the closest retained settlement
+representative coordinate using the existing lookup distance function.
+This is not a prediction of every device's polygon-first lookup result.
+
+| Closest retained representative is farther than | Unresolved rows |
+| --- | ---: |
+| 150 m | 177 |
+| 1 km | 155 |
+| 5 km | 74 |
+| 10 km | 29 |
+
+Maximum observed distance: about 19.6 km. Thus simply deleting unresolved
+settlements may lead to distant fallback names; the 150 m approximate-label
+approval threshold is not a general nearest-place search limit.
+
+Before releasing v4, explicitly choose between keeping original settlement
+coordinates and geometry with a truthful English unknown-name placeholder
+(e.g. `Locality name unavailable`), withholding unresolved settlements with
+documented coverage loss, or retaining their original names temporarily
+(which does not meet English-only policy). Prefer the placeholder approach
+if existing application lookup and display behavior can be verified; it is
+a status, not an invented settlement name. Keep the original identities
+in the v3 baseline and review ledger in every case. No policy is implemented
+or published solely by this preflight. Restore each verified name from the
+original identity in a later pack version, without migrating the app schema
+or changing lookup logic. Version 5 can collect further approved corrections.

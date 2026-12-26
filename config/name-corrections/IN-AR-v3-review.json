@@ -6664,6 +6664,625 @@
           "reviewNotes": "Bhuvan address spells Mukhuthing. Hybrid shows buildings by road. Maps of India lists Mukuthing village and gram panchayat with rounded reference 1587 m from input; exact settlement identity remains uncertain."
         }
       }
+    },
+    {
+      "original": {
+        "id": 1860,
+        "name": "塔克",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Daring Circle",
+        "district": "Lepa Rada",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.8775168,
+        "longitude": 94.8687221
+      },
+      "name": "Approximate nearby: Jime",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Jime",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Lepa Rada",
+          "originalSubdistrict": "Daring Circle",
+          "lgdDistrict": "Leparada",
+          "lgdSubdistrict": "Daring Circle",
+          "bhuvanDistrict": "Lepa Rada",
+          "bhuvanSubdistrict": "Daring"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263683",
+          "villageName": "Jime",
+          "stateCode": "12",
+          "district": "Leparada",
+          "subdistrict": "Daring Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333264",
+          "HAB_NAME": "Zime",
+          "lat": 27.878133,
+          "lon": 94.868932,
+          "distance_metres": 72
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Jime",
+          "district": "Lepa Rada",
+          "subdistrict": "Daring",
+          "queryLat": 27.8775168,
+          "queryLon": 94.8687221,
+          "screenshot": "1860-bhuvan-review.png",
+          "screenshotSha256": "bc59c8db277927e82c09201fcb9f6849fbca61edf67bfd3e88ec0b3b2fd2bb76",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address: Jime, Daring, Lepa Rada District, Arunachal Pradesh; 230 m from Cardom Garden; PIN 791101 (India). The 230 m is landmark distance, not settlement distance. Maps of India Jime post office profile lists 27.88113857,94.89022093 with census code 263683; relationship  to original point is unconfirmed."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1863,
+        "name": "利旁",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kora Circle",
+        "district": "Lower Siang",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.8924326,
+        "longitude": 94.9394245
+      },
+      "name": "Approximate nearby: Tabi Ripo",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Tabi Ripo",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Lower Siang",
+          "originalSubdistrict": "Kora Circle",
+          "lgdDistrict": "Lower Siang",
+          "lgdSubdistrict": "Koyu Eac",
+          "bhuvanDistrict": "Lower Siang",
+          "bhuvanSubdistrict": "Koyu"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263820",
+          "villageName": "Tabi Ripo",
+          "stateCode": "12",
+          "district": "Lower Siang",
+          "subdistrict": "Koyu Eac"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333489",
+          "HAB_NAME": "Tabiripo",
+          "lat": 27.892337,
+          "lon": 94.939205,
+          "distance_metres": 24
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Tabi Ripo",
+          "district": "Lower Siang",
+          "subdistrict": "Koyu",
+          "queryLat": 27.8924326,
+          "queryLon": 94.9394245,
+          "screenshot": "1863-bhuvan-review.png",
+          "screenshotSha256": "85b598429125b7c73f45a556e99fc2538de9462f1dba637845cb644819f0c59b",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address: Tabi Ripo, Koyu, Lower Siang District, Arunachal Pradesh; PIN 791102 (India); POI blank. Input Kora Circle differs from Bhuvan Koyu. Voice of Village lists Tabi Ripo in Koyu EAC (LGD 263820) at 27.8950,95.0537 and PIN 791121. The listed point is geographically separated from the original marker; distance not calculated. Exact identity remains unconfirmed; map tiles partly failed.",
+          "otherReportedPoint": {
+            "latitude": 27.895,
+            "longitude": 95.0537,
+            "distanceMetres": 11234,
+            "source": "Bhuvan reverse geocode; https://voiceofvillage.com/india/arunachal-pradesh/lower-siang/koyu-eac/tabi-ripo",
+            "locationIdentityVerified": false
+          }
+        },
+        "userApprovedCircleDifference": true
+      }
+    },
+    {
+      "original": {
+        "id": 1897,
+        "name": "布仁",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Payum Circle",
+        "district": "Siang",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.5526876,
+        "longitude": 94.5993212
+      },
+      "name": "Approximate nearby: Dupu (Including Cheying Camp)",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Dupu (Including Cheying Camp)",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Siang",
+          "originalSubdistrict": "Payum Circle",
+          "lgdDistrict": "Siang",
+          "lgdSubdistrict": "Payum Circle",
+          "bhuvanDistrict": "Siang",
+          "bhuvanSubdistrict": "Payum"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263416",
+          "villageName": "Dupu(Including Cheying Camp)",
+          "stateCode": "12",
+          "district": "Siang",
+          "subdistrict": "Payum Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333824",
+          "HAB_NAME": "Dupu",
+          "lat": 28.5524718710712,
+          "lon": 94.600406755053,
+          "distance_metres": 109
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Dupu Including Cheying Camp",
+          "district": "Siang",
+          "subdistrict": "Payum",
+          "queryLat": 28.5526876,
+          "queryLon": 94.5993212,
+          "screenshot": "1897-bhuvan-review.png",
+          "screenshotSha256": "f5a6eac1f2014c12bde419d90efad4ccbd5b76f8d53bba5cfc4cc063b1f2474e",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address: Unnamed Road, Dupu Including Cheying Camp, Payum, Siang District, Arunachal Pradesh, PIN 791001 (India). POI blank. Maps of India lists the named post office at 28.54648851,94.58929231; this is a post-office point, not independent confirmation of the settlement at the original marker. Distance not calculated. Some map tiles failed."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1927,
+        "name": "昂吉",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tarak Lengdi Cicle",
+        "district": "Kra Daadi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.7740474,
+        "longitude": 93.8868377
+      },
+      "name": "Approximate nearby: Lolcee",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Lolcee",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Kra Daadi",
+          "originalSubdistrict": "Tarak Lengdi Cicle",
+          "lgdDistrict": "Kra Daadi",
+          "lgdSubdistrict": "Tarak Lengdi Cicle",
+          "bhuvanDistrict": "Kra Daadi",
+          "bhuvanSubdistrict": "Tarak Lengdi"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "265646",
+          "villageName": "Lolcee",
+          "stateCode": "12",
+          "district": "Kra Daadi",
+          "subdistrict": "Tarak Lengdi Cicle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1336993",
+          "HAB_NAME": "Lolcee",
+          "lat": 27.772853,
+          "lon": 93.887158,
+          "distance_metres": 136
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Lolcee",
+          "district": "Kra Daadi",
+          "subdistrict": "Tarak Lengdi",
+          "queryLat": 27.7740474,
+          "queryLon": 93.8868377,
+          "screenshot": "1927-bhuvan-review.png",
+          "screenshotSha256": "4df518b306625424ca5d0c53612f087f62d663f67e326273ee30a54c438a6c3d",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address: Unnamed Road, Lolcee, Tarak Lengdi, Kra Daadi District, Arunachal Pradesh, 926 m from Rice Mill, PIN 791118 (India). 926 m is landmark distance. Maps of India lists Lolcee (Census 265646) at 27.7800,93.8830, geographically separated; distance not calculated. Exact identity unconfirmed; map tiles partly failed.",
+          "csvSubdistrictSpelling": "Tarak Lengdi Circle",
+          "otherReportedPoint": {
+            "latitude": 27.78,
+            "longitude": 93.883,
+            "distanceMetres": 762,
+            "source": "Bhuvan reverse geocode; https://www.mapsofindia.com/villages/arunachal-pradesh/kra-daadi/tarak-lengdi/lolcee.html",
+            "locationIdentityVerified": false
+          }
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1928,
+        "name": "塔林",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Gangte Circle",
+        "district": "Kra Daadi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.8406274,
+        "longitude": 93.8734735
+      },
+      "name": "Approximate nearby: Tabyer",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Tabyer",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Kra Daadi",
+          "originalSubdistrict": "Gangte Circle",
+          "lgdDistrict": "Kra Daadi",
+          "lgdSubdistrict": "Gangte Circle",
+          "bhuvanDistrict": "Kra Daadi",
+          "bhuvanSubdistrict": "Gangte"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "265621",
+          "villageName": "Tabyer",
+          "stateCode": "12",
+          "district": "Kra Daadi",
+          "subdistrict": "Gangte Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1337044",
+          "HAB_NAME": "Tabyer",
+          "lat": 27.84040906,
+          "lon": 93.87472813,
+          "distance_metres": 126
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Tabyer",
+          "district": "Kra Daadi",
+          "subdistrict": "Gangte",
+          "queryLat": 27.8406274,
+          "queryLon": 93.8734735,
+          "screenshot": "1928-bhuvan-review.png",
+          "screenshotSha256": "5f5b11b653280da8daa2bae7cd34585ab7077226b96d43d858d16dddbc5e328d",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address: Unnamed Road, Tabyer, Gangte, Kra Daadi District, Arunachal Pradesh, PIN 791118 (India). POI blank. Maps of India lists Tabyer at 27.8681,93.8433, geographically separated; distance not calculated. Exact identity unconfirmed; map tiles partly failed.",
+          "otherReportedPoint": {
+            "latitude": 27.8681,
+            "longitude": 93.8433,
+            "distanceMetres": 4258,
+            "source": "Bhuvan reverse geocode; https://www.mapsofindia.com/villages/arunachal-pradesh/kra-daadi/gangte/tabyer.html",
+            "locationIdentityVerified": false
+          }
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1939,
+        "name": "康格",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Segi Gusar Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.033436,
+        "longitude": 94.201496
+      },
+      "name": "Approximate nearby: New Riddi",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "New Riddi",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Upper Subansiri",
+          "originalSubdistrict": "Segi Gusar Circle",
+          "lgdDistrict": "Upper Subansiri",
+          "lgdSubdistrict": "Segi Gusar Circle",
+          "bhuvanDistrict": "Upper Subansiri",
+          "bhuvanSubdistrict": "Gussar"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263239",
+          "villageName": "New Riddi",
+          "stateCode": "12",
+          "district": "Upper Subansiri",
+          "subdistrict": "Segi Gusar Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "779925",
+          "HAB_NAME": "New Riddi",
+          "lat": 28.03449,
+          "lon": 94.20131,
+          "distance_metres": 119
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "New Riddi",
+          "district": "Upper Subansiri",
+          "subdistrict": "Gussar",
+          "queryLat": 28.033436,
+          "queryLon": 94.201496,
+          "screenshot": "1939-bhuvan-review.png",
+          "screenshotSha256": "79bac9bfe88c8a7e95c0e3ceb964068988b4afcd9ce528d17894287f48ba53a3",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address: Unnamed Road, New Riddi, Gussar, Upper Subansiri District, Arunachal Pradesh, 88 m from Riddi Government Primary School, PIN 791122 (India). 88 m is landmark distance, not settlement distance. Input Segi Gusar Circle differs from Bhuvan Gussar. Maps of India lists New Riddi (Census 263239) at 28.0412,94.2105 in Dumporijo Circle; geographically separated from original point, distance not calculated. Exact identity unconfirmed.",
+          "otherReportedPoint": {
+            "latitude": 28.0412,
+            "longitude": 94.2105,
+            "distanceMetres": 1235,
+            "source": "Bhuvan reverse geocode; https://www.mapsofindia.com/villages/arunachal-pradesh/upper-subansiri/dumporijo-circle/new-riddi.html",
+            "locationIdentityVerified": false
+          }
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1940,
+        "name": "来林",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Segi Gusar Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0953559,
+        "longitude": 94.2291978
+      },
+      "name": "Approximate nearby: Uli",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Uli",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Upper Subansiri",
+          "originalSubdistrict": "Segi Gusar Circle",
+          "lgdDistrict": "Upper Subansiri",
+          "lgdSubdistrict": "Segi Gusar Circle",
+          "bhuvanDistrict": "Upper Subansiri",
+          "bhuvanSubdistrict": "Gussar"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263238",
+          "villageName": "Uli",
+          "stateCode": "12",
+          "district": "Upper Subansiri",
+          "subdistrict": "Segi Gusar Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1071366",
+          "HAB_NAME": "Uli",
+          "lat": 28.096,
+          "lon": 94.229,
+          "distance_metres": 74
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Uli",
+          "district": "Upper Subansiri",
+          "subdistrict": "Gussar",
+          "queryLat": 28.0953559,
+          "queryLon": 94.2291978,
+          "screenshot": "1940-bhuvan-review.png",
+          "screenshotSha256": "81bf3b9b8571cbb9891640376fd044aa6bbbe52d3d3f2fada1cc9578f96aebe3",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address: Unnamed Road, Uli, Gussar, Upper Subansiri District, Arunachal Pradesh, PIN 791122 (India); POI blank. Input Segi Gusar Circle differs in naming from Gussar. Maps of India lists Uli (Census 263238) in Dumporijo Circle at 28.1060,94.2324, geographically separated from original marker; distance not calculated. Exact identity unconfirmed.",
+          "otherReportedPoint": {
+            "latitude": 28.106,
+            "longitude": 94.2324,
+            "distanceMetres": 1225,
+            "source": "Bhuvan reverse geocode; https://www.mapsofindia.com/villages/arunachal-pradesh/upper-subansiri/dumporijo-circle/uli.html",
+            "locationIdentityVerified": false
+          }
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1943,
+        "name": "阿布马里",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Payeng Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.2627139,
+        "longitude": 94.1170031
+      },
+      "name": "Approximate nearby: Haring Kamsar",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Haring Kamsar",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Upper Subansiri",
+          "originalSubdistrict": "Payeng Circle",
+          "lgdDistrict": "Upper Subansiri",
+          "lgdSubdistrict": "Payeng Circle",
+          "bhuvanDistrict": "Upper Subansiri",
+          "bhuvanSubdistrict": "Payeng"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263003",
+          "villageName": "Haring Kamsar",
+          "stateCode": "12",
+          "district": "Upper Subansiri",
+          "subdistrict": "Payeng Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "408764",
+          "HAB_NAME": "Haring Kamsar",
+          "lat": 28.263116,
+          "lon": 94.117771,
+          "distance_metres": 87
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Haring Kamsar",
+          "district": "Upper Subansiri",
+          "subdistrict": "Payeng",
+          "queryLat": 28.2627139,
+          "queryLon": 94.1170031,
+          "screenshot": "1943-bhuvan-review.png",
+          "screenshotSha256": "1fbcbed2554be69fee8b7a89629ae284820f524f3dbef5f7c39e986657b00875",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan: Taliha Tato Road, Haring Kamsar, Payeng, Upper Subansiri District, Arunachal Pradesh, PIN 791122 (India); POI blank. Maps of India lists Haring Kamsar (Census 263003) at 28.2562,94.1163; geographically separated from original, distance not calculated. Exact identity unconfirmed.",
+          "otherReportedPoint": {
+            "latitude": 28.2562,
+            "longitude": 94.1163,
+            "distanceMetres": 728,
+            "source": "Bhuvan reverse geocode; https://www.mapsofindia.com/villages/arunachal-pradesh/upper-subansiri/payeng-circle/haring-kamsar.html",
+            "locationIdentityVerified": false
+          }
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1964,
+        "name": "柯委",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7183921,
+        "longitude": 95.8681743
+      },
+      "name": "Approximate nearby: Youron",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Youron",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "User approved eligible Bhuvan candidates as approximate labels. The observed reverse address, LGD village roster and close PMGSY point support a nearby settlement, not exact feature identity. Other reported coordinates are not interchangeable with the pinned PMGSY point. District and circle metadata are preserved.",
+        "administrativeReview": {
+          "originalDistrict": "Dibang Valley",
+          "originalSubdistrict": "Anini Circle",
+          "lgdDistrict": "Dibang Valley",
+          "lgdSubdistrict": "Anini",
+          "bhuvanDistrict": "Dibang Valley",
+          "bhuvanSubdistrict": "Anini"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "265949",
+          "villageName": "Youron",
+          "stateCode": "12",
+          "district": "Dibang Valley",
+          "subdistrict": "Anini"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1111771",
+          "HAB_NAME": "Yuron",
+          "lat": 28.718055,
+          "lon": 95.866944,
+          "distance_metres": 126
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Yuron",
+          "district": "Dibang Valley",
+          "subdistrict": "Anini",
+          "queryLat": 28.7183921,
+          "queryLon": 95.8681743,
+          "screenshot": "1964-bhuvan-review.png",
+          "screenshotSha256": "7fca3158fbd8d90785545634b37baa72370657beca58e36e2d491e67a89157d9",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address: Anini Main Road, Yuron, Anini, Dibang Valley District, Arunachal Pradesh, Pin-792101 (India). POI blank. Maps of India lists Yuron village (Census 265949) at 28.7299 N, 95.8815 E, geographically separated from the input point. Coordinate accuracy and settlement identity at the input point are uncertain; distance not calculated. Map tiles partly failed.",
+          "otherReportedPoint": {
+            "latitude": 28.7299,
+            "longitude": 95.8815,
+            "distanceMetres": 1824,
+            "source": "Bhuvan reverse geocode; https://www.mapsofindia.com/villages/arunachal-pradesh/dibang-valley/anini-circle/yuron.html",
+            "locationIdentityVerified": false
+          }
+        },
+        "userApprovedCircleDifference": true
+      }
     }
   ]
 }

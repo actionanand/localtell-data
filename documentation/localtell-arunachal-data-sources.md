@@ -1,6 +1,6 @@
 # Arunachal Pradesh — data sources, downloads and verification
 
-Checkpoint: **27 December 2026**. This inventory records the resources used in the LocalTell Arunachal Pradesh English-name correction (v3 → v4) and the subsequent non-release v5 geographic enrichment and fallback review. It lists historical download locations and recorded snapshot checksums, not a guarantee that external downloads will remain available. No personal workstation paths, credentials or raw third-party data are included.
+Checkpoint: **27 December 2026**. The downloaded live manifest confirms Arunachal Pradesh is still published at version 3; version 4 is a tested local intermediate candidate only. This inventory records the resources used in the LocalTell Arunachal Pradesh English-name correction (v3 → v4) and the subsequent non-release v5 geographic enrichment and fallback review. It lists historical download locations and recorded snapshot checksums, not a guarantee that external downloads will remain available. No personal workstation paths, credentials or raw third-party data are included.
 
 See the [complete administrative-area coordinate register](localtell-arunachal-administrative-fallbacks.md), the [name correction guide](localtell-arunachal-name-review.md) and the [geographic enrichment guide](localtell-arunachal-geographic-enrichment.md) for the decisions, thresholds and detailed results.
 
@@ -103,4 +103,4 @@ Latest review: **2,786 records** (2,581 ordinary named, 32 approximate, 173 admi
 - LGD is administrative roster corroboration; retain source/version and check terms for the chosen mirror. The UDISE+ coordinate mirror is contextual; its redistribution permissions are not assumed.
 - [TRAI website policy](https://www.trai.gov.in/website-policy) is recorded for reproduction restrictions; the reviewed candidate uses existing permitted reference coordinates and derived comparison evidence instead of reproducing the annexure. Bhuvan/BharatMaps map observations are contextual evidence only; no raw map imagery or bulk data is included.
 
-This is a documentation checkpoint, not a license grant, field survey or release authorization. Source terms and source independence still need to be checked before production v5 release. Published AR v4 and other packs are unchanged.
+This is a documentation checkpoint, not a license grant, field survey or release authorization. Source terms and source independence still need to be checked before production v5 release. Published AR v3 and other packs are unchanged; no v4 or v5 release has been uploaded.

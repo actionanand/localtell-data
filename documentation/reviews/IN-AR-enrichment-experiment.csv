@@ -1,0 +1,1590 @@
+id,name,latitude,longitude,district,sub_district,lgdVillageCode,pmgsyHabitationId,nearestPreviousId,nearestPreviousDistanceMetres,reviewStatus
+2563,Muchut,27.71047,91.71806,Tawang district,Zemithang Circle,261381,719611,38,192.41,experimental_not_field_verified
+2564,Khobleteng,27.61806,91.68986,Tawang district,Zemithang Circle,261387,558387,2073,2354.56,experimental_not_field_verified
+2565,Tebo,27.61624,91.70804,Tawang district,Zemithang Circle,261389,1335550,42,787.91,experimental_not_field_verified
+2566,Hanggang,27.63304,91.71983,Tawang district,Zemithang Circle,261390,313533,41,685.02,experimental_not_field_verified
+2567,Thikshi,27.60463,91.66097,Tawang district,Zemithang Circle,261391,1050086,1586,1290.0,experimental_not_field_verified
+2568,Khebleteng,27.65354,91.72506,Tawang district,Zemithang Circle,261393,1334560,1675,791.55,experimental_not_field_verified
+2569,New Lumla,27.53103,91.71269,Tawang district,Lumla Circle,261397,1335551,1990,159.45,experimental_not_field_verified
+2570,Pharmey,27.52984,91.72181,Tawang district,Lumla Circle,261404,849203,1990,830.1,experimental_not_field_verified
+2571,Khuminthang,27.52995794546428,91.72899717116523,Tawang district,Lumla Circle,261405,561472,60,1505.03,experimental_not_field_verified
+2572,Dugumba,27.51993868967406,91.7183035614289,Tawang district,Lumla Circle,261406,313975,1683,828.27,experimental_not_field_verified
+2573,Gyangong Ani Gompa,27.60042778,91.85238611,Tawang district,Tawang Circle,261445,389643,1467,1200.01,experimental_not_field_verified
+2574,8 K.M. Labour Camp,27.60742222,91.86638611,Tawang district,Tawang Circle,261446,7005,1686,339.31,experimental_not_field_verified
+2575,Changprong,27.57563333,91.86421389,Tawang district,Tawang Circle,261457,204861,29,828.29,experimental_not_field_verified
+2576,Jamyang Choikorling Gonpa,27.57204722,91.86848889,Tawang district,Tawang Circle,261459,1335564,29,614.0,experimental_not_field_verified
+2577,Bigha,27.57399444,91.86966111,Tawang district,Tawang Circle,261460,161369,31,800.37,experimental_not_field_verified
+2578,Maidung,27.57333056,91.87628889,Tawang district,Tawang Circle,261462,651846,32,808.82,experimental_not_field_verified
+2579,Bumteng,27.573375,91.88076389,Tawang district,Tawang Circle,261463,1335561,32,717.98,experimental_not_field_verified
+2580,Labour Camp,27.57181111,91.87413889,Tawang district,Tawang Circle,261467,1335567,32,1061.8,experimental_not_field_verified
+2581,Blemleng,27.565475,91.88239722,Tawang district,Tawang Circle,261468,170943,2116,1176.95,experimental_not_field_verified
+2582,Bemathang Gonpa,27.57370278,91.83973333,Tawang district,Tawang Circle,261474,1335560,1685,996.77,experimental_not_field_verified
+2583,Chala Gonpa,27.57788611,91.84018611,Tawang district,Tawang Circle,261475,1335562,1685,1040.04,experimental_not_field_verified
+2584,Lamrong,27.56821944,91.84856667,Tawang district,Tawang Circle,261476,620111,28,268.02,experimental_not_field_verified
+2585,Nodo,27.55604444,91.869525,Tawang district,Tawang Circle,261479,788114,29,1454.47,experimental_not_field_verified
+2586,Saikhar,27.557925,91.84563889,Tawang district,Tawang Circle,261482,937553,825,152.71,experimental_not_field_verified
+2587,Gridar Gonpa,27.56611667,91.83923333,Tawang district,Tawang Circle,261483,1335563,825,988.57,experimental_not_field_verified
+2588,Gyada,27.55599167,91.84391389,Tawang district,Tawang Circle,261484,389575,825,267.08,experimental_not_field_verified
+2589,Yusum,27.55743889,91.85796944,Tawang district,Tawang Circle,261486,1111825,1684,698.55,experimental_not_field_verified
+2590,Yuesa Gonpa,27.58148056,91.805475,Tawang district,Tawang Circle,261491,1335570,2117,782.28,experimental_not_field_verified
+2591,Khartoot,27.58141667,91.88885556,Tawang district,Tawang Circle,261503,550099,2114,360.44,experimental_not_field_verified
+2592,Khinmey,27.59726944,91.88877778,Tawang district,Tawang Circle,261506,557457,1687,909.67,experimental_not_field_verified
+2593,Paidhar,27.56963889,91.88661944,Tawang district,Tawang Circle,261509,805855,2116,554.66,experimental_not_field_verified
+2594,Yubu,27.58191944,91.89356944,Tawang district,Tawang Circle,261512,1111734,2115,180.23,experimental_not_field_verified
+2595,Namet,27.59070833,91.89894444,Tawang district,Kitpi Circle,261524,755129,1687,343.59,experimental_not_field_verified
+2596,Khromten Gonpa,27.61604444,91.90800556,Tawang district,Kitpi Circle,261525,1335576,1687,2786.3,experimental_not_field_verified
+2597,Jyarmang Ani Gonpa,27.60798611,91.9053,Tawang district,Kitpi Circle,261526,1335575,1687,1861.88,experimental_not_field_verified
+2598,Langputse,27.57541111,91.90842778,Tawang district,Kitpi Circle,261530,620641,1688,606.88,experimental_not_field_verified
+2599,Tarmang Gonpa,27.59510556,91.90641667,Tawang district,Kitpi Circle,261531,1335572,1687,983.48,experimental_not_field_verified
+2600,Themkhar,27.57068056,91.90550556,Tawang district,Kitpi Circle,261535,1048751,1688,377.55,experimental_not_field_verified
+2601,Audung,27.57293056,91.89733333,Tawang district,Kitpi Circle,261537,52952,1688,543.17,experimental_not_field_verified
+2602,Shernup,27.56469722,91.90541111,Tawang district,Kitpi Circle,261542,980867,1688,970.14,experimental_not_field_verified
+2603,Kralling,27.56600833,91.918775,Tawang district,Kitpi Circle,261544,589457,1465,954.89,experimental_not_field_verified
+2604,Soma,27.56007778,91.91250556,Tawang district,Kitpi Circle,261546,1003851,1465,971.48,experimental_not_field_verified
+2605,Bragyap,27.57501667,91.91228333,Tawang district,Kitpi Circle,261548,1335574,1688,954.4,experimental_not_field_verified
+2606,Thongmin Gonpa,27.58519444,91.91248333,Tawang district,Kitpi Circle,261549,1052717,1688,1645.08,experimental_not_field_verified
+2607,Boimkang,27.57031111,91.92527778,Tawang district,Kitpi Circle,261550,1335573,33,560.65,experimental_not_field_verified
+2608,Khardung,27.56100833,91.90881111,Tawang district,Kitpi Circle,261551,548230,1465,1349.97,experimental_not_field_verified
+2609,Lhoudung,27.57648,91.93637,Tawang district,Lhou Circle,261561,625846,2162,469.17,experimental_not_field_verified
+2610,Brukpaleng,27.58137,91.93723,Tawang district,Lhou Circle,261568,182414,2162,1018.51,experimental_not_field_verified
+2611,Jobrang,27.58241,91.9362,Tawang district,Lhou Circle,261573,467659,2162,1118.97,experimental_not_field_verified
+2612,Dungkhar,27.57424,91.9375,Tawang district,Lhou Circle,261581,317178,2162,304.49,experimental_not_field_verified
+2613,Dungshingmang,27.50029,91.72555,Tawang district,Bongkhar Circle,261600,1335526,1515,963.56,experimental_not_field_verified
+2614,Kharungmet,27.50744,91.74104,Tawang district,Bongkhar Circle,261602,1335527,1517,339.36,experimental_not_field_verified
+2615,Thangarkharung,27.50878,91.74766,Tawang district,Bongkhar Circle,261603,1335528,1517,331.93,experimental_not_field_verified
+2616,Sarong,27.63014,91.95471,Tawang district,Thingbu Circle,261606,1335457,1469,517.98,experimental_not_field_verified
+2617,Singkhartung,27.3508,92.2738,West Kameng,Dirang ADC,261618,1335118,1491,865.68,experimental_not_field_verified
+2618,Barchipam,27.328738,92.248617,West Kameng,Dirang ADC,261620,100950,1491,2790.53,experimental_not_field_verified
+2619,Dumpang,27.319,92.24,West Kameng,Dirang ADC,261621,1335103,1492,3935.35,experimental_not_field_verified
+2620,Dowangba,27.3127,92.2539,West Kameng,Dirang ADC,261622,1335102,1491,3823.48,experimental_not_field_verified
+2621,Merakmu,27.2916,92.2582,West Kameng,Dirang ADC,261623,1335109,206,1960.82,experimental_not_field_verified
+2622,Maithang,27.2865,92.2297,West Kameng,Dirang ADC,261627,1335108,206,3057.31,experimental_not_field_verified
+2623,Richilu,27.3248,92.2588,West Kameng,Dirang ADC,261633,1335116,1491,2413.21,experimental_not_field_verified
+2624,Namthung,27.379324,92.272523,West Kameng,Dirang ADC,261636,755350,369,2728.84,experimental_not_field_verified
+2625,Barsher,27.375,92.2624,West Kameng,Dirang ADC,261638,1335091,1696,1870.94,experimental_not_field_verified
+2626,Ranangsher,27.3672,92.2628,West Kameng,Dirang ADC,261639,1335115,1696,2154.02,experimental_not_field_verified
+2627,Abi-Nujamsa,27.3692,92.2514,West Kameng,Dirang ADC,261640,1335084,1696,1104.39,experimental_not_field_verified
+2628,Yewang(Jyoti Nagar),27.3632,92.2357,West Kameng,Dirang ADC,261643,1335120,1494,592.56,experimental_not_field_verified
+2629,Lish Gompalok,27.3796,92.2146,West Kameng,Dirang ADC,261645,1335107,1697,850.88,experimental_not_field_verified
+2630,Lungrom,27.392289,92.182243,West Kameng,Dirang ADC,261648,633877,196,1633.09,experimental_not_field_verified
+2631,Rolamjor,27.4119,92.13,West Kameng,Dirang ADC,261654,1335117,2027,821.26,experimental_not_field_verified
+2632,Jangdong,27.4406,92.1086,West Kameng,Dirang ADC,261660,1335105,36,1770.17,experimental_not_field_verified
+2633,Dundri,27.424444,92.116389,West Kameng,Dirang ADC,261661,316638,54,870.14,experimental_not_field_verified
+2634,Phomdong,27.404,92.2116,West Kameng,Dirang ADC,261665,1335114,1520,1582.41,experimental_not_field_verified
+2635,Nishithang,27.4046,92.2076,West Kameng,Dirang ADC,261666,1335111,52,1516.12,experimental_not_field_verified
+2636,Ditting,27.4532,92.3181,West Kameng,Dirang ADC,261674,1335101,1993,1799.22,experimental_not_field_verified
+2637,Nungshingpam,27.4234,92.3278,West Kameng,Dirang ADC,261677,1335112,413,1033.43,experimental_not_field_verified
+2638,Lachang,27.421667,92.2975,West Kameng,Dirang ADC,261679,611335,413,2131.68,experimental_not_field_verified
+2639,Khalibok,27.39,92.299167,West Kameng,Dirang ADC,261682,542233,369,2677.38,experimental_not_field_verified
+2640,Warjung,27.2946,92.3974,West Kameng,Dirang ADC,261691,1335119,47,512.97,experimental_not_field_verified
+2641,Baichula,27.2417,92.2483,West Kameng,Dirang ADC,261696,1335086,1699,1332.04,experimental_not_field_verified
+2642,Dungmanbaha,27.2404,92.2318,West Kameng,Dirang ADC,261697,1335104,1699,763.17,experimental_not_field_verified
+2643,Panchavati,27.363016,92.348956,West Kameng,Thembang Circle,261705,815146,2562,2796.74,experimental_not_field_verified
+2644,Gonthung,27.378611,92.381389,West Kameng,Thembang Circle,261707,370942,1692,297.47,experimental_not_field_verified
+2645,Chandar,27.382654,92.342978,West Kameng,Thembang Circle,261710,201945,1691,3077.24,experimental_not_field_verified
+2646,Daspam,27.3511,92.4285,West Kameng,Thembang Circle,261711,1335098,1693,1535.32,experimental_not_field_verified
+2647,Sabang,27.4387,92.748,Bichom,Nafra EAC,261715,1335413,1537,1430.78,experimental_not_field_verified
+2648,West Sachung,27.4276,92.6424,Bichom,Nafra EAC,261716,1335415,1757,1647.91,experimental_not_field_verified
+2649,Najangpong,27.4192519,92.6414147,Bichom,Nafra EAC,261719,1335412,1757,715.75,experimental_not_field_verified
+2650,Sanchipam,27.4055556,92.5841667,Bichom,Nafra EAC,261723,947896,1566,3431.43,experimental_not_field_verified
+2651,Kaborang,27.4483,92.5225,Bichom,Nafra EAC,261726,1335410,1538,1135.17,experimental_not_field_verified
+2652,Wothung,27.4900269,92.5256303,Bichom,Nafra EAC,261729,1105576,1567,1723.02,experimental_not_field_verified
+2653,Dishing,27.4668211,92.5026583,Bichom,Nafra EAC,261731,304120,1567,2013.41,experimental_not_field_verified
+2654,Nachilang,27.3678,92.5278,Bichom,Nafra EAC,261740,1335411,1557,849.68,experimental_not_field_verified
+2655,Duthang(Kira Farm),27.3425,92.4728,Bichom,Nafra EAC,261744,1335409,2167,481.77,experimental_not_field_verified
+2656,Pedung (New Bomdila),27.2571372,92.4056328,West Kameng,Bomdila HQ,261746,844141,1490,1584.04,experimental_not_field_verified
+2657,Chingi,27.1007769,92.1058333,West Kameng,Kalaktang ADC,261748,225169,357,1202.43,experimental_not_field_verified
+2658,Sumdrung,27.1391667,92.0613889,West Kameng,Kalaktang ADC,261750,1016870,1884,2633.23,experimental_not_field_verified
+2659,Brokpalangchen,27.0857864,92.0933736,West Kameng,Kalaktang ADC,261751,182378,2096,1880.17,experimental_not_field_verified
+2660,Boha,27.0317469,92.1687558,West Kameng,Kalaktang ADC,261756,172710,1762,2399.37,experimental_not_field_verified
+2661,Weizer,27.063,92.1291,West Kameng,Kalaktang ADC,261757,1104345,2099,1475.1,experimental_not_field_verified
+2662,Ankalin Pwd/Rwd Labour Camp,27.0361,92.1284,West Kameng,Kalaktang ADC,261759,39781,1763,391.33,experimental_not_field_verified
+2663,Lazala Gompa,27.1803883,92.1848736,West Kameng,Kalaktang ADC,261765,624617,1534,190.7,experimental_not_field_verified
+2664,Kalaktang Village,27.1111111,92.1208333,West Kameng,Kalaktang ADC,261769,486406,357,708.09,experimental_not_field_verified
+2665,Mushaksing,27.1695,92.3214,West Kameng,Shergaon Circle,261776,731503,1519,170.68,experimental_not_field_verified
+2666,Rowta,26.9614,92.2258,West Kameng,Shergaon Circle,261777,926556,1764,7355.55,experimental_not_field_verified
+2667,Demachang,26.963,92.2246,West Kameng,Shergaon Circle,261780,1335387,1764,7229.12,experimental_not_field_verified
+2668,Dakahng (Dangshang ),27.1797,92.4001,West Kameng,Rupa SDO,261784,1335386,351,1299.06,experimental_not_field_verified
+2669,Aktam -Thungre,27.1467,92.3825,West Kameng,Rupa SDO,261785,1335383,355,2550.52,experimental_not_field_verified
+2670,Chillipam,27.1846,92.3834,West Kameng,Rupa SDO,261786,223583,355,2200.58,experimental_not_field_verified
+2671,Boock,27.1972,92.3874,West Kameng,Rupa SDO,261787,1335384,178,1437.22,experimental_not_field_verified
+2672,Lumbaktang,27.1864386,92.3604367,West Kameng,Rupa SDO,261788,633610,1518,3113.21,experimental_not_field_verified
+2673,Membachur,27.2020517,92.2907883,West Kameng,Rupa SDO,261789,698065,1533,1831.33,experimental_not_field_verified
+2674,Garbow,27.2161,92.3399,West Kameng,Rupa SDO,261791,1335394,1505,151.12,experimental_not_field_verified
+2675,Zekmasu Thekan,27.2031,92.3898,West Kameng,Rupa SDO,261792,1335401,178,995.77,experimental_not_field_verified
+2676,Dikshipam,27.2219881,92.3237203,West Kameng,Rupa SDO,261797,302558,1505,1657.22,experimental_not_field_verified
+2677,Gachambow,27.2082,92.3785,West Kameng,Rupa SDO,261798,1335393,178,2162.85,experimental_not_field_verified
+2678,Runchungpam,27.1871,92.478,West Kameng,Singchung ADC,261807,1335463,2188,893.29,experimental_not_field_verified
+2679,Tenga Market,27.21194444,92.46555556,West Kameng,Singchung ADC,261808,1040226,179,679.37,experimental_not_field_verified
+2680,Tenga Village,27.1977,92.5006,West Kameng,Singchung ADC,261809,1040234,2187,1112.57,experimental_not_field_verified
+2681,Dahung,27.2193,92.4943,West Kameng,Singchung ADC,261815,241847,2097,980.69,experimental_not_field_verified
+2682,Dikhiyung,27.2249,92.4924,West Kameng,Singchung ADC,261816,1335459,2097,1511.91,experimental_not_field_verified
+2683,Dahung River Side-I,27.21347361,92.49494361,West Kameng,Singchung ADC,261817,241844,2097,822.19,experimental_not_field_verified
+2684,Dahung River Side-Ii,27.2196,92.4983,West Kameng,Singchung ADC,261818,241845,2097,682.76,experimental_not_field_verified
+2685,Ita Village,27.2036,92.5165,West Kameng,Singchung ADC,261819,1335461,2097,1848.47,experimental_not_field_verified
+2686,Dahung River Side-Ii (Hemoibung),27.20916667,92.50638889,West Kameng,Singchung ADC,261820,241846,2097,741.89,experimental_not_field_verified
+2687,14 Brtf Labour Camp,27.20751361,92.48281528,West Kameng,Singchung ADC,261822,2453,354,837.85,experimental_not_field_verified
+2688,Tenga Ledge,27.205,92.47638889,West Kameng,Singchung ADC,261823,1040225,354,364.76,experimental_not_field_verified
+2689,Sachida,27.308241,92.570738,West Kameng,Singchung ADC,261831,930934,1540,2271.98,experimental_not_field_verified
+2690,Maraka,27.269806,92.660897,West Kameng,Jamiri Circle,261834,679122,1755,1803.64,experimental_not_field_verified
+2691,Jamiri Village,27.2047,92.59,West Kameng,Jamiri Circle,261838,449422,1536,264.12,experimental_not_field_verified
+2692,Jamiri H.Q.,27.19944444,92.57416667,West Kameng,Jamiri Circle,261839,449420,90,603.96,experimental_not_field_verified
+2693,Dedza,27.20170778,92.56634583,West Kameng,Jamiri Circle,261840,257105,90,307.56,experimental_not_field_verified
+2694,Ramdagania,27.26972222,92.73972222,West Kameng,Thrizino ADC,261847,901543,2144,3787.12,experimental_not_field_verified
+2695,Diripam,27.285994,92.667266,West Kameng,Thrizino ADC,261850,1335460,1755,3339.6,experimental_not_field_verified
+2696,Baliphoo,27.31323806,92.76847611,West Kameng,Thrizino ADC,261851,81893,167,208.11,experimental_not_field_verified
+2697,Dizangania,27.36061139,92.7848,West Kameng,Thrizino ADC,261855,304636,562,4719.94,experimental_not_field_verified
+2698,Pharizin,27.3342,92.7269,West Kameng,Thrizino ADC,261858,849190,1545,1192.84,experimental_not_field_verified
+2699,Giziri,27.34403333,92.74866917,West Kameng,Thrizino ADC,261859,363147,166,744.52,experimental_not_field_verified
+2700,Thessa,27.3117,92.6834,West Kameng,Thrizino ADC,261864,1049703,1542,411.48,experimental_not_field_verified
+2701,Tippi,27.0308225,92.61143083,West Kameng,Bhalukpong EAC,261868,1059251,93,432.01,experimental_not_field_verified
+2702,Sessa,27.10725556,92.52569722,West Kameng,Bhalukpong EAC,261870,973503,95,6581.97,experimental_not_field_verified
+2703,Deputa,26.986,92.6373,West Kameng,Bhalukpong EAC,261871,1335458,3,3086.26,experimental_not_field_verified
+2704,Upper Bhalukpong Hq,27.0146,92.6375,West Kameng,Bhalukpong EAC,261872,1076324,3,193.99,experimental_not_field_verified
+2705,Balemu H.Q.,26.9148,92.1251,West Kameng,Balemu Circle,261883,80376,194,276.12,experimental_not_field_verified
+2706,Balemu Village,26.9149,92.1269,West Kameng,Balemu Circle,261884,80377,194,172.15,experimental_not_field_verified
+2707,1700 Chain Pwd Camp,26.9367,92.1339,West Kameng,Balemu Circle,261885,882825,194,2350.23,experimental_not_field_verified
+2708,Painaktang,26.9174,92.1245,West Kameng,Balemu Circle,261887,813913,194,289.51,experimental_not_field_verified
+2709,Kharumali,26.9574,92.1285,West Kameng,Balemu Circle,261888,1335398,1764,2448.55,experimental_not_field_verified
+2710,1300 Chain Pwd Camp,26.9633,92.1413,West Kameng,Balemu Circle,261889,882824,1764,1046.89,experimental_not_field_verified
+2711,Amartala Pwd Camp,26.9511,92.1427,West Kameng,Balemu Circle,261891,29159,1764,1783.14,experimental_not_field_verified
+2712,Yollongripam,26.9588,92.1736,West Kameng,Balemu Circle,261892,1111676,1764,2277.78,experimental_not_field_verified
+2713,Jolly,27.0091624908163,93.0397376762177,Pakke-Kessang,Seijosa,261897,1333583,1771,1078.26,experimental_not_field_verified
+2714,Goloso(Forest) Camp,26.9998757402963,93.0401222318222,Pakke-Kessang,Seijosa,261900,1333576,1771,216.0,experimental_not_field_verified
+2715,A - 1 Block,26.9783993440235,93.0262537165296,Pakke-Kessang,Seijosa,261901,1336706,564,2610.17,experimental_not_field_verified
+2716,A - 2 Block,26.9829769972541,93.028468076917,Pakke-Kessang,Seijosa,261902,1333561,1771,2313.15,experimental_not_field_verified
+2717,A - 3 Block,26.9940650175926,93.0374963822192,Pakke-Kessang,Seijosa,261903,1333562,1771,789.96,experimental_not_field_verified
+2718,Bali Basti,26.9766666666667,93.0216666666667,Pakke-Kessang,Seijosa,261904,1333564,564,2210.1,experimental_not_field_verified
+2719,Niti Darlong,26.9348256934362,92.9896623968547,Pakke-Kessang,Seijosa,261906,1333600,564,3445.85,experimental_not_field_verified
+2720,West Dekorai,26.9382648037711,92.9781730598406,Pakke-Kessang,Seijosa,261908,1333622,564,4019.07,experimental_not_field_verified
+2721,Monai,26.9252777777778,93.0069444444444,Pakke-Kessang,Seijosa,261909,1336713,564,3780.18,experimental_not_field_verified
+2722,Namorah,26.9417848891373,93.1818514006599,Pakke-Kessang,Dissing-Passo,261918,1333598,1924,6700.45,experimental_not_field_verified
+2723,Dikal Mukh Forest Beat,26.9539892203435,93.2545124616285,Pakke-Kessang,Dissing-Passo,261921,1333573,1924,8835.02,experimental_not_field_verified
+2724,Sangdu,26.9613973439347,93.1635061091301,Pakke-Kessang,Dissing-Passo,261925,1336714,1770,4469.91,experimental_not_field_verified
+2725,Lasum Pathe,26.9946251840933,93.1550288522328,Pakke-Kessang,Dissing-Passo,261926,1333588,1770,850.26,experimental_not_field_verified
+2726,New Lasum Pathe,26.9970761208536,93.131075099962,Pakke-Kessang,Dissing-Passo,261927,1336712,1770,1707.84,experimental_not_field_verified
+2727,Passo,26.9867690942195,93.1590533288643,Pakke-Kessang,Dissing-Passo,261932,1333606,1770,1753.99,experimental_not_field_verified
+2728,Along Topte,27.1594444444444,93.1844444444445,Pakke-Kessang,Pakke Kessang,261933,1333563,1775,2564.95,experimental_not_field_verified
+2729,Lodoso,27.1882571096074,93.2974922860363,Pakke-Kessang,Pakke Kessang,261936,1336710,1776,2545.25,experimental_not_field_verified
+2730,Keko,27.1630555555556,93.1936111111111,Pakke-Kessang,Pakke Kessang,261937,1333584,459,2706.81,experimental_not_field_verified
+2731,Munglong,27.1605555555556,93.2113888888889,Pakke-Kessang,Pakke Kessang,261938,1333595,459,926.32,experimental_not_field_verified
+2732,Suchung,27.1408333333333,93.1430555555556,Pakke-Kessang,Pakke Kessang,261941,1333612,1775,2123.64,experimental_not_field_verified
+2733,Seramso,27.1641666666667,93.23,Pakke-Kessang,Pakke Kessang,261942,1336720,459,1063.1,experimental_not_field_verified
+2734,Taoso,27.1747222222222,93.2483333333333,Pakke-Kessang,Pakke Kessang,261943,1333613,1776,2656.48,experimental_not_field_verified
+2735,Zeraso,27.1769444444444,93.2494444444445,Pakke-Kessang,Pakke Kessang,261944,1333624,1776,2446.47,experimental_not_field_verified
+2736,Longpong,27.1847222222222,93.27,Pakke-Kessang,Pakke Kessang,261946,1333589,1776,249.98,experimental_not_field_verified
+2737,Khodaso,27.1819444444444,93.2833333333333,Pakke-Kessang,Pakke Kessang,261950,1333586,1776,1231.62,experimental_not_field_verified
+2738,I.A.Y Village,27.165,93.2263888888889,Pakke-Kessang,Pakke Kessang,261952,1333581,459,839.17,experimental_not_field_verified
+2739,Pakro,27.2419444444444,93.0644444444444,Pakke-Kessang,Pizirang(Veo),261960,1333602,1504,3493.41,experimental_not_field_verified
+2740,Yarte Pobe,27.2177777777778,93.0805555555555,Pakke-Kessang,Pizirang(Veo),261963,1333623,1504,4836.35,experimental_not_field_verified
+2741,Rasi,27.3106516806808,93.1724159202683,Pakke-Kessang,Pizirang(Veo),261965,1333609,1502,161.34,experimental_not_field_verified
+2742,Laluwapa,27.2630555555556,93.0891666666667,Pakke-Kessang,Pizirang(Veo),261967,1336718,563,505.56,experimental_not_field_verified
+2743,Pajewa,27.2683333333333,93.0944444444444,Pakke-Kessang,Pizirang(Veo),261968,1336715,563,642.28,experimental_not_field_verified
+2744,Taroyar,27.2580555555556,93.0683333333333,Pakke-Kessang,Pizirang(Veo),261971,1333616,563,2210.13,experimental_not_field_verified
+2745,Hote Veo,27.3125,93.2044444444444,Pakke-Kessang,Pizirang(Veo),261976,1333580,1502,3073.79,experimental_not_field_verified
+2746,Pankar,27.413738,92.823228,East Kameng,Richukrong Circle,261993,860995,1555,2335.59,experimental_not_field_verified
+2747,Bana Village,27.282559,92.890454,East Kameng,Richukrong Circle,262003,86319,2155,1054.88,experimental_not_field_verified
+2748,Yashing,27.284495,92.863936,East Kameng,Richukrong Circle,262006,1109660,1556,843.53,experimental_not_field_verified
+2749,Mongrang,27.406218,92.825915,East Kameng,Richukrong Circle,262010,714017,1555,1675.06,experimental_not_field_verified
+2750,Arundaya Model Village,27.354775,93.03656,East Kameng,Seppa HQ,262016,1336662,172,653.1,experimental_not_field_verified
+2751,Tata Tara,27.329113,93.052883,East Kameng,Seppa HQ,262018,1035338,172,3581.2,experimental_not_field_verified
+2752,Kakukao,27.347249,93.070052,East Kameng,Seppa HQ,262020,485422,172,3207.21,experimental_not_field_verified
+2753,Enchuyar Taku,27.328767,93.064962,East Kameng,Seppa HQ,262021,1411714,172,4171.53,experimental_not_field_verified
+2754,Wessang,27.321362,93.019466,East Kameng,Seppa HQ,262025,1104391,1554,1736.96,experimental_not_field_verified
+2755,Pampoli,27.3189933400075,93.0050961007135,East Kameng,Seppa HQ,262027,813585,1554,2183.85,experimental_not_field_verified
+2756,Fengche,27.322006,92.960334,East Kameng,Seppa HQ,262032,330479,1506,2274.07,experimental_not_field_verified
+2757,Champing,27.278352,92.922622,East Kameng,Seppa HQ,262033,199234,1507,3319.45,experimental_not_field_verified
+2758,Neking,27.299197,92.962403,East Kameng,Seppa HQ,262035,777065,1506,1307.46,experimental_not_field_verified
+2759,Kotto,27.303347,92.994751,East Kameng,Seppa HQ,262036,588046,1554,2659.39,experimental_not_field_verified
+2760,Neping,27.298122,92.95192,East Kameng,Seppa HQ,262059,778172,1506,639.91,experimental_not_field_verified
+2761,12th Mile Camp,27.457694,93.023281,East Kameng,Seppa HQ,262063,2286,609,1406.57,experimental_not_field_verified
+2762,Nyari Welly Model Village,27.375704,93.043174,East Kameng,Seppa HQ,262064,793028,172,1828.5,experimental_not_field_verified
+2763,Tara,27.5594685216182,92.9550958978891,East Kameng,Bameng ADC,262096,1032982,327,1894.33,experimental_not_field_verified
+2764,Pakke Camp,27.5631218770441,92.9785325854712,East Kameng,Bameng ADC,262099,807808,1709,2143.74,experimental_not_field_verified
+2765,Lorrah,27.5332716943226,92.9992754949361,East Kameng,Bameng ADC,262101,632038,391,2939.03,experimental_not_field_verified
+2766,18th Mile Camp,27.514821678889,93.0009570778392,East Kameng,Bameng ADC,262103,2990,397,1458.51,experimental_not_field_verified
+2767,Hamkia Camp,27.4997849572064,93.0146701574649,East Kameng,Bameng ADC,262104,1336611,397,1220.04,experimental_not_field_verified
+2768,Khora,27.5703510850721,93.0028245553878,East Kameng,Bameng ADC,262106,559881,1709,2761.3,experimental_not_field_verified
+2769,Loru Camp,27.576890748696,93.0030112375254,East Kameng,Bameng ADC,262107,1336607,1709,2508.76,experimental_not_field_verified
+2770,Emboriang,27.5161622424649,92.9207852293947,East Kameng,Bameng ADC,262112,324723,399,1590.17,experimental_not_field_verified
+2771,Gidi Sullung,27.4840581383329,92.8963660301804,East Kameng,Bameng ADC,262114,361526,399,2806.42,experimental_not_field_verified
+2772,Laja Sullung,27.5396192289611,92.8290664363568,East Kameng,Bameng ADC,262115,1336612,1546,1838.38,experimental_not_field_verified
+2773,Tallo,27.5137378332905,92.9780510451083,East Kameng,Bameng ADC,262117,1029427,398,154.58,experimental_not_field_verified
+2774,Rengte-Wah,27.5357128941522,92.8937732916385,East Kameng,Bameng ADC,262121,921374,389,2976.6,experimental_not_field_verified
+2775,Paksa,27.5383846232443,92.8849011469526,East Kameng,Bameng ADC,262122,808135,1568,2750.6,experimental_not_field_verified
+2776,Taffo,27.5407354265715,92.8673698872169,East Kameng,Bameng ADC,262123,1025008,1546,2197.32,experimental_not_field_verified
+2777,Babey Camp,27.5323855316583,92.8497714089768,East Kameng,Bameng ADC,262126,1336583,1546,357.02,experimental_not_field_verified
+2778,Poube Sullung,27.551525783594,92.8745338644351,East Kameng,Bameng ADC,262127,864140,1568,1954.22,experimental_not_field_verified
+2779,Rigo Camp/Lorrah I.A.Y Vill.,27.5322007245932,92.9892381884746,East Kameng,Bameng ADC,262133,922745,398,2266.23,experimental_not_field_verified
+2780,Rigom,27.555285,93.11149,East Kameng,Pipu Dipu Circle,262136,922748,325,668.93,experimental_not_field_verified
+2781,Ladu Sullung,27.578163,93.150092,East Kameng,Pipu Dipu Circle,262138,612455,594,1689.56,experimental_not_field_verified
+2782,Kotte Camp,27.488503,93.064473,East Kameng,Pipu Dipu Circle,262149,587983,334,711.78,experimental_not_field_verified
+2783,Lozi,27.510923,93.069333,East Kameng,Pipu Dipu Circle,262150,632841,332,1724.87,experimental_not_field_verified
+2784,Horungwa,27.518385,93.08664,East Kameng,Pipu Dipu Circle,262151,425837,592,2222.86,experimental_not_field_verified
+2785,Hisa Plangta,27.452501,93.125875,East Kameng,Gyawe Purang Circle,262183,423977,336,1401.35,experimental_not_field_verified
+2786,Papiwa Sullung,27.452474,93.13209,East Kameng,Gyawe Purang Circle,262184,821709,331,1827.19,experimental_not_field_verified
+2787,Sangbia Camp,27.6090288650685,93.0334311006579,East Kameng,Khenawa Circle,262188,949222,616,1503.76,experimental_not_field_verified
+2788,Latum I.A.Y.Village (Sangbia),27.6271183152015,93.0390193914951,East Kameng,Khenawa Circle,262189,1336587,342,465.77,experimental_not_field_verified
+2789,Paffa,27.6027035521324,93.0589532826574,East Kameng,Khenawa Circle,262190,803941,342,3739.76,experimental_not_field_verified
+2790,Pabing,27.6226830315293,93.0237795575652,East Kameng,Khenawa Circle,262193,799122,560,858.59,experimental_not_field_verified
+2791,Pabua Pabing,27.6166747378106,93.0241347218541,East Kameng,Khenawa Circle,262194,1336609,560,741.74,experimental_not_field_verified
+2792,Langri I.A.Y.Village,27.6057566797659,93.013965548305,East Kameng,Khenawa Circle,262196,1336590,616,448.5,experimental_not_field_verified
+2793,Japu,27.6042185280569,93.0123369622192,East Kameng,Khenawa Circle,262197,1336606,616,653.71,experimental_not_field_verified
+2794,Pordung Sullung,27.6120787190597,92.9868873420691,East Kameng,Khenawa Circle,262198,862905,560,3019.79,experimental_not_field_verified
+2795,Rawa,27.6087552287049,92.9080640172523,East Kameng,Khenawa Circle,262200,917458,329,562.57,experimental_not_field_verified
+2796,Bodhi,27.627209,93.083166,East Kameng,Sawa Circle,262247,172019,614,2150.0,experimental_not_field_verified
+2797,Dhipu,26.96177498,93.53496851,Papum Pare,Balijan ADC,262278,294465,549,3946.33,experimental_not_field_verified
+2798,Dhipu Forest Camp,26.952361,93.539594,Papum Pare,Balijan ADC,262279,294466,549,4164.29,experimental_not_field_verified
+2799,Mob,26.95957976,93.52398612,Papum Pare,Balijan ADC,262281,1335010,549,2846.23,experimental_not_field_verified
+2800,Balijan Karbi,26.9710861599189,93.4985893663152,Papum Pare,Balijan ADC,262288,81515,549,2433.43,experimental_not_field_verified
+2801,Hollongi Forest Camp,26.97520385,93.62477608,Papum Pare,Balijan ADC,262291,425007,827,2765.47,experimental_not_field_verified
+2802,Hollongi Nishi,26.97420845,93.63408326,Papum Pare,Balijan ADC,262293,425009,434,2723.31,experimental_not_field_verified
+2803,Hollongi Karbi,26.96978789,93.61984102,Papum Pare,Balijan ADC,262294,425008,827,2243.66,experimental_not_field_verified
+2804,Chakma - V,26.97006796,93.63718311,Papum Pare,Balijan ADC,262296,194488,434,2477.42,experimental_not_field_verified
+2805,Chakma - VI,26.97278855,93.65574245,Papum Pare,Balijan ADC,262297,194489,434,628.12,experimental_not_field_verified
+2806,Chessa II ( Nyishi ),27.02395829,93.71196709,Papum Pare,Banderdewa Circle,262311,1335001,434,7383.91,experimental_not_field_verified
+2807,Vana Vigyan Kendra,27.02608715,93.72997885,Papum Pare,Banderdewa Circle,262312,1086958,434,8841.09,experimental_not_field_verified
+2808,C.F.Colony,27.09568,93.824181,Papum Pare,Banderdewa Circle,262334,1335181,1471,1463.98,experimental_not_field_verified
+2809,Forest Colony,27.098555,93.826341,Papum Pare,Banderdewa Circle,262337,1335169,1471,1163.53,experimental_not_field_verified
+2810,Banderdewa Dapo,27.105306,93.823553,Papum Pare,Banderdewa Circle,262339,1335171,1471,399.0,experimental_not_field_verified
+2811,Banderdewa Tani-I,27.104392,93.825451,Papum Pare,Banderdewa Circle,262341,1335173,1471,510.2,experimental_not_field_verified
+2812,Banderdewa Tani-Ii,27.100578,93.826216,Papum Pare,Banderdewa Circle,262342,1335174,1471,940.49,experimental_not_field_verified
+2813,Lower Jote,27.037561,93.467524,Papum Pare,Sangdupota Basar Nello Circle,262360,1335006,739,630.49,experimental_not_field_verified
+2814,Kulia,27.0416627906372,93.4679969216219,Papum Pare,Sangdupota Basar Nello Circle,262362,1335007,739,426.92,experimental_not_field_verified
+2815,Depra,27.0444959,93.48397242,Papum Pare,Sangdupota Basar Nello Circle,262365,260946,739,2023.81,experimental_not_field_verified
+2816,Poma,27.071287,93.521191,Papum Pare,Sangdupota Basar Nello Circle,262366,860515,1785,778.98,experimental_not_field_verified
+2817,Potha,27.0722768,93.53360762,Papum Pare,Sangdupota Basar Nello Circle,262367,1335002,1785,541.49,experimental_not_field_verified
+2818,Poma Rwd Staff Colony,27.070976,93.526973,Papum Pare,Sangdupota Basar Nello Circle,262368,860518,1785,228.67,experimental_not_field_verified
+2819,Gunggung,27.060785,93.503754,Papum Pare,Sangdupota Basar Nello Circle,262371,385690,1785,2683.6,experimental_not_field_verified
+2820,Kamir,27.05676726,93.51072184,Papum Pare,Sangdupota Basar Nello Circle,262372,497341,1785,2311.2,experimental_not_field_verified
+2821,Basar Nalo Camp,27.035543,93.399014,Papum Pare,Sangdupota Basar Nello Circle,262375,110426,547,1370.7,experimental_not_field_verified
+2822,Lower Rupung,27.030529,93.404592,Papum Pare,Sangdupota Basar Nello Circle,262377,1334972,547,2152.86,experimental_not_field_verified
+2823,Dulane - II,27.03768761,93.39907252,Papum Pare,Sangdupota Basar Nello Circle,262379,1334963,547,1238.74,experimental_not_field_verified
+2824,New Kanebung,27.020841,93.403517,Papum Pare,Sangdupota Basar Nello Circle,262381,1334971,548,2335.87,experimental_not_field_verified
+2825,Yadang - II,27.044393,93.380809,Papum Pare,Sangdupota Basar Nello Circle,262383,1334970,547,750.57,experimental_not_field_verified
+2826,Yasumso,27.05254966,93.35126015,Papum Pare,Sangdupota Basar Nello Circle,262386,1334975,1766,1910.5,experimental_not_field_verified
+2827,Indrajuli,27.02378338,93.4187188,Papum Pare,Sangdupota Basar Nello Circle,262387,433546,548,2229.73,experimental_not_field_verified
+2828,Inderjuli - II,27.029815,93.416099,Papum Pare,Sangdupota Basar Nello Circle,262388,1334959,548,2898.04,experimental_not_field_verified
+2829,Mebiaso - II,27.03419974,93.3895129,Papum Pare,Sangdupota Basar Nello Circle,262394,1334973,547,1023.57,experimental_not_field_verified
+2830,Ligamtung,27.04085271,93.38473949,Papum Pare,Sangdupota Basar Nello Circle,262395,1334974,547,447.82,experimental_not_field_verified
+2831,Ragia,27.12685246,93.28063491,Papum Pare,Sangdupota Basar Nello Circle,262403,1334978,1768,3071.43,experimental_not_field_verified
+2832,Ramghat,26.96024487,93.40464056,Papum Pare,Taraso Circle,262416,902671,548,4999.1,experimental_not_field_verified
+2833,Kongko,27.0618502272295,93.6021847968077,Papum Pare,Itanagar EAC,262436,1411638,436,1632.66,experimental_not_field_verified
+2834,Bedhi Bdhak,27.082035,93.570142,Papum Pare,Itanagar EAC,262440,1406406,1784,2536.02,experimental_not_field_verified
+2835,Lorr,27.074767,93.575914,Papum Pare,Itanagar EAC,262442,1335494,1784,2271.06,experimental_not_field_verified
+2836,Hokka,27.0743130368147,93.6244853022102,Papum Pare,Itanagar EAC,262449,1335491,435,776.92,experimental_not_field_verified
+2837,Lobi Dariya,27.100248,93.614219,Papum Pare,Itanagar EAC,262456,1411639,5,974.99,experimental_not_field_verified
+2838,Sood,27.111035,93.688293,Papum Pare,Naharlagun EAC,262458,1007500,76,976.72,experimental_not_field_verified
+2839,Deriya,27.1087991215876,93.6298880144219,Papum Pare,Naharlagun EAC,262460,1335482,5,1350.08,experimental_not_field_verified
+2840,Nanital,27.1103466527195,93.7186881482933,Papum Pare,Naharlagun EAC,262461,1335499,76,2726.49,experimental_not_field_verified
+2841,Sichir,27.104769,93.723606,Papum Pare,Naharlagun EAC,262462,1335509,76,3095.59,experimental_not_field_verified
+2842,Hochung,27.119566,93.725119,Papum Pare,Naharlagun EAC,262464,1335490,176,2353.87,experimental_not_field_verified
+2843,Rayo,27.119216,93.736533,Papum Pare,Naharlagun EAC,262472,1335505,176,1409.97,experimental_not_field_verified
+2844,Ania,27.115442,93.737286,Papum Pare,Naharlagun EAC,262473,1335465,176,1677.47,experimental_not_field_verified
+2845,Bichun Yogin,27.120056,93.751404,Papum Pare,Naharlagun EAC,262476,1335469,176,961.26,experimental_not_field_verified
+2846,Ernie,27.1159670788273,93.7150014563508,Papum Pare,Naharlagun EAC,262477,1335487,76,2659.41,experimental_not_field_verified
+2847,Borum,27.120754,93.700116,Papum Pare,Naharlagun EAC,262479,178071,76,2112.34,experimental_not_field_verified
+2848,Dichi,27.146267253147,93.6948477275838,Papum Pare,Naharlagun EAC,262483,1335483,177,2548.05,experimental_not_field_verified
+2849,Buk,27.1212116456735,93.6843577486988,Papum Pare,Naharlagun EAC,262485,1335478,76,2170.93,experimental_not_field_verified
+2850,Lotha,27.1391409682234,93.6743221774208,Papum Pare,Naharlagun EAC,262486,1335495,2090,2214.08,experimental_not_field_verified
+2851,Hara Hapa,27.178889,93.627222,Papum Pare,Naharlagun EAC,262488,1335489,2090,4631.58,experimental_not_field_verified
+2852,Mop Pop,27.159722,93.663056,Papum Pare,Naharlagun EAC,262489,1335497,2090,504.3,experimental_not_field_verified
+2853,Kulma,27.135087,93.756531,Papum Pare,Doimukh SDO,262494,1335124,1782,1217.97,experimental_not_field_verified
+2854,Tigdo,27.144741,93.73025,Papum Pare,Doimukh SDO,262496,1055729,177,969.09,experimental_not_field_verified
+2855,Rono,27.153372,93.754852,Papum Pare,Doimukh SDO,262497,925311,175,299.8,experimental_not_field_verified
+2856,Neepco,27.1551022836689,93.7546622612055,Papum Pare,Doimukh SDO,262499,776299,175,492.85,experimental_not_field_verified
+2857,Lekha,27.163333,93.771389,Papum Pare,Doimukh SDO,262500,625231,1594,1862.65,experimental_not_field_verified
+2858,Rose,27.191067,93.791989,Papum Pare,Doimukh SDO,262502,926056,1781,2359.95,experimental_not_field_verified
+2859,Chiputa,27.167978,93.762925,Papum Pare,Doimukh SDO,262504,228015,175,2079.59,experimental_not_field_verified
+2860,Mani,27.163954,93.756855,Papum Pare,Doimukh SDO,262505,672932,175,1488.41,experimental_not_field_verified
+2861,Huto,27.143514,93.751875,Papum Pare,Doimukh SDO,262509,1335123,175,852.35,experimental_not_field_verified
+2862,10 Mile Camp,27.193291,93.756491,Papum Pare,Doimukh SDO,262514,1863,1781,4667.12,experimental_not_field_verified
+2863,Midpu - II,27.159519,93.751572,Papum Pare,Doimukh SDO,262515,701464,175,1038.19,experimental_not_field_verified
+2864,Gumto - II,27.141108,93.79344,Papum Pare,Gumto Circle,262519,384414,551,419.53,experimental_not_field_verified
+2865,Toru H.Q.,27.2186672710573,93.670635906897,Papum Pare,Toru Circle,262524,1063184,550,1695.52,experimental_not_field_verified
+2866,Rumi,27.2194079291484,93.6765273602957,Papum Pare,Toru Circle,262525,1334882,550,1159.86,experimental_not_field_verified
+2867,19th Mile,27.2320184032687,93.7271705046102,Papum Pare,Toru Circle,262528,3076,550,4337.57,experimental_not_field_verified
+2868,Mumtong,27.2523765220104,93.6669142863989,Papum Pare,Toru Circle,262536,724452,550,4571.33,experimental_not_field_verified
+2869,Tamang,27.2646040268275,93.6544598769488,Papum Pare,Toru Circle,262537,1030048,550,6355.65,experimental_not_field_verified
+2870,New Goya,27.2587734225448,93.7504701285259,Papum Pare,Toru Circle,262540,1334916,644,4534.39,experimental_not_field_verified
+2871,Kunglo,27.2883365180886,93.6723456247876,Papum Pare,Toru Circle,262541,1405478,2092,3477.26,experimental_not_field_verified
+2872,Pepso,27.2592829095004,93.6749805995032,Papum Pare,Toru Circle,262544,845843,550,5018.28,experimental_not_field_verified
+2873,Mep - Soro,27.2390303102466,93.7184557079167,Papum Pare,Toru Circle,262545,698671,550,4031.04,experimental_not_field_verified
+2874,Yayee I,27.2553073593746,93.7754377036172,Papum Pare,Toru Circle,262547,1412095,644,2161.57,experimental_not_field_verified
+2875,Yayee II,27.2544150297509,93.772512453181,Papum Pare,Toru Circle,262548,1334908,644,2467.23,experimental_not_field_verified
+2876,Kuksing(Luk Sing),27.2527213988749,93.7679924238809,Papum Pare,Toru Circle,262550,593955,644,2950.61,experimental_not_field_verified
+2877,47 K.M. Camp,27.2515096124296,93.6739685791802,Papum Pare,Toru Circle,262551,5602,550,4216.11,experimental_not_field_verified
+2878,58 K.M. Camp,27.2465868042464,93.6757579039939,Papum Pare,Toru Circle,262552,1334886,550,3640.87,experimental_not_field_verified
+2879,Tashi,27.2139091087323,93.6315090830619,Papum Pare,Toru Circle,262553,1035254,1780,4052.83,experimental_not_field_verified
+2880,Laptap,27.2057903450542,93.6186654468258,Papum Pare,Toru Circle,262555,621144,1780,3212.54,experimental_not_field_verified
+2881,Pech,27.2042138774023,93.6087690598893,Papum Pare,Toru Circle,262556,844150,1780,2579.15,experimental_not_field_verified
+2882,Pech- Hoj,27.2056580676761,93.6063956757785,Papum Pare,Toru Circle,262557,844151,1780,2304.18,experimental_not_field_verified
+2883,Chilo,27.2036715774014,93.6736829599315,Papum Pare,Toru Circle,262562,223594,550,1892.64,experimental_not_field_verified
+2884,Sang Kang,27.2398913281203,93.6716570673045,Papum Pare,Toru Circle,262563,948631,550,3125.2,experimental_not_field_verified
+2885,Upper Karoi - I,27.2019978710606,93.4806003299668,Papum Pare,Sagalee ADC,262565,516583,154,5613.26,experimental_not_field_verified
+2886,Lower Karoi - II,27.200658575833,93.4824669233387,Papum Pare,Sagalee ADC,262566,1335018,154,5726.3,experimental_not_field_verified
+2887,Bumbum,27.2036252182377,93.4796502281044,Papum Pare,Sagalee ADC,262568,1405480,154,5456.16,experimental_not_field_verified
+2888,Cherso,27.1891666624615,93.4832588877255,Papum Pare,Sagalee ADC,262569,1335019,154,6980.13,experimental_not_field_verified
+2889,Deb -I,27.226103163025,93.521679126098,Papum Pare,Sagalee ADC,262570,1412094,154,4076.26,experimental_not_field_verified
+2890,Deb -Ii,27.2274895000508,93.523805473849,Papum Pare,Sagalee ADC,262571,1335016,154,4129.35,experimental_not_field_verified
+2891,Deb -Iii,27.2289828965087,93.525343541333,Papum Pare,Sagalee ADC,262572,1335017,154,4144.34,experimental_not_field_verified
+2892,Yapso,27.2061024451514,93.4852752713549,Papum Pare,Sagalee ADC,262575,1109427,154,5086.81,experimental_not_field_verified
+2893,Nimte -I,27.2315597507631,93.5476281238442,Papum Pare,Sagalee ADC,262576,1412086,1780,4472.03,experimental_not_field_verified
+2894,Nimte -Ii,27.2320430302156,93.5534447549935,Papum Pare,Sagalee ADC,262577,1334920,1780,3933.27,experimental_not_field_verified
+2895,Langfer -Ii,27.2430121135644,93.5695485566769,Papum Pare,Sagalee ADC,262579,1334923,1780,3221.87,experimental_not_field_verified
+2896,Meb,27.2356491512729,93.5339272476915,Papum Pare,Sagalee ADC,262586,690713,154,4510.81,experimental_not_field_verified
+2897,Rach,27.2500450731691,93.5105669169247,Papum Pare,Sagalee ADC,262590,884079,154,1851.01,experimental_not_field_verified
+2898,Rach - Tabio,27.2508853276724,93.5174223696082,Papum Pare,Sagalee ADC,262593,1412093,154,2522.75,experimental_not_field_verified
+2899,Yallang,27.2538984477689,93.4926974348266,Papum Pare,Sagalee ADC,262594,1109052,154,281.31,experimental_not_field_verified
+2900,Pang,27.2522385202049,93.5013643002373,Papum Pare,Sagalee ADC,262595,818824,154,938.45,experimental_not_field_verified
+2901,Apop -I,27.297357983055,93.5216950733291,Papum Pare,Sagalee ADC,262598,1412090,545,4232.83,experimental_not_field_verified
+2902,Apop -Ii,27.2943997428149,93.5198566955648,Papum Pare,Sagalee ADC,262599,1335046,545,4475.4,experimental_not_field_verified
+2903,Apop-Sango,27.2951386400721,93.5272066421488,Papum Pare,Sagalee ADC,262600,42478,545,4689.02,experimental_not_field_verified
+2904,Ngudang,27.2686082717046,93.4848292159535,Papum Pare,Sagalee ADC,262601,781225,154,2030.46,experimental_not_field_verified
+2905,Ngudang - I,27.266907758732,93.487028346608,Papum Pare,Sagalee ADC,262602,1335024,154,1783.45,experimental_not_field_verified
+2906,Joha,27.2696123386853,93.4811438225586,Papum Pare,Sagalee ADC,262603,469489,154,2281.12,experimental_not_field_verified
+2907,Chumbang,27.2552389684857,93.4873634495475,Papum Pare,Sagalee ADC,262604,235709,154,614.77,experimental_not_field_verified
+2908,Khemling - I,27.231732953008,93.4678874374855,Papum Pare,Sagalee ADC,262605,554629,154,3233.52,experimental_not_field_verified
+2909,Kulubu,27.2417939789747,93.4867869230388,Papum Pare,Sagalee ADC,262608,1335036,154,1188.91,experimental_not_field_verified
+2910,Salla,27.2694774825297,93.4438301687849,Papum Pare,Sagalee ADC,262609,943114,1779,4024.76,experimental_not_field_verified
+2911,Upper Gai,27.2494139311754,93.4367108491442,Papum Pare,Sagalee ADC,262614,1076370,1779,1685.6,experimental_not_field_verified
+2912,Takam Colony,27.2510794535195,93.4936572752073,Papum Pare,Sagalee ADC,262619,1405486,154,177.97,experimental_not_field_verified
+2913,Parang(Paring),27.3304699996184,93.5053425341996,Papum Pare,Parang Circle,262631,825061,545,221.49,experimental_not_field_verified
+2914,Taw,27.344394573542,93.4894535403293,Papum Pare,Parang Circle,262636,1036228,545,2037.04,experimental_not_field_verified
+2915,Seema,27.3444481856812,93.4630312658921,Papum Pare,Parang Circle,262637,967835,545,4363.3,experimental_not_field_verified
+2916,Poteh,27.3512267925507,93.4544796133876,Papum Pare,Parang Circle,262638,1335014,545,5417.39,experimental_not_field_verified
+2917,Jope,27.3430814935973,93.4639760973245,Papum Pare,Parang Circle,262639,1335015,545,4229.59,experimental_not_field_verified
+2918,Gangtung,27.3487114694622,93.4685029489822,Papum Pare,Parang Circle,262641,344718,545,4040.94,experimental_not_field_verified
+2919,Dadek,27.3446491446977,93.4710370564069,Papum Pare,Parang Circle,262642,1335012,545,3626.79,experimental_not_field_verified
+2920,Jorjee,27.2317441974385,93.3551978652965,Papum Pare,Leporiang Circle,262643,470910,546,1398.86,experimental_not_field_verified
+2921,Dolo-Hote,27.2162397902608,93.3978271214058,Papum Pare,Leporiang Circle,262646,1334874,1778,1492.77,experimental_not_field_verified
+2922,Langruk,27.2427344026889,93.335189633638,Papum Pare,Leporiang Circle,262647,620682,546,1568.38,experimental_not_field_verified
+2923,Longte Tapu,27.2163926384888,93.3865083969802,Papum Pare,Leporiang Circle,262648,631266,1778,634.07,experimental_not_field_verified
+2924,Neniaso,27.2108138836179,93.3812598234837,Papum Pare,Leporiang Circle,262650,1334860,1778,258.0,experimental_not_field_verified
+2925,Hojurangpa,27.2167179581619,93.3941465772657,Papum Pare,Leporiang Circle,262652,424549,1778,1189.79,experimental_not_field_verified
+2926,Upper Rupung,27.207536164616,93.3247067817285,Papum Pare,Leporiang Circle,262656,1405474,1777,967.38,experimental_not_field_verified
+2927,Langdang,27.2145891419186,93.3821267275095,Papum Pare,Leporiang Circle,262658,620472,1778,411.62,experimental_not_field_verified
+2928,Hepingso,27.2110838759955,93.3653480458977,Papum Pare,Leporiang Circle,262660,1334865,1778,1827.73,experimental_not_field_verified
+2929,Hinso,27.2140127577312,93.3590877735142,Papum Pare,Leporiang Circle,262661,422725,1778,2466.46,experimental_not_field_verified
+2930,Longyi Puttung,27.233756,93.334848,Papum Pare,Leporiang Circle,262664,1334866,546,776.59,experimental_not_field_verified
+2931,Diaso,27.197057,93.370588,Papum Pare,Leporiang Circle,262668,1334864,1778,2047.49,experimental_not_field_verified
+2932,Rachi,27.2324882896491,93.3132794676278,Papum Pare,Leporiang Circle,262669,884268,1777,2030.69,experimental_not_field_verified
+2933,Yareso,27.2327746643682,93.307119030342,Papum Pare,Leporiang Circle,262671,1334836,1777,2342.7,experimental_not_field_verified
+2934,Talikso,27.2342969227275,93.3073290989852,Papum Pare,Leporiang Circle,262672,1405475,1777,2473.15,experimental_not_field_verified
+2935,Narang Putung,27.2306698506217,93.3182291813897,Papum Pare,Leporiang Circle,262673,759965,1777,1713.29,experimental_not_field_verified
+2936,Bikur,27.2673403082753,93.3297397684193,Papum Pare,Leporiang Circle,262675,1334815,546,4337.54,experimental_not_field_verified
+2937,Budhso,27.279875536693,93.3353680528539,Papum Pare,Leporiang Circle,262677,1334826,546,5609.89,experimental_not_field_verified
+2938,Lower Sango,27.2610081052497,93.3273792122604,Papum Pare,Leporiang Circle,262678,1334830,546,3741.71,experimental_not_field_verified
+2939,Ressing,27.2539126369407,93.3458203511389,Papum Pare,Leporiang Circle,262679,921792,546,2730.69,experimental_not_field_verified
+2940,Alw Tuda,27.244102,93.336649,Papum Pare,Leporiang Circle,262683,1405470,546,1664.98,experimental_not_field_verified
+2941,Pan,27.485612634237,93.5305314412049,Papum Pare,Mengio EAC,262698,813669,557,6478.81,experimental_not_field_verified
+2942,Tacha,27.4708927555612,93.5155999769529,Papum Pare,Mengio EAC,262699,1024485,557,7173.73,experimental_not_field_verified
+2943,Lamte,27.492563670121,93.4994065382212,Papum Pare,Mengio EAC,262703,620140,557,4396.02,experimental_not_field_verified
+2944,Nargang,27.4906084231786,93.4984095716616,Papum Pare,Mengio EAC,262704,762186,557,4588.38,experimental_not_field_verified
+2945,Tagik,27.4945654692667,93.5025373678347,Papum Pare,Mengio EAC,262705,1025114,557,4262.14,experimental_not_field_verified
+2946,Tanio Pai,27.4989172381864,93.5186274719197,Papum Pare,Mengio EAC,262708,1334935,557,4590.09,experimental_not_field_verified
+2947,Pinte,27.5042660145766,93.5659962977797,Papum Pare,Mengio EAC,262709,853451,557,8113.63,experimental_not_field_verified
+2948,Pacho,27.4997749679246,93.5569097497168,Papum Pare,Mengio EAC,262710,800732,557,7506.31,experimental_not_field_verified
+2949,Lekang,27.5035527898494,93.546076078933,Papum Pare,Mengio EAC,262711,615512,557,6366.12,experimental_not_field_verified
+2950,Sakiang,27.5110851547713,93.5386439469691,Papum Pare,Mengio EAC,262712,939669,557,5334.07,experimental_not_field_verified
+2951,Lengik,27.5250784482485,93.5277112439852,Papum Pare,Mengio EAC,262714,625508,557,3828.04,experimental_not_field_verified
+2952,Bong,27.5167089837654,93.4766710436672,Papum Pare,Mengio EAC,262716,174710,557,2039.85,experimental_not_field_verified
+2953,Kullung,27.5365459243772,93.4601554478885,Papum Pare,Mengio EAC,262717,595379,557,2954.91,experimental_not_field_verified
+2954,Paga,27.5358448764584,93.4376151810929,Papum Pare,Mengio EAC,262719,803942,557,5141.92,experimental_not_field_verified
+2955,Sotung,27.531522494744,93.4847088045328,Papum Pare,Mengio EAC,262723,1008529,557,473.65,experimental_not_field_verified
+2956,Pami,27.5317102008201,93.4973094720003,Papum Pare,Mengio EAC,262724,813452,557,773.98,experimental_not_field_verified
+2957,Kidding,27.5385598883055,93.4470808054445,Papum Pare,Mengio EAC,262727,563483,557,4262.82,experimental_not_field_verified
+2958,Aibee,27.299444,93.934722,Papum Pare,Kimin SDO,262735,1335472,8,3129.97,experimental_not_field_verified
+2959,Komasiki,27.324911,93.976368,Papum Pare,Kimin SDO,262736,575696,8,2384.41,experimental_not_field_verified
+2960,Boda,27.320732,93.978563,Papum Pare,Kimin SDO,262737,171366,8,2103.9,experimental_not_field_verified
+2961,Upper Jumi,27.329455,93.988184,Papum Pare,Kimin SDO,262738,1076410,8,3455.87,experimental_not_field_verified
+2962,Lower Sher,27.352852,93.962462,Papum Pare,Kimin SDO,262740,632644,118,2357.01,experimental_not_field_verified
+2963,Upper Sher,27.353125,93.946088,Papum Pare,Kimin SDO,262741,1076571,118,739.59,experimental_not_field_verified
+2964,Nyokriang,27.349528,93.984786,Papum Pare,Kimin SDO,262742,1335502,118,4579.85,experimental_not_field_verified
+2965,Upper Lichi,27.372885,93.873441,Papum Pare,Kimin SDO,262744,1076445,105,670.94,experimental_not_field_verified
+2966,Bomch-Bomte,27.3335775986499,93.9920750160403,Papum Pare,Kimin SDO,262745,1335477,8,4054.09,experimental_not_field_verified
+2967,Par Lichi,27.379656,93.892955,Papum Pare,Kimin SDO,262746,822088,105,1421.24,experimental_not_field_verified
+2968,Deep,27.304858,93.966817,Papum Pare,Kimin SDO,262750,1335480,8,153.53,experimental_not_field_verified
+2969,Sele,27.333122,93.910614,Papum Pare,Kimin SDO,262751,1335511,118,3553.9,experimental_not_field_verified
+2970,Kimin Model Village,27.319215,93.979321,Papum Pare,Kimin SDO,262753,564414,8,2022.15,experimental_not_field_verified
+2971,Kakoi,27.360278,94.053333,Papum Pare,Kakoi Circle,262754,484869,8,10578.53,experimental_not_field_verified
+2972,Boginadi,27.451389,94.136667,Papum Pare,Kakoi Circle,262760,1335475,117,20470.17,experimental_not_field_verified
+2973,Taying,28.4318224996105,93.2202373159284,Upper Subansiri,Taksing Circle,262771,1036348,641,294.52,experimental_not_field_verified
+2974,Ngus (Orak),28.371815,93.603913,Upper Subansiri,Limeking Circle,262787,781233,2259,442.56,experimental_not_field_verified
+2975,Bosirai,28.371357,93.940433,Upper Subansiri,Nacho SDO,262807,178232,633,296.68,experimental_not_field_verified
+2976,Daying,28.372477,93.937706,Upper Subansiri,Nacho SDO,262808,256294,633,584.15,experimental_not_field_verified
+2977,Kargam,28.414191,93.760179,Upper Subansiri,Nacho SDO,262819,513125,2015,3434.85,experimental_not_field_verified
+2978,Medamba Rai,28.412759,93.738555,Upper Subansiri,Nacho SDO,262820,690856,241,1669.17,experimental_not_field_verified
+2979,Mayaba Rai,28.40812,93.73906,Upper Subansiri,Nacho SDO,262822,689953,241,1499.15,experimental_not_field_verified
+2980,Duginalo,28.40819,93.755738,Upper Subansiri,Nacho SDO,262823,313876,241,3102.9,experimental_not_field_verified
+2981,Nacho H.Q.,28.395507,93.839465,Upper Subansiri,Nacho SDO,262827,739410,242,157.06,experimental_not_field_verified
+2982,Ringling,28.371893,93.845366,Upper Subansiri,Nacho SDO,262829,923085,2013,1042.36,experimental_not_field_verified
+2983,Ragmi,28.339338,93.8721,Upper Subansiri,Nacho SDO,262832,886692,2013,4249.14,experimental_not_field_verified
+2984,Diri,28.329158,93.869365,Upper Subansiri,Nacho SDO,262833,304018,2013,4894.73,experimental_not_field_verified
+2985,Rungba,28.367174,93.904123,Upper Subansiri,Nacho SDO,262839,928195,634,1152.86,experimental_not_field_verified
+2986,Dingsi,28.345895,93.950642,Upper Subansiri,Nacho SDO,262844,303531,249,2484.16,experimental_not_field_verified
+2987,Moderipu,28.33959,93.941695,Upper Subansiri,Nacho SDO,262845,707811,249,3218.36,experimental_not_field_verified
+2988,Koba,28.374381,93.846319,Upper Subansiri,Nacho SDO,262849,567744,2017,1107.29,experimental_not_field_verified
+2989,Tayum,28.317527,94.045691,Upper Subansiri,Siyum ADC,262854,1336671,1742,384.8,experimental_not_field_verified
+2990,Kangring,28.3061778708082,94.0589220231229,Upper Subansiri,Siyum ADC,262856,502839,1743,812.49,experimental_not_field_verified
+2991,Pagenalo,28.314674,94.052794,Upper Subansiri,Siyum ADC,262857,804134,1743,700.06,experimental_not_field_verified
+2992,Riaku,28.351164,94.034553,Upper Subansiri,Siyum ADC,262862,922457,445,493.95,experimental_not_field_verified
+2993,Atte,28.354451,94.032075,Upper Subansiri,Siyum ADC,262863,52576,445,192.38,experimental_not_field_verified
+2994,Papi,28.365159,94.046025,Upper Subansiri,Siyum ADC,262865,821633,250,1221.33,experimental_not_field_verified
+2995,Chapcha,28.36185,94.023622,Upper Subansiri,Siyum ADC,262867,205993,250,1112.24,experimental_not_field_verified
+2996,Dingdopa,28.380358,94.064535,Upper Subansiri,Siyum ADC,262871,303474,1739,320.05,experimental_not_field_verified
+2997,Eru,28.385418,94.045265,Upper Subansiri,Siyum ADC,262877,326071,1739,2230.8,experimental_not_field_verified
+2998,Taring,28.401574,94.042873,Upper Subansiri,Siyum ADC,262879,1034490,1740,2738.99,experimental_not_field_verified
+2999,Dagu,28.402565,94.07161,Upper Subansiri,Siyum ADC,262886,240949,1740,2039.16,experimental_not_field_verified
+3000,Pochak,28.337935,94.074362,Upper Subansiri,Siyum ADC,262894,858433,2168,3073.59,experimental_not_field_verified
+3001,Sarta,28.342461,94.077536,Upper Subansiri,Siyum ADC,262895,960848,2168,3552.2,experimental_not_field_verified
+3002,Ering,28.34009,94.06525,Upper Subansiri,Siyum ADC,262896,325772,2168,2368.16,experimental_not_field_verified
+3003,Nayam,28.111711,94.14057,Upper Subansiri,Taliha ADC,262900,774295,1630,1333.45,experimental_not_field_verified
+3004,Gyasing,28.141423,94.137615,Upper Subansiri,Taliha ADC,262905,389744,1729,514.76,experimental_not_field_verified
+3005,Yaklingmori,28.174438,94.152232,Upper Subansiri,Taliha ADC,262910,1108837,1728,1716.1,experimental_not_field_verified
+3006,Bokjingboktemara,28.171383,94.155413,Upper Subansiri,Taliha ADC,262911,1336405,1728,1318.06,experimental_not_field_verified
+3007,Noramara,28.20314,94.157876,Upper Subansiri,Taliha ADC,262912,789859,1727,889.26,experimental_not_field_verified
+3008,Podamara,28.171492,94.153235,Upper Subansiri,Taliha ADC,262913,858541,1728,1374.1,experimental_not_field_verified
+3009,Delingmara,28.178934,94.14802,Upper Subansiri,Taliha ADC,262914,1336413,1727,2011.89,experimental_not_field_verified
+3010,Momara,28.177183,94.114142,Upper Subansiri,Taliha ADC,262915,707172,1900,996.97,experimental_not_field_verified
+3011,Heyamara,28.176202,94.105266,Upper Subansiri,Taliha ADC,262919,421247,1900,1873.59,experimental_not_field_verified
+3012,Esso,28.275437,94.104517,Upper Subansiri,Payeng Circle,262957,326376,852,530.96,experimental_not_field_verified
+3013,Rigia,28.212045,94.133838,Upper Subansiri,Taliha ADC,262961,922737,451,2726.22,experimental_not_field_verified
+3014,Ayingrigia,28.212921,94.138535,Upper Subansiri,Taliha ADC,262962,1336396,451,2443.45,experimental_not_field_verified
+3015,Bimpak,28.207483,94.146804,Upper Subansiri,Taliha ADC,262963,164879,1727,1698.57,experimental_not_field_verified
+3016,Zingpu,28.23197,94.110468,Upper Subansiri,Taliha ADC,262965,1336457,1722,1341.57,experimental_not_field_verified
+3017,Dukom,28.233495,94.120591,Upper Subansiri,Taliha ADC,262969,1336417,1723,1157.63,experimental_not_field_verified
+3018,Darba,28.225204,94.08196,Upper Subansiri,Taliha ADC,262971,250366,1722,2057.91,experimental_not_field_verified
+3019,Papa,28.222687,94.069642,Upper Subansiri,Taliha ADC,262973,821362,1722,3212.08,experimental_not_field_verified
+3020,Motung,28.241943,94.096859,Upper Subansiri,Taliha ADC,262974,718516,1722,552.91,experimental_not_field_verified
+3021,Nogi,28.233882,94.085192,Upper Subansiri,Taliha ADC,262975,788160,1722,1310.48,experimental_not_field_verified
+3022,Bedarba,28.227197,94.081254,Upper Subansiri,Taliha ADC,262976,117787,1722,1980.29,experimental_not_field_verified
+3023,Tabomna,28.23085,94.095711,Upper Subansiri,Taliha ADC,262977,1024467,1722,730.72,experimental_not_field_verified
+3024,Talomriktak,28.235418,94.102234,Upper Subansiri,Taliha ADC,262978,1029536,1722,448.48,experimental_not_field_verified
+3025,Lingram,28.272925,94.087626,Upper Subansiri,Taliha ADC,262979,627465,852,1646.77,experimental_not_field_verified
+3026,Kamda,28.277997,94.154858,Upper Subansiri,Payeng Circle,262988,497035,541,1654.85,experimental_not_field_verified
+3027,Baring,28.287028,94.161498,Upper Subansiri,Payeng Circle,262990,104645,541,1247.93,experimental_not_field_verified
+3028,Nungnu,28.293337,94.155478,Upper Subansiri,Payeng Circle,262991,792220,541,523.61,experimental_not_field_verified
+3029,Maki,28.230694,94.112722,Upper Subansiri,Taliha ADC,262993,1336445,1722,1602.09,experimental_not_field_verified
+3030,Linguline,28.262695,94.133506,Upper Subansiri,Payeng Circle,262997,1336441,1943,1616.28,experimental_not_field_verified
+3031,Kargar-Maling,28.254987,94.124862,Upper Subansiri,Payeng Circle,262998,1336431,1943,1153.55,experimental_not_field_verified
+3032,Natam,28.144256,94.060622,Upper Subansiri,Giba Circle,263007,765100,1902,2845.97,experimental_not_field_verified
+3033,Lomigaling,28.131686,94.063066,Upper Subansiri,Giba Circle,263011,1336908,1902,2451.83,experimental_not_field_verified
+3034,Jarjori,28.122881,94.087444,Upper Subansiri,Giba Circle,263014,455344,446,4141.6,experimental_not_field_verified
+3035,Rebi,28.128072,94.090517,Upper Subansiri,Giba Circle,263015,919120,446,4663.27,experimental_not_field_verified
+3036,Dumpin,28.142264,94.0616,Upper Subansiri,Giba Circle,263017,316103,1902,2785.64,experimental_not_field_verified
+3037,Makba,28.173556,94.007225,Upper Subansiri,Giba Circle,263018,655953,1902,5946.77,experimental_not_field_verified
+3038,Rago,28.189953,93.971458,Upper Subansiri,Giba Circle,263019,886697,1901,2558.1,experimental_not_field_verified
+3039,Markia,28.191756,93.956789,Upper Subansiri,Giba Circle,263021,681577,1901,1150.78,experimental_not_field_verified
+3040,Bate,28.171864,93.977608,Upper Subansiri,Giba Circle,263024,113921,1901,3711.27,experimental_not_field_verified
+3041,Bami,28.151408,94.008483,Upper Subansiri,Giba Circle,263025,85367,1902,3947.81,experimental_not_field_verified
+3042,Siyobe,28.105719,94.049089,Upper Subansiri,Giba Circle,263028,1001638,446,289.85,experimental_not_field_verified
+3043,Yolu,28.099203,94.057289,Upper Subansiri,Giba Circle,263031,1111677,446,1322.31,experimental_not_field_verified
+3044,Sorum,28.111981,94.094281,Upper Subansiri,Giba Circle,263032,1008287,446,4500.03,experimental_not_field_verified
+3045,Dargung,28.193389,93.946111,Upper Subansiri,Giba Circle,263034,250842,1901,453.58,experimental_not_field_verified
+3046,Moya,28.063023,94.136129,Upper Subansiri,Chetam Peer Yapu Circle,263043,1336914,2042,3000.34,experimental_not_field_verified
+3047,Marbom,28.071742,94.131897,Upper Subansiri,Chetam Peer Yapu Circle,263046,680036,2042,3079.55,experimental_not_field_verified
+3048,Soki,28.047749,94.129109,Upper Subansiri,Chetam Peer Yapu Circle,263050,1003265,2338,4369.48,experimental_not_field_verified
+3049,Maji- Rijo,28.043044,94.117213,Upper Subansiri,Chetam Peer Yapu Circle,263052,1336910,1876,5408.82,experimental_not_field_verified
+3050,Namba- Soki,28.046299,94.126987,Upper Subansiri,Chetam Peer Yapu Circle,263053,1336915,2338,4630.65,experimental_not_field_verified
+3051,Mori- Ramme,28.041082,94.114539,Upper Subansiri,Chetam Peer Yapu Circle,263054,1336913,1876,5503.37,experimental_not_field_verified
+3052,Chetia,28.048607,94.114247,Upper Subansiri,Chetam Peer Yapu Circle,263055,215323,2338,5642.26,experimental_not_field_verified
+3053,Namchi,28.045833,94.101177,Upper Subansiri,Chetam Peer Yapu Circle,263056,1336916,1903,4750.76,experimental_not_field_verified
+3054,Lechin,28.048614,94.097531,Upper Subansiri,Chetam Peer Yapu Circle,263057,1336903,1903,4389.73,experimental_not_field_verified
+3055,Siga,28.05391,94.089476,Upper Subansiri,Chetam Peer Yapu Circle,263059,989278,1937,3635.98,experimental_not_field_verified
+3056,Mengnia,28.069726,94.056059,Upper Subansiri,Chetam Peer Yapu Circle,263063,1336911,1937,790.01,experimental_not_field_verified
+3057,Kikik,28.052564,94.072925,Upper Subansiri,Chetam Peer Yapu Circle,263064,1336902,1903,2047.28,experimental_not_field_verified
+3058,Lomi,28.039769,94.070346,Upper Subansiri,Chetam Peer Yapu Circle,263091,1336907,1903,1932.21,experimental_not_field_verified
+3059,Lote,28.036466,94.06886,Upper Subansiri,Chetam Peer Yapu Circle,263092,632147,1903,2008.33,experimental_not_field_verified
+3060,Ruji,28.035522,94.062631,Upper Subansiri,Chetam Peer Yapu Circle,263094,1336921,1903,1659.57,experimental_not_field_verified
+3061,Mosi,28.045518,94.119132,Upper Subansiri,Chetam Peer Yapu Circle,263098,716698,2338,5348.05,experimental_not_field_verified
+3062,Kaatrijo,27.96496667,94.20205,Kamle,Gepen Circle,263102,1336126,259,2725.66,experimental_not_field_verified
+3063,Hankar,27.95850278,94.16921667,Kamle,Gepen Circle,263104,1390259,1877,2781.05,experimental_not_field_verified
+3064,Rija,27.95753889,94.176325,Kamle,Gepen Circle,263106,1336193,1877,3305.1,experimental_not_field_verified
+3065,Tompu Rijo,27.93132222,94.13483611,Kamle,Gepen Circle,263107,1336222,1877,1766.53,experimental_not_field_verified
+3066,Cheha-Rijo,27.92876389,94.14324722,Kamle,Gepen Circle,263109,1336030,1877,1632.9,experimental_not_field_verified
+3067,Top-Rijo,27.95869444,94.17257222,Kamle,Gepen Circle,263111,1336223,1877,3059.39,experimental_not_field_verified
+3068,Mite,27.94598056,94.16587778,Kamle,Gepen Circle,263112,1336158,1877,1889.59,experimental_not_field_verified
+3069,Bomi-Koto,27.90623333,94.15336111,Kamle,Gepen Circle,263114,1336021,1877,4146.3,experimental_not_field_verified
+3070,Hegi-Nyechi,27.90233056,94.12393889,Kamle,Gepen Circle,263115,1336120,1878,2031.89,experimental_not_field_verified
+3071,Shikrijo,27.92253056,94.13272222,Kamle,Gepen Circle,263116,1336203,1878,2562.32,experimental_not_field_verified
+3072,Niji,27.94906944,94.19191667,Kamle,Gepen Circle,263119,1336169,1877,4469.5,experimental_not_field_verified
+3073,Yekar,27.992881,94.196728,Upper Subansiri,Daporijo Hq,263120,1110111,259,2389.09,experimental_not_field_verified
+3074,Dulom,28.009229,94.18371,Upper Subansiri,Daporijo Hq,263121,315057,1876,2225.7,experimental_not_field_verified
+3075,Kuchukdibu,27.99366,94.221687,Upper Subansiri,Daporijo Hq,263124,1336947,259,1068.07,experimental_not_field_verified
+3076,Nima,27.974858,94.19888,Upper Subansiri,Daporijo Hq,263126,783580,259,2244.19,experimental_not_field_verified
+3077,Morak-Nima,27.978734,94.206511,Upper Subansiri,Daporijo Hq,263127,1336948,259,1380.48,experimental_not_field_verified
+3078,Rapen Nima,27.977877,94.196645,Upper Subansiri,Daporijo Hq,263128,912502,259,2314.91,experimental_not_field_verified
+3079,Date-Rijo,28.010855,94.140134,Upper Subansiri,Daporijo Hq,263130,1336949,1876,2169.28,experimental_not_field_verified
+3080,Lamdik,28.028626,94.126837,Upper Subansiri,Daporijo Hq,263133,619919,1876,3777.56,experimental_not_field_verified
+3081,Dubi,28.047013,94.147846,Upper Subansiri,Daporijo Hq,263136,1336951,2338,2989.71,experimental_not_field_verified
+3082,Jeram,28.026338,94.172145,Upper Subansiri,Daporijo Hq,263140,460496,1876,1659.3,experimental_not_field_verified
+3083,Batak,28.02984,94.17682,Upper Subansiri,Daporijo Hq,263142,113627,1876,2251.27,experimental_not_field_verified
+3084,Pakdam,28.045082,94.183097,Upper Subansiri,Daporijo Hq,263143,1336954,1939,2222.09,experimental_not_field_verified
+3085,Ade,27.95575278,94.18713889,Kamle,Gepen Circle,263145,1335998,1877,4193.87,experimental_not_field_verified
+3086,Bopi,27.84173889,94.21293889,Kamle,Puchi Geko Circle,263146,1336025,1856,359.84,experimental_not_field_verified
+3087,Angolomdak,27.84905,94.24054167,Kamle,Puchi Geko Circle,263147,1336003,1856,2540.81,experimental_not_field_verified
+3088,Gich Putu,27.83792222,94.24103611,Kamle,Puchi Geko Circle,263149,1336107,1856,2627.45,experimental_not_field_verified
+3089,Sikipotu,27.83946389,94.24235833,Kamle,Puchi Geko Circle,263150,1336205,1856,2714.37,experimental_not_field_verified
+3090,Pidilaa,27.86306111,94.20373611,Kamle,Puchi Geko Circle,263156,1336184,1856,2382.28,experimental_not_field_verified
+3091,Tidiegi,27.86183611,94.23138889,Kamle,Puchi Geko Circle,263158,1336220,1856,2518.41,experimental_not_field_verified
+3092,Lut,27.89149167,94.26450278,Kamle,Puchi Geko Circle,263159,1336153,1857,412.31,experimental_not_field_verified
+3093,Lolmuri,27.89057778,94.23010278,Kamle,Puchi Geko Circle,263163,1336150,1857,3455.37,experimental_not_field_verified
+3094,Nika Muri,27.88275,94.23439167,Kamle,Puchi Geko Circle,263164,1336170,1857,3299.5,experimental_not_field_verified
+3095,Keda,27.89439167,94.26331111,Kamle,Puchi Geko Circle,263167,1336130,1857,177.11,experimental_not_field_verified
+3096,Yorgi Mugli,27.868446,94.26875,Kamle,Puchi Geko Circle,263168,1336228,1857,2997.56,experimental_not_field_verified
+3097,Tape,27.87162222,94.29536111,Kamle,Puchi Geko Circle,263172,1336213,1857,3980.39,experimental_not_field_verified
+3098,Depu,27.87576667,94.29657778,Kamle,Puchi Geko Circle,263173,1336050,1857,3790.99,experimental_not_field_verified
+3099,Takek Bate,27.86970833,94.29599167,Kamle,Puchi Geko Circle,263175,1336209,1857,4168.86,experimental_not_field_verified
+3100,Diamuri,27.92963611,94.24883333,Kamle,Puchi Geko Circle,263180,1336052,1874,355.24,experimental_not_field_verified
+3101,Lungkone,27.93254722,94.24838611,Kamle,Puchi Geko Circle,263181,1336152,1874,355.07,experimental_not_field_verified
+3102,Rite Baja,27.92596667,94.253575,Kamle,Puchi Geko Circle,263182,1336195,1874,637.07,experimental_not_field_verified
+3103,Gigi,27.94437778,94.26668333,Kamle,Puchi Geko Circle,263184,1336109,1875,1089.26,experimental_not_field_verified
+3104,Mona Baja,27.94501667,94.28861389,Kamle,Puchi Geko Circle,263194,1336161,1875,3152.45,experimental_not_field_verified
+3105,New Richi,28.023,94.254,Upper Subansiri,Dumporijo ADC,263196,779924,447,5282.1,experimental_not_field_verified
+3106,Nirpelibe,28.025,94.259,Upper Subansiri,Dumporijo ADC,263197,1336563,447,5278.13,experimental_not_field_verified
+3107,Old Richi,28.028,94.257,Upper Subansiri,Dumporijo ADC,263198,794962,1939,5481.22,experimental_not_field_verified
+3108,Taji Param,27.977,94.305,Upper Subansiri,Dumporijo ADC,263201,1025710,447,2588.25,experimental_not_field_verified
+3109,New Riba,27.982,94.306,Upper Subansiri,Dumporijo ADC,263202,779922,447,2651.46,experimental_not_field_verified
+3110,Digbak,27.992,94.264,Upper Subansiri,Dumporijo ADC,263211,300562,447,1920.07,experimental_not_field_verified
+3111,Jiririba,28.057,94.326,Upper Subansiri,Dumporijo ADC,263213,466803,1735,1108.8,experimental_not_field_verified
+3112,Rari Rijo,28.147,94.159,Upper Subansiri,Segi Gusar Circle,263215,1336640,1730,337.29,experimental_not_field_verified
+3113,Gyamuk Rijo,28.15,94.166,Upper Subansiri,Segi Gusar Circle,263216,1336641,1730,427.01,experimental_not_field_verified
+3114,Nidak,28.1545,94.2162,Upper Subansiri,Segi Gusar Circle,263219,782178,1730,5342.72,experimental_not_field_verified
+3115,Lebi,28.123,94.17,Upper Subansiri,Segi Gusar Circle,263224,1336643,540,1959.67,experimental_not_field_verified
+3116,Nasi,28.124,94.182,Upper Subansiri,Segi Gusar Circle,263225,764491,540,1785.92,experimental_not_field_verified
+3117,Lega,28.12617,94.15935,Upper Subansiri,Segi Gusar Circle,263227,624935,1730,2459.81,experimental_not_field_verified
+3118,Bui,28.072,94.202,Upper Subansiri,Segi Gusar Circle,263228,184820,1732,996.21,experimental_not_field_verified
+3119,Lua,28.121,94.175,Upper Subansiri,Segi Gusar Circle,263229,1336645,540,1542.75,experimental_not_field_verified
+3120,Denri,28.085,94.219,Upper Subansiri,Segi Gusar Circle,263236,1336650,1733,1196.93,experimental_not_field_verified
+3121,Old Riddi,28.03692,94.20387,Upper Subansiri,Segi Gusar Circle,263240,794963,1939,452.07,experimental_not_field_verified
+3122,Litenirin,28.034,94.294,Upper Subansiri,Dumporijo ADC,263256,1336654,1735,2971.9,experimental_not_field_verified
+3123,Aigi Nirin,28.016,94.291,Upper Subansiri,Dumporijo ADC,263257,19054,447,4071.06,experimental_not_field_verified
+3124,Aya Nirin,28.034,94.309,Upper Subansiri,Dumporijo ADC,263258,54848,1735,2155.43,experimental_not_field_verified
+3125,Belirijo,28.036,94.323,Upper Subansiri,Dumporijo ADC,263259,122923,1735,1946.69,experimental_not_field_verified
+3126,Paja,28.092,94.359,Upper Subansiri,Gite Ripa Circle,263265,806692,1737,4728.66,experimental_not_field_verified
+3127,Old Hane,28.08,94.343,Upper Subansiri,Gite Ripa Circle,263266,794867,1736,3858.91,experimental_not_field_verified
+3128,Bajor Repe,27.948086,94.325113,Upper Subansiri,Maro Circle,263277,1335952,447,5817.3,experimental_not_field_verified
+3129,Lakbak Gongo,27.90584,94.336121,Upper Subansiri,Baririjo Circle,263280,612684,1714,5252.74,experimental_not_field_verified
+3130,Dipu Gongo,27.895509,94.343691,Upper Subansiri,Baririjo Circle,263281,303966,1714,5338.25,experimental_not_field_verified
+3131,Hiru,27.899059,94.331251,Upper Subansiri,Baririjo Circle,263282,423898,1714,6052.43,experimental_not_field_verified
+3132,Rumte,27.911088,94.422307,Upper Subansiri,Baririjo Circle,263283,928080,1714,4347.35,experimental_not_field_verified
+3133,Riko,27.888188,94.486927,Upper Subansiri,Baririjo Circle,263284,922932,267,7238.27,experimental_not_field_verified
+3134,Laigi,27.847153,94.368451,Upper Subansiri,Baririjo Circle,263285,613597,2011,3038.51,experimental_not_field_verified
+3135,Kulo,27.941026,94.452789,Upper Subansiri,Baririjo Circle,263288,595409,267,481.18,experimental_not_field_verified
+3136,New Kulo,27.945961,94.456101,Upper Subansiri,Baririjo Circle,263289,1336068,267,665.55,experimental_not_field_verified
+3137,Yoka,27.957147,94.449416,Upper Subansiri,Baririjo Circle,263290,1111670,267,1428.23,experimental_not_field_verified
+3138,Hyder,27.943317,94.439312,Upper Subansiri,Baririjo Circle,263291,391852,267,1015.6,experimental_not_field_verified
+3139,Tabarijo,27.95396,94.324306,Upper Subansiri,Maro Circle,263293,1336073,447,5364.87,experimental_not_field_verified
+3140,Catta Rupok,27.953213,94.32949,Upper Subansiri,Maro Circle,263295,1336077,447,5837.36,experimental_not_field_verified
+3141,Ronya,27.950678,94.325934,Upper Subansiri,Maro Circle,263296,925333,447,5705.58,experimental_not_field_verified
+3142,Old Nuk,27.943546,94.308013,Upper Subansiri,Maro Circle,263300,794943,1875,5016.15,experimental_not_field_verified
+3143,New Nuk,27.939891,94.309218,Upper Subansiri,Maro Circle,263301,779863,1875,5113.15,experimental_not_field_verified
+3144,Pani Muri,27.92824,94.31405,Upper Subansiri,Maro Circle,263302,819541,1858,5406.26,experimental_not_field_verified
+3145,Rite Maro,27.98241,94.417875,Upper Subansiri,Maro Circle,263306,1336072,448,457.6,experimental_not_field_verified
+3146,Yatek Ripa,28.0119,94.4558,Upper Subansiri,Maro Circle,263309,1336074,1715,1501.12,experimental_not_field_verified
+3147,Dula,27.980974,94.487859,Upper Subansiri,Maro Circle,263313,314359,266,2885.19,experimental_not_field_verified
+3148,Yorko,28.610427,94.092508,Shi Yomi,Mechuka ADC,263318,1333146,1994,1455.65,experimental_not_field_verified
+3149,Singbir,28.608849,94.107766,Shi Yomi,Mechuka ADC,263323,1333136,1994,365.01,experimental_not_field_verified
+3150,Mechuka Village,28.612978,94.132477,Shi Yomi,Mechuka ADC,263326,1333121,2023,203.08,experimental_not_field_verified
+3151,Pharge,28.602845,94.134913,Shi Yomi,Mechuka ADC,263329,1333128,97,474.0,experimental_not_field_verified
+3152,Bomjipanga,28.598855,94.146025,Shi Yomi,Mechuka ADC,263330,1333103,97,1214.78,experimental_not_field_verified
+3153,Barangang,28.59405,94.143204,Shi Yomi,Mechuka ADC,263331,1333102,97,1074.68,experimental_not_field_verified
+3154,Karte,28.571249,94.163689,Shi Yomi,Mechuka ADC,263334,1333116,1891,1350.8,experimental_not_field_verified
+3155,Rego,28.557216,94.222422,Shi Yomi,Mechuka ADC,263338,1333132,116,448.08,experimental_not_field_verified
+3156,Hiri,28.536843,94.266472,Shi Yomi,Mechuka ADC,263340,1333113,1997,313.36,experimental_not_field_verified
+3157,Sorangdem,28.606536,94.104526,Shi Yomi,Mechuka ADC,263346,1333137,1994,675.81,experimental_not_field_verified
+3158,Lusing Yingbe,28.815575,94.298305,Shi Yomi,Monigong EAC,263354,1336629,881,161.11,experimental_not_field_verified
+3159,Pidi H.Q.,28.625843,94.355034,Shi Yomi,Pidi Circle,263396,1333175,535,348.26,experimental_not_field_verified
+3160,Payum H.Q.,28.5821526817904,94.6544837656215,Siang,Payum Circle,263414,1333839,75,174.13,experimental_not_field_verified
+3161,Pame,28.5044936995583,94.6569232083855,Siang,Payum Circle,263419,1333837,68,529.36,experimental_not_field_verified
+3162,Cheying,28.5405348672592,94.6064303683061,Siang,Payum Circle,263421,1336849,1897,1519.3,experimental_not_field_verified
+3163,Meying,28.5259159324987,94.6478694258585,Siang,Payum Circle,263422,1336850,1745,188.34,experimental_not_field_verified
+3164,Tato Village,28.514119,94.378282,Shi Yomi,Tato EAC,263425,1333142,100,1953.27,experimental_not_field_verified
+3165,Kamging,28.518627,94.366714,Shi Yomi,Tato EAC,263426,1336618,100,1658.62,experimental_not_field_verified
+3166,Kammo,28.522656,94.370323,Shi Yomi,Tato EAC,263427,1336617,100,1096.48,experimental_not_field_verified
+3167,Upper Heyo,28.543427,94.375317,Shi Yomi,Tato EAC,263428,1336619,1905,159.5,experimental_not_field_verified
+3168,Yapu,28.509462,94.449137,Shi Yomi,Tato EAC,263432,1333145,99,166.53,experimental_not_field_verified
+3169,Lipo,28.526612,94.469842,Shi Yomi,Tato EAC,263435,1333119,2051,1670.44,experimental_not_field_verified
+3170,Sirum,28.3969154674166,94.6822452347619,Siang,Kaying EAC,263450,1333843,65,1862.44,experimental_not_field_verified
+3171,Paksing,28.4126884710777,94.7129233818171,Siang,Kaying EAC,263453,1333836,65,3337.21,experimental_not_field_verified
+3172,Pagak,28.4114389270868,94.692790722933,Siang,Kaying EAC,263454,1333835,65,1384.43,experimental_not_field_verified
+3173,New Kerang,28.3528828954868,94.6796811325438,Siang,Kaying EAC,263457,1333834,1706,1874.09,experimental_not_field_verified
+3174,New Bogne,28.322936229217,94.6860530080409,Siang,Kaying EAC,263458,1333833,839,2459.05,experimental_not_field_verified
+3175,Bogo,28.208877538491,94.5998034077383,West Siang,Darak Circle,263461,172658,1718,1951.0,experimental_not_field_verified
+3176,Degi Potom,28.183741465289,94.5787656046263,West Siang,Darak Circle,263464,257742,1717,838.7,experimental_not_field_verified
+3177,Larmuk Potom,28.1955744257738,94.5682554778914,West Siang,Darak Circle,263465,621371,1717,2416.72,experimental_not_field_verified
+3178,Boje Pare,28.1948166977035,94.5982110907904,West Siang,Darak Circle,263468,173059,1717,1867.63,experimental_not_field_verified
+3179,Bingung,28.309387,94.789551,Siang,Rumgong ADC,263503,1333848,276,1420.04,experimental_not_field_verified
+3180,Jomlo Bari,28.216059,94.810247,Siang,Jomlo Mobuk Circle,263511,1333852,542,1005.47,experimental_not_field_verified
+3181,Gebo,28.245466,94.832329,Siang,Jomlo Mobuk Circle,263515,1333851,542,3302.79,experimental_not_field_verified
+3182,Beging,28.235783,94.850303,Siang,Jomlo Mobuk Circle,263517,1333847,1836,1824.66,experimental_not_field_verified
+3183,Damda Debuk,28.244073,94.913564,Siang,Jomlo Mobuk Circle,263520,1333849,81,1158.33,experimental_not_field_verified
+3184,Damda Deku,28.253873,94.917033,Siang,Jomlo Mobuk Circle,263521,1333850,81,2298.38,experimental_not_field_verified
+3185,Sipeng,28.24042,94.760401,Siang,Jomlo Mobuk Circle,263524,1333868,844,5224.7,experimental_not_field_verified
+3186,Botak - Kayi,28.129432,94.454776,West Siang,Liromoba EAC,263529,178277,268,7657.45,experimental_not_field_verified
+3187,Dordi,28.081862,94.464975,West Siang,Liromoba EAC,263531,310271,268,3325.97,experimental_not_field_verified
+3188,Dumde Kayi,28.120366,94.459477,West Siang,Liromoba EAC,263532,315799,268,6561.31,experimental_not_field_verified
+3189,Kapen,28.0809349293059,94.4888623531896,West Siang,Liromoba EAC,263538,508233,268,1315.24,experimental_not_field_verified
+3190,Ligo,28.1306300994955,94.4564237044,West Siang,Liromoba EAC,263541,626021,268,7685.8,experimental_not_field_verified
+3191,Ligok Kayi,28.13737,94.452685,West Siang,Liromoba EAC,263542,626023,268,8517.37,experimental_not_field_verified
+3192,Lirum,28.059633,94.489343,West Siang,Liromoba EAC,263545,627574,268,1489.65,experimental_not_field_verified
+3193,Moya Ronya,28.113281,94.527264,West Siang,Liromoba EAC,263546,718896,2046,2597.19,experimental_not_field_verified
+3194,Pokto,28.088336,94.499947,West Siang,Liromoba EAC,263547,859991,268,1915.67,experimental_not_field_verified
+3195,Rise,28.07779,94.472119,West Siang,Liromoba EAC,263548,923215,268,2516.95,experimental_not_field_verified
+3196,Lipu Yomcha,28.1273379870049,94.5700447688611,West Siang,Yomcha ADC,263554,627558,262,490.19,experimental_not_field_verified
+3197,Tapiyor,28.137327752253,94.5818491697868,West Siang,Yomcha ADC,263560,1032950,262,1366.37,experimental_not_field_verified
+3198,Pagi Gamlin,28.0767616880743,94.5591587045701,West Siang,Yomcha ADC,263567,804170,2045,1307.46,experimental_not_field_verified
+3199,Logum Jini,28.215362,94.857567,West Siang,Aalo HQ,263570,628728,1605,357.02,experimental_not_field_verified
+3200,Panya,28.173375,94.816217,West Siang,Aalo HQ,263573,821275,208,1777.75,experimental_not_field_verified
+3201,Bogdo,28.17204,94.809697,West Siang,Aalo HQ,263574,172565,208,1121.64,experimental_not_field_verified
+3202,Pakam,28.149267,94.811581,West Siang,Aalo HQ,263575,806898,15,1774.1,experimental_not_field_verified
+3203,Yeggo,28.136103,94.803732,West Siang,Aalo HQ,263576,1335937,15,162.62,experimental_not_field_verified
+3204,Jimar,28.160784,94.783959,West Siang,Aalo HQ,263580,1335943,208,1745.9,experimental_not_field_verified
+3205,Ragyi,28.186991,94.696045,West Siang,Aalo HQ,263610,886809,842,1108.48,experimental_not_field_verified
+3206,Ragi Doke,28.031944,94.6175,Lepa Rada,Tirbin EAC,263615,1333248,270,4383.87,experimental_not_field_verified
+3207,Dedu Doke,28.028889,94.613056,Lepa Rada,Tirbin EAC,263616,1333207,270,3910.33,experimental_not_field_verified
+3208,Moba Doke,28.024167,94.6025,Lepa Rada,Tirbin EAC,263617,1333232,270,2867.19,experimental_not_field_verified
+3209,Kagi,28.047222,94.598056,Lepa Rada,Tirbin EAC,263618,1333223,270,3388.05,experimental_not_field_verified
+3210,Old Takom,28.0475,94.587222,Lepa Rada,Tirbin EAC,263619,1333240,270,2757.15,experimental_not_field_verified
+3211,Lete,28.010848,94.542221,Lepa Rada,Tirbin EAC,263620,1333228,2047,2351.6,experimental_not_field_verified
+3212,Deke,28.041944,94.571667,Lepa Rada,Tirbin EAC,263621,1333209,270,1787.94,experimental_not_field_verified
+3213,Chekor Lombi,28.021189,94.585501,Lepa Rada,Tirbin EAC,263625,1333202,270,1303.47,experimental_not_field_verified
+3214,Tiri,27.999722,94.574444,Lepa Rada,Tirbin EAC,263628,1333261,270,2916.6,experimental_not_field_verified
+3215,Ngensi,28.005556,94.564722,Lepa Rada,Tirbin EAC,263629,1333235,270,2419.34,experimental_not_field_verified
+3216,Gako Dapo,28.026117,94.569088,Lepa Rada,Tirbin EAC,263631,1333217,270,419.65,experimental_not_field_verified
+3217,Essi Rite,28.035,94.543333,Lepa Rada,Tirbin EAC,263632,1333216,270,3114.68,experimental_not_field_verified
+3218,Ratak Gamlin,28.023056,94.517222,Lepa Rada,Tirbin EAC,263638,1333249,2047,3628.18,experimental_not_field_verified
+3219,Yiga,27.976667,94.526944,Lepa Rada,Tirbin EAC,263641,1333262,266,1019.21,experimental_not_field_verified
+3220,Gite,27.9825,94.530833,Lepa Rada,Tirbin EAC,263643,1333219,2047,1116.15,experimental_not_field_verified
+3221,Ampir,28.016075,94.681145,Lepa Rada,Basar ADC,263646,1336672,1985,1655.73,experimental_not_field_verified
+3222,Lipu Bam,28.019326,94.680008,Lepa Rada,Basar ADC,263647,1336675,1985,1288.04,experimental_not_field_verified
+3223,Gori,27.990312,94.698676,Lepa Rada,Basar ADC,263652,1333220,265,1323.16,experimental_not_field_verified
+3224,Pajo,27.980737,94.679895,Lepa Rada,Basar ADC,263653,1333244,265,833.38,experimental_not_field_verified
+3225,Rete Potu,27.984448,94.67549,Lepa Rada,Basar ADC,263654,1333251,265,1231.65,experimental_not_field_verified
+3226,Chirne,27.986111,94.686111,Lepa Rada,Basar ADC,263656,1333203,265,378.29,experimental_not_field_verified
+3227,Nyodu,27.98265,94.6642,Lepa Rada,Basar ADC,263658,1333237,265,2331.95,experimental_not_field_verified
+3228,Galu,27.963889,94.661944,Lepa Rada,Basar ADC,263659,1333218,265,3330.19,experimental_not_field_verified
+3229,Siru,27.968348,94.59909,Lepa Rada,Basar ADC,263660,1333255,273,4954.91,experimental_not_field_verified
+3230,Kamdak,27.949739,94.699724,Lepa Rada,Basar ADC,263662,1333224,272,2217.95,experimental_not_field_verified
+3231,Nyigam,27.972778,94.685289,Lepa Rada,Basar ADC,263664,1333236,265,1178.9,experimental_not_field_verified
+3232,Pagi,27.964839,94.716282,Lepa Rada,Basar ADC,263665,1333243,272,251.44,experimental_not_field_verified
+3233,Regi,27.973379,94.690554,Lepa Rada,Basar ADC,263667,1333250,265,1112.87,experimental_not_field_verified
+3234,Ego - Yamin,27.989852,94.686467,Lepa Rada,Basar ADC,263673,1333211,265,762.68,experimental_not_field_verified
+3235,Dali,27.885048,94.772445,Lepa Rada,Daring Circle,263675,1333205,1844,1273.14,experimental_not_field_verified
+3236,Rilu,27.845502,94.77927,Lepa Rada,Daring Circle,263680,1333252,1845,2267.5,experimental_not_field_verified
+3237,Old Daring,27.88181,94.822594,Lepa Rada,Daring Circle,263681,1333241,2032,168.78,experimental_not_field_verified
+3238,Ego Camp,27.869394,94.787937,Lepa Rada,Daring Circle,263685,1333212,173,1616.48,experimental_not_field_verified
+3239,New Bomte,27.817422,94.71209,Lower Siang,Gensi EAC,263688,1333506,1847,902.59,experimental_not_field_verified
+3240,Takso,27.831705,94.678148,Lower Siang,Gensi EAC,263690,1333513,1848,506.07,experimental_not_field_verified
+3241,Bigi,27.835641,94.641111,Lower Siang,Gensi EAC,263691,1333493,274,1746.83,experimental_not_field_verified
+3242,Tatamori,27.814845,94.598953,Lower Siang,Gensi EAC,263693,1333516,1849,2964.51,experimental_not_field_verified
+3243,Taramori,27.807369,94.527045,Lower Siang,Sibe Circle,263699,1333515,1849,4242.12,experimental_not_field_verified
+3244,Liduk,27.825177,94.521021,Lower Siang,Sibe Circle,263700,1333503,1849,4800.84,experimental_not_field_verified
+3245,Paimori,27.816346,94.484587,Lower Siang,Sibe Circle,263701,1333508,1850,2644.9,experimental_not_field_verified
+3246,Ringi,27.79469,94.494001,Lower Siang,Sibe Circle,263702,1333509,1850,2067.73,experimental_not_field_verified
+3247,Ossumpuri,27.785797,94.429751,Lower Siang,Sibe Circle,263707,1333507,271,2877.67,experimental_not_field_verified
+3248,Tango,27.750814,94.384899,Lower Siang,Sibe Circle,263710,1333514,269,2011.9,experimental_not_field_verified
+3249,Sibe Rite,27.7345,94.365181,Lower Siang,Sibe Circle,263711,1333512,269,1437.47,experimental_not_field_verified
+3250,Lika,27.654021,94.682143,Lower Siang,Likabali SDO,263714,1333533,195,1630.13,experimental_not_field_verified
+3251,Liru,27.65956,94.691607,Lower Siang,Likabali SDO,263715,1333536,195,613.17,experimental_not_field_verified
+3252,Siji Labour Camp,27.74585,94.714705,Lower Siang,Likabali SDO,263717,1333552,1873,1681.03,experimental_not_field_verified
+3253,Likabali Check Post,27.671631,94.689484,Lower Siang,Likabali SDO,263721,1333534,195,1641.07,experimental_not_field_verified
+3254,Lipu Likabali,27.657871,94.705873,Lower Siang,Likabali SDO,263723,1336893,850,650.48,experimental_not_field_verified
+3255,Jipu,27.66977,94.740416,Lower Siang,Likabali SDO,263727,1333528,850,3005.1,experimental_not_field_verified
+3256,Richi - Rite,27.66906,94.490143,Lower Siang,Kangku Circle,263748,1333549,565,11933.01,experimental_not_field_verified
+3257,Bali Sori,27.571234,94.461846,Lower Siang,Kangku Circle,263749,1333521,565,704.88,experimental_not_field_verified
+3258,Yamko Bagra,28.081359,94.763366,West Siang,Bagra Circle,263766,1335944,2031,636.8,experimental_not_field_verified
+3259,Doyor,28.070087,94.76078,West Siang,Bagra Circle,263772,1335939,2031,859.33,experimental_not_field_verified
+3260,Rengo,28.31939608,94.97201169,Siang,Boleng ADC,263779,1333897,150,230.38,experimental_not_field_verified
+3261,Sine,28.41970167,94.88143833,Siang,Boleng ADC,263783,1333902,128,2104.04,experimental_not_field_verified
+3262,Dite Dime,28.35827167,95.06149833,Siang,Riga EAC,263792,1333876,2059,3245.36,experimental_not_field_verified
+3263,Yembung Camp,28.16362074,95.04414749,Siang,Pangin EAC,263795,1333909,79,232.66,experimental_not_field_verified
+3264,Sissen,28.14252302,95.12394212,Siang,Kebang Circle,263804,1333903,146,1155.57,experimental_not_field_verified
+3265,Jorsing,28.25973226,95.04761772,Siang,Rebo Perging Circle,263813,1333878,455,3097.28,experimental_not_field_verified
+3266,Nari H.Q.,27.795315,95.056744,Lower Siang,Nari ADC,263839,1333474,539,1452.27,experimental_not_field_verified
+3267,Old Deka,27.781541,94.964246,Lower Siang,New Seren Circle,263848,1333478,539,8099.35,experimental_not_field_verified
+3268,Lesing T.E.,27.9565,95.12421111,East Siang,Bilat Circle,263855,625679,1869,1195.32,experimental_not_field_verified
+3269,Mikong,27.92314365,95.23916669,East Siang,Bilat Circle,263858,701645,184,5097.16,experimental_not_field_verified
+3270,Debing,27.83064338,95.1449469,East Siang,Ruksin ADC,263861,256651,526,7735.53,experimental_not_field_verified
+3271,Lingka,27.86776379,95.25572212,East Siang,Ruksin ADC,263862,627440,526,4276.45,experimental_not_field_verified
+3272,Ngorlung,27.86878167,95.21801667,East Siang,Ruksin ADC,263863,781216,526,2887.38,experimental_not_field_verified
+3273,Niglok,27.90258167,95.22838167,East Siang,Ruksin ADC,263865,782534,184,6483.21,experimental_not_field_verified
+3274,Rayang,27.85433353,95.19465714,East Siang,Ruksin ADC,263866,918335,526,2995.31,experimental_not_field_verified
+3275,Rayang Moli,27.85446741,95.20058793,East Siang,Ruksin ADC,263867,1405521,526,2484.86,experimental_not_field_verified
+3276,Shantiban T.E.,27.86992778,95.25513056,East Siang,Ruksin ADC,263870,978085,526,4391.74,experimental_not_field_verified
+3277,Sille Camp,27.89375542,95.30872719,East Siang,Oyan Circle,263874,991752,457,1504.25,experimental_not_field_verified
+3278,10th Mile Oyan,27.88273889,95.29635833,East Siang,Oyan Circle,263876,1953,185,1756.29,experimental_not_field_verified
+3279,12th Mile,27.88929043,95.2933394,East Siang,Oyan Circle,263877,2282,457,2316.3,experimental_not_field_verified
+3280,Mangnang,27.91107919,95.27785492,East Siang,Oyan Circle,263878,672271,457,4928.19,experimental_not_field_verified
+3281,Sika Tode,27.93192137,95.34622651,East Siang,Oyan Circle,263880,990026,142,1893.8,experimental_not_field_verified
+3282,Oyan Village,27.8802028,95.31601814,East Siang,Oyan Circle,263882,797081,457,164.86,experimental_not_field_verified
+3283,Rasam,28.06430192,95.28676774,East Siang,Pasighat HQ,263884,912789,367,4525.88,experimental_not_field_verified
+3284,Mongku,28.05689903,95.28300967,East Siang,Pasighat HQ,263888,713980,1872,4262.34,experimental_not_field_verified
+3285,Sibo,28.05973691,95.28799695,East Siang,Pasighat HQ,263890,1406510,367,4367.16,experimental_not_field_verified
+3286,Boying,28.05751152,95.28876357,East Siang,Pasighat HQ,263891,179681,367,4294.19,experimental_not_field_verified
+3287,Mirku,28.05770338,95.32217324,East Siang,Pasighat HQ,263893,703574,367,1022.48,experimental_not_field_verified
+3288,Napit,28.03830564,95.30832767,East Siang,Pasighat HQ,263896,759189,367,3301.97,experimental_not_field_verified
+3289,Runne,28.02369484,95.27669807,East Siang,Pasighat HQ,263897,928273,1872,1113.35,experimental_not_field_verified
+3290,Berung,27.98100829,95.34491837,East Siang,Pasighat HQ,263902,126871,162,3606.62,experimental_not_field_verified
+3291,3rd Mile,28.01506638,95.34276118,East Siang,Pasighat HQ,263904,5024,367,4984.5,experimental_not_field_verified
+3292,Tajum,27.99596965,95.33879757,East Siang,Pasighat HQ,263906,1026019,162,4278.71,experimental_not_field_verified
+3293,Diking,28.05693333,95.31356667,East Siang,Pasighat HQ,263908,302510,367,1871.03,experimental_not_field_verified
+3294,Aohali,28.20970167,95.531405,East Siang,Mebo ADC,263915,42311,1913,208.4,experimental_not_field_verified
+3295,Ralling,28.08302,95.416605,East Siang,Mebo ADC,263917,897160,183,8148.81,experimental_not_field_verified
+3296,Sigar,28.075425,95.39654333,East Siang,Mebo ADC,263918,989315,183,6146.22,experimental_not_field_verified
+3297,Ngopok,28.06526833,95.48305667,East Siang,Namsing Circle,263919,1075472,372,12288.47,experimental_not_field_verified
+3298,Kiyit,28.05676333,95.47019,East Siang,Namsing Circle,263920,567452,186,13137.86,experimental_not_field_verified
+3299,Borguli,28.04971693,95.46714129,East Siang,Namsing Circle,263921,176662,367,13252.84,experimental_not_field_verified
+3300,Kongkul,27.97290849,95.48409704,East Siang,Namsing Circle,263924,578226,458,5126.98,experimental_not_field_verified
+3301,Gadum,27.8905252,95.51596546,East Siang,Namsing Circle,263926,335601,458,4924.09,experimental_not_field_verified
+3302,Gome,28.9900299801254,94.8711008529987,Upper Siang,Tuting ADC,263941,1336456,905,1664.73,experimental_not_field_verified
+3303,Halleng,28.60651,95.03896,Upper Siang,Yingkiong Circle,263981,394222,2001,990.15,experimental_not_field_verified
+3304,11 K.M. L/Camp,28.5924149048465,95.0682734360267,Upper Siang,Yingkiong Circle,263983,2022,577,1122.11,experimental_not_field_verified
+3305,Pittung,28.6700569572801,94.9673639770425,Upper Siang,Jengging Circle,263989,858005,2055,2393.15,experimental_not_field_verified
+3306,Tenemoka,28.6081235191779,95.0110692787735,Upper Siang,Jengging Circle,263991,1336371,576,979.99,experimental_not_field_verified
+3307,Komkar(Sizer),28.4838,95.1111,Upper Siang,Geku EAC,263999,575933,209,1725.89,experimental_not_field_verified
+3308,Komkar(Rasing),28.489027626613,95.1118248869787,Upper Siang,Geku EAC,264000,575932,209,1160.48,experimental_not_field_verified
+3309,Sikadine,28.4213892694624,95.0988601364827,Upper Siang,Geku EAC,264001,990036,460,1076.75,experimental_not_field_verified
+3310,Delek,28.4168820000039,95.0848189747649,Upper Siang,Geku EAC,264002,258519,460,844.35,experimental_not_field_verified
+3311,Ramku,28.4311912850216,95.1053152265176,Upper Siang,Geku EAC,264005,903304,1593,430.99,experimental_not_field_verified
+3312,Peram,28.425826643319,95.1034637425916,Upper Siang,Geku EAC,264006,845919,1593,1037.1,experimental_not_field_verified
+3313,Boom,28.4396486350575,95.106719683908,Upper Siang,Geku EAC,264007,175145,1593,614.37,experimental_not_field_verified
+3314,Geku H.Q.,28.4254952315378,95.0891363789105,Upper Siang,Geku EAC,264010,353419,460,202.59,experimental_not_field_verified
+3315,New Millang,28.4898862682116,95.2065284024865,Upper Siang,Mariyang ADC,264019,779835,465,763.77,experimental_not_field_verified
+3316,Kolung,28.5399845459899,95.1657536090973,Upper Siang,Mariyang ADC,264022,575318,2148,2182.24,experimental_not_field_verified
+3317,Adipasi-Sibuk,28.3638888895239,95.2672222226493,Upper Siang,Mopom Adipasi Circle,264028,12773,1600,296.84,experimental_not_field_verified
+3318,Adipasi-Sikko,28.3816666666232,95.2716666666607,Upper Siang,Mopom Adipasi Circle,264029,12774,536,603.02,experimental_not_field_verified
+3319,Siyat Camp,28.4038261736427,95.2472971665603,Upper Siang,Mopom Adipasi Circle,264031,1001608,1604,1337.24,experimental_not_field_verified
+3320,Padu Abong,28.304,95.1992,Upper Siang,Katan Circle,264035,803608,464,4088.74,experimental_not_field_verified
+3321,Padu Tangkum,28.3089556648896,95.2015742174927,Upper Siang,Katan Circle,264036,803618,464,4193.14,experimental_not_field_verified
+3322,Katan H.Q.,28.3113571479885,95.1617628591954,Upper Siang,Katan Circle,264039,522133,464,445.86,experimental_not_field_verified
+3323,Panlom,26.971461,95.700164,Changlang,Khimiyang EAC,264043,820185,2135,496.4,experimental_not_field_verified
+3324,Wafang,27.010467,95.703126,Changlang,Khimiyang EAC,264048,1101380,422,604.91,experimental_not_field_verified
+3325,New Longkey (New),27.029984,95.710715,Changlang,Khimiyang EAC,264053,779803,422,1854.46,experimental_not_field_verified
+3326,Datkan,27.054389,95.682267,Changlang,Yatdam Circle,264056,254268,427,3545.28,experimental_not_field_verified
+3327,Motong,27.000921,95.67781,Changlang,Yatdam Circle,264057,718302,422,3320.24,experimental_not_field_verified
+3328,Phungsa,26.98849,95.674083,Changlang,Yatdam Circle,264059,850670,568,3037.77,experimental_not_field_verified
+3329,Simnom,27.127122,95.701727,Changlang,Yatdam Circle,264061,993041,517,2484.76,experimental_not_field_verified
+3330,Sakhethong,27.13549,95.701279,Changlang,Yatdam Circle,264066,1411125,517,3365.14,experimental_not_field_verified
+3331,Jongphohate,27.148726,95.683292,Changlang,Yatdam Circle,264067,470324,2343,3995.95,experimental_not_field_verified
+3332,Kangkho,27.073007,95.685267,Changlang,Yatdam Circle,264072,502758,427,3650.73,experimental_not_field_verified
+3333,Kanglah,27.075459,95.689569,Changlang,Yatdam Circle,264073,1411127,427,3429.51,experimental_not_field_verified
+3334,Amchung,27.143898,95.749606,Changlang,Changlang HQ,264080,31878,158,1211.02,experimental_not_field_verified
+3335,New Thamlom,27.153629,95.759426,Changlang,Changlang HQ,264088,779985,158,2596.47,experimental_not_field_verified
+3336,Kengkhu,27.170945,95.769155,Changlang,Changlang HQ,264090,533292,158,4616.59,experimental_not_field_verified
+3337,Rangkatu,27.17704,95.780901,Changlang,Changlang HQ,264091,910143,158,5909.07,experimental_not_field_verified
+3338,Jungmaisung - I,27.1909,95.811723,Changlang,Changlang HQ,264095,473423,1480,2844.5,experimental_not_field_verified
+3339,Jungmaisung - II,27.188197,95.805729,Changlang,Changlang HQ,264096,473424,1480,3452.13,experimental_not_field_verified
+3340,Kongsa,27.235807,95.656208,Changlang,Namtok EAC,264134,578257,530,2856.95,experimental_not_field_verified
+3341,Hassang,27.235409,95.657877,Changlang,Namtok EAC,264135,415671,530,2926.37,experimental_not_field_verified
+3342,Longpha,27.213053240177246,95.64084577647735,Changlang,Namtok EAC,264136,631231,530,339.96,experimental_not_field_verified
+3343,Garaline,27.232115,95.655723,Changlang,Namtok EAC,264139,346470,530,2510.73,experimental_not_field_verified
+3344,Ranchiline,27.233687,95.654201,Changlang,Namtok EAC,264140,908686,530,2549.19,experimental_not_field_verified
+3345,Old Namtok,27.225084,95.650651,Changlang,Namtok EAC,264141,794933,530,1602.35,experimental_not_field_verified
+3346,Relangkan,27.241876,95.776513,Changlang,Namtok EAC,264146,1336926,529,6541.98,experimental_not_field_verified
+3347,Longran Village,27.213661,95.709421,Changlang,Namtok EAC,264147,631244,529,848.85,experimental_not_field_verified
+3348,Namtok H.Q.,27.230402,95.652415,Changlang,Namtok EAC,264149,755358,530,2152.82,experimental_not_field_verified
+3349,Sinwang,27.215337,95.918518,Changlang,Manmao EAC,264152,996588,798,2332.23,experimental_not_field_verified
+3350,Chumpon,27.247593,95.921556,Changlang,Manmao EAC,264161,235735,472,475.09,experimental_not_field_verified
+3351,New Kamlao,27.263927,95.951249,Changlang,Manmao EAC,264162,779725,472,3903.7,experimental_not_field_verified
+3352,Old Kamlao,27.272608,95.957934,Changlang,Manmao EAC,264163,794885,1569,4915.9,experimental_not_field_verified
+3353,Sasum,27.168077,95.927408,Changlang,Renuk Circle,264174,962037,312,151.38,experimental_not_field_verified
+3354,Longtoi,27.269423,95.850332,Changlang,Lyngok Longtoi Circle,264180,631273,528,4792.22,experimental_not_field_verified
+3355,Lungpang,27.311997,96.205519,Changlang,Tikhak Rima Putok Circle,264210,633865,1476,621.38,experimental_not_field_verified
+3356,Tikhak Putak,27.34694,96.249961,Changlang,Tikhak Rima Putok Circle,264212,1056655,1476,5261.29,experimental_not_field_verified
+3357,Wintong,27.351607,96.195563,Changlang,Tikhak Rima Putok Circle,264216,1105473,1476,4116.53,experimental_not_field_verified
+3358,Longchong-I,27.388484,96.247746,Changlang,Tikhak Rima Putok Circle,264220,631142,1476,8858.51,experimental_not_field_verified
+3359,Kovin,27.33298,96.055354,Changlang,Jairampur ADC,264224,588840,796,2254.69,experimental_not_field_verified
+3360,Honkap,27.329519,96.054258,Changlang,Jairampur ADC,264225,425261,796,2322.19,experimental_not_field_verified
+3361,Typong,27.346324,96.04267,Changlang,Jairampur ADC,264226,1067433,796,1106.02,experimental_not_field_verified
+3362,Daragaon,27.196029,96.979596,Changlang,Vijoynagar EAC,264238,249987,182,2118.61,experimental_not_field_verified
+3363,Dawodi,27.190693,96.998829,Changlang,Vijoynagar EAC,264239,1336087,182,175.03,experimental_not_field_verified
+3364,Phaparbari,27.198611,96.973056,Changlang,Vijoynagar EAC,264240,849052,182,2818.2,experimental_not_field_verified
+3365,Ramnagar,27.230558,96.937541,Changlang,Vijoynagar EAC,264243,898028,473,5496.57,experimental_not_field_verified
+3366,Chidudi,27.22908,96.97287,Changlang,Vijoynagar EAC,264245,221140,182,4992.11,experimental_not_field_verified
+3367,Twohut,27.221382,96.978,Changlang,Vijoynagar EAC,264247,1067342,182,3998.21,experimental_not_field_verified
+3368,Topihill,27.21298,96.987583,Changlang,Vijoynagar EAC,264248,1062765,182,2709.19,experimental_not_field_verified
+3369,Buddhamandir,27.207055,97.00278,Changlang,Vijoynagar EAC,264249,183038,182,1752.32,experimental_not_field_verified
+3370,Sidikuh,27.284951,96.875886,Changlang,Vijoynagar EAC,264250,989162,473,3999.94,experimental_not_field_verified
+3371,Pisi,27.502754,96.235229,Changlang,Miao ADC,264252,857242,171,3327.56,experimental_not_field_verified
+3372,Khamuk,27.504313,96.229867,Changlang,Miao ADC,264253,543887,171,2993.97,experimental_not_field_verified
+3373,Phup,27.520591,96.19623,Changlang,Miao ADC,264254,850677,171,3833.54,experimental_not_field_verified
+3374,Lewang,27.513685,96.207239,Changlang,Miao ADC,264255,625788,171,2935.06,experimental_not_field_verified
+3375,Khagam Singpho,27.521101,96.185386,Changlang,Miao ADC,264256,538530,171,4289.0,experimental_not_field_verified
+3376,Khachang,27.45646,96.171932,Changlang,Miao ADC,264266,537359,171,4825.25,experimental_not_field_verified
+3377,New Yumchum,27.460914,96.157738,Changlang,Miao ADC,264267,780050,171,5621.21,experimental_not_field_verified
+3378,Namphai Singpho,27.444531,96.149108,Changlang,Miao ADC,264272,755285,233,4224.81,experimental_not_field_verified
+3379,Maithong,27.454281,96.151223,Changlang,Miao ADC,264273,652775,233,4861.28,experimental_not_field_verified
+3380,(Maithong Ii/(Namphai Ii),27.457417,96.150552,Changlang,Miao ADC,264274,652776,233,4988.53,experimental_not_field_verified
+3381,Sikao,27.436867,96.149302,Changlang,Miao ADC,264276,990336,233,4056.69,experimental_not_field_verified
+3382,Songking,27.421601,96.15128,Changlang,Miao ADC,264277,1006535,233,4395.01,experimental_not_field_verified
+3383,Nayang,27.402947,96.156005,Changlang,Miao ADC,264280,774396,233,5729.1,experimental_not_field_verified
+3384,Ningrang,27.389779,96.153469,Changlang,Miao ADC,264281,784845,233,6505.24,experimental_not_field_verified
+3385,New Khamlang,27.398837,96.136106,Changlang,Miao ADC,264282,779753,233,4633.82,experimental_not_field_verified
+3386,Namphuk,27.432955,95.971881,Changlang,Kharsang Circle,264300,755291,218,298.38,experimental_not_field_verified
+3387,Ongman,27.41828,95.991928,Changlang,Kharsang Circle,264303,795427,220,1477.53,experimental_not_field_verified
+3388,Namchik Range Office Complex,27.415551,95.9721,Changlang,Kharsang Circle,264304,755067,1618,276.11,experimental_not_field_verified
+3389,Longtom-I,27.407152,96.014843,Changlang,Kharsang Circle,264305,631275,222,1677.86,experimental_not_field_verified
+3390,New Yanman,27.43522,96.012666,Changlang,Kharsang Circle,264308,780048,219,662.93,experimental_not_field_verified
+3391,Nallong,27.439172,96.017255,Changlang,Kharsang Circle,264309,754412,223,960.04,experimental_not_field_verified
+3392,Kharsang Tinali,27.430509,96.027009,Changlang,Kharsang Circle,264310,549936,223,639.03,experimental_not_field_verified
+3393,Jotinkaike,27.445427,96.028982,Changlang,Kharsang Circle,264316,471375,225,260.4,experimental_not_field_verified
+3394,Injan,27.422785,96.049009,Changlang,Kharsang Circle,264320,434067,963,844.89,experimental_not_field_verified
+3395,Injan I,27.423086,96.056677,Changlang,Kharsang Circle,264321,1336105,963,1487.51,experimental_not_field_verified
+3396,Lower Injan II,27.418569,96.052911,Changlang,Kharsang Circle,264322,1336106,963,1446.86,experimental_not_field_verified
+3397,Singmao,27.421627,96.000722,Changlang,Kharsang Circle,264328,996040,220,1344.09,experimental_not_field_verified
+3398,Innao,27.546893,96.030861,Changlang,Diyun EAC,264329,434141,533,6940.09,experimental_not_field_verified
+3399,Innao Ahom,27.546939,96.028453,Changlang,Diyun EAC,264330,434142,533,7176.48,experimental_not_field_verified
+3400,Innao Khamti,27.549385,96.016413,Changlang,Diyun EAC,264332,434143,533,8387.9,experimental_not_field_verified
+3401,Kumchaikha,27.551758,96.046503,Changlang,Diyun EAC,264335,597890,533,5519.61,experimental_not_field_verified
+3402,Sompoi-Ii,27.565715,96.066495,Changlang,Diyun EAC,264337,1004548,533,4460.53,experimental_not_field_verified
+3403,Kumchai Deori,27.56802,96.057398,Changlang,Diyun EAC,264338,597889,533,5321.46,experimental_not_field_verified
+3404,Balupather,27.572321,96.057119,Changlang,Diyun EAC,264339,83892,533,5640.33,experimental_not_field_verified
+3405,Dumba Mossang,27.539759,96.04335,Changlang,Diyun EAC,264340,315752,533,5660.39,experimental_not_field_verified
+3406,Dumba Singpho,27.541631,96.040786,Changlang,Diyun EAC,264341,315753,533,5917.74,experimental_not_field_verified
+3407,Mohong Mura,27.543682,95.887044,Changlang,Bordumsa ADC,264362,711792,527,2819.14,experimental_not_field_verified
+3408,Mohong Christian,27.530299,95.881049,Changlang,Bordumsa ADC,264363,711790,527,1264.44,experimental_not_field_verified
+3409,Goju,27.497,95.887629,Changlang,Bordumsa ADC,264364,367127,527,2528.08,experimental_not_field_verified
+3410,Gidding,27.520179,95.91136,Changlang,Bordumsa ADC,264366,361348,527,3010.81,experimental_not_field_verified
+3411,Wakhetna,27.511583,95.951131,Changlang,Bordumsa ADC,264371,1102260,236,3845.85,experimental_not_field_verified
+3412,Borkhet,27.500708,95.975131,Changlang,Bordumsa ADC,264372,177440,236,4819.47,experimental_not_field_verified
+3413,Galenja Singpho,27.528464,95.892892,Changlang,Bordumsa ADC,264387,338245,527,1591.1,experimental_not_field_verified
+3414,Rajanagar - I,27.472012,95.916555,Changlang,Bordumsa ADC,264388,891199,2132,631.75,experimental_not_field_verified
+3415,Rajanagar-Iii,27.480304,95.91966,Changlang,Bordumsa ADC,264390,891201,236,1143.32,experimental_not_field_verified
+3416,Ucha Bam,27.443328,95.862273,Changlang,Bordumsa ADC,264398,1067915,2134,3201.01,experimental_not_field_verified
+3417,Gidding Balijan,27.499566,95.917017,Changlang,Bordumsa ADC,264401,361350,236,2405.96,experimental_not_field_verified
+3418,Kenon,27.21582577,95.6348449,Tirap,Soha Circle,264432,533401,530,378.9,experimental_not_field_verified
+3419,Thalot,27.2244306,95.6271047,Tirap,Soha Circle,264433,1044615,530,1519.92,experimental_not_field_verified
+3420,Old Kothin,26.93644167,95.42833833,Tirap,Dadam Circle,264490,794902,296,2086.61,experimental_not_field_verified
+3421,Boakfoam I,26.95046,95.407808,Tirap,Dadam Circle,264491,1413173,516,1577.67,experimental_not_field_verified
+3422,New Kothin,26.924465,95.39097667,Tirap,Dadam Circle,264492,779769,297,2368.18,experimental_not_field_verified
+3423,Boakfoam II,26.945895,95.39967,Tirap,Dadam Circle,264493,1413174,516,1087.22,experimental_not_field_verified
+3424,Kamkah,27.02334,95.1967,Longding,Kanubari ADC,264503,1411675,507,2754.02,experimental_not_field_verified
+3425,Tissing,26.93944,95.24141,Longding,Kanubari ADC,264506,1333391,2126,1730.3,experimental_not_field_verified
+3426,Tewai,26.97289,95.27687,Longding,Kanubari ADC,264507,1333392,509,3997.34,experimental_not_field_verified
+3427,Sangsatham,27.01915,95.22124,Longding,Kanubari ADC,264509,1333390,507,389.76,experimental_not_field_verified
+3428,Ngamding,26.95128,95.27413,Longding,Kanubari ADC,264510,1333382,505,2899.29,experimental_not_field_verified
+3429,Rusa,27.02425,95.28221,Longding,Lawnu Circle,264511,1333389,510,1801.27,experimental_not_field_verified
+3430,Ranlamri,27.091718,95.338268,Longding,Lawnu Circle,264513,1411678,512,2748.35,experimental_not_field_verified
+3431,Orok,27.01215,95.29203,Longding,Lawnu Circle,264527,1335533,509,686.42,experimental_not_field_verified
+3432,Langmai,26.961331,95.356728,Longding,Longding HQ,264538,1411958,2,2063.14,experimental_not_field_verified
+3433,Pumao H.Q.,26.829398,95.242006,Longding,Pumao Circle,264546,1333308,497,583.59,experimental_not_field_verified
+3434,Gref Camp,26.702214,95.278592,Longding,Pangchao SDO,264553,1411656,433,2651.83,experimental_not_field_verified
+3435,Votnu,26.730507,95.384249,Longding,Pangchao SDO,264556,1333294,428,733.41,experimental_not_field_verified
+3436,Lower Nginu,26.828265,95.384331,Longding,Wakka SDO,264564,1333288,474,1702.56,experimental_not_field_verified
+3437,Wakka H.Q.,26.790098,95.448335,Longding,Wakka SDO,264572,1333296,478,168.79,experimental_not_field_verified
+3438,Lower Chinhan,26.88286814,95.60141667,Tirap,Laju SDO,264574,632434,291,1690.66,experimental_not_field_verified
+3439,Upper Chinhan,26.86341113,95.60627059,Tirap,Laju SDO,264575,1076342,288,1319.75,experimental_not_field_verified
+3440,Longliang,26.86917167,95.51408833,Tirap,Laju SDO,264580,631202,301,182.72,experimental_not_field_verified
+3441,Pongkong,26.89604388,95.53851636,Tirap,Laju SDO,264583,860941,292,2113.96,experimental_not_field_verified
+3442,Laju H.Q.,26.89944125,95.57942256,Tirap,Laju SDO,264591,613824,289,206.32,experimental_not_field_verified
+3443,Kiijang,27.534838,93.827403,Lower Subansiri,Ziro HQ,264593,1336016,11,1261.94,experimental_not_field_verified
+3444,Tarin Agya,27.523217,93.830848,Lower Subansiri,Ziro HQ,264595,1336020,2139,837.03,experimental_not_field_verified
+3445,Diko-Pita,27.528067,93.842709,Lower Subansiri,Ziro HQ,264601,302518,2139,721.95,experimental_not_field_verified
+3446,Gyahi,27.533109,93.846517,Lower Subansiri,Ziro HQ,264604,1336033,2142,854.5,experimental_not_field_verified
+3447,Lower Dilo,27.533121,93.850128,Lower Subansiri,Ziro HQ,264607,1336041,2142,547.85,experimental_not_field_verified
+3448,Siro,27.51841,93.841788,Lower Subansiri,Ziro HQ,264611,997916,2139,501.46,experimental_not_field_verified
+3449,Tiba,27.537371,93.822716,Lower Subansiri,Ziro HQ,264624,1336236,11,739.96,experimental_not_field_verified
+3450,Tayuga,27.525296,93.852646,Lower Subansiri,Ziro HQ,264627,1336239,2142,1229.04,experimental_not_field_verified
+3451,Saliyoga,27.526488,93.85338,Lower Subansiri,Ziro HQ,264628,1336240,2142,1088.76,experimental_not_field_verified
+3452,Dilopolyang,27.533609,93.8527,Lower Subansiri,Ziro HQ,264629,302868,2142,338.35,experimental_not_field_verified
+3453,Dilo Yao,27.530833,93.851448,Lower Subansiri,Ziro HQ,264630,1336241,2142,668.93,experimental_not_field_verified
+3454,Boi,27.544717,93.854312,Lower Subansiri,Ziro HQ,264632,1336243,2142,943.27,experimental_not_field_verified
+3455,Tukung,27.516169,93.842488,Lower Subansiri,Ziro HQ,264633,1336244,2139,754.87,experimental_not_field_verified
+3456,Lodder,27.52835,93.8356,Lower Subansiri,Ziro HQ,264634,1336245,2139,761.13,experimental_not_field_verified
+3457,Tadu,27.528227,93.86344,Lower Subansiri,Ziro HQ,264635,1336246,2142,1257.53,experimental_not_field_verified
+3458,Lodder I,27.538795,93.845554,Lower Subansiri,Ziro HQ,264636,1336248,2142,920.68,experimental_not_field_verified
+3459,Sitti Adin,27.539056,93.847852,Lower Subansiri,Ziro HQ,264638,1336250,2142,720.82,experimental_not_field_verified
+3460,Sibe(Hong),27.56143,93.852321,Lower Subansiri,Ziro HQ,264639,988087,2141,594.12,experimental_not_field_verified
+3461,Talee,27.530024,93.844596,Lower Subansiri,Ziro HQ,264640,1336251,2139,1003.33,experimental_not_field_verified
+3462,Talle Valley,27.569728,93.983049,Lower Subansiri,Ziro HQ,264642,1029384,1942,12758.77,experimental_not_field_verified
+3463,Zamra,27.534409,93.951605,Lower Subansiri,Ziro HQ,264645,1336256,2142,9583.15,experimental_not_field_verified
+3464,Khemeliyang,27.5591369,93.842942,Lower Subansiri,Ziro HQ,264650,1336264,2146,407.34,experimental_not_field_verified
+3465,Hakap,27.557063,93.842692,Lower Subansiri,Ziro HQ,264653,1336269,2146,442.38,experimental_not_field_verified
+3466,Makung,27.543134,93.854145,Lower Subansiri,Ziro HQ,264654,1336271,2142,767.7,experimental_not_field_verified
+3467,Sangepo,27.549435,93.851447,Lower Subansiri,Ziro HQ,264656,1336272,2141,1054.4,experimental_not_field_verified
+3468,Sihing,27.539622,93.854928,Lower Subansiri,Ziro HQ,264658,1336275,2142,379.79,experimental_not_field_verified
+3469,Bakhani,27.5620339093702,93.8568879795844,Lower Subansiri,Ziro HQ,264662,1336281,2141,1018.38,experimental_not_field_verified
+3470,Khahu,27.5682973952256,93.8609036173898,Lower Subansiri,Ziro HQ,264663,1336282,2141,1732.03,experimental_not_field_verified
+3471,Rubu,27.538033,93.855308,Lower Subansiri,Ziro HQ,264672,1336296,2142,217.74,experimental_not_field_verified
+3472,Ukopo,27.557392,93.856787,Lower Subansiri,Ziro HQ,264675,1336299,2141,921.95,experimental_not_field_verified
+3473,Pepungko,27.557472,93.852895,Lower Subansiri,Ziro HQ,264678,1336303,2141,540.25,experimental_not_field_verified
+3474,Katapu,27.557,93.8623,Lower Subansiri,Ziro HQ,264679,1336305,2141,1467.07,experimental_not_field_verified
+3475,Pokhe Ayo,27.549446,93.856695,Lower Subansiri,Ziro HQ,264680,1336306,2141,1334.65,experimental_not_field_verified
+3476,Nanu,27.545563,93.864483,Lower Subansiri,Ziro HQ,264681,1336308,2142,1434.41,experimental_not_field_verified
+3477,Khachi,27.5660549537121,93.8549128714631,Lower Subansiri,Ziro HQ,264683,1336310,2141,1136.19,experimental_not_field_verified
+3478,Hanoko,27.5654584344615,93.8483862917875,Lower Subansiri,Ziro HQ,264684,396265,2141,807.29,experimental_not_field_verified
+3479,Biiree (Hong),27.5661295183905,93.8517072149065,Lower Subansiri,Ziro HQ,264686,1336314,2141,970.79,experimental_not_field_verified
+3480,Akang Dukru,27.551407,93.831984,Lower Subansiri,Ziro HQ,264688,1334788,2146,1662.98,experimental_not_field_verified
+3481,Khogyo,27.543454,93.846386,Lower Subansiri,Ziro HQ,264693,1336319,2142,1128.74,experimental_not_field_verified
+3482,Katunyatu,27.543753,93.847912,Lower Subansiri,Ziro HQ,264694,1336320,2142,1054.7,experimental_not_field_verified
+3483,Mudang Tage - I,27.5683581503926,93.8418379049242,Lower Subansiri,Ziro HQ,264695,719819,2146,1228.41,experimental_not_field_verified
+3484,Paro Lyapo,27.56168,93.86283,Lower Subansiri,Ziro HQ,264697,1336321,2141,1560.31,experimental_not_field_verified
+3485,Michi,27.5702930150824,93.8268515913182,Lower Subansiri,Ziro HQ,264700,700982,2140,226.41,experimental_not_field_verified
+3486,Tabung Byarang,27.536567,93.851233,Lower Subansiri,Ziro HQ,264702,1336330,2142,317.78,experimental_not_field_verified
+3487,Sirii Pabu,27.522767,93.845802,Lower Subansiri,Ziro HQ,264706,1336349,2139,645.22,experimental_not_field_verified
+3488,Byoni,27.535696,93.814069,Lower Subansiri,Ziro HQ,264708,1336352,11,353.96,experimental_not_field_verified
+3489,Dapopigyang,27.54772,93.819731,Lower Subansiri,Ziro HQ,264712,1336362,11,1095.11,experimental_not_field_verified
+3490,Byachi,27.5540862788786,93.8137050935522,Lower Subansiri,Ziro HQ,264719,1336374,11,1722.13,experimental_not_field_verified
+3491,Porbuhidy,27.5598786390775,93.8219837550542,Lower Subansiri,Ziro HQ,264720,1336379,2140,1334.8,experimental_not_field_verified
+3492,Salang,27.546,93.82312,Lower Subansiri,Ziro HQ,264723,1336388,11,1118.39,experimental_not_field_verified
+3493,Siigya,27.5521912039663,93.8113254480373,Lower Subansiri,Ziro HQ,264724,1336391,11,1555.31,experimental_not_field_verified
+3494,Pange,27.549344,93.898543,Lower Subansiri,Ziro HQ,264726,818984,2142,4586.62,experimental_not_field_verified
+3495,Sisang,27.560933,93.858752,Lower Subansiri,Ziro HQ,264727,1336397,2141,1150.36,experimental_not_field_verified
+3496,Moko,27.55659,93.86985,Lower Subansiri,Ziro HQ,264728,1336399,2141,2212.47,experimental_not_field_verified
+3497,Kalo,27.566264839344,93.8581683730197,Lower Subansiri,Ziro HQ,264730,1336403,2141,1380.22,experimental_not_field_verified
+3498,Lalye,27.624223,93.842266,Lower Subansiri,Old Ziro SDO,264786,1336509,2138,409.0,experimental_not_field_verified
+3499,Tachar (10/11 K.M.),27.6378967021363,93.8504647352672,Lower Subansiri,Old Ziro SDO,264789,1024491,114,191.81,experimental_not_field_verified
+3500,Phu-Joram,27.513095,93.783508,Keyi Panyor,Yachuli ADC,264832,850013,200,1007.3,experimental_not_field_verified
+3501,Tamlit,27.515525,93.786708,Keyi Panyor,Yachuli ADC,264833,1336819,200,1403.23,experimental_not_field_verified
+3502,Shuil Joram,27.511143,93.772439,Keyi Panyor,Yachuli ADC,264834,1336820,200,187.87,experimental_not_field_verified
+3503,Peel-Joram,27.507202,93.786427,Keyi Panyor,Yachuli ADC,264835,844210,200,1276.35,experimental_not_field_verified
+3504,Migo-Jara,27.51903,93.776461,Keyi Panyor,Yachuli ADC,264836,701509,200,1030.48,experimental_not_field_verified
+3505,Sekh-Jara,27.528211,93.776242,Keyi Panyor,Yachuli ADC,264837,1336854,123,1829.42,experimental_not_field_verified
+3506,Korashi,27.525755,93.768798,Keyi Panyor,Yachuli ADC,264838,1336855,200,1817.31,experimental_not_field_verified
+3507,Passa,27.508702,93.778546,Keyi Panyor,Yachuli ADC,264842,1336856,200,483.01,experimental_not_field_verified
+3508,Toon,27.464096,93.773934,Keyi Panyor,Yachuli ADC,264846,1062625,2093,524.84,experimental_not_field_verified
+3509,Aribu,27.495374,93.731669,Keyi Panyor,Yachuli ADC,264847,45363,103,4448.12,experimental_not_field_verified
+3510,Mai,27.479987,93.795929,Keyi Panyor,Yachuli ADC,264849,651625,1794,2601.39,experimental_not_field_verified
+3511,Toju,27.475561,93.783716,Keyi Panyor,Yachuli ADC,264850,1336821,2093,1962.72,experimental_not_field_verified
+3512,Nyuch,27.477797,93.79399,Keyi Panyor,Yachuli ADC,264851,1336822,1794,2411.99,experimental_not_field_verified
+3513,Lower - Tallo,27.528765,93.75295,Keyi Panyor,Yachuli ADC,264853,632788,103,411.96,experimental_not_field_verified
+3514,Tilly,27.53332,93.747596,Keyi Panyor,Yachuli ADC,264862,1336776,103,332.59,experimental_not_field_verified
+3515,Yakha,27.538674,93.745451,Keyi Panyor,Yachuli ADC,264863,1108813,2037,759.58,experimental_not_field_verified
+3516,Menk,27.541302,93.751505,Keyi Panyor,Yachuli ADC,264864,1336826,2037,394.94,experimental_not_field_verified
+3517,Puk,27.53982,93.757548,Keyi Panyor,Yachuli ADC,264865,868394,2037,478.49,experimental_not_field_verified
+3518,Tepin Happa,27.404345,93.780842,Keyi Panyor,Yazali Circle,264884,1336787,1795,2336.16,experimental_not_field_verified
+3519,Dyuk Happa,27.391564,93.727196,Keyi Panyor,Yazali Circle,264888,1336789,199,2076.56,experimental_not_field_verified
+3520,Dee Happa,27.406423,93.72257,Keyi Panyor,Yazali Circle,264890,1336791,199,1986.32,experimental_not_field_verified
+3521,Komru,27.400882,93.743585,Keyi Panyor,Yazali Circle,264895,1336795,1608,270.16,experimental_not_field_verified
+3522,Dodo,27.415536,93.767868,Keyi Panyor,Yazali Circle,264898,306080,1795,2485.16,experimental_not_field_verified
+3523,Kebi,27.358223,93.735026,Keyi Panyor,Yazali Circle,264900,529539,1796,3483.1,experimental_not_field_verified
+3524,Chulyu,27.36112,93.770823,Keyi Panyor,Yazali Circle,264908,235690,1797,248.75,experimental_not_field_verified
+3525,Seer Hou,27.365252,93.774226,Keyi Panyor,Yazali Circle,264911,1336803,1797,338.37,experimental_not_field_verified
+3526,Parmaar,27.360546,93.777631,Keyi Panyor,Yazali Circle,264912,1336804,1797,520.48,experimental_not_field_verified
+3527,Namdum Nampum,27.383379,93.760674,Keyi Panyor,Yazali Circle,264914,1336806,1795,1214.39,experimental_not_field_verified
+3528,Lichi Ochi,27.353464,93.781261,Keyi Panyor,Yazali Circle,264916,1336807,122,311.17,experimental_not_field_verified
+3529,Loly,27.430056,93.696906,Keyi Panyor,Yazali Circle,264932,1336812,104,4596.89,experimental_not_field_verified
+3530,Tadosilly,27.420563,93.687196,Keyi Panyor,Yazali Circle,264933,1336813,2091,4049.47,experimental_not_field_verified
+3531,Pakhi,27.41809,93.683648,Keyi Panyor,Yazali Circle,264934,1336814,2091,3890.07,experimental_not_field_verified
+3532,Kamcho,27.455959,93.784398,Keyi Panyor,Yazali Circle,264936,497034,1794,1656.13,experimental_not_field_verified
+3533,New Yazali,27.4063308,93.7385128,Keyi Panyor,Yazali Circle,264938,780049,199,456.86,experimental_not_field_verified
+3534,Lichlit,27.463112,93.658499,Keyi Panyor,Yazali Circle,264942,625908,2091,2932.74,experimental_not_field_verified
+3535,Comp,27.448775,93.666166,Keyi Panyor,Yazali Circle,264943,237353,2091,1949.72,experimental_not_field_verified
+3536,Kuch-Kut,27.440843,93.684573,Keyi Panyor,Yazali Circle,264944,591384,2091,3338.98,experimental_not_field_verified
+3537,Trattabi,27.4401023780458,93.6511283404805,Keyi Panyor,Yazali Circle,264945,1336779,2091,278.29,experimental_not_field_verified
+3538,Peji Tabi,27.4361495274222,93.6490479831988,Keyi Panyor,Yazali Circle,264946,1336781,2091,246.81,experimental_not_field_verified
+3539,Tekir,27.460834,93.661112,Keyi Panyor,Yazali Circle,264948,1336783,2091,2771.22,experimental_not_field_verified
+3540,Khompu,27.441975,93.673334,Keyi Panyor,Yazali Circle,264949,1336784,2091,2263.15,experimental_not_field_verified
+3541,Mudo,27.564688,93.629277,Keyi Panyor,Pistana Circle,264961,720839,111,4880.3,experimental_not_field_verified
+3542,Tepi,27.523385,93.615388,Keyi Panyor,Pistana Circle,264962,1040978,552,4298.71,experimental_not_field_verified
+3543,Lai,27.535026,93.62631,Keyi Panyor,Pistana Circle,264965,1336840,552,4296.16,experimental_not_field_verified
+3544,Miya,27.561886,93.616545,Keyi Panyor,Pistana Circle,264966,706106,111,6170.54,experimental_not_field_verified
+3545,Oram Geko,27.61156,93.658285,Keyi Panyor,Pistana Circle,264973,1336842,109,889.42,experimental_not_field_verified
+3546,Talo Yorda,27.605334,93.659152,Keyi Panyor,Pistana Circle,264974,1336843,109,348.75,experimental_not_field_verified
+3547,Sarak,27.500105,93.677466,Keyi Panyor,Pistana Circle,264977,1336844,552,2402.98,experimental_not_field_verified
+3548,Namko Deed,27.590824,93.672219,Keyi Panyor,Pistana Circle,264983,1336847,110,737.82,experimental_not_field_verified
+3549,Rher,27.581205,93.644085,Keyi Panyor,Pistana Circle,264985,1336848,109,3168.52,experimental_not_field_verified
+3550,Ekhataya,27.582209,93.635463,Keyi Panyor,Pistana Circle,264986,323403,109,3645.64,experimental_not_field_verified
+3551,Dapo Geka,27.5740362654324,93.66525475432,Keyi Panyor,Pistana Circle,264988,1336851,111,1193.25,experimental_not_field_verified
+3552,Khach,27.59055,93.675874,Keyi Panyor,Pistana Circle,264989,1336852,110,456.62,experimental_not_field_verified
+3553,Neuliber,27.516286,93.665236,Keyi Panyor,Pistana Circle,264991,779149,552,1690.8,experimental_not_field_verified
+3554,Murta,27.553936230166,93.6841872963269,Keyi Panyor,Pistana Circle,264992,728959,113,328.53,experimental_not_field_verified
+3555,Tako,27.505381,93.612366,Keyi Panyor,Pistana Circle,265001,1334799,552,4080.52,experimental_not_field_verified
+3556,Tapa Happa,27.58157,93.675423,Keyi Panyor,Pistana Circle,265006,1336853,111,359.69,experimental_not_field_verified
+3557,Boa-Simla,27.73201667,93.98914722,Kamle,Kamporijo Circle,265008,1333399,1880,190.83,experimental_not_field_verified
+3558,Begra,27.73194167,93.97693611,Kamle,Kamporijo Circle,265017,1333396,1880,1392.71,experimental_not_field_verified
+3559,Nill Poto,27.68541944,93.96717222,Kamle,Kamporijo Circle,265019,1336171,1942,602.97,experimental_not_field_verified
+3560,Tokuso Rijo,27.70431667,93.94856944,Kamle,Kamporijo Circle,265020,1336221,12,2557.05,experimental_not_field_verified
+3561,Pakh Rijo,27.70689167,93.95501111,Kamle,Kamporijo Circle,265021,1336175,12,2965.76,experimental_not_field_verified
+3562,Tamen,27.75900556,94.00748333,Kamle,Kamporijo Circle,265022,1333451,1879,175.8,experimental_not_field_verified
+3563,Tamen III,27.75285278,94.00556667,Kamle,Kamporijo Circle,265023,1336212,1879,615.39,experimental_not_field_verified
+3564,Ngurik Rijo,27.74955833,94.00385556,Kamle,Kamporijo Circle,265024,1336168,1879,1018.08,experimental_not_field_verified
+3565,Takme Koto,27.75486944,94.00518333,Kamle,Kamporijo Circle,265025,1336211,1879,457.63,experimental_not_field_verified
+3566,Gaa,27.74264167,94.00370278,Kamle,Kamporijo Circle,265026,1333408,1880,1713.03,experimental_not_field_verified
+3567,Amperi,27.74302222,94.01363611,Kamle,Kamporijo Circle,265033,1336001,1879,1710.35,experimental_not_field_verified
+3568,Indra Awas,27.743325,94.00831389,Kamle,Kamporijo Circle,265034,1333412,1879,1601.41,experimental_not_field_verified
+3569,Subnar,27.74248611,94.00973889,Kamle,Kamporijo Circle,265035,1336206,1879,1698.7,experimental_not_field_verified
+3570,Bus Camp,27.71715833,93.95280833,Kamle,Kamporijo Circle,265036,1333402,12,2491.81,experimental_not_field_verified
+3571,Yattap,27.69825833,93.91251111,Kamle,Kamporijo Circle,265038,1333458,12,2624.1,experimental_not_field_verified
+3572,Bugi,27.687525,93.92173333,Kamle,Kamporijo Circle,265039,1336026,12,3410.82,experimental_not_field_verified
+3573,Bomri Hapa,27.70700833,93.91921944,Kamle,Kamporijo Circle,265040,1336023,12,1448.18,experimental_not_field_verified
+3574,Loktap,27.70201111,93.91874722,Kamle,Kamporijo Circle,265041,1336149,12,1952.94,experimental_not_field_verified
+3575,Sektap,27.70689444,93.90743889,Kamle,Kamporijo Circle,265042,1333445,12,2316.03,experimental_not_field_verified
+3576,Katri,27.71396111,93.93559444,Kamle,Kamporijo Circle,265044,1336129,12,902.08,experimental_not_field_verified
+3577,Dirgo,27.67466944,93.91978056,Kamle,Kamporijo Circle,265046,1336054,1925,4697.05,experimental_not_field_verified
+3578,Pamluk,27.67110833,93.91774722,Kamle,Kamporijo Circle,265047,1333432,1792,4605.47,experimental_not_field_verified
+3579,Ayi Poot Rejo,27.67706667,93.92905278,Kamle,Kamporijo Circle,265048,1336004,1942,4409.9,experimental_not_field_verified
+3580,Harakso,27.71576944,93.9408,Kamle,Kamporijo Circle,265050,1336116,12,1327.62,experimental_not_field_verified
+3581,Deed-Rakhe,27.781925,93.938725,Kamle,Kamporijo Circle,265051,1333404,1881,1974.71,experimental_not_field_verified
+3582,Putu,27.77754444,93.95113056,Kamle,Kamporijo Circle,265052,1336192,1881,3286.11,experimental_not_field_verified
+3583,Dabi Hapa,27.77706389,93.94297222,Kamle,Kamporijo Circle,265053,1336039,1881,2563.17,experimental_not_field_verified
+3584,Chudi Yom,27.78636111,93.9237,Kamle,Kamporijo Circle,265056,1336036,1881,418.73,experimental_not_field_verified
+3585,Sela Rakhe,27.75828889,93.97025833,Kamle,Kamporijo Circle,265057,1333446,1880,3567.57,experimental_not_field_verified
+3586,Gep Yom,27.78615278,93.92098333,Kamle,Kamporijo Circle,265058,1336062,1881,179.32,experimental_not_field_verified
+3587,Sarin,27.76168333,93.96071389,Kamle,Kamporijo Circle,265059,1333444,1880,4450.47,experimental_not_field_verified
+3588,Daa Hill Top,27.81884722,93.93088889,Kamle,Kamporijo Circle,265063,1336038,553,235.75,experimental_not_field_verified
+3589,Kunde,27.81438889,93.94220278,Kamle,Kamporijo Circle,265068,1336134,553,1165.52,experimental_not_field_verified
+3590,Jully,27.80967222,93.94775278,Kamle,Kamporijo Circle,265069,1336125,553,1917.12,experimental_not_field_verified
+3591,Hebang,27.86525,93.97481667,Kamle,Kamporijo Circle,265071,1333410,1886,1007.97,experimental_not_field_verified
+3592,Hatak Putu,27.87180278,93.96327222,Kamle,Kamporijo Circle,265074,1336117,1886,637.1,experimental_not_field_verified
+3593,Jop Hapa,27.70990556,93.97281944,Kamle,Kamporijo Circle,265075,1336124,1942,2865.97,experimental_not_field_verified
+3594,Mengi-Kabak,27.89562222,93.95221111,Kamle,Kamporijo Circle,265076,1333425,1885,248.0,experimental_not_field_verified
+3595,Nengi-Nyodke,27.89728333,93.93633611,Kamle,Kamporijo Circle,265079,1333426,1885,1462.94,experimental_not_field_verified
+3596,Mid Putu,27.85833056,93.98430556,Kamle,Kamporijo Circle,265081,1336157,1904,514.3,experimental_not_field_verified
+3597,Yom,27.78315,93.91893889,Kamle,Kamporijo Circle,265083,1333459,1881,446.38,experimental_not_field_verified
+3598,Pompulend,27.78191111,93.92331944,Kamle,Kamporijo Circle,265084,1336188,1881,689.55,experimental_not_field_verified
+3599,Bomtee,27.68195833,93.94873611,Kamle,Kamporijo Circle,265085,1333401,1942,2413.24,experimental_not_field_verified
+3600,Dansok,27.70774444,93.93511111,Kamle,Kamporijo Circle,265086,1336042,12,1343.04,experimental_not_field_verified
+3601,Rugya Hapa,27.68208333,93.94602778,Kamle,Kamporijo Circle,265087,1336198,1942,2677.49,experimental_not_field_verified
+3602,Tumchak,27.71833333,93.97400556,Kamle,Kamporijo Circle,265089,1333456,1880,2268.38,experimental_not_field_verified
+3603,Poku,27.78269722,93.97601667,Kamle,Kamporijo Circle,265090,1333431,2039,4113.56,experimental_not_field_verified
+3604,Teblisi,27.78531111,93.97261667,Kamle,Kamporijo Circle,265091,1336216,2039,4555.68,experimental_not_field_verified
+3605,Tache Tale,27.7793,93.97996667,Kamle,Kamporijo Circle,265092,1336208,2039,3576.59,experimental_not_field_verified
+3606,Ajo Phab,27.71202778,93.97373056,Kamle,Kamporijo Circle,265102,1335999,1880,2804.38,experimental_not_field_verified
+3607,Boa Model,27.71376389,93.98246667,Kamle,Kamporijo Circle,265103,1336015,1880,2201.04,experimental_not_field_verified
+3608,Kalaptukar,27.52194444,94.2507,Kamle,Dollungmukh Circle,265114,1333415,117,11493.69,experimental_not_field_verified
+3609,Rigyo,27.52216111,94.24654444,Kamle,Dollungmukh Circle,265124,1333441,117,11360.11,experimental_not_field_verified
+3610,Put-Milli,27.78591111,94.03919167,Kamle,Raga ADC,265126,1333433,439,3200.73,experimental_not_field_verified
+3611,Taya-Simla,27.74853889,94.07291111,Kamle,Raga ADC,265133,1333454,439,5381.63,experimental_not_field_verified
+3612,Raga (H.Q.),27.79497222,94.06866944,Kamle,Raga ADC,265135,1333436,439,215.75,experimental_not_field_verified
+3613,Yada,27.79206111,94.06599167,Kamle,Raga ADC,265136,1333457,439,622.15,experimental_not_field_verified
+3614,Jugi,27.77124167,94.04951667,Kamle,Raga ADC,265137,1333413,439,3447.19,experimental_not_field_verified
+3615,Surya,27.769375,94.06616389,Kamle,Raga ADC,265138,1333449,439,3068.52,experimental_not_field_verified
+3616,Nimar,27.77625833,94.07277222,Kamle,Raga ADC,265140,1333427,439,2313.01,experimental_not_field_verified
+3617,Rakar,27.79991944,94.06164722,Kamle,Raga ADC,265141,1333438,439,827.13,experimental_not_field_verified
+3618,Yemin Deru,27.80993333,94.06409444,Kamle,Raga ADC,265142,1336226,439,1544.14,experimental_not_field_verified
+3619,Yare Shok,27.81205833,94.05036944,Kamle,Raga ADC,265143,1336225,439,2516.48,experimental_not_field_verified
+3620,Tamenchi,27.79899444,94.04859444,Kamle,Raga ADC,265144,1333450,439,2050.55,experimental_not_field_verified
+3621,Dokne Puri,27.79555,94.04542778,Kamle,Raga ADC,265145,1336058,439,2352.23,experimental_not_field_verified
+3622,Karba Godak,27.8124,94.19908333,Kamle,Raga ADC,265148,1336128,1856,3880.75,experimental_not_field_verified
+3623,Sey Godak,27.82731944,94.16663889,Kamle,Raga ADC,265149,1333447,1855,3373.15,experimental_not_field_verified
+3624,Luduk Godak,27.82420833,94.18618056,Kamle,Raga ADC,265150,1336151,1856,3625.23,experimental_not_field_verified
+3625,Kigam,27.82530833,94.14767778,Kamle,Raga ADC,265151,1333420,1855,3032.98,experimental_not_field_verified
+3626,Kemliko,27.82128889,94.13513889,Kamle,Raga ADC,265154,1333417,1855,3169.92,experimental_not_field_verified
+3627,Jal,27.78972222,94.17944444,Kamle,Raga ADC,265155,1336121,1855,2612.57,experimental_not_field_verified
+3628,Tepko,27.81991111,94.14042222,Kamle,Raga ADC,265156,1336218,1855,2747.91,experimental_not_field_verified
+3629,Pega,27.75006389,94.04805556,Kamle,Raga ADC,265157,1336180,2039,3972.78,experimental_not_field_verified
+3630,Kisho,27.82280278,94.11053889,Kamle,Raga ADC,265158,1333419,1941,3500.35,experimental_not_field_verified
+3631,Heba Kabak,27.81018056,94.08368611,Kamle,Raga ADC,265163,1336119,1941,836.27,experimental_not_field_verified
+3632,Moinpu,27.79367778,94.09077778,Kamle,Raga ADC,265165,1336159,1941,1248.89,experimental_not_field_verified
+3633,Tass,27.80559167,94.07669444,Kamle,Raga ADC,265166,1336215,1941,715.28,experimental_not_field_verified
+3634,Gumtu,27.82638611,94.14655556,Kamle,Raga ADC,265167,1336113,1855,3176.45,experimental_not_field_verified
+3635,Kayekh,27.68172162,93.62482542,Kra Daadi,Palin Circle,265173,1337088,107,198.43,experimental_not_field_verified
+3636,Lengbia,27.68128254,93.61596487,Kra Daadi,Palin Circle,265174,1333649,107,814.64,experimental_not_field_verified
+3637,Jorung,27.67382277,93.62433681,Kra Daadi,Palin Circle,265175,1333647,107,692.77,experimental_not_field_verified
+3638,Tassar,27.66263927,93.61887085,Kra Daadi,Palin Circle,265177,1333682,108,1658.21,experimental_not_field_verified
+3639,Papey,27.65627036,93.62723075,Kra Daadi,Palin Circle,265178,1337102,108,919.89,experimental_not_field_verified
+3640,Solo,27.68291378,93.60392886,Kra Daadi,Palin Circle,265183,1333677,107,2013.52,experimental_not_field_verified
+3641,Eichang,27.68710206,93.61583914,Kra Daadi,Palin Circle,265184,1337073,107,1131.26,experimental_not_field_verified
+3642,Dumbu,27.703135798253424,93.63331407332586,Kra Daadi,Palin Circle,265187,1337072,444,940.28,experimental_not_field_verified
+3643,Bumpey,27.71275856,93.61696497,Kra Daadi,Palin Circle,265188,1337068,444,2352.33,experimental_not_field_verified
+3644,Jiirilangney,27.7100558951277,93.63518232121353,Kra Daadi,Palin Circle,265189,1337085,444,1729.37,experimental_not_field_verified
+3645,Tarang Biang,27.69775581,93.62888004,Kra Daadi,Palin Circle,265190,1333681,444,318.12,experimental_not_field_verified
+3646,Gello Tabiang,27.70513118,93.63300634,Kra Daadi,Palin Circle,265191,1333641,444,1144.58,experimental_not_field_verified
+3647,Tapey,27.71360675,93.63788651,Kra Daadi,Palin Circle,265192,1337115,444,2188.22,experimental_not_field_verified
+3648,Bugdu,27.71645381,93.61838216,Kra Daadi,Palin Circle,265193,1337067,444,2639.68,experimental_not_field_verified
+3649,Robo,27.65591536,93.62470074,Kra Daadi,Palin Circle,265194,1337106,108,829.86,experimental_not_field_verified
+3650,Riope-Riome,27.717857021103317,93.64271915028803,Kra Daadi,Palin Circle,265197,1337105,1800,1796.05,experimental_not_field_verified
+3651,Hallang,27.73318573,93.64399984,Kra Daadi,Palin Circle,265199,1337078,1800,417.75,experimental_not_field_verified
+3652,Khawong,27.73261235,93.63606354,Kra Daadi,Palin Circle,265200,1337089,1800,392.06,experimental_not_field_verified
+3653,Rissi,27.76242448,93.66858537,Kra Daadi,Palin Circle,265207,1333670,1800,4259.77,experimental_not_field_verified
+3654,Bangte,27.72865092628094,93.66885745542822,Kra Daadi,Palin Circle,265211,1333629,2036,930.16,experimental_not_field_verified
+3655,Yaglung,27.71998771,93.6753619,Kra Daadi,Palin Circle,265212,1333684,2036,234.22,experimental_not_field_verified
+3656,Koyer- Kamcho,27.72018361,93.68150517,Kra Daadi,Palin Circle,265213,1337092,2036,714.28,experimental_not_field_verified
+3657,Gopo,27.713967173783693,93.66985273413593,Kra Daadi,Palin Circle,265215,1337075,2036,1001.22,experimental_not_field_verified
+3658,Banchi,27.72515818,93.67013964,Kra Daadi,Palin Circle,265216,1333628,2036,559.69,experimental_not_field_verified
+3659,Bokam,27.72122684,93.69258977,Kra Daadi,Palin Circle,265217,1333631,2036,1779.32,experimental_not_field_verified
+3660,Hachi,27.73122124,93.701374,Kra Daadi,Palin Circle,265218,1333642,2036,2835.5,experimental_not_field_verified
+3661,Yerlo,27.72150193,93.69503687,Kra Daadi,Palin Circle,265219,1337119,2036,2018.96,experimental_not_field_verified
+3662,Hinggo Happa,27.72237568,93.70351801,Kra Daadi,Palin Circle,265221,1337080,1799,2515.35,experimental_not_field_verified
+3663,Tegdo,27.72109932484696,93.70402479555922,Kra Daadi,Palin Circle,265222,1337116,1799,2396.04,experimental_not_field_verified
+3664,Serak,27.6923248,93.68850631,Kra Daadi,Palin Circle,265224,1337109,1799,1193.24,experimental_not_field_verified
+3665,Pungte,27.69980127,93.69154784,Kra Daadi,Palin Circle,265225,1333663,1799,451.59,experimental_not_field_verified
+3666,Pungmi,27.69728101,93.69884923,Kra Daadi,Palin Circle,265226,1337104,1799,476.91,experimental_not_field_verified
+3667,Dokur,27.73219397,93.71705433,Kra Daadi,Palin Circle,265227,1333638,1799,4063.78,experimental_not_field_verified
+3668,Langdung,27.69381032,93.62623385,Kra Daadi,Palin Circle,265229,1337095,444,417.31,experimental_not_field_verified
+3669,Langtey,27.76830378,93.66047631,Kra Daadi,Palin Circle,265231,1337096,1574,4242.61,experimental_not_field_verified
+3670,Salek,27.7474564,93.59014801,Kra Daadi,Palin Circle,265233,1333673,1579,865.38,experimental_not_field_verified
+3671,Yapap (60 Camp),27.63898088,93.63289027,Kra Daadi,Palin Circle,265237,1333686,108,1363.68,experimental_not_field_verified
+3672,Jejer,27.82397259,93.62313074,Kra Daadi,Yangte Circle,265263,1337084,1262,186.14,experimental_not_field_verified
+3673,Nidey Happa,27.79435443,93.62510803,Kra Daadi,Yangte Circle,265273,1337099,1574,1796.91,experimental_not_field_verified
+3674,Arr Guha,27.78180154,93.60093719,Kra Daadi,Yangte Circle,265277,1333627,1570,389.24,experimental_not_field_verified
+3675,Haggar,27.8472020248841,93.54255825861,Kurung Kumey,Sangram SDO,265285,1336375,1154,492.15,experimental_not_field_verified
+3676,Manghe I,27.86331944,93.38099722,Kurung Kumey,Koloriang HQ,265435,1411682,1110,3528.56,experimental_not_field_verified
+3677,Tamia,27.92146667,93.37324167,Kurung Kumey,Koloriang HQ,265475,1030524,1097,1297.86,experimental_not_field_verified
+3678,Yapak-Ii,27.90253611,93.37790833,Kurung Kumey,Koloriang HQ,265494,1109398,1095,351.12,experimental_not_field_verified
+3679,Sonyokoto,27.79538,93.76867134,Kra Daadi,Chambang Circle,265502,1337041,263,838.36,experimental_not_field_verified
+3680,Raseng Hapa,27.794289,93.775461,Kra Daadi,Chambang Circle,265503,1337025,263,471.46,experimental_not_field_verified
+3681,Jaksitara,27.7969441356909,93.7709480516994,Kra Daadi,Chambang Circle,265504,1333772,263,567.27,experimental_not_field_verified
+3682,Debe,27.7723354159245,93.69313798731,Kra Daadi,Chambang Circle,265510,1333759,2036,5892.94,experimental_not_field_verified
+3683,Sanglo Putung,27.7759357172885,93.6944289585076,Kra Daadi,Chambang Circle,265511,1337037,2036,6312.93,experimental_not_field_verified
+3684,Tahu,27.7831360420768,93.6882351345605,Kra Daadi,Chambang Circle,265512,1333806,1574,6815.01,experimental_not_field_verified
+3685,Rongterite,27.805656,93.732694,Kra Daadi,Chambang Circle,265518,1337032,263,4379.34,experimental_not_field_verified
+3686,Sangha,27.805399,93.844508,Kra Daadi,Chambang Circle,265519,1337036,443,4575.15,experimental_not_field_verified
+3687,Duguk,27.7848767009605,93.6882296861641,Kra Daadi,Chambang Circle,265521,1333761,1276,6746.87,experimental_not_field_verified
+3688,Gai - I,27.8202149497057,93.7600532370215,Kra Daadi,Chambang Circle,265522,1333762,263,2910.33,experimental_not_field_verified
+3689,Takeng,27.8321269631376,93.7292211767745,Kra Daadi,Chambang Circle,265531,1337046,263,5968.39,experimental_not_field_verified
+3690,Sangching Nyoriang,27.7853814170659,93.6911070327651,Kra Daadi,Chambang Circle,265532,1337034,1276,6922.51,experimental_not_field_verified
+3691,Asupinja,27.81061549,93.7371484,Kra Daadi,Chambang Circle,265534,1333752,263,4097.22,experimental_not_field_verified
+3692,Tirpu,27.81019786,93.75915659,Kra Daadi,Chambang Circle,265536,1333810,263,2146.7,experimental_not_field_verified
+3693,Kamrong - I,27.7782976142281,93.7641225329151,Kra Daadi,Chambang Circle,265537,1336984,263,2547.11,experimental_not_field_verified
+3694,Tabitalu,27.77882245,93.77716351,Kra Daadi,Chambang Circle,265539,1333804,263,2181.93,experimental_not_field_verified
+3695,Yeripu,27.7829520076132,93.7684092777595,Kra Daadi,Chambang Circle,265540,1337064,263,1895.2,experimental_not_field_verified
+3696,Miching,27.7802132140252,93.769840698615,Kra Daadi,Chambang Circle,265541,1333781,263,2128.35,experimental_not_field_verified
+3697,Bongkung,27.8363032058214,93.72916543614,Kra Daadi,Chambang Circle,265547,1336964,263,6274.3,experimental_not_field_verified
+3698,Kote,27.7872054642719,93.6886517781306,Kra Daadi,Chambang Circle,265553,1336990,1276,6607.12,experimental_not_field_verified
+3699,Bomahapa,27.82271246,93.8682328,Kra Daadi,Gangte Circle,265571,1333755,1928,2057.63,experimental_not_field_verified
+3700,Gad,27.811989,93.899228,Kra Daadi,Gangte Circle,265576,1336974,1882,279.57,experimental_not_field_verified
+3701,Pukpe,27.83132399,93.91064703,Kra Daadi,Gangte Circle,265583,1337016,1882,2164.22,experimental_not_field_verified
+3702,Dayam Hapa,27.813133,93.904613,Kra Daadi,Gangte Circle,265585,1336970,1882,330.59,experimental_not_field_verified
+3703,Gangte II,27.8584250830459,93.9269465476382,Kra Daadi,Gangte Circle,265587,1336977,1883,244.93,experimental_not_field_verified
+3704,Paring,27.84072562,93.89493143,Kra Daadi,Gangte Circle,265588,1333786,1928,2109.86,experimental_not_field_verified
+3705,Banga Kotho,27.845006324644594,93.9265744695731,Kra Daadi,Gangte Circle,265589,1336961,1883,1316.43,experimental_not_field_verified
+3706,Tamak Poring,27.8621477490981,93.9145123617456,Kra Daadi,Gangte Circle,265591,1337048,1883,1214.49,experimental_not_field_verified
+3707,Raiga II,27.874919,93.902778,Kra Daadi,Gangte Circle,265597,1337023,441,853.65,experimental_not_field_verified
+3708,Genchi,27.8712873318012,93.9239948444623,Kra Daadi,Gangte Circle,265598,1336976,1883,1617.0,experimental_not_field_verified
+3709,Taya Rimpa,27.87641008,93.89634363,Kra Daadi,Gangte Circle,265599,1337057,441,200.48,experimental_not_field_verified
+3710,Rai,27.89060505,93.89123891,Kra Daadi,Gangte Circle,265602,1333793,441,1575.23,experimental_not_field_verified
+3711,Rai II,27.89076825,93.89295669,Kra Daadi,Gangte Circle,265603,1337019,441,1569.6,experimental_not_field_verified
+3712,Amprakpak,27.88978056,93.89488213,Kra Daadi,Gangte Circle,265605,1336958,441,1454.95,experimental_not_field_verified
+3713,Tagiaraha,27.85847809,93.86659994,Kra Daadi,Gangte Circle,265612,1337045,2041,1673.76,experimental_not_field_verified
+3714,Bungkung,27.8626965,93.87530082,Kra Daadi,Gangte Circle,265615,1336967,441,2434.28,experimental_not_field_verified
+3715,Bindo,27.86017857,93.86918982,Kra Daadi,Gangte Circle,265620,1333753,2041,1984.2,experimental_not_field_verified
+3716,Rembing,27.780722,93.8766,Kra Daadi,Tarak Lengdi Cicle,265627,1337026,1927,1251.11,experimental_not_field_verified
+3717,Harak,27.777592,93.889872,Kra Daadi,Tarak Lengdi Cicle,265632,1333816,1927,494.43,experimental_not_field_verified
+3718,Pikte,27.765249,93.858971,Kra Daadi,Tarak Lengdi Cicle,265634,1337010,1927,2911.08,experimental_not_field_verified
+3719,Taniyatab,27.7469722195788,93.8495654106735,Kra Daadi,Tarak Lengdi Cicle,265635,1337050,443,3870.5,experimental_not_field_verified
+3720,Delinge,27.746134,93.842489,Kra Daadi,Tarak Lengdi Cicle,265638,1333821,443,3456.87,experimental_not_field_verified
+3721,Nama,27.761053,93.836354,Kra Daadi,Tarak Lengdi Cicle,265640,1333815,443,1879.99,experimental_not_field_verified
+3722,Tayo,27.7591511306238,93.7830933214649,Kra Daadi,Tarak Lengdi Cicle,265642,1337058,443,3865.66,experimental_not_field_verified
+3723,Cvuth,27.76888213,93.86106238,Kra Daadi,Tarak Lengdi Cicle,265644,1336969,1927,2600.18,experimental_not_field_verified
+3724,Bojo,27.74645053,93.7253435,Kra Daadi,Palin Circle,265655,1333630,2036,5694.16,experimental_not_field_verified
+3725,Padpa,27.776618,93.886341,Kra Daadi,Tarak Lengdi Cicle,265665,1333784,1927,289.98,experimental_not_field_verified
+3726,Tinigang,27.767564,93.880744,Kra Daadi,Tarak Lengdi Cicle,265667,1333809,1927,937.65,experimental_not_field_verified
+3727,Kott-Ratt,27.7463754340223,93.795040052847,Kra Daadi,Tarak Lengdi Cicle,265672,1336991,443,3638.61,experimental_not_field_verified
+3728,Rerung,27.9888234998296,93.1782770831975,Kurung Kumey,Sarli Circle,265687,921700,1046,2128.28,experimental_not_field_verified
+3729,Galan,28.114746,93.415417,Kurung Kumey,Damin Circle,265817,1335953,1320,242.72,experimental_not_field_verified
+3730,Chedam,28.125381,93.409944,Kurung Kumey,Damin Circle,265829,1335947,1322,177.5,experimental_not_field_verified
+3731,Koleng,28.156389,93.672778,Kra Daadi,Pipsorang Circle,265835,1337126,2182,327.72,experimental_not_field_verified
+3732,Tani,28.0069626756677,93.7345500850363,Kra Daadi,Tali ADC,265867,1333747,1427,921.13,experimental_not_field_verified
+3733,Hopik/Moglang,28.025,93.751111,Kra Daadi,Tali ADC,265871,1333703,1423,181.62,experimental_not_field_verified
+3734,Modhu,27.968611,93.879444,Kra Daadi,Tali ADC,265878,1333719,1446,1838.32,experimental_not_field_verified
+3735,Biyar,27.9712720188099,93.7124469721258,Kra Daadi,Tali ADC,265885,1337120,1434,1219.66,experimental_not_field_verified
+3736,Jingupu,28.871625,95.832011,Dibang Valley,Mipi Circle,265911,1336080,363,1758.71,experimental_not_field_verified
+3737,Ahungo,28.91331,95.782088,Dibang Valley,Mipi Circle,265913,1336081,944,3622.37,experimental_not_field_verified
+3738,Mipido,28.9425,95.816666,Dibang Valley,Mipi Circle,265914,702749,362,226.96,experimental_not_field_verified
+3739,Ayeso,28.726953,95.859354,Dibang Valley,Anini Circle,265948,55091,1812,900.02,experimental_not_field_verified
+3740,Immuli,28.773055,95.861666,Dibang Valley,Anini Circle,265951,431852,1969,417.77,experimental_not_field_verified
+3741,Matoli,28.76846,95.863939,Dibang Valley,Anini Circle,265952,687646,1969,840.17,experimental_not_field_verified
+3742,Emiya,28.681375,95.833986,Dibang Valley,Anini Circle,265955,1336086,1968,703.4,experimental_not_field_verified
+3743,Granli,28.67428,95.81385,Dibang Valley,Anini Circle,265956,379564,1968,2644.09,experimental_not_field_verified
+3744,Akobe,28.695896,95.854878,Dibang Valley,Anini Circle,265958,22424,1963,1247.0,experimental_not_field_verified
+3745,Amuchi,28.620252,95.899005,Dibang Valley,Etalin Circle,265979,35356,648,1791.23,experimental_not_field_verified
+3746,Chipuli,28.64473,95.967869,Dibang Valley,Etalin Circle,265986,228002,793,2447.19,experimental_not_field_verified
+3747,Edilin,28.680941,95.970899,Dibang Valley,Etalin Circle,265990,322463,793,4593.79,experimental_not_field_verified
+3748,Mawali,28.681042,96.024317,Dibang Valley,Etalin Circle,265991,1336066,791,2626.95,experimental_not_field_verified
+3749,New Echanli,28.63022,95.854424,Dibang Valley,Etalin Circle,266000,779640,1966,1801.53,experimental_not_field_verified
+3750,Beruto Model Village,28.507589,95.801334,Dibang Valley,Anelih,266004,1335991,950,760.32,experimental_not_field_verified
+3751,Adane,28.562888,95.65448,Dibang Valley,Anelih,266010,11512,949,3142.89,experimental_not_field_verified
+3752,Aiso,28.564629,95.609554,Dibang Valley,Anelih,266011,19469,949,3095.76,experimental_not_field_verified
+3753,Akaya,28.44215,95.880238,Dibang Valley,Kronli (Arzoo circle),266021,21115,1821,951.51,experimental_not_field_verified
+3754,Aliney,28.409658,95.898023,Dibang Valley,Kronli (Arzoo circle),266022,25668,1823,239.1,experimental_not_field_verified
+3755,Apako,28.438497,95.770589,Dibang Valley,Kronli (Arzoo circle),266025,42378,1962,261.58,experimental_not_field_verified
+3756,Asili,28.527333,95.864115,Dibang Valley,Kronli (Arzoo circle),266028,49447,17,2257.26,experimental_not_field_verified
+3757,Mrambe,28.401905,95.773456,Dibang Valley,Kronli (Arzoo circle),266042,1335997,2021,1717.09,experimental_not_field_verified
+3758,Ranli,28.453025,95.85084,Dibang Valley,Kronli (Arzoo circle),266046,911913,1818,1082.78,experimental_not_field_verified
+3759,Abrango,28.345235,95.922591,Lower Dibang Valley,Hunli SDO,266050,9961,1457,1254.49,experimental_not_field_verified
+3760,Rango,28.371128,95.914943,Lower Dibang Valley,Hunli SDO,266055,910187,1825,1294.48,experimental_not_field_verified
+3761,Aloni,28.354604,95.900681,Lower Dibang Valley,Hunli SDO,266059,26941,1825,2872.29,experimental_not_field_verified
+3762,Adapowa,28.342311,95.921428,Lower Dibang Valley,Hunli SDO,266061,11590,1457,1426.73,experimental_not_field_verified
+3763,Esoli,28.345403,95.960385,Lower Dibang Valley,Hunli SDO,266069,326362,137,2304.5,experimental_not_field_verified
+3764,New Elope,28.348967,95.934867,Lower Dibang Valley,Hunli SDO,266080,779643,1457,329.16,experimental_not_field_verified
+3765,New Aloni,28.353104,95.900192,Lower Dibang Valley,Hunli SDO,266084,779387,1825,2992.57,experimental_not_field_verified
+3766,New Chanli,28.291638,96.031819,Lower Dibang Valley,Desali Circle,266091,1337292,1829,228.99,experimental_not_field_verified
+3767,Sulongo,28.295532,96.032262,Lower Dibang Valley,Desali Circle,266093,1016026,1829,438.12,experimental_not_field_verified
+3768,Letongo,28.308352,96.019958,Lower Dibang Valley,Desali Circle,266095,1337296,1827,676.04,experimental_not_field_verified
+3769,Ruingo,28.293301,96.046205,Lower Dibang Valley,Desali Circle,266096,927736,1830,387.88,experimental_not_field_verified
+3770,Amonggo,28.294571,96.055613,Lower Dibang Valley,Desali Circle,266102,1337302,1830,1297.69,experimental_not_field_verified
+3771,Chumduku,28.299316,96.051594,Lower Dibang Valley,Desali Circle,266105,1337303,1830,1069.61,experimental_not_field_verified
+3772,Dopowa,28.297522,96.069995,Lower Dibang Valley,Desali Circle,266112,310100,1831,461.34,experimental_not_field_verified
+3773,Pi-Kha,28.333671,96.046614,Lower Dibang Valley,Desali Circle,266116,1337298,1828,3303.17,experimental_not_field_verified
+3774,Mitaka,28.310354,96.043438,Lower Dibang Valley,Desali Circle,266118,705338,1828,1159.47,experimental_not_field_verified
+3775,Necha,28.318127,96.049871,Lower Dibang Valley,Desali Circle,266120,1337299,1828,2132.91,experimental_not_field_verified
+3776,Choroni,28.318478,96.003694,Lower Dibang Valley,Desali Circle,266131,232516,1827,1328.36,experimental_not_field_verified
+3777,Chuluni,28.308382,96.050221,Lower Dibang Valley,Desali Circle,266137,1337300,1830,1757.86,experimental_not_field_verified
+3778,Cheta - II,28.13496111,95.84823889,Lower Dibang Valley,Roing HQ,266146,215202,155,547.39,experimental_not_field_verified
+3779,Mayu I,28.13710278,95.82979444,Lower Dibang Valley,Roing HQ,266148,690339,155,1303.25,experimental_not_field_verified
+3780,Mayu II,28.13988333,95.83273889,Lower Dibang Valley,Roing HQ,266149,1337143,155,1068.92,experimental_not_field_verified
+3781,Agamgite - I,28.12934167,95.831375,Lower Dibang Valley,Roing HQ,266157,1337154,155,1419.3,experimental_not_field_verified
+3782,Agamgite - II,28.12560278,95.82678333,Lower Dibang Valley,Roing HQ,266158,1337155,156,1031.22,experimental_not_field_verified
+3783,Gamgu,28.11848056,95.82670556,Lower Dibang Valley,Roing HQ,266160,1337188,156,456.52,experimental_not_field_verified
+3784,Kojejanggo,28.12021944,95.81532222,Lower Dibang Valley,Roing HQ,266162,1337189,156,758.7,experimental_not_field_verified
+3785,Balngo,28.09495833,95.85291111,Lower Dibang Valley,Roing HQ,266167,1337145,156,3893.63,experimental_not_field_verified
+3786,Lupong,28.10352778,95.84981389,Lower Dibang Valley,Roing HQ,266168,1337147,156,3100.92,experimental_not_field_verified
+3787,Ithili,28.047225,95.75538333,Lower Dibang Valley,Roing HQ,266173,437034,373,1876.11,experimental_not_field_verified
+3788,Erbuk,28.03712778,95.75516944,Lower Dibang Valley,Roing HQ,266174,1337213,373,817.53,experimental_not_field_verified
+3789,Anggo,28.03156111,95.75739722,Lower Dibang Valley,Roing HQ,266175,1337222,373,201.3,experimental_not_field_verified
+3790,Baksek,28.02691389,95.76019444,Lower Dibang Valley,Roing HQ,266177,1337228,373,431.36,experimental_not_field_verified
+3791,Zilung,28.03313611,95.74521667,Lower Dibang Valley,Roing HQ,266179,1337224,373,1398.75,experimental_not_field_verified
+3792,Geying Patang,28.03086667,95.74156389,Lower Dibang Valley,Roing HQ,266180,1337230,373,1730.74,experimental_not_field_verified
+3793,Daran,27.976656100114955,95.76865339331562,Lower Dibang Valley,Roing HQ,266183,1337252,346,1642.14,experimental_not_field_verified
+3794,Jia I,28.05226389,95.75540278,Lower Dibang Valley,Roing HQ,266184,1337198,373,2427.43,experimental_not_field_verified
+3795,Jia II,28.05715278,95.75584722,Lower Dibang Valley,Roing HQ,266185,1337204,373,2960.63,experimental_not_field_verified
+3796,Jia III,28.067925,95.768541,Lower Dibang Valley,Roing HQ,266186,465793,373,4240.49,experimental_not_field_verified
+3797,Kobuk,27.96833333,95.77401944,Lower Dibang Valley,Roing HQ,266188,1337253,346,1862.72,experimental_not_field_verified
+3798,Karsing,28.05008611,95.757475,Lower Dibang Valley,Roing HQ,266189,1337199,373,2163.15,experimental_not_field_verified
+3799,Latbong,28.052125,95.75999167,Lower Dibang Valley,Roing HQ,266190,1337200,373,2384.54,experimental_not_field_verified
+3800,Pukyop,28.05308333,95.75662222,Lower Dibang Valley,Roing HQ,266191,1337201,373,2502.61,experimental_not_field_verified
+3801,Ento,28.054494,95.75556,Lower Dibang Valley,Roing HQ,266193,1337203,373,2670.63,experimental_not_field_verified
+3802,Idili,28.06494167,95.73379167,Lower Dibang Valley,Roing HQ,266194,430551,373,4551.87,experimental_not_field_verified
+3803,Dangking,28.08252778,95.74859722,Lower Dibang Valley,Roing HQ,266196,1337207,621,3927.24,experimental_not_field_verified
+3804,Bolung III,28.02837778,95.76194722,Lower Dibang Valley,Roing HQ,266199,1337231,373,372.98,experimental_not_field_verified
+3805,Lungkong,28.02939167,95.76072222,Lower Dibang Valley,Roing HQ,266200,1337226,373,208.17,experimental_not_field_verified
+3806,Tatsing,28.03698333,95.77481111,Lower Dibang Valley,Roing HQ,266203,1337217,373,1684.7,experimental_not_field_verified
+3807,Sekbuk,28.021570801773766,95.75621008872983,Lower Dibang Valley,Roing HQ,266205,1337234,373,1055.71,experimental_not_field_verified
+3808,Bangkong,27.98892778,95.75485278,Lower Dibang Valley,Roing HQ,266211,1337246,346,2320.26,experimental_not_field_verified
+3809,Parom,27.98946389,95.753,Lower Dibang Valley,Roing HQ,266213,1337248,346,2388.33,experimental_not_field_verified
+3810,Moni,27.99538056,95.79531389,Lower Dibang Valley,Roing HQ,266216,1337250,346,4985.57,experimental_not_field_verified
+3811,Sangoo,28.00351667,95.78199167,Lower Dibang Valley,Roing HQ,266217,1337251,373,3760.07,experimental_not_field_verified
+3812,Bolik,28.00541389,95.75768889,Lower Dibang Valley,Roing HQ,266218,173636,373,2814.67,experimental_not_field_verified
+3813,Bulukang,28.12034167,95.81186944,Lower Dibang Valley,Roing HQ,266225,1337191,156,1077.59,experimental_not_field_verified
+3814,Kunduli,28.05743333,95.77349167,Lower Dibang Valley,Roing HQ,266227,601132,373,3287.87,experimental_not_field_verified
+3815,Turung,28.06340556,95.77563611,Lower Dibang Valley,Roing HQ,266228,1337210,373,3979.33,experimental_not_field_verified
+3816,Kutsing,28.060816,95.776611,Lower Dibang Valley,Roing HQ,266229,1337211,373,3760.46,experimental_not_field_verified
+3817,Dolong,28.05687778,95.761125,Lower Dibang Valley,Roing HQ,266230,1337212,373,2917.89,experimental_not_field_verified
+3818,Sanggo,28.05418889,95.76126389,Lower Dibang Valley,Roing HQ,266231,1337208,373,2620.63,experimental_not_field_verified
+3819,Abali II,28.05145278,95.81670833,Lower Dibang Valley,Roing HQ,266234,1337158,373,6098.19,experimental_not_field_verified
+3820,N.P.Nagar,28.07435278,95.84158056,Lower Dibang Valley,Roing HQ,266235,1337146,156,5129.58,experimental_not_field_verified
+3821,Jeemuh,28.006204103475774,95.85871839593163,Lower Dibang Valley,Roing HQ,266237,1337156,163,9273.77,experimental_not_field_verified
+3822,Shina,28.04701111,95.82009722,Lower Dibang Valley,Roing HQ,266238,1337162,373,6246.45,experimental_not_field_verified
+3823,Angali,28.062,95.8212,Lower Dibang Valley,Roing HQ,266239,1337163,156,6141.64,experimental_not_field_verified
+3824,Alumo,28.036875,95.83852222,Lower Dibang Valley,Roing HQ,266240,1337164,373,7816.03,experimental_not_field_verified
+3825,Khinjili,27.99826944,95.80465,Lower Dibang Valley,Roing HQ,266241,557455,373,5736.47,experimental_not_field_verified
+3826,Iduli,27.99000278,95.81985833,Lower Dibang Valley,Roing HQ,266242,430624,346,6815.24,experimental_not_field_verified
+3827,Iduli Tea Village,27.98249722,95.82545556,Lower Dibang Valley,Roing HQ,266243,1337165,346,7097.36,experimental_not_field_verified
+3828,Kabang,27.9875,95.80833333,Lower Dibang Valley,Roing HQ,266244,475465,346,5660.8,experimental_not_field_verified
+3829,Lokhauw,27.97513056,95.83729722,Lower Dibang Valley,Roing HQ,266247,324806,346,8114.78,experimental_not_field_verified
+3830,Ajiwuya,27.98920278,95.88197222,Lower Dibang Valley,Roing HQ,266249,1337157,163,9263.16,experimental_not_field_verified
+3831,Asami,28.07703333,95.73342778,Lower Dibang Valley,Roing HQ,266251,1337236,621,4985.05,experimental_not_field_verified
+3832,2 K.M. Camp,28.16222222,95.84666667,Lower Dibang Valley,Roing HQ,266254,3285,155,2843.37,experimental_not_field_verified
+3833,Khumu,28.05061667,95.72615556,Lower Dibang Valley,Roing HQ,266255,1337237,373,3927.29,experimental_not_field_verified
+3834,Idi-Ano Village,28.06806111,95.72181389,Lower Dibang Valley,Roing HQ,266256,1337238,373,5542.93,experimental_not_field_verified
+3835,Kesha,28.06200556,95.72092222,Lower Dibang Valley,Roing HQ,266257,1337239,373,5121.73,experimental_not_field_verified
+3836,Meyopa,28.046157502476273,95.74819922503956,Lower Dibang Valley,Roing HQ,266258,1337240,373,2030.34,experimental_not_field_verified
+3837,Nage,28.04156389,95.74773056,Lower Dibang Valley,Roing HQ,266260,1337241,373,1651.61,experimental_not_field_verified
+3838,Kayi,28.10863611,95.81485556,Lower Dibang Valley,Roing HQ,266263,1337197,156,1200.59,experimental_not_field_verified
+3839,Keraa Ati,28.14316944,95.82794722,Lower Dibang Valley,Roing HQ,266264,1337142,155,1642.12,experimental_not_field_verified
+3840,New Chidu,28.20687222,95.77253056,Lower Dibang Valley,Roing HQ,266266,779547,2030,8833.12,experimental_not_field_verified
+3841,Chimri,28.18575278,95.791375,Lower Dibang Valley,Roing HQ,266268,224047,155,7434.17,experimental_not_field_verified
+3842,Chidu,28.20258611,95.78140556,Lower Dibang Valley,Roing HQ,266269,221139,2030,9231.46,experimental_not_field_verified
+3843,Natipi,28.17726944,95.80186667,Lower Dibang Valley,Roing HQ,266270,1337135,155,6043.95,experimental_not_field_verified
+3844,Akela,28.17770278,95.79915,Lower Dibang Valley,Roing HQ,266272,1337137,155,6260.03,experimental_not_field_verified
+3845,Ali Ledo,28.18190833,95.79552778,Lower Dibang Valley,Roing HQ,266273,25206,155,6843.95,experimental_not_field_verified
+3846,Holokbari,28.051633,95.788171,Lower Dibang Valley,Roing HQ,266276,425023,373,3675.38,experimental_not_field_verified
+3847,Tamol Bari,28.08601389,95.74695278,Lower Dibang Valley,Roing HQ,266277,1030639,621,3582.63,experimental_not_field_verified
+3848,Kebali,28.17755,95.81764444,Lower Dibang Valley,Roing HQ,266278,529496,155,5167.53,experimental_not_field_verified
+3849,Miuliati,28.18216389,95.81329444,Lower Dibang Valley,Roing HQ,266279,1337134,155,5824.01,experimental_not_field_verified
+3850,Ezengo,28.15455278,95.84341667,Lower Dibang Valley,Roing HQ,266280,326880,155,1969.04,experimental_not_field_verified
+3851,Jiprali,28.15000556,95.82630833,Lower Dibang Valley,Roing HQ,266281,1337139,155,2201.3,experimental_not_field_verified
+3852,Lemo,27.97786111,95.86689722,Lower Dibang Valley,Roing HQ,266282,1337168,346,11037.27,experimental_not_field_verified
+3853,Zemi,28.00568611,95.76438611,Lower Dibang Valley,Roing HQ,266283,1337243,373,2826.79,experimental_not_field_verified
+3854,Bukku,27.99184722,95.75475833,Lower Dibang Valley,Roing HQ,266284,1337244,346,2644.97,experimental_not_field_verified
+3855,Asali,28.13078611,95.81944167,Lower Dibang Valley,Roing HQ,266285,48025,156,1533.29,experimental_not_field_verified
+3856,Maselo,28.12151111,95.82299167,Lower Dibang Valley,Roing HQ,266289,683435,156,481.77,experimental_not_field_verified
+3857,Remgeng,28.122625,95.81258056,Lower Dibang Valley,Roing HQ,266290,1337192,156,1124.35,experimental_not_field_verified
+3858,Pilek,28.11574167,95.81786667,Lower Dibang Valley,Roing HQ,266291,1337193,156,462.6,experimental_not_field_verified
+3859,Hydel Model (Pani Tanki),28.08521944,95.84973333,Lower Dibang Valley,Roing HQ,266292,1337262,156,4463.19,experimental_not_field_verified
+3860,Luyi Gite,28.03916389,95.75858333,Lower Dibang Valley,Roing HQ,266294,1337218,373,943.97,experimental_not_field_verified
+3861,Bogong,28.03641389,95.75876389,Lower Dibang Valley,Roing HQ,266295,1337219,373,637.68,experimental_not_field_verified
+3862,Ludum,28.03564167,95.75433611,Lower Dibang Valley,Roing HQ,266296,1337220,373,728.34,experimental_not_field_verified
+3863,New Poblung,28.264458,95.627976,Lower Dibang Valley,Dambuk ADC,266315,779892,2185,437.05,experimental_not_field_verified
+3864,Sirang,28.270185,95.613095,Lower Dibang Valley,Dambuk ADC,266320,997060,153,300.64,experimental_not_field_verified
+3865,Akoko,28.27221,95.614203,Lower Dibang Valley,Dambuk ADC,266322,1336879,153,397.14,experimental_not_field_verified
+3866,Tapat,28.262218,95.600558,Lower Dibang Valley,Dambuk ADC,266323,1032666,1664,906.71,experimental_not_field_verified
+3867,Katon,28.269148,95.6238,Lower Dibang Valley,Dambuk ADC,266326,1336873,2185,303.61,experimental_not_field_verified
+3868,Yagpo,28.251211,95.598804,Lower Dibang Valley,Dambuk ADC,266328,1108760,1664,343.11,experimental_not_field_verified
+3869,Anpum III,27.96917,95.58224,Lower Dibang Valley,Tinali Paglam Circle,266331,1336881,458,10437.42,experimental_not_field_verified
+3870,Loklung,27.95314,95.577,Lower Dibang Valley,Tinali Paglam Circle,266332,630706,458,9275.83,experimental_not_field_verified
+3871,Kaling II,27.9201,95.56279,Lower Dibang Valley,Tinali Paglam Circle,266338,1336883,458,7448.27,experimental_not_field_verified
+3872,Kapali,28.05784167,95.94666667,Lower Dibang Valley,Koronu Circle,266346,1337170,163,1662.84,experimental_not_field_verified
+3873,Thuango,28.06438889,95.93077778,Lower Dibang Valley,Koronu Circle,266347,1337171,163,396.79,experimental_not_field_verified
+3874,Ithini,28.04395278,96.01546389,Lower Dibang Valley,Koronu Circle,266348,437036,164,1640.48,experimental_not_field_verified
+3875,Balini,28.05175271129166,95.95396792921382,Lower Dibang Valley,Koronu Circle,266350,81774,163,2554.78,experimental_not_field_verified
+3876,Anuboli,27.966805,95.96865,Lower Dibang Valley,Koronu Circle,266353,1337184,164,9779.03,experimental_not_field_verified
+3877,Atanu,28.03167222,96.00821944,Lower Dibang Valley,Koronu Circle,266354,1337185,164,2200.23,experimental_not_field_verified
+3878,Ejungoo,28.06108333,96.01713611,Lower Dibang Valley,Koronu Circle,266355,1337186,164,2047.56,experimental_not_field_verified
+3879,Keshonli,28.03673056,95.91575278,Lower Dibang Valley,Koronu Circle,266357,1337174,163,3030.31,experimental_not_field_verified
+3880,Jeko,27.84235,95.89674,Lohit,Sunpura Circle,266362,460194,13,10991.63,experimental_not_field_verified
+3881,Yealing,27.852276,95.909139,Lohit,Sunpura Circle,266363,1109860,522,10203.47,experimental_not_field_verified
+3882,Old Sunpura,27.83491,95.87544,Lohit,Sunpura Circle,266364,1336301,13,10647.77,experimental_not_field_verified
+3883,20th Mile Chailiang,27.85527,95.94001,Lohit,Sunpura Circle,266366,3786,522,7348.66,experimental_not_field_verified
+3884,Hati Duba,27.85846,95.94872,Lohit,Sunpura Circle,266367,416880,522,6675.71,experimental_not_field_verified
+3885,New Hati Duba,27.8629,95.9773,Lohit,Sunpura Circle,266368,779698,522,4579.74,experimental_not_field_verified
+3886,Bhekuliang,28.01442,96.09723,Lohit,Sunpura Circle,266371,147650,164,10310.29,experimental_not_field_verified
+3887,Tusegam,28.015608,96.105283,Lohit,Sunpura Circle,266372,1336312,164,10996.79,experimental_not_field_verified
+3888,Bedagam,28.0344,96.1428,Lohit,Sunpura Circle,266373,1336230,213,12307.65,experimental_not_field_verified
+3889,Hazu Khuti Camp,27.94003,96.03733,Lohit,Sunpura Circle,266378,418829,152,5907.49,experimental_not_field_verified
+3890,27th Mile,27.87757,96.04329,Lohit,Tezu HQ,266379,4185,277,1289.1,experimental_not_field_verified
+3891,Gohain Gaon(28th Mile),27.88969,96.05111,Lohit,Tezu HQ,266380,366591,277,265.44,experimental_not_field_verified
+3892,New Danglat,27.90915,96.10039,Lohit,Tezu HQ,266382,1336292,277,5539.49,experimental_not_field_verified
+3893,Mepo,27.91569,96.10057,Lohit,Tezu HQ,266383,1336291,277,5902.83,experimental_not_field_verified
+3894,34th Mile,27.92732,96.12099,Lohit,Tezu HQ,266384,1336247,213,4300.87,experimental_not_field_verified
+3895,Itbp Camp,27.90837,96.10721,Lohit,Tezu HQ,266386,1011202,213,5959.58,experimental_not_field_verified
+3896,Tindolong,27.91111,96.12864,Lohit,Tezu HQ,266387,1058771,213,3885.12,experimental_not_field_verified
+3897,Jhalukbari,27.91137,96.15083,Lohit,Tezu HQ,266388,462291,213,2073.97,experimental_not_field_verified
+3898,Telluliang(Old),27.922224,96.153333,Lohit,Tezu HQ,266389,1039330,213,1173.22,experimental_not_field_verified
+3899,Lohitpur,28.00307,96.20138,Lohit,Tezu HQ,266392,630114,213,9355.19,experimental_not_field_verified
+3900,Khorabah,27.93409,96.18756,Lohit,Tezu HQ,266394,1336286,213,2442.82,experimental_not_field_verified
+3901,Panbari,27.917497,96.187224,Lohit,Tezu HQ,266395,814613,1616,1827.13,experimental_not_field_verified
+3902,Tafragam,27.949443,96.209442,Lohit,Tezu HQ,266396,1025011,1616,3468.29,experimental_not_field_verified
+3903,Tezu Gam,27.981663,96.221945,Lohit,Tezu HQ,266397,1042134,1616,7209.18,experimental_not_field_verified
+3904,Jeinko,27.92095,96.25261,Lohit,Tezu HQ,266402,1336279,193,3102.2,experimental_not_field_verified
+3905,Demwe,27.903613,96.289167,Lohit,Tezu HQ,266404,258810,193,977.78,experimental_not_field_verified
+3906,Soiliang,27.97382,96.39364,Lohit,Tezu HQ,266407,1003121,820,526.2,experimental_not_field_verified
+3907,Dabangam,28.0212,96.2188,Lohit,Tezu HQ,266409,930306,1616,11499.89,experimental_not_field_verified
+3908,43rd Mile,27.99505,96.21254,Lohit,Tezu HQ,266412,5554,1616,8546.7,experimental_not_field_verified
+3909,Chikdom Greef Camp,27.909166,96.271111,Lohit,Tezu HQ,266414,221563,193,952.84,experimental_not_field_verified
+3910,10th Nallah L/Camp,27.92166,96.3161,Lohit,Tezu HQ,266415,1954,193,3776.05,experimental_not_field_verified
+3911,Tohangam,27.91333,96.33085,Lohit,Tezu HQ,266416,1058722,14,4679.86,experimental_not_field_verified
+3912,Lalpani Rd. Side L/Camp,27.94478,96.38528,Lohit,Tezu HQ,266418,618469,820,3856.59,experimental_not_field_verified
+3913,Salamgam,27.9574993,96.3994435,Lohit,Tezu HQ,266419,941020,820,2382.72,experimental_not_field_verified
+3914,Liago,27.95352,96.23977,Lohit,Tezu HQ,266422,612789,1616,5135.78,experimental_not_field_verified
+3915,Hucheliang,27.9761,96.1747,Lohit,Tezu HQ,266424,1336276,213,5720.15,experimental_not_field_verified
+3916,Krowaliang,27.957901,96.15335,Lohit,Tezu HQ,266425,1336288,213,3780.34,experimental_not_field_verified
+3917,Daninliang,27.99572,96.21014,Lohit,Tezu HQ,266428,1336263,1616,8606.07,experimental_not_field_verified
+3918,Sukhaliang,27.9722,96.1312,Lohit,Tezu HQ,266429,1336307,213,6155.88,experimental_not_field_verified
+3919,Gundri,27.79,96.34137,Lohit,Wakro Circle,266431,385418,157,1287.49,experimental_not_field_verified
+3920,Kanjang,27.802499,96.34887,Lohit,Wakro Circle,266432,503892,157,2397.45,experimental_not_field_verified
+3921,New Phukari,27.806448,96.335924,Lohit,Wakro Circle,266433,779881,157,3135.58,experimental_not_field_verified
+3922,Mawai - II,27.831922,96.326392,Lohit,Wakro Circle,266436,689443,14,6046.7,experimental_not_field_verified
+3923,Towam(Old),27.753619,96.364992,Lohit,Wakro Circle,266437,1063463,1634,1806.33,experimental_not_field_verified
+3924,Towam(New),27.758889,96.36,Lohit,Wakro Circle,266438,1063462,1634,1287.33,experimental_not_field_verified
+3925,Chereng,27.796415,96.349678,Lohit,Wakro Circle,266439,214599,157,1720.13,experimental_not_field_verified
+3926,Mining Nagar,27.756654,96.351201,Lohit,Wakro Circle,266443,702501,1634,410.01,experimental_not_field_verified
+3927,Kamja,27.7575,96.34554,Lohit,Wakro Circle,266444,497368,1634,155.98,experimental_not_field_verified
+3928,Karhe,27.73528,96.326104,Lohit,Wakro Circle,266446,513361,1635,533.45,experimental_not_field_verified
+3929,Manthi,27.6969,96.3247,Lohit,Wakro Circle,266450,678081,1635,4687.74,experimental_not_field_verified
+3930,Tillai Camp,27.67007,96.31334,Lohit,Wakro Circle,266451,1058070,1635,7813.64,experimental_not_field_verified
+3931,Tahar,27.67194,96.31862,Lohit,Wakro Circle,266452,1336335,1635,7517.08,experimental_not_field_verified
+3932,Tillai,27.67612,96.3052,Lohit,Wakro Circle,266453,1058069,1635,7379.25,experimental_not_field_verified
+3933,Thowang,27.646656,96.308028,Lohit,Wakro Circle,266454,1054008,1635,10469.11,experimental_not_field_verified
+3934,Tillang Kyong,27.616946,96.325,Lohit,Wakro Circle,266455,1058076,1635,13559.76,experimental_not_field_verified
+3935,Kamlang Nagar,27.78082,96.32914,Lohit,Wakro Circle,266460,497537,157,2005.79,experimental_not_field_verified
+3936,Chikrolang,27.592833,96.320295,Lohit,Wakro Circle,266463,1336323,170,11363.56,experimental_not_field_verified
+3937,Topo,27.730144,96.317924,Lohit,Wakro Circle,266468,1062784,1635,1512.7,experimental_not_field_verified
+3938,Ngatai,27.845176,96.34884,Lohit,Wakro Circle,266472,1336327,14,3826.45,experimental_not_field_verified
+3939,Kandey,27.875281,96.353333,Lohit,Wakro Circle,266473,1336325,14,580.57,experimental_not_field_verified
+3940,Longbin,27.7155,96.3247,Lohit,Wakro Circle,266482,631132,1635,2640.41,experimental_not_field_verified
+3941,Proshi,27.7051,96.3301,Lohit,Wakro Circle,266483,1336332,1635,3749.52,experimental_not_field_verified
+3942,Morapat (Narapat),27.786171,95.94245,Namsai,Chongkham EAC,266485,1254672,188,4142.83,experimental_not_field_verified
+3943,Mazgaon,27.79439,95.955994,Namsai,Chongkham EAC,266486,1254665,188,3579.1,experimental_not_field_verified
+3944,Mabira,27.796359,95.964324,Namsai,Chongkham EAC,266487,1254659,188,3265.74,experimental_not_field_verified
+3945,Nalong,27.801668,96.002522,Namsai,Chongkham EAC,266489,1254676,180,3090.32,experimental_not_field_verified
+3946,Namliang,27.791684,96.055628,Namsai,Chongkham EAC,266490,1254679,189,2031.42,experimental_not_field_verified
+3947,Namliang Tea Garden Area,27.792112,96.046277,Namsai,Chongkham EAC,266492,1336729,189,2230.9,experimental_not_field_verified
+3948,Alubari Main Wood Area,27.814794,96.021478,Namsai,Chongkham EAC,266494,1336730,180,1275.83,experimental_not_field_verified
+3949,Alubari Ghat,27.841891,96.01963,Namsai,Chongkham EAC,266495,1254616,522,1194.28,experimental_not_field_verified
+3950,Guna Nagar - Ii(West),27.806197,96.067659,Namsai,Chongkham EAC,266497,1254636,189,1154.38,experimental_not_field_verified
+3951,Marua Camp,27.791137,96.143613,Namsai,Chongkham EAC,266499,1336731,192,3462.32,experimental_not_field_verified
+3952,Pankhao,27.801784,96.157632,Namsai,Chongkham EAC,266501,1254693,192,2426.45,experimental_not_field_verified
+3953,Empong (M'Pong),27.792733,96.119487,Namsai,Chongkham EAC,266503,1254633,192,5839.87,experimental_not_field_verified
+3954,Mimey,27.780738,96.111804,Namsai,Chongkham EAC,266505,1254669,189,6317.3,experimental_not_field_verified
+3955,Paseng,27.7485,96.093208,Namsai,Chongkham EAC,266506,1336733,189,7716.94,experimental_not_field_verified
+3956,Emphum,27.771739,96.138006,Namsai,Chongkham EAC,266507,1254632,192,4527.91,experimental_not_field_verified
+3957,Embong,27.716336,96.178448,Namsai,Chongkham EAC,266510,1254631,192,8256.36,experimental_not_field_verified
+3958,Insa,27.703143,96.213051,Namsai,Chongkham EAC,266512,1254639,192,10290.78,experimental_not_field_verified
+3959,Injo,27.651672,96.262389,Namsai,Chongkham EAC,266513,1254638,1635,11743.24,experimental_not_field_verified
+3960,Tuling,27.658734,96.260597,Namsai,Chongkham EAC,266514,1254704,1635,11210.28,experimental_not_field_verified
+3961,Tingwa Camp,27.728052,96.183305,Namsai,Chongkham EAC,266515,1254702,192,6967.62,experimental_not_field_verified
+3962,Chowkham(Manphaktan),27.803194,96.045306,Namsai,Chongkham EAC,266520,1254626,189,1348.31,experimental_not_field_verified
+3963,Namgo(Model Village),27.748092,96.179326,Namsai,Chongkham EAC,266526,1254678,192,4725.46,experimental_not_field_verified
+3964,Mankong Seng,27.788091,96.029972,Namsai,Chongkham EAC,266527,1254663,180,2358.95,experimental_not_field_verified
+3965,Lonka Village,27.741035,96.138442,Namsai,Chongkham EAC,266528,1254658,192,6791.95,experimental_not_field_verified
+3966,Samuguri,27.694634,95.861147,Namsai,Namsai HQ,266529,1254698,181,3201.97,experimental_not_field_verified
+3967,Jaipur,27.707791,95.857354,Namsai,Namsai HQ,266530,1254640,181,4682.09,experimental_not_field_verified
+3968,New Jengthu,27.710908,95.839539,Namsai,Namsai HQ,266531,1254687,181,5455.38,experimental_not_field_verified
+3969,Dhonekhona,27.712506,95.830871,Namsai,Namsai HQ,266532,1254630,181,5998.46,experimental_not_field_verified
+3970,Vijaypur,27.687984,95.84637,Namsai,Namsai HQ,266536,1336735,181,2874.59,experimental_not_field_verified
+3971,2nd Mile,27.665833,95.878056,Namsai,Namsai HQ,266539,1254612,191,690.98,experimental_not_field_verified
+3972,Kungseng,27.664188,95.88485,Namsai,Namsai HQ,266540,1336737,191,985.45,experimental_not_field_verified
+3973,Kungsung,27.658583,95.896109,Namsai,Namsai HQ,266541,1336746,191,1974.0,experimental_not_field_verified
+3974,Enten,27.675394,95.902062,Namsai,Namsai HQ,266542,1254634,191,3084.03,experimental_not_field_verified
+3975,Enthem,27.674719,95.907998,Namsai,Namsai HQ,266543,1254635,191,3547.76,experimental_not_field_verified
+3976,Pathargaon,27.680132,95.910258,Namsai,Namsai HQ,266544,1254694,191,4047.75,experimental_not_field_verified
+3977,Manna-Ii,27.690814,95.929156,Namsai,Namsai HQ,266545,1336748,532,5781.51,experimental_not_field_verified
+3978,Kaisu,27.672669,95.915356,Namsai,Namsai HQ,266547,1254649,532,3838.21,experimental_not_field_verified
+3979,Manhofai,27.693566,95.924984,Namsai,Namsai HQ,266548,1254661,13,5817.7,experimental_not_field_verified
+3980,Nanam Khimiyang-Ii,27.705825,95.923045,Namsai,Namsai HQ,266551,1254683,13,4452.96,experimental_not_field_verified
+3981,Manfaiseng,27.709989,95.923043,Namsai,Namsai HQ,266552,1254660,13,4011.16,experimental_not_field_verified
+3982,Sengsap,27.700678,95.8957,Namsai,Namsai HQ,266553,1254699,191,4931.29,experimental_not_field_verified
+3983,Nanam Khamti,27.70751,95.89924,Namsai,Namsai HQ,266554,1254682,13,4221.22,experimental_not_field_verified
+3984,Kungyao,27.706767,95.901608,Namsai,Namsai HQ,266555,1254654,13,4248.82,experimental_not_field_verified
+3985,Manmow,27.68144,95.897142,Namsai,Namsai HQ,266556,1254664,191,3169.26,experimental_not_field_verified
+3986,Jengthu Camp,27.678265,95.896676,Namsai,Namsai HQ,266559,1336751,191,2878.68,experimental_not_field_verified
+3987,Sapey Kung Estate,27.749135,95.921099,Namsai,Lathao Circle,266564,1336753,13,1205.97,experimental_not_field_verified
+3988,Kunginju Tea Estate ( -),27.73062,95.911063,Namsai,Lathao Circle,266566,1336755,13,1514.45,experimental_not_field_verified
+3989,Jona - II,27.734426,95.861381,Namsai,Lathao Circle,266571,1254643,13,4924.13,experimental_not_field_verified
+3990,Jona - III,27.730546,95.841485,Namsai,Lathao Circle,266572,1254646,13,6929.26,experimental_not_field_verified
+3991,Jona - IV,27.746801,95.85243,Namsai,Lathao Circle,266573,1254644,13,5690.11,experimental_not_field_verified
+3992,Dadum Jona(Denam Jona),27.730051,95.858338,Namsai,Lathao Circle,266574,1254628,13,5339.48,experimental_not_field_verified
+3993,New Jaipur,27.720673,95.857843,Namsai,Lathao Circle,266575,1254686,13,5777.92,experimental_not_field_verified
+3994,Jona Kachari Kuli,27.757187,95.875009,Namsai,Lathao Circle,266576,1254647,13,3749.16,experimental_not_field_verified
+3995,Nongsahya C.P. Camp,27.736035,95.808286,Namsai,Lathao Circle,266577,1254689,181,9396.87,experimental_not_field_verified
+3996,Tenga Pani Mukh,27.727285,95.776358,Namsai,Lathao Circle,266578,1336757,181,10809.19,experimental_not_field_verified
+3997,Piyong Singphoo,27.598611,95.928889,Namsai,Piyong Circle,266582,1336758,532,4518.43,experimental_not_field_verified
+3998,Piyong Kachari Vill.,27.599949,95.917746,Namsai,Piyong Circle,266584,1254696,532,4388.22,experimental_not_field_verified
+3999,Nampong Village,27.615884,95.924304,Namsai,Piyong Circle,266585,1254680,532,2572.51,experimental_not_field_verified
+4000,Ningroo Charali Vill.,27.623264,95.906405,Namsai,Piyong Circle,266586,1254688,532,2466.73,experimental_not_field_verified
+4001,Pangen,27.64058,95.9211,Namsai,Piyong Circle,266588,1254692,532,337.2,experimental_not_field_verified
+4002,Mengkeng Khamti,27.6425,95.930833,Namsai,Piyong Circle,266589,1254667,532,773.59,experimental_not_field_verified
+4003,Lekang Khamti,27.650556,95.936111,Namsai,Piyong Circle,266590,1254657,532,1749.61,experimental_not_field_verified
+4004,Jenglai,27.612533,95.950357,Namsai,Piyong Circle,266592,1254641,532,3924.04,experimental_not_field_verified
+4005,Wengko,27.630278,95.953056,Namsai,Piyong Circle,266593,1254707,532,3019.61,experimental_not_field_verified
+4006,Chesing Wingko,27.616389,95.971667,Namsai,Piyong Circle,266594,1254621,532,5324.67,experimental_not_field_verified
+4007,Mathingkung,27.622517,95.986031,Namsai,Piyong Circle,266596,1336761,532,6377.2,experimental_not_field_verified
+4008,Mukron,27.571691,95.985956,Namsai,Piyong Circle,266597,1254673,532,9657.92,experimental_not_field_verified
+4009,Wagen Pathar No.I,27.578889,95.968889,Namsai,Piyong Circle,266598,1254705,532,8014.78,experimental_not_field_verified
+4010,Wagon Pather III (Ningnan ),27.560829,95.98107,Namsai,Piyong Circle,266599,1336762,236,10064.33,experimental_not_field_verified
+4011,Wagen Pathar No.Ii,27.573894,95.976709,Namsai,Piyong Circle,266601,1254706,532,8909.45,experimental_not_field_verified
+4012,Wingseng Nongtaw,27.587808,95.9961,Namsai,Piyong Circle,266602,1254708,532,9101.83,experimental_not_field_verified
+4013,Wingkham Nongtaw,27.603256,95.995579,Namsai,Piyong Circle,266604,1336765,532,8093.09,experimental_not_field_verified
+4014,Nongtaw Shyam,27.582222,96.0325,Namsai,Piyong Circle,266605,1254691,533,8235.61,experimental_not_field_verified
+4015,Khasangkung,27.580694,95.992888,Namsai,Piyong Circle,266606,1254652,532,9385.45,experimental_not_field_verified
+4016,Nongtaw Khamti,27.595536,96.015852,Namsai,Piyong Circle,266607,1254690,532,10257.43,experimental_not_field_verified
+4017,Lekang Gohain Gaon,27.68689,95.79599,Namsai,Lekang Mahadevpur Circle,266608,1254582,190,6469.61,experimental_not_field_verified
+4018,Dirak Miri,27.69787,95.77427,Namsai,Lekang Mahadevpur Circle,266610,1254569,190,8755.24,experimental_not_field_verified
+4019,Raja Beel,27.71124,95.78236,Namsai,Lekang Mahadevpur Circle,266611,1254602,181,9279.05,experimental_not_field_verified
+4020,Dharampur,27.68082,95.81977,Namsai,Lekang Mahadevpur Circle,266612,1254568,181,4427.96,experimental_not_field_verified
+4021,Krishnapursatghariya,27.674719,95.831125,Namsai,Lekang Mahadevpur Circle,266614,1336364,181,3143.67,experimental_not_field_verified
+4022,Ekorani,27.67062,95.78257,Namsai,Lekang Mahadevpur Circle,266615,1254571,190,6111.56,experimental_not_field_verified
+4023,Krishnapur,27.660136,95.813857,Namsai,Lekang Mahadevpur Circle,266618,1254578,190,3031.96,experimental_not_field_verified
+4024,Waisali,27.6562,95.82097,Namsai,Lekang Mahadevpur Circle,266619,1254611,190,2265.13,experimental_not_field_verified
+4025,Kathalguri,27.64931,95.79643,Namsai,Lekang Mahadevpur Circle,266620,1254575,190,3812.08,experimental_not_field_verified
+4026,Sikari Chuk,27.55477,95.89001,Namsai,Lekang Mahadevpur Circle,266622,1336475,527,4086.17,experimental_not_field_verified
+4027,Boka Beel,27.575133,95.888372,Namsai,Lekang Mahadevpur Circle,266623,1336355,527,6293.34,experimental_not_field_verified
+4028,Eraloni,27.63212,95.804,Namsai,Lekang Mahadevpur Circle,266625,1254572,190,2991.81,experimental_not_field_verified
+4029,Sitpani Miri,27.61842,95.78294,Namsai,Lekang Mahadevpur Circle,266627,1254610,190,5469.71,experimental_not_field_verified
+4030,Dumsi,27.60586,95.79298,Namsai,Lekang Mahadevpur Circle,266628,1254570,190,5424.62,experimental_not_field_verified
+4031,Sanga Pathar,27.61339,95.82064,Namsai,Lekang Mahadevpur Circle,266629,1254604,190,3114.3,experimental_not_field_verified
+4032,Nongkhon,27.60442,95.84062,Namsai,Lekang Mahadevpur Circle,266630,1254596,159,3475.08,experimental_not_field_verified
+4033,Nongkhon II,27.60389,95.83583,Namsai,Lekang Mahadevpur Circle,266631,1336367,159,3656.76,experimental_not_field_verified
+4034,Nongkhon Tinali,27.59889,95.82667,Namsai,Lekang Mahadevpur Circle,266632,1254598,190,4512.04,experimental_not_field_verified
+4035,Silatoo (Silatoo Miri),27.58556,95.86,Namsai,Lekang Mahadevpur Circle,266634,1254607,159,5628.95,experimental_not_field_verified
+4036,Lower Silatoo Miri,27.59444,95.85361,Namsai,Lekang Mahadevpur Circle,266635,1254584,159,4547.93,experimental_not_field_verified
+4037,Silatoo Kachari,27.62419,95.88731,Namsai,Lekang Mahadevpur Circle,266637,1254605,532,3975.8,experimental_not_field_verified
+4038,Nockte Chuk,27.58389,95.87222,Namsai,Lekang Mahadevpur Circle,266639,1336370,159,6172.88,experimental_not_field_verified
+4039,Kakani,27.59931,95.87184,Namsai,Lekang Mahadevpur Circle,266640,1254574,159,4622.74,experimental_not_field_verified
+4040,Kumari Kachari,27.59022,95.84272,Namsai,Lekang Mahadevpur Circle,266642,1254580,159,5006.28,experimental_not_field_verified
+4041,Kumari Khamti,27.578344,95.834702,Namsai,Lekang Mahadevpur Circle,266643,1254581,159,6432.64,experimental_not_field_verified
+4042,Adivasi Chuk,27.573739,95.828273,Namsai,Lekang Mahadevpur Circle,266644,1336353,159,7080.42,experimental_not_field_verified
+4043,Singibeel,27.58413,95.82737,Namsai,Lekang Mahadevpur Circle,266646,1254608,159,6005.99,experimental_not_field_verified
+4044,Khowji,27.5836,95.84437,Namsai,Lekang Mahadevpur Circle,266647,1254577,159,5727.25,experimental_not_field_verified
+4045,New Mohong,27.5659,95.86856,Namsai,Lekang Mahadevpur Circle,266648,1254594,527,5361.92,experimental_not_field_verified
+4046,Mohong Deori,27.55899,95.85901,Namsai,Lekang Mahadevpur Circle,266650,1254591,527,4948.24,experimental_not_field_verified
+4047,Old Mohong,27.55872,95.87555,Namsai,Lekang Mahadevpur Circle,266651,1254599,527,4455.46,experimental_not_field_verified
+4048,Old Mohong I,27.5639,95.87698,Namsai,Lekang Mahadevpur Circle,266652,1336376,527,5015.19,experimental_not_field_verified
+4049,Old Mohong II,27.5516,95.90119,Namsai,Lekang Mahadevpur Circle,266653,1336381,527,4149.15,experimental_not_field_verified
+4050,Lekang H.Q.,27.63543,95.80959,Namsai,Lekang Mahadevpur Circle,266656,1254583,190,2374.71,experimental_not_field_verified
+4051,Mahadevpur- II,27.63208,95.81638,Namsai,Lekang Mahadevpur Circle,266658,1254586,190,1841.96,experimental_not_field_verified
+4052,Murthy Camp,27.66456,95.84448,Namsai,Lekang Mahadevpur Circle,266661,1254593,181,1675.53,experimental_not_field_verified
+4053,Chunga,28.075921,96.481336,Anjaw district,Hayuliang Circle,266670,235992,678,764.52,experimental_not_field_verified
+4054,Khupa Village(Khupaliang),28.080057,96.497112,Anjaw district,Hayuliang Circle,266673,1336767,679,541.34,experimental_not_field_verified
+4055,Matiliang,28.099195,96.444955,Anjaw district,Hayuliang Circle,266674,687275,698,311.05,experimental_not_field_verified
+4056,Manyugam,28.095828,96.529092,Anjaw district,Hayuliang Circle,266676,678588,694,581.46,experimental_not_field_verified
+4057,Mele,28.063031,96.538812,Anjaw district,Hayuliang Circle,266697,697209,706,1041.96,experimental_not_field_verified
+4058,Thamptong,28.068269,96.503943,Anjaw district,Hayuliang Circle,266699,1045052,708,200.65,experimental_not_field_verified
+4059,Maha,28.045732,96.479305,Anjaw district,Hayuliang Circle,266702,1336738,701,420.27,experimental_not_field_verified
+4060,Kabragam,28.084108,96.51802,Anjaw district,Hayuliang Circle,266704,1336739,260,635.03,experimental_not_field_verified
+4061,Huilam,28.043316,96.467402,Anjaw district,Hayuliang Circle,266705,1336741,715,1278.86,experimental_not_field_verified
+4062,Chiphugam,28.082451,96.509075,Anjaw district,Hayuliang Circle,266713,227890,679,1094.3,experimental_not_field_verified
+4063,Dav Bridge Point,28.070428,96.550697,Anjaw district,Hayuliang Circle,266726,255553,680,632.21,experimental_not_field_verified
+4064,Holongong,28.021273,96.663172,Anjaw district,Manchal Circle,266740,425033,2219,2742.44,experimental_not_field_verified
+4065,Gab,28.025106,96.644928,Anjaw district,Manchal Circle,266743,332390,681,1065.95,experimental_not_field_verified
+4066,Long Jam,28.068193,96.666811,Anjaw district,Manchal Circle,266744,631091,728,4878.48,experimental_not_field_verified
+4067,Chowailing,28.054171,96.654477,Anjaw district,Manchal Circle,266745,234345,729,3571.03,experimental_not_field_verified
+4068,Eliang,28.060835,96.65929,Anjaw district,Manchal Circle,266746,324230,728,4044.64,experimental_not_field_verified
+4069,Pirah,28.045194,96.651988,Anjaw district,Manchal Circle,266747,856669,681,2998.11,experimental_not_field_verified
+4070,Katong,27.97676,96.640901,Anjaw district,Manchal Circle,266764,525487,534,877.97,experimental_not_field_verified
+4071,Phanglonglat,27.965855,96.650997,Anjaw district,Manchal Circle,266766,848993,534,2378.64,experimental_not_field_verified
+4072,Khrewe,27.960314,96.643108,Anjaw district,Manchal Circle,266767,560635,534,2717.44,experimental_not_field_verified
+4073,Thung,27.959794,96.641136,Anjaw district,Manchal Circle,266768,1054830,534,2753.99,experimental_not_field_verified
+4074,Khambliglat,27.948247,96.668423,Anjaw district,Manchal Circle,266769,543362,534,4952.89,experimental_not_field_verified
+4075,Kanji,27.951654,96.691189,Anjaw district,Manchal Circle,266770,504083,2178,3324.46,experimental_not_field_verified
+4076,Chamukh,27.94437,96.685014,Anjaw district,Manchal Circle,266772,199961,2178,4297.91,experimental_not_field_verified
+4077,Sungung,27.926605,96.697057,Anjaw district,Manchal Circle,266774,1018499,2178,5162.81,experimental_not_field_verified
+4078,Manjuglat,27.973313,96.656265,Anjaw district,Manchal Circle,266775,675517,534,2093.34,experimental_not_field_verified
+4079,Hutong,27.966005,96.670604,Anjaw district,Manchal Circle,266776,429578,534,3713.35,experimental_not_field_verified
+4080,Manjuliang,27.958919,96.689363,Anjaw district,Manchal Circle,266777,675529,2178,3102.26,experimental_not_field_verified
+4081,Quibang,27.960299,96.694078,Anjaw district,Manchal Circle,266778,883192,2178,2614.96,experimental_not_field_verified
+4082,Random,27.965326,96.698679,Anjaw district,Manchal Circle,266779,908879,2178,2022.55,experimental_not_field_verified
+4083,Hayum,27.984988,96.719105,Anjaw district,Manchal Circle,266780,418304,2178,1795.47,experimental_not_field_verified
+4084,Siet,27.997311,96.747535,Anjaw district,Manchal Circle,266782,989274,2178,4235.05,experimental_not_field_verified
+4085,Khetong,27.998539,96.741792,Anjaw district,Manchal Circle,266783,556673,2178,3995.47,experimental_not_field_verified
+4086,Pitong,27.993961,96.734335,Anjaw district,Manchal Circle,266784,857916,2178,3178.54,experimental_not_field_verified
+4087,Mangung,28.00415,96.751705,Anjaw district,Manchal Circle,266785,672711,2178,5079.32,experimental_not_field_verified
+4088,Kanthuliang(16 Km Gref Camp),28.008234,96.631591,Anjaw district,Manchal Circle,266786,1336769,674,636.8,experimental_not_field_verified
+4089,Pallang,28.146546,96.666306,Anjaw district,Goiliang Circle,266792,811591,2174,857.92,experimental_not_field_verified
+4090,Britgong,28.139859,96.686455,Anjaw district,Goiliang Circle,266793,182331,2174,2259.47,experimental_not_field_verified
+4091,Kaniliang,28.142046,96.651383,Anjaw district,Goiliang Circle,266795,503578,2104,698.24,experimental_not_field_verified
+4092,Ritlang,28.14069,96.643748,Anjaw district,Goiliang Circle,266796,923394,471,684.62,experimental_not_field_verified
+4093,Kasanglat,28.124732,96.629842,Anjaw district,Goiliang Circle,266798,518972,2175,766.56,experimental_not_field_verified
+4094,Phillang,28.115144,96.606657,Anjaw district,Goiliang Circle,266799,849585,1801,874.7,experimental_not_field_verified
+4095,Talebam,28.10429,96.618371,Anjaw district,Goiliang Circle,266801,1028700,1801,2074.08,experimental_not_field_verified
+4096,Mepumna,28.107977,96.59916,Anjaw district,Goiliang Circle,266802,698699,1801,1949.44,experimental_not_field_verified
+4097,Tambre,28.112199,96.59126,Anjaw district,Goiliang Circle,266805,1030439,688,1733.91,experimental_not_field_verified
+4098,Gamliang,28.118115,96.597764,Anjaw district,Goiliang Circle,266806,339417,1801,1390.51,experimental_not_field_verified
+4099,Rittiliang,28.116115,96.58218,Anjaw district,Goiliang Circle,266808,923406,689,1134.53,experimental_not_field_verified
+4100,Twiling,28.136443,96.596636,Anjaw district,Goiliang Circle,266810,1067334,1801,2166.16,experimental_not_field_verified
+4101,Prayumna,28.133856,96.599041,Anjaw district,Goiliang Circle,266811,866090,1801,1794.52,experimental_not_field_verified
+4102,Kanguliang,28.132899,96.590386,Anjaw district,Goiliang Circle,266812,502881,1801,2388.97,experimental_not_field_verified
+4103,Dillang,28.135598,96.602197,Anjaw district,Goiliang Circle,266814,302802,1801,1768.22,experimental_not_field_verified
+4104,Room,28.161755,96.647022,Anjaw district,Goiliang Circle,266816,925370,1803,892.08,experimental_not_field_verified
+4105,"Khalega, Metengliang",28.280632,96.569199,Anjaw district,Chaglagam Circle,266821,542037,695,260.98,experimental_not_field_verified
+4106,Kalamna,28.295328,96.577161,Anjaw district,Chaglagam Circle,266822,486781,2172,1092.15,experimental_not_field_verified
+4107,Tablaiko,28.29772,96.58238,Anjaw district,Chaglagam Circle,266823,1024458,2171,1461.68,experimental_not_field_verified
+4108,Kaey Maro,28.309693,96.60394,Anjaw district,Chaglagam Circle,266824,1336744,252,176.71,experimental_not_field_verified
+4109,Taflagam,28.320113,96.606073,Anjaw district,Chaglagam Circle,266829,1025010,2170,819.88,experimental_not_field_verified
+4110,Tegamna,28.302011,96.56087,Anjaw district,Chaglagam Circle,266836,1036860,2172,1030.51,experimental_not_field_verified
+4111,Bomna,28.221971,96.54347,Anjaw district,Metengliang Circle,266839,174396,2122,740.17,experimental_not_field_verified
+4112,Kromna,28.224079,96.514862,Anjaw district,Metengliang Circle,266840,590662,2121,360.73,experimental_not_field_verified
+4113,Taimna,28.213746,96.516327,Anjaw district,Metengliang Circle,266842,1025520,2121,797.23,experimental_not_field_verified
+4114,Khowegko,28.224853,96.487753,Anjaw district,Metengliang Circle,266843,560571,2121,2732.25,experimental_not_field_verified
+4115,Roiliang,28.159724,96.529478,Anjaw district,Metengliang Circle,266849,924537,2003,1298.79,experimental_not_field_verified
+4116,Gomin,28.169099,96.510887,Anjaw district,Metengliang Circle,266850,369918,2004,1777.74,experimental_not_field_verified
+4117,Rikong,28.165411,96.488804,Anjaw district,Metengliang Circle,266852,922936,2004,3070.5,experimental_not_field_verified
+4118,Tassipumna,28.141828,96.546249,Anjaw district,Metengliang Circle,266856,1035307,2094,1054.22,experimental_not_field_verified
+4119,Tolai,28.129018,96.525498,Anjaw district,Metengliang Circle,266858,1062054,2094,1874.06,experimental_not_field_verified
+4120,Hamake,28.128469,96.511802,Anjaw district,Metengliang Circle,266860,394847,2094,2860.35,experimental_not_field_verified
+4121,Tilang,28.159739,96.52691,Anjaw district,Metengliang Circle,266862,1336747,2004,1116.71,experimental_not_field_verified
+4122,Hawaka,28.150122,96.530549,Anjaw district,Metengliang Circle,266864,418105,2003,673.96,experimental_not_field_verified
+4123,Walong Brtf Camp,28.138959,97.022929,Anjaw district,Walong Circle,266902,1102618,740,417.41,experimental_not_field_verified
+4124,Navil,27.952527,96.750836,Anjaw district,Hawai HQ,266907,769638,2178,3624.74,experimental_not_field_verified
+4125,Tamblu,27.943217,96.78397,Anjaw district,Hawai HQ,266910,1030400,2178,6998.9,experimental_not_field_verified
+4126,Kritong,27.947484,96.786525,Anjaw district,Hawai HQ,266912,590626,2178,7055.18,experimental_not_field_verified
+4127,Kandai,27.956353,96.773862,Anjaw district,Hawai HQ,266914,500789,2178,5575.22,experimental_not_field_verified
+4128,Chowagong,27.960577,96.830964,Anjaw district,Hawai HQ,266915,234341,1711,8557.92,experimental_not_field_verified
+4129,Longling,27.909207,96.782432,Anjaw district,Hawai HQ,266917,631204,317,4039.28,experimental_not_field_verified
+4130,Surgong,27.912432,96.787726,Anjaw district,Hawai HQ,266918,1020433,317,3952.83,experimental_not_field_verified
+4131,Chunyu,27.916083,96.787968,Anjaw district,Hawai HQ,266919,236227,317,4266.89,experimental_not_field_verified
+4132,Perho,27.920762,96.777047,Anjaw district,Hawai HQ,266920,846119,317,5334.67,experimental_not_field_verified
+4133,Wahal,27.9267,96.758185,Anjaw district,Hawai HQ,266922,1101842,2178,6071.3,experimental_not_field_verified
+4134,Charnai,27.934931,96.744896,Anjaw district,Hawai HQ,266923,207880,2178,4554.78,experimental_not_field_verified
+4135,Watong,27.883484,96.802069,Anjaw district,Hawai HQ,266926,1104061,317,1024.94,experimental_not_field_verified
+4136,Ngi,27.882674,96.812898,Anjaw district,Hawai HQ,266929,781192,317,195.83,experimental_not_field_verified
+4137,Tulung Kunung,27.864336,96.814679,Anjaw district,Hawai HQ,266930,1065311,317,2240.61,experimental_not_field_verified
+4138,Lapkrong,27.858195,96.831866,Anjaw district,Hawai HQ,266932,621094,317,3482.44,experimental_not_field_verified
+4139,Nukung,27.876269,96.851646,Anjaw district,Hawai HQ,266934,792058,2179,770.91,experimental_not_field_verified
+4140,Surung,27.865661,96.822397,Anjaw district,Hawai HQ,266935,1021287,317,2300.73,experimental_not_field_verified
+4141,Halaikrong,27.849422,96.811998,Anjaw district,Hawai HQ,266936,393021,317,3888.45,experimental_not_field_verified
+4142,Lamkung,27.88006,96.865671,Anjaw district,Hawai HQ,266938,1336723,2179,1077.5,experimental_not_field_verified
+4143,Pranlung,27.878771,96.870478,Anjaw district,Hawai HQ,266939,1336724,2179,1570.98,experimental_not_field_verified
+4144,Pranju,27.877579,96.881963,Anjaw district,Hawai HQ,266940,1336725,2179,2700.08,experimental_not_field_verified
+4145,Flu Lang,27.897332,96.790013,Anjaw district,Hawai HQ,266941,1336726,317,2632.89,experimental_not_field_verified
+4146,Kheyong,27.881395,96.903652,Anjaw district,Hawai HQ,266942,556783,781,1909.31,experimental_not_field_verified
+4147,Sanglang,27.882316,96.913574,Anjaw district,Hawai HQ,266943,949414,781,954.3,experimental_not_field_verified
+4148,Chendun,27.898167,96.839773,Anjaw district,Hawai HQ,266949,213791,1711,1820.03,experimental_not_field_verified
+4149,48th K.M. Camp,27.895058,96.817353,Anjaw district,Hawai HQ,266958,5619,317,1280.54,experimental_not_field_verified
+4150,7th Km Camp,27.881365,96.888736,Anjaw district,Hawai HQ,266959,6901,2179,3311.94,experimental_not_field_verified
+4151,12th K.M. Camp,27.893199,96.92527,Anjaw district,Hawai HQ,266961,2280,2250,353.95,experimental_not_field_verified

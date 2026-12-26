@@ -487,3 +487,100 @@ release, verify underlying dataset permissions, source independence
 (including the previously supplied school report) and any remaining
 cross-source coordinate conflicts. Preserve historical evidence and keep
 all uncertain names explicitly approximate or unavailable.
+
+
+## TRAI and GeoNames follow-up (27 December 2026)
+
+Downloaded in the review workspace (no local workstation paths or full source
+archives committed): [TRAI, Recommendations on Improving Telecom
+Infrastructure in Northeastern States of India, 22 September 2023, Annexure II](https://trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf)
+(approximately 15 MB) and [GeoNames India archive](https://download.geonames.org/export/dump/IN.zip)
+(approximately 15 MB, snapshot dated 26 December 2026).
+
+TRAI PDF SHA-256: `e94b28999b4b52545389ea5ae216a4da96f29aaa1cf91c33e7af5f3043e31528`.
+GeoNames ZIP SHA-256: `be0baa789c9179335203aa5db6e3c3050efbdbb96b3e3da94d1f9de37ce4b471`.
+GeoNames attribution: [GeoNames](https://www.geonames.org/) under CC BY 4.0.
+TRAI paragraph 3.5 identifies DoT LSA coverage records as the annexure's
+source; they are not guaranteed individually surveyed village centroids.
+[TRAI website copyright policy](https://www.trai.gov.in/website-policy)
+requires permission for material reproduction. This review does not
+redistribute the annexure or use any TRAI name or coordinate as a new
+pack record; the report records only candidate IDs, decisions, derived
+distance and page/serial references. No permission is assumed.
+
+The TRAI extraction reproduced all 2,834 sequential Arunachal annexure
+records (PDF pages 137–275). 2,015 contained parseable decimal coordinates
+in the review bounding box and names; the remaining 819 were excluded
+(including missing, unparsed or out-of-range coordinates). No automatic
+DMS repair or coordinate guessing. Exact normalized names, matching
+census village code/current LGD code and subdistrict code, current
+administrative polygon agreement, one reference row per code, a 150 m
+threshold and absence of competing nearby reference names were required.
+The eight previous explicit SOI polygon conflicts remain held.
+
+| TRAI decision | Count |
+| --- | ---: |
+| PMGSY register records reviewed | 1,589 |
+| Corroborated | 25 |
+| Previously corroborated among those | 8 |
+| Newly corroborated | 17 |
+| Held due to distance or other conflicting evidence | 353 |
+| No same-code/name/circle reference | 1,211 |
+| SOI-only candidates reviewed | 23 |
+| SOI-only candidates corroborated | 0 |
+| Original identity records with a nearby reference (context only) | 12 |
+
+GeoNames yielded 451 populated-place points in Arunachal Pradesh, using
+country IN and GeoNames admin1 code 30, within the review bounding box.
+Only populated-place feature types and exact normalized ASCII names
+were used for matching, with unique name, current polygon agreement,
+150 m proximity and no competing reference names. Of the 1,589 PMGSY
+candidate records, 8 had names but failed the other checks; 1,581 had
+no matching name. None of the 23 SOI-only candidates received a match,
+and no original unresolved identity record received a nearby point.
+Source independence has not been established for either dataset.
+
+### Updated conservative review candidate
+
+Added the 17 newly corroborated *existing PMGSY register coordinates*
+to the prior 2,769-place review candidate (no TRAI coordinates imported).
+The resulting DB contains 2,786 places: 2,561 v4 records plus 225
+additional places (223 PMGSY register points and 2 previously corroborated
+SOI/PMGSY villages). The single earlier approximate label is unchanged.
+All previous rows, schema, metadata and 380 geometry rows are unchanged.
+Validation passed: 2,546 previous settlement coordinate lookups plus
+17 new coordinate lookups, SQLite integrity, RTree and schema-v3 checks.
+No release files generated or uploaded.
+
+- [TRAI comparison decisions](reviews/IN-AR-enrichment-trai-review.json)
+- [GeoNames comparison decisions](reviews/IN-AR-enrichment-geonames-review.json)
+- [Expanded candidate validation](reviews/IN-AR-enrichment-trai-candidate.json)
+- Scripts: `scripts/review_arunachal_trai.py`,
+  `scripts/review_arunachal_geonames_enrichment.py`,
+  `scripts/stage_arunachal_trai_review.py`.
+
+The two source-review scripts require the pinned inputs from earlier
+sections; use `--help` for parameters. The TRAI script requires
+PyMuPDF for table extraction. The expanded candidate can be reproduced
+without downloading TRAI or GeoNames again, from the previously staged
+review database and the reviewed register and TRAI decision report:
+
+```bash
+python3 scripts/stage_arunachal_trai_review.py \\
+  --previous-candidate "$PREVIOUS_REVIEW_DB" \\
+  --register documentation/reviews/IN-AR-enrichment-experiment.csv \\
+  --trai-review documentation/reviews/IN-AR-enrichment-trai-review.json \\
+  --output-dir "$REVIEW_OUTPUT"
+```
+
+The destination must not exist. Reviewer checks the previous candidate's
+logical SHA-256 and review/register checksums.
+
+Further work: 1,366 PMGSY candidates remain pending/held, all 23
+SOI/LGD-only candidates remain pending, and all 205 original unresolved
+identities are retained. A count of records is not a count of unique
+verified settlements across all source registers. The 12 new TRAI
+nearby-reference leads should be considered manually, not automatically
+assigned names. Source rights, independent corroboration and final
+coverage/accuracy review still gate a production v5 release. Existing
+v4 release and prior evidence remain intact.

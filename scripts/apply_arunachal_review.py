@@ -123,7 +123,8 @@ def apply(before, after, mapping):
                     source.get("confirmedName") == name,
                     f"Protected mixed-script name: {rid}")
         elif source.get("method") in ("reviewed-approximate-nearby", "reviewed-approximate-admin-conflict",
-                                     "reviewed-approximate-panchayat-context"):
+                                     "reviewed-approximate-panchayat-context",
+                                     "reviewed-approximate-bhuvan-address"):
             # This is a display label for a nearby registered settlement, not
             # an assertion that the original feature has that exact name.
             nearby = source["nearbyName"]
@@ -133,6 +134,20 @@ def apply(before, after, mapping):
             circle_matches = normalized_admin(lgd["subdistrict"]) == normalized_admin(row["sub_district"])
             conflict = None
             label = APPROXIMATE_PREFIX + nearby
+            bhuvan = source["method"] == "reviewed-approximate-bhuvan-address"
+            corroboration = source["additionalEvidence"]
+            names_match = nearby == lgd["villageName"] == pm["HAB_NAME"]
+            if bhuvan:
+                # These are explicitly reviewed source spelling variants, not
+                # a fuzzy matcher that could accept a different village.
+                variants = {
+                    1458: ("Awali (132 Km)", "Awali (132 Km)", "Awali", "Awali"),
+                    1533: ("Mukuthing", "Mukuthing", "Mukhuthing", "Mukuthing"),
+                    1779: ("Gotopu I", "Gotopu -I", "Gotupu-I", "Gotopu 1"),
+                    1780: ("Balapu II", "Balapu -Ii", "Balapu II", "Balapu 2"),
+                }
+                observed = (nearby, lgd["villageName"], pm["HAB_NAME"], corroboration["addressName"])
+                names_match = len(set(observed)) == 1 or variants.get(rid) == observed
             if source["method"] == "reviewed-approximate-admin-conflict":
                 conflict = {"originalDistrict": expected[rid]["district"],
                             "originalSubdistrict": row["sub_district"],
@@ -152,11 +167,31 @@ def apply(before, after, mapping):
                         normalized_admin(lgd["subdistrict"] + " Circle") and
                         source.get("userApprovedApproximateContext") is True,
                         f"Invalid explicit panchayat context: {rid}")
+            elif bhuvan:
+                # A reverse address is not a measured village coordinate.
+                # Require same district and retain all administrative variants
+                # (including explicitly approved different circles).
+                administrative = {
+                    "originalDistrict": expected[rid]["district"],
+                    "originalSubdistrict": row["sub_district"],
+                    "lgdDistrict": lgd["district"],
+                    "lgdSubdistrict": lgd["subdistrict"],
+                    "bhuvanDistrict": corroboration["district"],
+                    "bhuvanSubdistrict": corroboration["subdistrict"],
+                }
+                require(source.get("userApprovedApproximateAddress") is True and
+                        district_matches and normalized_admin(corroboration["district"]) ==
+                        normalized_admin(expected[rid]["district"]) and
+                        source.get("administrativeReview") == administrative and
+                        (circle_matches or source.get("userApprovedCircleDifference") is True),
+                        f"Invalid explicit Bhuvan address review: {rid}")
+                if not circle_matches:
+                    conflict = administrative
             else:
                 require(district_matches and circle_matches,
                         f"Unverified approximate nearby evidence: {rid}")
             require(kind == "native-only" and name == label and
-                    nearby == lgd["villageName"] == pm["HAB_NAME"] and
+                    names_match and
                     lgd["reference"] == LGD_REFERENCE and lgd["sha256"] == LGD_SHA256 and
                     lgd["stateCode"] == "12" and lgd["villageCode"].isdigit() and
                     pm["reference"] == SOURCE and pm["datasetGitBlob"] == BLOB and
@@ -165,8 +200,19 @@ def apply(before, after, mapping):
                     pm["distance_metres"] <= 150 and
                     source["identityNote"].strip() and source["exactIdentityVerified"] is False,
                     f"Unverified approximate nearby evidence: {rid}")
-            corroboration = source["additionalEvidence"]
-            if source["method"] == "reviewed-approximate-panchayat-context":
+            if bhuvan:
+                screenshot_hash = corroboration["screenshotSha256"]
+                require(corroboration["kind"] == "bhuvan-reverse-address" and
+                        corroboration["reference"] ==
+                        "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php" and
+                        (corroboration["queryLat"], corroboration["queryLon"]) ==
+                        (row["latitude"], row["longitude"]) and
+                        corroboration["screenshot"] == f"{rid}-bhuvan-review.png" and
+                        len(screenshot_hash) == 64 and
+                        all(c in "0123456789abcdef" for c in screenshot_hash) and
+                        corroboration["villageLocationVerified"] is False,
+                        f"Invalid contextual Bhuvan evidence: {rid}")
+            elif source["method"] == "reviewed-approximate-panchayat-context":
                 require(corroboration["kind"] == "panchayat-and-bhuvan-school-context" and
                         corroboration["reference"] == "https://dibangvalley.nic.in/mipi-anini-alinye-panchayat/" and
                         corroboration["schoolReference"] == "https://dibangvalley.nic.in/public-utility-category/schools/" and
@@ -192,7 +238,12 @@ def apply(before, after, mapping):
                         corroboration["villageCode"] == lgd["villageCode"] and
                         0 <= corroboration["distance_metres"] <= 150,
                         f"Invalid SOI nearby evidence: {rid}")
-            require(not any(r["id"] != rid and r["name"].casefold() == nearby.casefold() and
+            accepted_names = {normalized_admin(x) for x in (nearby, lgd["villageName"], pm["HAB_NAME"])}
+            if bhuvan:
+                accepted_names.add(normalized_admin(corroboration["addressName"]))
+            require(not any(r["id"] != rid and
+                            (normalized_admin(r["name"]) in accepted_names if bhuvan
+                             else r["name"].casefold() == nearby.casefold()) and
                             r["place_type"] in SETTLEMENT_TYPES and
                             metres(row["latitude"], row["longitude"], r["latitude"], r["longitude"]) <= 3000
                             for r in original.values()
@@ -202,8 +253,10 @@ def apply(before, after, mapping):
                                 "exactIdentityVerified": False})
             if conflict is not None:
                 approximate[-1]["administrativeConflict"] = conflict
-            if source["method"] == "reviewed-approximate-panchayat-context":
+            if source["method"] == "reviewed-approximate-panchayat-context" or bhuvan:
                 approximate[-1]["contextOnly"] = True
+            if bhuvan:
+                approximate[-1]["administrativeReview"] = source["administrativeReview"]
         elif source.get("method") == "reviewed-indian-name":
             # The external evidence is manually reviewed, never inferred merely
             # from the nearest reference point. Recheck row and evidence identity.

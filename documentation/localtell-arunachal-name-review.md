@@ -386,3 +386,76 @@ python3 scripts/apply_arunachal_review.py \
   --mapping config/name-corrections/IN-AR-v3-review.json \
   --output-dir "$AUDIT/arunachal-review-bhuvan-2"
 ```
+
+## Tenth pass: second Bhuvan reverse-address session
+
+The second supplied archive contains the same 142-record input, 50 completed
+CSV entries (25 context-only, 25 unresolved), one incomplete row (1970), and
+50 screenshots. All completed IDs and original coordinates match the review
+input. Row 1927's CSV corrects the spelling of the original subdistrict
+"Tarak Lengdi Cicle" to "Tarak Lengdi Circle"; the stored original is retained.
+Nine candidates are approved as approximate nearby labels, based on the
+Bhuvan address screenshot, registered LGD village, and the pinned PMGSY
+point no more than 150 m from the original coordinate.
+
+| Row | Original name | Approximate nearby label | LGD code | PMGSY distance |
+| --- | --- | --- | --- | --- |
+| 1860 | 塔克 | Jime | 263683 | 72 m |
+| 1863 | 利旁 | Tabi Ripo | 263820 | 24 m |
+| 1897 | 布仁 | Dupu (Including Cheying Camp) | 263416 | 109 m |
+| 1927 | 昂吉 | Lolcee | 265646 | 136 m |
+| 1928 | 塔林 | Tabyer | 265621 | 126 m |
+| 1939 | 康格 | New Riddi | 263239 | 119 m |
+| 1940 | 来林 | Uli | 263238 | 74 m |
+| 1943 | 阿布马里 | Haring Kamsar | 263003 | 87 m |
+| 1964 | 柯委 | Youron | 265949 | 126 m |
+
+The same review method and distance limit apply. All nine display names are
+prefixed with `Approximate nearby: `. Four reviewed name variants are added
+to the explicit alias allowlist: Jime/Zime, Tabi Ripo/Tabiripo, Dupu (Including
+Cheying Camp)/Dupu, and Youron/Yuron. LGD confirms Jime in Leparada (Lepa Rada)
+and Youron in Anini (original metadata says Anini Circle). Tabi Ripo is
+registered under Koyu EAC whereas the original record says Kora Circle.
+The latter discrepancy is retained; no jurisdiction reassignment is made.
+New Riddi and Uli are listed in LGD under Segi Gusar Circle, the original
+subdistrict, while Bhuvan uses Gussar. Recorded external candidate coordinates
+are distant (e.g. Tabi Ripo ~11,234 m, Tabyer ~4,258 m); they are not treated
+as independent matching geographic points. PMGSY proximity and Bhuvan
+reverse-address context are not proof of exact settlement identity.
+Screenshot fingerprints are recorded, not the images themselves.
+
+The other 41 completed records remain pending. The following 16 have PMGSY
+reference candidates, but the matching name is beyond 150 m or candidates
+conflict: 1854 Bini (1500 m), 1879 Tamen (176 m), 1880 Paga Hapa (333 m),
+1882 Raibalo (191 m; Ballo II and Ballo I are closer but different),
+1913 Aohali (208 m), 1933 Tadin (873 m), 1938 Ngudar (786 m), 1947 Ahmali
+(no matching cached point), 1948 Kronli (Kronli HQ 1547 m), 1951 Kronli
+(Kronli HQ 1422 m), 1962 Apako (262 m), 1963 Akobe (1247 m), 1965 Grinli
+(1319 m), 1966 Etalin (Etalin HQ 1371 m), 1967 Punli (933 m), 1968 Emiya
+(703 m).
+
+The remaining 25 lack a nearby candidate in the cached PMGSY report:
+1859 Kotaria, 1887 Talomlati, 1888 Jachep, 1899 Tagur, 1910 Pinjoli,
+1911 Dhaula, 1914/1915 Durgteng, 1916 Phulgang, 1918 Bongpo,
+1919 Nyukmadung, 1935 Tadin, 1946 Ihinli, 1949 Imu Pani, 1950 Aoli,
+1952 Yengapumbu, 1953 Pasi, 1954 Iduchuli Kata Tapat Kapang,
+1955/1956/1958 Arudo, 1957 Maktin, 1959/1960 Ahokali and 1961 Apako.
+Repeated reverse addresses do not establish individual settlement identities.
+
+The new review contains 69 English display-name changes (41 exact-name review
+changes, 28 approximate labels), 177 remaining non-Latin names, and 205
+unresolved original identities including the approximate labels. Geographic
+validation passed (2,561 places and 380 geometries), as did all 41 unit tests.
+Exactly nine names differ from the previous review, with identical coordinates,
+administrative metadata, geometry, and spatial indexes. The publication gate
+remains closed. Of the 177 remaining, 85 are previously reviewed but unresolved
+and 92 have not completed the Bhuvan review. Resume at record 1970.
+
+Re-run using the original AR v3 baseline and a fresh output directory:
+
+```sh
+python3 scripts/apply_arunachal_review.py \
+  --release-dir "$BASE" \
+  --mapping config/name-corrections/IN-AR-v3-review.json \
+  --output-dir "$AUDIT/arunachal-review-bhuvan-3"
+```

@@ -334,3 +334,55 @@ python3 scripts/apply_arunachal_review.py \
   --mapping config/name-corrections/IN-AR-v3-review.json \
   --output-dir "$AUDIT/arunachal-review-bhuvan-1"
 ```
+
+## Ninth pass: Bhuvan reverse-address session, ten approved nearby labels
+
+The user approved ten nearby labels from the first Bhuvan review session.
+The supplied CSV contained 54 completed records and one partial record (1854).
+The supporting screenshots show Bhuvan's reverse-address results, not independently
+measured village points. We cross-checked the displayed addresses against the
+pinned PMGSY point dataset and LGD village roster. Distances below are calculated
+from the original point to the PMGSY point, not to a Bhuvan label or landmark.
+
+| Row | Original name | Approximate nearby label | LGD code | PMGSY distance |
+| --- | --- | --- | --- | --- |
+| 1464 | 浦当 | Bulu | 261736 | 7 m |
+| 1780 | 吴旁 | Balapu II | 262581 | 28 m |
+| 1553 | 元吉 | Rang | 262015 | 44 m |
+| 1607 | 白则林 | Betchilling | 261755 | 45 m |
+| 1693 | 马尼堆 | Lachong | 261702 | 62 m |
+| 1797 | 苏 | Khompu Nyoli | 264909 | 70 m |
+| 1663 | 新地卡 | Tetong | 266314 | 97 m |
+| 1779 | 科提普 | Gotopu I | 262610 | 104 m |
+| 1458 | 阿米里 | Awali (132 Km) | 266047 | 119 m |
+| 1533 | 绒囊堆错 | Mukuthing | 261790 | 146 m |
+
+The display prefix remains `Approximate nearby: ` for every row. The official
+LGD spelling is used, with normalized punctuation and Roman numeral case for
+Gotopu I and Balapu II. Reviewed aliases from PMGSY and Bhuvan are recorded.
+The distinct circle assignments for Bulu (Nafra EAC vs Nafra ADC) and Balapu II
+(Toru Circle vs Sagalee ADC) are explicitly recorded and user-approved for
+approximate display only. No administrative assignment is changed.
+All ten have matching district names and no duplicate nearby English settlement
+with a matching reviewed alias. Screenshot filenames and SHA-256 hashes are
+recorded for traceability; the screenshots themselves are not distributed.
+The review method requires explicit approval, recorded source names, same district,
+explicit circle-discrepancy approval, matching search coordinates, a screenshot
+fingerprint, and a recomputed PMGSY distance no greater than 150 m. It does not
+assert that a Bhuvan reverse address identifies the exact original settlement.
+
+Updated review: 60 English display-name changes (41 exact-name review changes,
+19 approximate labels); 186 non-Latin names remain, and 205 original identities
+remain unresolved including the approximate labels. All 41 tests and the
+geographic validator passed (2,561 places, 380 geometry rows). Prior district
+corrections and boundary removal are retained; no additional geometry or
+existing English name changes. Review only; releaseReady remains false.
+
+Re-run using the original AR v3 baseline and a fresh output directory:
+
+```sh
+python3 scripts/apply_arunachal_review.py \
+  --release-dir "$BASE" \
+  --mapping config/name-corrections/IN-AR-v3-review.json \
+  --output-dir "$AUDIT/arunachal-review-bhuvan-2"
+```

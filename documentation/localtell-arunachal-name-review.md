@@ -1,5 +1,9 @@
 # Arunachal Pradesh English-name review
 
+**Published checkpoint (27 December 2026):** AR v5 is live in the existing [`cell-data-v3` release](https://github.com/actionanand/localtell-data/releases/tag/cell-data-v3). The maintainer verified the downloaded archive and manifest against the WSL2 candidate. The original AR v3 archive and pre-release manifest are retained in the [v3 backup release](https://github.com/actionanand/localtell-data/releases/tag/india-ar-baseline-v3). Version 4 was a local intermediate only. Device smoke testing and outstanding source-rights verification have not been independently confirmed. All 205 unresolved identities remain in the research ledger.
+
+The review stages below are historical. For the live package and release verification see [geographic enrichment](localtell-arunachal-geographic-enrichment.md).
+
 Unlike other India packs, AR is being reviewed for English-only names (not native
 text plus romanization). Retain all existing English names, and never substitute
 a nearby settlement as an exact identity or transliterate a Chinese exonym as a

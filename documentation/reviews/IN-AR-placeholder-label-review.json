@@ -1,0 +1,5129 @@
+{
+  "reviewOnly": true,
+  "releaseReady": false,
+  "sourceLogicalSha256": "c28b382b47f540a5ca5fbbe05b7c765cee50317e4aa7a9bbce520fbfcc8e2e17",
+  "sourceHashes": {
+    "lgd": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+    "pmgsy": "c5dddd6ae35f7d46647576b58d332ecff92a9a4bec87eeef6da08231b738f792",
+    "soi_points": "b23d346138ea3733d001b851d2f6fffed97a42d44e3d122c6b9388fa90393043",
+    "schools": "2b9bf4940da8f1a376c8a01f6f3c697ee0acb386eec24af6c9a90e07bea2b6fc",
+    "overture": "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a",
+    "soi_review": "da3caef8e9c7405f2588574e07fc4f13d7fc24ef28f7b4ce8dc114d6ebe5e2a5",
+    "trai_review": "39dfadcc658413cfb2c0ca6a9722bd057fb7caadf454bdc1fda5a140a1dde57e"
+  },
+  "schoolExtraction": {
+    "stateRows": 4266,
+    "operationalRural": 2759,
+    "hasCodeAndName": 2724,
+    "usableCoordinateRows": 2720
+  },
+  "originalUnresolvedIdentityCount": 205,
+  "summary": {
+    "administrative_area": 173,
+    "SOIWithin150m": 14,
+    "schoolWithin150m": 5,
+    "TRAIWithin150m": 6,
+    "approximate_nearby": 3,
+    "PMGSYWithin150m": 12,
+    "OvertureWithin150m": 1
+  },
+  "changes": [
+    {
+      "id": 19,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.763645,
+      "longitude": 96.2347403,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 854,
+        "distanceMetres": 1058.62
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 361,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.9650963,
+      "longitude": 95.7801859,
+      "district": "Dibang Valley",
+      "subdistrict": "Mipi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2510
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 945,
+        "distanceMetres": 2675.81
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mipi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 797,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4385439,
+      "longitude": 93.1699375,
+      "district": "Upper Subansiri",
+      "subdistrict": "Taksing Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2456
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 635,
+        "distanceMetres": 1496.29
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Taksing Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 849,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2527238,
+      "longitude": 93.1722369,
+      "district": "Kurung Kumey",
+      "subdistrict": "Damin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2357,
+        "6": 2410
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Damin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1495,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6549106,
+      "longitude": 92.2710437,
+      "district": "Tawang district",
+      "subdistrict": "Thingbu Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2372
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Thingbu Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1498,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7127875,
+      "longitude": 91.9945964,
+      "district": "Tawang district",
+      "subdistrict": "Thingbu Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2372
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 973,
+        "distanceMetres": 1127.43
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Thingbu Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1505,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.2174452,
+      "longitude": 92.3396825,
+      "district": "West Kameng",
+      "subdistrict": "Rupa SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2380
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 470961,
+            "distanceMetres": 73.27
+          }
+        ],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_prior_bhuvan_label"
+      ],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Rupa SDO",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1518,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.1868821,
+      "longitude": 92.3289656,
+      "district": "West Kameng",
+      "subdistrict": "Rupa SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2380
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 470534,
+            "distanceMetres": 101.11
+          }
+        ],
+        "PMGSY": [],
+        "school": [
+          {
+            "lgdVillageCode": "261774",
+            "distanceMetres": 63.84
+          }
+        ],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_existing_same_name_point",
+        "same_name_pmgsy_coordinates_farther",
+        "same_name_overture_coordinates_farther"
+      ],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Rupa SDO",
+      "reason": "SOI and school agree on a named village, but its LGD circle differs from this record."
+    },
+    {
+      "id": 1520,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4182304,
+      "longitude": 92.2114548,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1521,
+        "distanceMetres": 653.65
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1534,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.1788578,
+      "longitude": 92.1840038,
+      "district": "West Kameng",
+      "subdistrict": "Kalaktang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2391
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1633,
+        "distanceMetres": 986.4
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kalaktang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1587,
+      "originalName": "Locality name unavailable",
+      "latitude": 26.8952222,
+      "longitude": 92.1170503,
+      "district": "West Kameng",
+      "subdistrict": "Balemu Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2390
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 194,
+        "distanceMetres": 2563.62
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Balemu Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1588,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.0669816,
+      "longitude": 96.5559722,
+      "district": "Anjaw district",
+      "subdistrict": "Hayuliang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2360,
+        "6": 2526
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 677,
+        "distanceMetres": 483.4
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Hayuliang Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1593,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4342449,
+      "longitude": 95.1080298,
+      "district": "Upper Siang",
+      "subdistrict": "Geku EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2351,
+        "6": 2497
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 3311,
+        "distanceMetres": 430.99
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Geku EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1646,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3384305,
+      "longitude": 95.774974,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 488622,
+            "distanceMetres": 122.98
+          }
+        ],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "SOI/Bhuvan address agrees, but no unique matching LGD village in this circle."
+    },
+    {
+      "id": 1651,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5586091,
+      "longitude": 93.7688123,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nacho SDO",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1666,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4440599,
+      "longitude": 95.2493221,
+      "district": "Upper Siang",
+      "subdistrict": "Mariyang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2351,
+        "6": 2498
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 211,
+        "distanceMetres": 674.04
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mariyang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1696,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.3762335,
+      "longitude": 92.2435033,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 51,
+        "distanceMetres": 1810.41
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1698,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4563286,
+      "longitude": 92.2125845,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 814,
+        "distanceMetres": 848.16
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1700,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.213358,
+      "longitude": 92.2479401,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 2120,
+        "distanceMetres": 623.96
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1701,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3157699,
+      "longitude": 93.1149698,
+      "district": "Kurung Kumey",
+      "subdistrict": "Damin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2357,
+        "6": 2410
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Damin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1703,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3934677,
+      "longitude": 93.8585375,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": [
+          {
+            "page": 151,
+            "serial": 297,
+            "distanceMetres": 52.1
+          }
+        ]
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1655,
+        "distanceMetres": 1039.39
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nacho SDO",
+      "reason": "TRAI reference differs from the prior Bhuvan address."
+    },
+    {
+      "id": 1708,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2209256,
+      "longitude": 93.1980907,
+      "district": "Kurung Kumey",
+      "subdistrict": "Damin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2357,
+        "6": 2410
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Damin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1710,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.743838,
+      "longitude": 93.1675301,
+      "district": "East Kameng",
+      "subdistrict": "Chayangtajo ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2345,
+        "6": 2404
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 404,
+        "distanceMetres": 1662.99
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Chayangtajo ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1722,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2370855,
+      "longitude": 94.0980655,
+      "district": "Upper Subansiri",
+      "subdistrict": "Taliha ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2451
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [
+          {
+            "lgdVillageCode": "262978",
+            "distanceMetres": 25.85
+          }
+        ],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 3021,
+        "distanceMetres": 1310.48
+      },
+      "decision": "approximate_nearby",
+      "newName": "Approximate nearby: Talomriktak",
+      "lgdVillageCode": "262978",
+      "primaryReference": {
+        "source": "school",
+        "distanceMetres": 25.85
+      },
+      "supportingContext": [
+        {
+          "source": "Bhuvan captured address",
+          "role": "same name context, not location identity"
+        },
+        {
+          "source": "PMGSY",
+          "distanceMetres": 448.48,
+          "role": "same named village, outside 150 m"
+        },
+        {
+          "source": "Arunachal Pradesh Planning & Investment Department 6 March 2026",
+          "reference": "https://www.arunachalplan.gov.in/wp-content/uploads/2026/03/Horticulture-Order-for-additional-allocation-of-Rs.-55.00-lakh-during-CFY-2025-26.pdf",
+          "role": "confirms name and circle"
+        }
+      ],
+      "reason": "One named reference within 150 m, registered same-circle name, additional contextual support; not exact settlement identity. School reference is not a settlement centre."
+    },
+    {
+      "id": 1723,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2415875,
+      "longitude": 94.1280253,
+      "district": "Upper Subansiri",
+      "subdistrict": "Taliha ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2451
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 244,
+        "distanceMetres": 1245.01
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Taliha ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1743,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3085624,
+      "longitude": 94.051077,
+      "district": "Upper Subansiri",
+      "subdistrict": "Siyum ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2453
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 486819,
+            "distanceMetres": 130.29
+          }
+        ],
+        "PMGSY": [],
+        "school": [
+          {
+            "lgdVillageCode": "262852",
+            "distanceMetres": 88.46
+          }
+        ],
+        "Overture": [],
+        "TRAI": [
+          {
+            "page": 151,
+            "serial": 305,
+            "distanceMetres": 107.28
+          }
+        ]
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_prior_bhuvan_label"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 2991,
+        "distanceMetres": 700.06
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Siyum ADC",
+      "reason": "Conflicting SOI, TRAI, school and Bhuvan names."
+    },
+    {
+      "id": 1769,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.047046,
+      "longitude": 93.3071923,
+      "district": "Pakke-Kessang",
+      "subdistrict": "Pakke Kessang",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2494,
+        "6": 2399
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": [
+          {
+            "page": 147,
+            "serial": 218,
+            "distanceMetres": 96.29
+          }
+        ]
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Pakke Kessang",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1777,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.2153964,
+      "longitude": 93.3205139,
+      "district": "Papum Pare",
+      "subdistrict": "Leporiang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2346,
+        "6": 2424
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 546,
+        "distanceMetres": 2593.69
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Leporiang Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1785,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.0698219,
+      "longitude": 93.5288845,
+      "district": "Papum Pare",
+      "subdistrict": "Sangdupota Basar Nello Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2346,
+        "6": 2422
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Sangdupota Basar Nello Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1786,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.8886329,
+      "longitude": 93.2980263,
+      "district": "Kurung Kumey",
+      "subdistrict": "Koloriang HQ",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2357,
+        "6": 2406
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1074,
+        "distanceMetres": 750.69
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Koloriang HQ",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1793,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4442477,
+      "longitude": 93.754559,
+      "district": "Keyi Panyor",
+      "subdistrict": "Yazali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2561,
+        "6": 2430
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 104,
+        "distanceMetres": 2907.89
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Yazali Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1794,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4570531,
+      "longitude": 93.8011372,
+      "district": "Keyi Panyor",
+      "subdistrict": "Yazali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2561,
+        "6": 2430
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Yazali Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1808,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.8020118,
+      "longitude": 96.3169181,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1809,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.7939785,
+      "longitude": 96.3096617,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1810,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6587596,
+      "longitude": 96.0107761,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 791,
+        "distanceMetres": 1088.27
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1815,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.0043871,
+      "longitude": 95.9701987,
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2509
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anini Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1817,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.0685,
+      "longitude": 96.0265797,
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2509
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1816,
+        "distanceMetres": 1732.59
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anini Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1818,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4434281,
+      "longitude": 95.8489637,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1821,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4499048,
+      "longitude": 95.8843525,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1824,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3857078,
+      "longitude": 95.9301107,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Hunli SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2511
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 174,
+        "distanceMetres": 301.1
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Hunli SDO",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1834,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3999761,
+      "longitude": 95.6875375,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1850,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7948891,
+      "longitude": 94.4729813,
+      "district": "Lower Siang",
+      "subdistrict": "Sibe Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2364,
+        "6": 2473
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 482003,
+            "distanceMetres": 79.66
+          }
+        ],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_prior_bhuvan_label"
+      ],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Sibe Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1852,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7680667,
+      "longitude": 94.191132,
+      "district": "Kamle",
+      "subdistrict": "Raga ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2368,
+        "6": 2433
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Raga ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1853,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6769827,
+      "longitude": 94.1430342,
+      "district": "Kamle",
+      "subdistrict": "Raga ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2368,
+        "6": 2433
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Raga ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1854,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6607222,
+      "longitude": 94.136602,
+      "district": "Kamle",
+      "subdistrict": "Raga ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2368,
+        "6": 2433
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Raga ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1859,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.8337206,
+      "longitude": 94.8016783,
+      "district": "Lepa Rada",
+      "subdistrict": "Daring Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2365,
+        "6": 2476
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 482822,
+            "distanceMetres": 115.47
+          }
+        ],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 3236,
+        "distanceMetres": 2563.34
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Daring Circle",
+      "reason": "SOI/Bhuvan address agrees, but no unique matching LGD village in this circle."
+    },
+    {
+      "id": 1879,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7577255,
+      "longitude": 94.0085319,
+      "district": "Kamle",
+      "subdistrict": "Kamporijo Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2368,
+        "6": 2436
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 481037,
+            "distanceMetres": 105.97
+          }
+        ],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "approximate_nearby",
+      "newName": "Approximate nearby: Tamen",
+      "lgdVillageCode": "265022",
+      "primaryReference": {
+        "source": "SOI",
+        "distanceMetres": 105.97
+      },
+      "supportingContext": [
+        {
+          "source": "PMGSY",
+          "distanceMetres": 175.8,
+          "role": "same name context, outside 150 m"
+        },
+        {
+          "source": "school",
+          "distanceMetres": 174.17,
+          "role": "same name context, outside 150 m"
+        },
+        {
+          "source": "Bhuvan captured address",
+          "role": "same name context"
+        }
+      ],
+      "reason": "Named settlement reference within 150 m, same-circle LGD name, additional contextual support; not exact settlement identity."
+    },
+    {
+      "id": 1880,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7320287,
+      "longitude": 93.9910861,
+      "district": "Kamle",
+      "subdistrict": "Kamporijo Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2368,
+        "6": 2436
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": [
+          {
+            "page": 182,
+            "serial": 963,
+            "distanceMetres": 80.17
+          }
+        ]
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 3557,
+        "distanceMetres": 190.83
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kamporijo Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1882,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.8136981,
+      "longitude": 93.9013129,
+      "district": "Kra Daadi",
+      "subdistrict": "Gangte Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2369,
+        "6": 2438
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [
+          {
+            "name": "Ballo II",
+            "distanceMetres": 62.2
+          },
+          {
+            "name": "Ballo I",
+            "distanceMetres": 100.82
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Gangte Circle",
+      "reason": "Multiple nearby PMGSY names and a different Bhuvan address."
+    },
+    {
+      "id": 1887,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4515547,
+      "longitude": 93.0911371,
+      "district": "East Kameng",
+      "subdistrict": "Pipu Dipu Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2345,
+        "6": 2403
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Pipu Dipu Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1888,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2042803,
+      "longitude": 97.2761428,
+      "district": "Anjaw district",
+      "subdistrict": "Kibithu Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2360,
+        "6": 2523
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kibithu Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1899,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4713384,
+      "longitude": 94.3979169,
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2462
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Tato EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1910,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.0641332,
+      "longitude": 92.5933713,
+      "district": "West Kameng",
+      "subdistrict": "Bhalukpong EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2387
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Bhalukpong EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1911,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.8408826,
+      "longitude": 91.6117273,
+      "district": "Tawang district",
+      "subdistrict": "Zemithang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2379
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Zemithang Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1913,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2113619,
+      "longitude": 95.5323918,
+      "district": "East Siang",
+      "subdistrict": "Mebo ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2350,
+        "6": 2493
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 487227,
+            "distanceMetres": 10.17
+          }
+        ],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_prior_bhuvan_label"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 3294,
+        "distanceMetres": 208.4
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mebo ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1914,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6185487,
+      "longitude": 92.5070317,
+      "district": "Bichom",
+      "subdistrict": "Nafra EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2560,
+        "6": 2384
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nafra EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1915,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6267482,
+      "longitude": 92.4804203,
+      "district": "Bichom",
+      "subdistrict": "Nafra EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2560,
+        "6": 2384
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nafra EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1916,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6657806,
+      "longitude": 92.4765134,
+      "district": "Bichom",
+      "subdistrict": "Nafra EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2560,
+        "6": 2384
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nafra EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1918,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6004792,
+      "longitude": 92.4423151,
+      "district": "Bichom",
+      "subdistrict": "Nafra EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2560,
+        "6": 2384
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nafra EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1919,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4340402,
+      "longitude": 92.1479634,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 54,
+        "distanceMetres": 2715.36
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1933,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.0878272,
+      "longitude": 94.8366823,
+      "district": "West Siang",
+      "subdistrict": "Aalo HQ",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2349,
+        "6": 2460
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1934,
+        "distanceMetres": 975.17
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Aalo HQ",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1935,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.0749449,
+      "longitude": 94.8741374,
+      "district": "West Siang",
+      "subdistrict": "Aalo HQ",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2349,
+        "6": 2460
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Aalo HQ",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1938,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.0669402,
+      "longitude": 94.1790198,
+      "district": "Upper Subansiri",
+      "subdistrict": "Segi Gusar Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2443
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1731,
+        "distanceMetres": 1016.63
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Segi Gusar Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1946,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5419715,
+      "longitude": 95.6963726,
+      "district": "Dibang Valley",
+      "subdistrict": "Anelih",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2507
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1819,
+        "distanceMetres": 685.93
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anelih",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1947,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4439389,
+      "longitude": 95.8375644,
+      "district": "Dibang Valley",
+      "subdistrict": "Anelih",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2507
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anelih",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1948,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4188397,
+      "longitude": 95.8062099,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1949,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4494308,
+      "longitude": 95.7063273,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1950,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3695357,
+      "longitude": 95.7219808,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1951,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4052162,
+      "longitude": 95.8003114,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1952,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.342279,
+      "longitude": 95.487723,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1953,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3532088,
+      "longitude": 95.4738217,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1954,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3763573,
+      "longitude": 95.4487128,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1955,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4585808,
+      "longitude": 95.4907453,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1956,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4180173,
+      "longitude": 95.5215946,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1957,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3881151,
+      "longitude": 95.4159389,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1958,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4385423,
+      "longitude": 95.5175708,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1959,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3184656,
+      "longitude": 95.6139865,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1960,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3114129,
+      "longitude": 95.6156363,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1961,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4445432,
+      "longitude": 95.7232354,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1962,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4381437,
+      "longitude": 95.7679441,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1963,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.7063614,
+      "longitude": 95.8502835,
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2509
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1812,
+        "distanceMetres": 2723.03
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anini Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1965,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5207496,
+      "longitude": 95.8110086,
+      "district": "Dibang Valley",
+      "subdistrict": "Anelih",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2507
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 950,
+        "distanceMetres": 1333.32
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anelih",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1966,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6146814,
+      "longitude": 95.8596497,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 2340,
+        "distanceMetres": 949.41
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1967,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6627343,
+      "longitude": 95.8453398,
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2509
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 365,
+        "distanceMetres": 948.2
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anini Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1968,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6872919,
+      "longitude": 95.8365364,
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2509
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anini Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1970,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.9947721,
+      "longitude": 95.7460239,
+      "district": "Dibang Valley",
+      "subdistrict": "Mipi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2510
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mipi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1971,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.0026336,
+      "longitude": 95.7407894,
+      "district": "Dibang Valley",
+      "subdistrict": "Mipi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2510
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mipi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1972,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.0294471,
+      "longitude": 95.6717427,
+      "district": "Dibang Valley",
+      "subdistrict": "Mipi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2510
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mipi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1973,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.9852541,
+      "longitude": 95.7753254,
+      "district": "Dibang Valley",
+      "subdistrict": "Mipi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2510
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mipi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1974,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.0999144,
+      "longitude": 95.8557189,
+      "district": "Dibang Valley",
+      "subdistrict": "Mipi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2510
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mipi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1975,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.1889399,
+      "longitude": 95.8891619,
+      "district": "Dibang Valley",
+      "subdistrict": "Mipi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2510
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mipi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1976,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.1965231,
+      "longitude": 96.1405294,
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2509
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anini Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1977,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2822374,
+      "longitude": 96.0953096,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Desali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2512
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 488437,
+            "distanceMetres": 38.19
+          }
+        ],
+        "PMGSY": [
+          {
+            "name": "Taloni",
+            "distanceMetres": 28.68
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": [
+          {
+            "page": 217,
+            "serial": 1686,
+            "distanceMetres": 24.1
+          }
+        ]
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "competing_pmgsy_name_within_150m"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1832,
+        "distanceMetres": 1684.91
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Desali Circle",
+      "reason": "Competing SOI, PMGSY and TRAI names."
+    },
+    {
+      "id": 1978,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3510842,
+      "longitude": 96.1420265,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Desali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2512
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Desali Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1979,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.44986,
+      "longitude": 96.2260139,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Desali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2512
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Desali Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1980,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6523051,
+      "longitude": 96.223737,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1981,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6863086,
+      "longitude": 96.3218815,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1982,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.8718788,
+      "longitude": 96.0214046,
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2509
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anini Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1983,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.8902804,
+      "longitude": 96.0561068,
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2509
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anini Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1984,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3621882,
+      "longitude": 95.4827982,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1985,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.0309046,
+      "longitude": 94.6796232,
+      "district": "Lepa Rada",
+      "subdistrict": "Basar ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2365,
+        "6": 2475
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [
+          {
+            "name": "Old Bame",
+            "distanceMetres": 50.78
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Basar ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1992,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4293298,
+      "longitude": 92.2684618,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 369,
+        "distanceMetres": 2978.94
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1993,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.437321,
+      "longitude": 92.3145952,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 413,
+        "distanceMetres": 1188.82
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1995,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6155317,
+      "longitude": 94.15637,
+      "district": "Shi Yomi",
+      "subdistrict": "Mechuka ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2465
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1996,
+        "distanceMetres": 937.59
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mechuka ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1997,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5358083,
+      "longitude": 94.2694558,
+      "district": "Shi Yomi",
+      "subdistrict": "Mechuka ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2465
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 3156,
+        "distanceMetres": 313.36
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mechuka ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 1998,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5351177,
+      "longitude": 94.2805864,
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2462
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 489098,
+            "distanceMetres": 76.09
+          }
+        ],
+        "PMGSY": [
+          {
+            "name": "Lipusi",
+            "distanceMetres": 43.01
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1894,
+        "distanceMetres": 2433.28
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Tato EAC",
+      "reason": "SOI and PMGSY name agree, but current LGD village is in a different circle."
+    },
+    {
+      "id": 1999,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5172605,
+      "longitude": 94.4169522,
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2462
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Tato EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2000,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5093112,
+      "longitude": 94.4421378,
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2462
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 488995,
+            "distanceMetres": 73.63
+          }
+        ],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 99,
+        "distanceMetres": 850.62
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Tato EAC",
+      "reason": "Same name in PMGSY and TRAI, but their locations are substantially farther from the original point."
+    },
+    {
+      "id": 2002,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.9426222,
+      "longitude": 96.2784103,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2006,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2700017,
+      "longitude": 96.0942481,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Desali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2512
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1832,
+        "distanceMetres": 2210.14
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Desali Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2008,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3747959,
+      "longitude": 96.1769127,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Desali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2512
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Desali Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2009,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4126886,
+      "longitude": 96.1807887,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Desali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2512
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Desali Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2010,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6608633,
+      "longitude": 96.2010682,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2012,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4082012,
+      "longitude": 93.7972842,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [
+          {
+            "name": "Jibaying",
+            "distanceMetres": 85.22
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1653,
+        "distanceMetres": 1956.03
+      },
+      "decision": "approximate_nearby",
+      "newName": "Approximate nearby: Jibaying",
+      "lgdVillageCode": "262826",
+      "primaryReference": {
+        "source": "PMGSY",
+        "distanceMetres": 85.22
+      },
+      "supportingContext": [
+        {
+          "source": "SOI",
+          "pointId": 487574,
+          "distanceMetres": 216.25,
+          "role": "similar spelling in same circle; context only, not identity equality"
+        }
+      ],
+      "reason": "Named settlement reference within 150 m, same-circle LGD name, additional contextual support; not exact settlement identity."
+    },
+    {
+      "id": 2013,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3642593,
+      "longitude": 93.8391827,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 2982,
+        "distanceMetres": 1042.36
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nacho SDO",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2014,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3640045,
+      "longitude": 93.7108291,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nacho SDO",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2015,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4068583,
+      "longitude": 93.7942953,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1653,
+        "distanceMetres": 2282.65
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nacho SDO",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2016,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4059921,
+      "longitude": 93.808704,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1653,
+        "distanceMetres": 1180.41
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nacho SDO",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2017,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3839844,
+      "longitude": 93.8493127,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 2982,
+        "distanceMetres": 1398.85
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nacho SDO",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2018,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3668744,
+      "longitude": 93.9731504,
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2454
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": [
+          {
+            "page": 151,
+            "serial": 296,
+            "distanceMetres": 129.23
+          }
+        ]
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 249,
+        "distanceMetres": 2507.67
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Nacho SDO",
+      "reason": "Single close TRAI reference; independent coordinate support insufficient."
+    },
+    {
+      "id": 2019,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.5565304,
+      "longitude": 91.9232695,
+      "district": "Tawang district",
+      "subdistrict": "Kitpi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2374
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1465,
+        "distanceMetres": 196.1
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kitpi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2020,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.3660206,
+      "longitude": 92.1793194,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [
+          {
+            "name": "Lubrang",
+            "distanceMetres": 42.77
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "PMGSY and LGD agree; other published coordinate evidence differs substantially."
+    },
+    {
+      "id": 2021,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4064873,
+      "longitude": 95.7902209,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2022,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.8585346,
+      "longitude": 94.7302602,
+      "district": "Upper Siang",
+      "subdistrict": "Migging Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2351,
+        "6": 2503
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Migging Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2023,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6111751,
+      "longitude": 94.1328092,
+      "district": "Shi Yomi",
+      "subdistrict": "Mechuka ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2465
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 97,
+        "distanceMetres": 1384.19
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mechuka ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2024,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.7520504,
+      "longitude": 96.2177026,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 854,
+        "distanceMetres": 1153.91
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2026,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.383224,
+      "longitude": 92.0553223,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2027,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4045331,
+      "longitude": 92.1294058,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 54,
+        "distanceMetres": 1929.61
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2028,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.3433863,
+      "longitude": 92.1847938,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2029,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.3530199,
+      "longitude": 92.1703184,
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2392
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [
+          {
+            "name": "Brokarthang",
+            "distanceMetres": 33.71
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dirang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2030,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2855458,
+      "longitude": 95.785012,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2514
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Roing HQ",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2035,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.3626121,
+      "longitude": 93.2233661,
+      "district": "Pakke-Kessang",
+      "subdistrict": "Pizirang(Veo)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2494,
+        "6": 2400
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1759,
+        "distanceMetres": 1965.82
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Pizirang(Veo)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2036,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7219619,
+      "longitude": 93.6745322,
+      "district": "Kra Daadi",
+      "subdistrict": "Palin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2369,
+        "6": 2477
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [
+          {
+            "name": "Geyo",
+            "distanceMetres": 109.76
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Palin Circle",
+      "reason": "PMGSY and LGD agree, but same-code TRAI reference is substantially farther."
+    },
+    {
+      "id": 2037,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.5380529,
+      "longitude": 93.753123,
+      "district": "Keyi Panyor",
+      "subdistrict": "Yachuli ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2561,
+        "6": 2429
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 477347,
+            "distanceMetres": 131.58
+          }
+        ],
+        "PMGSY": [
+          {
+            "name": "Talo",
+            "distanceMetres": 47.06
+          },
+          {
+            "name": "Upper Tallo",
+            "distanceMetres": 49.62
+          }
+        ],
+        "school": [
+          {
+            "lgdVillageCode": "264865",
+            "distanceMetres": 34.02
+          },
+          {
+            "lgdVillageCode": "264852",
+            "distanceMetres": 45.73
+          }
+        ],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 103,
+        "distanceMetres": 749.46
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Yachuli ADC",
+      "reason": "Conflicting SOI, PMGSY and school village references."
+    },
+    {
+      "id": 2039,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7604584,
+      "longitude": 94.0094288,
+      "district": "Kamle",
+      "subdistrict": "Kamporijo Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2368,
+        "6": 2436
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kamporijo Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2040,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.8282873,
+      "longitude": 93.9619643,
+      "district": "Kamle",
+      "subdistrict": "Kamporijo Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2368,
+        "6": 2436
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 217,
+        "distanceMetres": 2633.12
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kamporijo Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2041,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.8524165,
+      "longitude": 93.8510162,
+      "district": "Kra Daadi",
+      "subdistrict": "Chambang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2369,
+        "6": 2439
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Chambang Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2042,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.0760624,
+      "longitude": 94.1629009,
+      "district": "Upper Subansiri",
+      "subdistrict": "Segi Gusar Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2443
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [
+          {
+            "lgdVillageCode": "263223",
+            "distanceMetres": 71.36
+          }
+        ],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 2338,
+        "distanceMetres": 1063.18
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Segi Gusar Circle",
+      "reason": "Close school reference but no settlement point or address within threshold to confirm vicinity."
+    },
+    {
+      "id": 2043,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.0919247,
+      "longitude": 94.1760906,
+      "district": "Upper Subansiri",
+      "subdistrict": "Segi Gusar Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2348,
+        "6": 2443
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 484837,
+            "distanceMetres": 110.07
+          }
+        ],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 540,
+        "distanceMetres": 1838.07
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Segi Gusar Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2049,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5092231,
+      "longitude": 94.4068118,
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2462
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Tato EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2051,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5142413,
+      "longitude": 94.4601416,
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2462
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1898,
+        "distanceMetres": 649.23
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Tato EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2052,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.548281,
+      "longitude": 94.6458124,
+      "district": "Siang",
+      "subdistrict": "Payum Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2366,
+        "6": 2487
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 70,
+        "distanceMetres": 1039.81
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Payum Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2053,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6341439,
+      "longitude": 94.6566658,
+      "district": "Siang",
+      "subdistrict": "Payum Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2366,
+        "6": 2487
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 281,
+        "distanceMetres": 1457.06
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Payum Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2060,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3710845,
+      "longitude": 95.4592077,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2061,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4029503,
+      "longitude": 95.5091695,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2062,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4532503,
+      "longitude": 95.5053235,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2063,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3498027,
+      "longitude": 95.4863248,
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2362,
+        "6": 2516
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Dambuk ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2064,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5330696,
+      "longitude": 95.7615088,
+      "district": "Dibang Valley",
+      "subdistrict": "Anelih",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2507
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 951,
+        "distanceMetres": 1685.87
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anelih",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2065,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5076775,
+      "longitude": 95.7779902,
+      "district": "Dibang Valley",
+      "subdistrict": "Anelih",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2507
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 215,
+        "distanceMetres": 1085.97
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Anelih",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2066,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.323265,
+      "longitude": 95.777293,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2067,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.4126328,
+      "longitude": 95.806517,
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2506
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kronli (Arzoo circle)",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2068,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.969286,
+      "longitude": 95.8108639,
+      "district": "Dibang Valley",
+      "subdistrict": "Mipi Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2510
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 650,
+        "distanceMetres": 619.45
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Mipi Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2072,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7025021,
+      "longitude": 91.7231796,
+      "district": "Tawang district",
+      "subdistrict": "Zemithang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2379
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1673,
+        "distanceMetres": 372.92
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Zemithang Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2074,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6946957,
+      "longitude": 91.924606,
+      "district": "Tawang district",
+      "subdistrict": "Tawang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2375
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Tawang Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2075,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.2529798,
+      "longitude": 94.6546688,
+      "district": "Upper Siang",
+      "subdistrict": "Tuting ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2351,
+        "6": 2505
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Tuting ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2076,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.1286044,
+      "longitude": 95.0811986,
+      "district": "Upper Siang",
+      "subdistrict": "Gelling Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2351,
+        "6": 2504
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Gelling Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2077,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.0691062,
+      "longitude": 96.26637,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2078,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.0843093,
+      "longitude": 96.3087553,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2079,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.6329344,
+      "longitude": 96.1410942,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2080,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.5694025,
+      "longitude": 96.3143625,
+      "district": "Dibang Valley",
+      "subdistrict": "Etalin Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2353,
+        "6": 2508
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Etalin Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2081,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3913154,
+      "longitude": 96.4714398,
+      "district": "Anjaw district",
+      "subdistrict": "Chaglagam Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2360,
+        "6": 2527
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Chaglagam Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2083,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.2387677,
+      "longitude": 96.9159746,
+      "district": "Anjaw district",
+      "subdistrict": "Kibithu Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2360,
+        "6": 2523
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kibithu Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2084,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.3094702,
+      "longitude": 96.9651831,
+      "district": "Anjaw district",
+      "subdistrict": "Kibithu Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2360,
+        "6": 2523
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kibithu Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2085,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.1589158,
+      "longitude": 97.1798713,
+      "district": "Anjaw district",
+      "subdistrict": "Walong Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2360,
+        "6": 2522
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Walong Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2086,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.837905,
+      "longitude": 94.2208833,
+      "district": "Shi Yomi",
+      "subdistrict": "Monigong EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2464
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 2266,
+        "distanceMetres": 2308.86
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Monigong EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2087,
+      "originalName": "Locality name unavailable",
+      "latitude": 28.8369762,
+      "longitude": 94.2297996,
+      "district": "Shi Yomi",
+      "subdistrict": "Monigong EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2363,
+        "6": 2464
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 2266,
+        "distanceMetres": 1446.9
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Monigong EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2089,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6870376,
+      "longitude": 91.7229616,
+      "district": "Tawang district",
+      "subdistrict": "Zemithang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2379
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 40,
+        "distanceMetres": 1430.05
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Zemithang Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2090,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.1582041,
+      "longitude": 93.6678593,
+      "district": "Papum Pare",
+      "subdistrict": "Naharlagun EAC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2346,
+        "6": 2418
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Naharlagun EAC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2091,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.4376055,
+      "longitude": 93.6509357,
+      "district": "Keyi Panyor",
+      "subdistrict": "Yazali Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2561,
+        "6": 2430
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [
+          {
+            "name": "Tabi",
+            "distanceMetres": 83.56
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Yazali Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2092,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.3132208,
+      "longitude": 93.693659,
+      "district": "Papum Pare",
+      "subdistrict": "Toru Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2346,
+        "6": 2415
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Toru Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2096,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.0752385,
+      "longitude": 92.1082163,
+      "district": "West Kameng",
+      "subdistrict": "Kalaktang ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2391
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [
+          {
+            "name": "Liphakpu",
+            "distanceMetres": 149.32
+          }
+        ],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1523,
+        "distanceMetres": 1713.64
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Kalaktang ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2097,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.215139,
+      "longitude": 92.5030445,
+      "district": "West Kameng",
+      "subdistrict": "Singchung ADC",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2382
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 352,
+        "distanceMetres": 2426.34
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Singchung ADC",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2101,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.6665478,
+      "longitude": 92.018261,
+      "district": "Tawang district",
+      "subdistrict": "Thingbu Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2372
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": null,
+      "decision": "administrative_area",
+      "newName": "Administrative area: Thingbu Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2102,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.7304581,
+      "longitude": 91.7122753,
+      "district": "Tawang district",
+      "subdistrict": "Zemithang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2358,
+        "6": 2379
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1747,
+        "distanceMetres": 199.24
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Zemithang Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2103,
+      "originalName": "Locality name unavailable",
+      "latitude": 29.1329116,
+      "longitude": 94.9651923,
+      "district": "Upper Siang",
+      "subdistrict": "Gelling Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2351,
+        "6": 2504
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [],
+        "PMGSY": [],
+        "school": [],
+        "Overture": [],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [],
+      "nearestNamedPackPointWithin3km": {
+        "id": 421,
+        "distanceMetres": 1078.91
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Gelling Circle",
+      "reason": "No sufficiently corroborated specific settlement within 150 m; unique matching level-6 administrative polygon provides an area label."
+    },
+    {
+      "id": 2333,
+      "originalName": "Locality name unavailable",
+      "latitude": 27.31557119862364,
+      "longitude": 92.38629498512904,
+      "district": "West Kameng",
+      "subdistrict": "Thembang Circle",
+      "boundaryIds": {
+        "4": 2344,
+        "5": 2359,
+        "6": 2383
+      },
+      "exactIdentityVerified": false,
+      "nearbyEvidence": {
+        "SOI": [
+          {
+            "pointId": 472353,
+            "distanceMetres": 115.18
+          }
+        ],
+        "PMGSY": [
+          {
+            "name": "Rahung",
+            "distanceMetres": 71.93
+          }
+        ],
+        "school": [],
+        "Overture": [
+          {
+            "distanceMetres": 12.44
+          }
+        ],
+        "TRAI": []
+      },
+      "priorSoiHoldReasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "competing_overture_name_within_150m",
+        "different_existing_same_name_point",
+        "same_name_overture_coordinates_farther"
+      ],
+      "nearestNamedPackPointWithin3km": {
+        "id": 1532,
+        "distanceMetres": 989.27
+      },
+      "decision": "administrative_area",
+      "newName": "Administrative area: Thembang Circle",
+      "reason": "Competing Overture name and different same-name source positions."
+    }
+  ],
+  "notes": "Display labels only. Exact identities remain unresolved. No existing named settlement, coordinate, geometry or district metadata changed. Administrative area labels are not village names. No school coordinates or TRAI source names copied into labels."
+}

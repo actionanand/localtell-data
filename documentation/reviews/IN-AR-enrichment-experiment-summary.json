@@ -1,0 +1,51 @@
+{
+  "packId": "AR",
+  "experimental": true,
+  "releaseReady": false,
+  "sourceV4Sha256": "6bea0648fa7666dc4fbeb0af8a1d6daaa11b6562b01d3d85638419d025861cac",
+  "sourceMetadata": {
+    "pmgsy": {
+      "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+      "gitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+      "sha256": "c5dddd6ae35f7d46647576b58d332ecff92a9a4bec87eeef6da08231b738f792",
+      "attribution": "Ministry of Rural Development, PMGSY Rural Connectivity Datasets (2022), Government Open Data License - India"
+    },
+    "lgd": {
+      "reference": "https://ramseraph.github.io/opendata/lgd/",
+      "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c"
+    },
+    "overture": {
+      "reference": "https://docs.overturemaps.org/schema/reference/divisions/division/",
+      "sha256": "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a",
+      "usage": "conflict screening only"
+    }
+  },
+  "habitationsChecked": 5205,
+  "excludedCounts": {
+    "existing_or_invalid_name": 1285,
+    "non_unique_or_missing_lgd_name": 1075,
+    "existing_point_within_150m": 239,
+    "lgd_admin_mismatch": 575,
+    "similar_existing_name_within_3km": 35,
+    "multiple_pmgsy_name": 141,
+    "other_pmgsy_name_within_150m": 166,
+    "ambiguous_or_missing_boundary": 81,
+    "same_name_overture_coordinate_conflict": 4,
+    "other_overture_name_within_150m": 6,
+    "existing_settlement_polygon": 6,
+    "population_or_invalid_lgd_name": 3
+  },
+  "newSettlementCount": 1589,
+  "oldSettlementCoordinateChecks": 2338,
+  "newSettlementCoordinateChecks": 1589,
+  "totalPlaces": 4150,
+  "existingRowsAndGeometryUnchanged": true,
+  "databaseSha256": "86b17a35a00ba8716e0ddfb35910bb43afc65afc5675f5cf0c724b930028d40f",
+  "warning": "Experimental point coverage. PMGSY coordinates and roster entries are not individual field verification; nearby lookup is not exact location identity.",
+  "coverageStats": {
+    "medianDistanceToOldPointMetres": 2008.33,
+    "previousNearestMoreThan1km": 1170,
+    "previousNearestMoreThan5km": 200,
+    "maximumOldNearestDistanceMetres": 20470.17
+  }
+}

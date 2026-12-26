@@ -386,3 +386,104 @@ candidate, not approved for production; source rights and any remaining
 coordinate conflict screens must be checked before release.
 All earlier candidate, SOI and name-review ledgers are unchanged.
 No database or publication was modified.
+
+
+## SOI village-point snapshot review (27 December 2026)
+
+The [separate village-point archive](https://github.com/ramSeraph/indian_admin_boundaries/releases/download/villages/SOI_VILLAGE_POINT.geojsonl.7z)
+was available even though the LGD village-boundary release lacks Arunachal Pradesh
+and the official catalog did not offer its village-boundary product.
+The archive contains 576,430 India features, including 3,424 Arunachal
+points (state code 12 or exact normalized state name). Its SHA-256 is
+`e09ce17545cf0a546ca7523c44ca0e245a69b5be8592f62f9fc3fb4c40a6651e`;
+the filtered GeoJSONL SHA-256 is
+`b23d346138ea3733d001b851d2f6fffed97a42d44e3d122c6b9388fa90393043`.
+The archive is approximately 19 MB. Source listing indicates CC0, but
+underlying source redistribution terms and provenance must be confirmed
+before publishing a derived pack. Do not commit raw data.
+
+The strict review uses current LGD names, historic SOI district codes,
+existing administrative polygons, prior review ledgers, PMGSY and
+Overture conflict checks, and a 150 m threshold. It screens duplicates,
+similar names within 3 km and conflicting nearby names. No threshold
+relaxation, old-coordinate movement or wholesale source replacement.
+
+| Result | Count |
+| --- | ---: |
+| PMGSY candidate points cross-checked successfully | 62 |
+| Already corroborated of those 62 | 14 |
+| Newly corroborated PMGSY candidates | 48 |
+| Combined PMGSY candidates including the previous 158 | 206 |
+| PMGSY candidates still pending or held | 1,383 |
+| New SOI/LGD source candidate rows screened | 92 |
+| New villages independently matched to PMGSY | 2 |
+| New villages with SOI and LGD support only (hold for further evidence) | 23 |
+| Other new candidate rows held | 67 |
+| Original unresolved record identities with nearby SOI points | 27 |
+| Existing approximate labels supported again, unchanged | 6 |
+| New approximate-label proposal | 1 |
+| Conflicting or insufficient original-record matches held | 20 |
+| Original unresolved records without a SOI point within 150 m | 178 |
+
+Beyong (East Kameng, Bameng ADC, LGD 262098) and Patum (Upper Subansiri,
+Daporijo Hq, LGD 263144) are the two separately corroborated new villages.
+Rang, Lachong, Jime, Dasi, Lebri and Tagur retain their existing approximate
+labels. Daba Gamlin (record 2046, LGD 263553, 27.01 m away) is proposed only
+as `Approximate nearby: Daba Gamlin`, replacing the v4 placeholder
+`Locality name unavailable` in the review candidate. This does NOT establish
+the original settlement identity; all 205 historical unresolved records
+remain in the original ledger. The `currentDisplayName` field in the new
+evidence report comes from that historical ledger and can differ from the
+v4 published placeholder. Examples of conflicts include Chulyu versus
+Khompu Nyoli and Sime versus Aohali; do not silently overwrite these.
+
+### Verified conservative review database
+
+A non-release database was built with 206 existing experimental PMGSY
+points plus Beyong and Patum (208 additions in total), and the one
+approximate-label proposal. It passed schema-v3 validation, SQLite
+integrity and RTree checks, all 2,338 old settlement coordinate regressions
+(same record and method), and all 208 new coordinate lookups. It contains
+2,769 places and 380 geometry rows. Existing English names, all existing
+coordinates, geometry and pack metadata are unchanged; the sole old-row
+change is the explicitly marked approximate label. Tests do not establish
+continuous-area accuracy or field verification. No release asset was
+generated, published or uploaded. The original experimental register,
+school ledger and unresolved identity ledger remain intact.
+
+Saved evidence:
+- [Village-point review](reviews/IN-AR-enrichment-soi-village-points.json)
+- [Conservative candidate test results and addition IDs](reviews/IN-AR-enrichment-conservative-candidate.json)
+- Review script: `scripts/review_arunachal_soi_points.py`
+- Candidate staging script: `scripts/stage_arunachal_soi_point_review.py`
+
+To reproduce, use a free-space-appropriate work directory and the pinned
+inputs from earlier sections. The point review accepts `--archive`,
+`--points` (filtered GeoJSONL), `--baseline` (uncompressed v4 DB),
+`--lgd`, `--pmgsy`, `--overture`, `--register`, `--name-ledger`,
+`--school-ledger` and `--output`. To filter the archive, stream its
+GeoJSONL member and retain complete original lines whose properties
+have integer `lgd_state_code == 12` or whose `state` string normalized
+by stripping whitespace and uppercasing equals `ARUNACHAL PRADESH`.
+Verify both archive and extract hashes before proceeding.
+Create the review database using:
+
+```bash
+python3 scripts/stage_arunachal_soi_point_review.py \\
+  --baseline "$BASELINE_DB" \\
+  --register documentation/reviews/IN-AR-enrichment-experiment.csv \\
+  --school-ledger documentation/reviews/IN-AR-enrichment-school-followup.json \\
+  --soi-review documentation/reviews/IN-AR-enrichment-soi-village-points.json \\
+  --output-dir "$REVIEW_OUTPUT"
+```
+
+The output directory must not exist. The stage uses the pinned v4 logical
+hash and hashes of the three reviewed inputs. No nationwide archive is
+needed to regenerate this candidate from the committed review evidence.
+Future review: the 23 SOI/LGD-only candidates first, then the 1,383 PMGSY
+pending/held records and the original 205 identity records, prioritizing
+the 20 conflicts and the previously documented close school cases. Before
+release, verify underlying dataset permissions, source independence
+(including the previously supplied school report) and any remaining
+cross-source coordinate conflicts. Preserve historical evidence and keep
+all uncertain names explicitly approximate or unavailable.

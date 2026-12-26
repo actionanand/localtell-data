@@ -1,0 +1,117 @@
+# Arunachal Pradesh geographic enrichment experiment
+
+Date: 2026-12-26. Branch: `feature/arunachal-geographic-enrichment`.
+This is a **data-only, non-release experiment**, based on the tested v4
+candidate. It is not a v5 release. The previous name-correction branch and
+its outstanding 205-identity ledger are unchanged.
+
+## Sources and method
+
+* PMGSY Rural Connectivity Datasets, Ministry of Rural Development (2022),
+  habitation points: https://geosadak-pmgsy.nic.in/OpenData (Government Open
+  Data License – India, attribution required). Archived source:
+  https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip
+  (Git blob `a7639d86e0c647894d6ee1694817fce264c6635b`).
+* Local Government Directory village roster, snapshot 2026-12-08:
+  https://ramseraph.github.io/opendata/lgd/. Used for inhabited rural
+  village spelling, code and administrative corroboration, not coordinates.
+* Overture Divisions GeoJSON, same review bbox, used **only to screen
+  coordinate conflicts**, not for imported coordinates, authority labels
+  or name corrections. Most of its records derive from OSM. Do not import
+  Chinese hierarchy labels or foreign-country records.
+
+For each PMGSY point, require an ASCII Latin name with positive recorded
+population, unique normalized PMGSY name and unique inhabited rural LGD
+name in Arunachal Pradesh. Require actual containment in the stored state,
+exactly one district and one circle polygon, with both names matching LGD
+after normalization of administrative suffixes. Retain the official LGD name
+spelling, stored boundary labels and original PMGSY coordinate. The point
+must be more than 150 m from every existing settlement representative
+coordinate, outside all existing settlement polygons, have no competing
+PMGSY or Overture name within 150 m, no conflicting Overture position for
+the same name, and no similar existing name within 3 km (similarity >= 0.85).
+Names already present or approximate-label duplicates are excluded.
+All exclusions are counted in the report.
+
+This verifies cross-dataset consistency, not field-level accuracy. PMGSY
+points are historical representative habitation locations; the LGD roster
+does not verify a precise coordinate. A nearest-place fallback is not an
+exact address. The experiment does not invent polygons or move original
+coordinates. Overture-origin Bomba and Hamatong points disagree with
+same-name PMGSY points (roughly 1,837 m and 1,000 m); the Gyangkhar point
+has a competing PMGSY name 68 m away. All five earlier Overture leads
+remain separate review evidence, not newly imported Overture points.
+
+## Results
+
+| Check | Result |
+| --- | ---: |
+| PMGSY habitation points screened | 5,205 |
+| Excluded | 3,616 |
+| Additional experimental settlements | 1,589 |
+| Old settlement rows / new total | 2,338 / 3,927 |
+| All place rows (including administrative boundaries) | 2,561 → 4,150 |
+| Existing geometry rows | 380 → 380 |
+| Existing settlement coordinate regressions | 2,338/2,338 |
+| New representative coordinate checks | 1,589/1,589 |
+| Existing rows, schema, RTree and geometry unchanged | Pass |
+| Schema-v3 geographic validator | Pass |
+| Existing unit tests | 44/44 |
+| New points previously more than 1 km from closest existing point | 1,170 |
+| New points previously more than 5 km away | 200 |
+
+The median distance to the previous nearest settlement point for these
+additions was 2,008 m. This measures representative-point coverage at the
+new sample locations, not accuracy throughout the state or verified
+settlement boundaries. The experimental DB SHA-256 is
+`86b17a35a00ba8716e0ddfb35910bb43afc65afc5675f5cf0c724b930028d40f`.
+The existing pack version metadata is deliberately unchanged; the script
+does not generate a release archive or manifest. No assets were published.
+
+Review artifacts:
+
+* [Candidate register](reviews/IN-AR-enrichment-experiment.csv): every added
+  name, coordinate, LGD/PMGSY identifier and distance to the nearest
+  previous place. These are experimental, not independently field-verified.
+* [Summary and provenance](reviews/IN-AR-enrichment-experiment-summary.json):
+  SHA-256s, exclusion accounting, regression counts.
+* [Reproducible builder](../scripts/enrich_arunachal_habitations.py).
+
+## Reproduce locally
+
+Use a separate work directory and virtual environment. Keep downloaded raw
+sources outside Git. Set `V4_ARCHIVE` to the tested AR v4 candidate archive
+from the existing name review guide, and `OVERTURE` to the retained
+Overture Divisions GeoJSON. If a pinned file differs, stop and review the
+input rather than bypassing the checksum.
+
+```sh
+WORK=$(mktemp -d)
+python3 -m venv "$WORK/env"
+"$WORK/env/bin/python" -m pip install pyarrow scipy
+
+curl --fail --location --retry 2 \\
+  https://raw.githubusercontent.com/datameet/pmgsy-geosadak/master/data/Habitation/ArunachalPradesh.zip \\
+  -o "$WORK/ArunachalPradesh.zip"
+curl --fail --location --retry 2 \\
+  https://ramseraph.github.io/opendata/lgd/data/villages.ca1bdce689c60c25.parquet \\
+  -o "$WORK/villages.parquet"
+
+"$WORK/env/bin/python" scripts/enrich_arunachal_habitations.py \\
+  --v4-archive "$V4_ARCHIVE" \\
+  --pmgsy-zip "$WORK/ArunachalPradesh.zip" \\
+  --lgd-parquet "$WORK/villages.parquet" \\
+  --overture "$OVERTURE" \\
+  --output-dir "$WORK/experiment"
+
+jq 'del(.additions)' "$WORK/experiment/enrichment-report.json"
+```
+
+Before production, perform independent map checks (e.g. Bhuvan, Survey of
+India village data and direct local feedback), review possible near
+duplicates, sample boundary and sparse-area lookups, check attribution
+in the production release documentation, and explicitly stage a versioned
+release against the actual latest published AR pack. Do not publish the
+experimental database directly. Continue outstanding name verification
+separately; the 177 placeholders and 28 approximate names are not changed
+by this experiment.

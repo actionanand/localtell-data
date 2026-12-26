@@ -1,5 +1,9 @@
 # Arunachal Pradesh geographic enrichment experiment
 
+**Published checkpoint (27 December 2026):** AR v5 is live in the existing [`cell-data-v3` release](https://github.com/actionanand/localtell-data/releases/tag/cell-data-v3). The maintainer verified the downloaded archive and manifest against the WSL2 candidate. The original AR v3 archive and pre-release manifest are retained in the [v3 backup release](https://github.com/actionanand/localtell-data/releases/tag/india-ar-baseline-v3). Version 4 was a local intermediate only. Device smoke testing and outstanding source-rights verification have not been independently confirmed. All 205 unresolved identities remain in the research ledger.
+
+The sections below describe the historical QA stages, not the current release state.
+
 Date: 2026-12-26. Branch: `feature/arunachal-geographic-enrichment`.
 This is a **data-only, non-release experiment**, based on the tested v4
 candidate. It is not a v5 release. The previous name-correction branch and
@@ -789,3 +793,7 @@ independently accessed to confirm upstream terms; the mirror explicitly
 lists the specific village point asset as CC0. Maintain the source-rights and
 on-device verification gates rather than declaring production clearance from
 a QA checksum. No release or configured pack version has been changed.
+
+### Published AR v5 checkpoint
+
+The maintainer uploaded the attribution notice, AR archive and manifest on 27 December 2026 and downloaded them again. The two live asset comparisons returned no differences. The manifest entry reports version 5, compressed bytes 407480, uncompressed bytes 1290240, archive SHA-256 `96d0fff5b85e87483b09909424e513c89e37558a792ee43b5dddedd131f3cee6`. The original v3 archive SHA-256 is `e2d5c185cf142b2459633d3692a91cf8a7f861b65ba04f4059816ba3fc42fab1`. Other pack entries were preserved from the checked source manifest. Configured AR pack version is now 5. The QA report remains a historical review report, not proof of on-device validation or legal clearance. Retain the verified live assets, remote v3 backup, and committed decisions; temporary local copies can be removed after confirming the remote backup. The 173 administrative fallbacks and 32 approximate labels are not exact verified settlement identities.

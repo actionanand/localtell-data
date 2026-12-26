@@ -280,6 +280,53 @@ class ArunachalReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Unverified approximate nearby evidence"):
             self.apply()
 
+    def aguli_context_evidence(self):
+        change = self.approximate_evidence()
+        row = dict(self.records[2], id=1969, sub_district="Anini Circle")
+        with sqlite3.connect(self.db) as conn:
+            conn.execute("UPDATE place SET id=1969, sub_district='Anini Circle' WHERE id=3")
+        archive = self.root / "AR.db.gz"
+        archive.write_bytes(gzip.compress(self.db.read_bytes()))
+        checksum = sha256(archive)
+        self.mapping["sourceSha256"] = checksum
+        manifest_path = self.root / "manifest.json"
+        manifest = json.loads(manifest_path.read_text())
+        manifest["packs"][0].update(sha256=checksum, compressedBytes=archive.stat().st_size,
+                                    uncompressedBytes=self.db.stat().st_size)
+        manifest_path.write_text(json.dumps(manifest))
+        change.update(original=row, name="Approximate nearby: Aguli")
+        source = change["source"]
+        source.update(method="reviewed-approximate-panchayat-context", nearbyName="Aguli",
+                      userApprovedApproximateContext=True)
+        source["lgd"].update(villageCode="265950", villageName="Aguli", subdistrict="Anini")
+        source["pmgsyCorroboration"].update(HAB_ID="15852", HAB_NAME="Aguli")
+        source["additionalEvidence"] = {
+            "kind": "panchayat-and-bhuvan-school-context",
+            "reference": "https://dibangvalley.nic.in/mipi-anini-alinye-panchayat/",
+            "schoolReference": "https://dibangvalley.nic.in/public-utility-category/schools/",
+            "mapReference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+            "panchayat": "Matoli", "schoolLabel": "Government 4 School Matoli",
+            "villageName": "Aguli", "villageLocationVerified": False}
+        return change
+
+    def test_aguli_approved_context_only(self):
+        self.aguli_context_evidence()
+        report = self.apply()
+        self.assertEqual(report["approximateNameChanges"], 1)
+        self.assertTrue(report["approximateNames"][0]["contextOnly"])
+        self.assertFalse(report["approximateNames"][0]["exactIdentityVerified"])
+        self.assertFalse(report["releaseReady"])
+
+    def test_aguli_context_requires_explicit_approval(self):
+        self.aguli_context_evidence()["source"]["userApprovedApproximateContext"] = False
+        with self.assertRaisesRegex(ValueError, "Invalid explicit panchayat context"):
+            self.apply()
+
+    def test_aguli_context_cannot_claim_village_location(self):
+        self.aguli_context_evidence()["source"]["additionalEvidence"]["villageLocationVerified"] = True
+        with self.assertRaisesRegex(ValueError, "Invalid contextual nearby evidence"):
+            self.apply()
+
     def test_approximate_rejects_second_source_conflict(self):
         self.approximate_evidence()["source"]["additionalEvidence"]["name"] = "Other"
         with self.assertRaisesRegex(ValueError, "Invalid Bharatmaps nearby evidence"):

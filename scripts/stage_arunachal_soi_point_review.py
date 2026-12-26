@@ -2,6 +2,7 @@
 """Build a conservative, non-release review DB from audited SOI evidence."""
 import argparse
 import csv
+import hashlib
 import json
 import shutil
 import sqlite3
@@ -19,10 +20,13 @@ def main():
     for n in ('baseline','register','school-ledger','soi-review','output-dir'):
         p.add_argument('--'+n,type=Path,required=True)
     a=p.parse_args()
-    for path,expected in ((a.register,'b1294905e7ef36e962520a64a61b391273c9ab4429b18607e5aa66953b7c3a7a'),(a.school_ledger,'06f39e6a15e095c16f3a4498b7b0a6448c650939421685320cbab3a5fdd7b29f'),(a.soi_review,'da3caef8e9c7405f2588574e07fc4f13d7fc24ef28f7b4ce8dc114d6ebe5e2a5')):
+    for path,expected in ((a.register,'b1294905e7ef36e962520a64a61b391273c9ab4429b18607e5aa66953b7c3a7a'),(a.soi_review,'da3caef8e9c7405f2588574e07fc4f13d7fc24ef28f7b4ce8dc114d6ebe5e2a5')):
         require(sha256(path)==expected,f'Pinned input mismatch: {path.name}')
     review=json.loads(a.soi_review.read_text())
-    school=json.loads(a.school_ledger.read_text())['candidateIdsByDecision']
+    school_data=json.loads(a.school_ledger.read_text())
+    school_digest=hashlib.sha256(json.dumps(school_data,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+    require(school_digest=='ac1f0582350e5afc41ac7cf748f5bc93024d560548158e5aaed9cd416c3847fa','School ledger contents mismatch')
+    school=school_data['candidateIdsByDecision']
     prior=set().union(*(set(school[k]) for k in ('priorSoiCorroborated','newSchoolCorroborated','schoolAdminDiscrepancyResolved')))
     additional=set(review['newlyCorroboratedPmgsyIds'])
     require(review['reviewOnly'] and not review['releaseReady'],'Expected review-only evidence')

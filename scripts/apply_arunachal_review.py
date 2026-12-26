@@ -145,6 +145,11 @@ def apply(before, after, mapping):
                     1533: ("Mukuthing", "Mukuthing", "Mukhuthing", "Mukuthing"),
                     1779: ("Gotopu I", "Gotopu -I", "Gotupu-I", "Gotopu 1"),
                     1780: ("Balapu II", "Balapu -Ii", "Balapu II", "Balapu 2"),
+                    1860: ("Jime", "Jime", "Zime", "Jime"),
+                    1863: ("Tabi Ripo", "Tabi Ripo", "Tabiripo", "Tabi Ripo"),
+                    1897: ("Dupu (Including Cheying Camp)", "Dupu(Including Cheying Camp)",
+                           "Dupu", "Dupu Including Cheying Camp"),
+                    1964: ("Youron", "Youron", "Yuron", "Yuron"),
                 }
                 observed = (nearby, lgd["villageName"], pm["HAB_NAME"], corroboration["addressName"])
                 names_match = len(set(observed)) == 1 or variants.get(rid) == observed

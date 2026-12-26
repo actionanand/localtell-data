@@ -1,0 +1,22 @@
+{
+  "reviewOnly": true,
+  "releaseReady": false,
+  "sourceLogicalSha256": "c28b382b47f540a5ca5fbbe05b7c765cee50317e4aa7a9bbce520fbfcc8e2e17",
+  "mappingSha256": "4b50695c2a9bc7810191d09d50d8c288288f55679f0b4931b4abdec20bdf2468",
+  "candidateLogicalSha256": "4857ee67400f3e9ef1b6aad544143105af6726efa858e53b1b0fe8697d0deada",
+  "candidateSha256": "feac72cbf60c17155f12791323aed9759ca20f613567ff4322ab53bea1ddacb5",
+  "totalPlaces": 2786,
+  "labelCounts": {
+    "named": 2581,
+    "administrative_area": 173,
+    "approximate": 32
+  },
+  "nameChanges": 176,
+  "existingNamedRowsUnchanged": true,
+  "allCoordinatesDistrictsGeometrySchemaUnchanged": true,
+  "coordinateChecks": 2563,
+  "targetCoordinateChecks": 176,
+  "targetOwnRowReturned": 176,
+  "exactIdentityResolved": 0,
+  "originalUnresolvedIdentityCount": 205
+}

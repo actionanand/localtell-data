@@ -30,6 +30,7 @@ from review_arunachal_pmgsy import read_habitations, SOURCE, BLOB
 from test_locality_lookup import contains, parse_ring, distance_meters, SETTLEMENT_TYPES, PRIORITY_SQL
 
 V4_SHA = "6bea0648fa7666dc4fbeb0af8a1d6daaa11b6562b01d3d85638419d025861cac"
+V4_LOGICAL_SHA = "b54f22654c02ecbcc9ce382ab5edb4841861ad4df876de74687e02142bdc7d92"
 LGD_SHA = "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c"
 OVERTURE_SHA = "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a"
 RADIUS = 150
@@ -161,17 +162,37 @@ def compare(before, after, additions):
         require(lookup(after,r["latitude"],r["longitude"])==(r["id"],"nearest_place_fallback"),f"New coordinate did not resolve: {r['id']}")
     return checked
 
+def logical_digest(conn):
+    """Hash schema and all logical rows, not SQLite physical pages or RTree shadow layout."""
+    schema=conn.execute("SELECT type,name,tbl_name,sql FROM sqlite_master ORDER BY type,name").fetchall()
+    data={"schema":schema,"tables":{}}
+    for table in ("pack_meta","place","place_geometry","place_geometry_rtree"):
+        data["tables"][table]=conn.execute(f"SELECT * FROM {table} ORDER BY 1").fetchall()
+    return hashlib.sha256(json.dumps(data,ensure_ascii=False,sort_keys=True,
+        separators=(",",":"),allow_nan=False).encode("utf-8")).hexdigest()
+
+def verify_v4(conn):
+    integrity(conn)
+    require(conn.execute("SELECT rtreecheck('place_geometry_rtree')").fetchone()==("ok",),"Baseline RTree check failed")
+    digest=logical_digest(conn)
+    require(digest==V4_LOGICAL_SHA,f"Pinned baseline logical checksum mismatch: {digest}")
+    return digest
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     for arg in ("v4-archive","pmgsy-zip","lgd-parquet","overture","output-dir"):ap.add_argument("--"+arg,type=Path,required=True)
     a=ap.parse_args()
-    for path,expected in ((a.v4_archive,V4_SHA),(a.lgd_parquet,LGD_SHA),(a.overture,OVERTURE_SHA)):
+    for path,expected in ((a.lgd_parquet,LGD_SHA),(a.overture,OVERTURE_SHA)):
         require(sha256(path)==expected,f"Pinned input checksum mismatch: {path.name}")
     require(not a.output_dir.exists(),"Use a new output directory")
     a.output_dir.mkdir(parents=True)
     # The experimental DB retains version 4 and is NOT an uploadable release asset.
     baseline=a.output_dir/"baseline.db"
     with gzip.open(a.v4_archive,"rb") as inp,baseline.open("wb") as out:shutil.copyfileobj(inp,out)
+    archive_sha=sha256(a.v4_archive)
+    with closing(read_db(baseline)) as checked_baseline:
+        logical_sha=verify_v4(checked_baseline)
+    print(f"[5%] Verified pinned v4 logical contents ({logical_sha})",flush=True)
     candidate=a.output_dir/"AR-experimental.db"
     shutil.copyfile(baseline,candidate)
     pm=read_habitations(a.pmgsy_zip)
@@ -194,7 +215,7 @@ def main():
         checked=compare(before,after,additions)
         total=len(rows(after))
     subprocess.run([sys.executable,str(Path(__file__).with_name("validate_geographic_pack.py")),str(candidate),"--expected-pack-id","AR","--expected-state-code","IN-AR"],check=True)
-    report={"packId":"AR","experimental":True,"releaseReady":False,"sourceV4Sha256":V4_SHA,
+    report={"packId":"AR","experimental":True,"releaseReady":False,"sourceV4Sha256":archive_sha,"referenceV4ArchiveSha256":V4_SHA,"sourceV4LogicalSha256":logical_sha,
             "sourceMetadata":{"pmgsy":{"reference":SOURCE,"gitBlob":BLOB,"sha256":sha256(a.pmgsy_zip),
                 "attribution":"Ministry of Rural Development, PMGSY Rural Connectivity Datasets (2022), Government Open Data License - India"},
                 "lgd":{"reference":SOURCE_LGD,"sha256":LGD_SHA},"overture":{"reference":SOURCE_OVERTURE,"sha256":OVERTURE_SHA,"usage":"conflict screening only"}},

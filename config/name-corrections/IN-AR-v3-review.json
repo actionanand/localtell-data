@@ -5752,6 +5752,234 @@
           "featureId": 5784
         }
       }
+    },
+    {
+      "original": {
+        "id": 1507,
+        "name": "哈罗",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Seppa HQ",
+        "district": "East Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.2492384,
+        "longitude": 92.9151963
+      },
+      "name": "Approximate nearby: Lelung",
+      "source": {
+        "method": "reviewed-approximate-admin-conflict",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Lelung",
+        "exactIdentityVerified": false,
+        "identityNote": "User explicitly approved an approximate nearby label despite the documented administrative discrepancy. Original feature identity remains unverified; district and circle of the original coordinate are unchanged.",
+        "userApprovedApproximateConflict": true,
+        "administrativeConflict": {
+          "originalDistrict": "East Kameng",
+          "originalSubdistrict": "Seppa HQ",
+          "lgdDistrict": "East Kameng",
+          "lgdSubdistrict": "Richukrong Circle"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "262013",
+          "villageName": "Lelung",
+          "stateCode": "12",
+          "district": "East Kameng",
+          "subdistrict": "Richukrong Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "625332",
+          "HAB_NAME": "Lelung",
+          "lat": 27.249493,
+          "lon": 92.914952,
+          "distance_metres": 37
+        },
+        "additionalEvidence": {
+          "kind": "bharatmaps-marker",
+          "reference": "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map",
+          "name": "Lelung",
+          "geohash": "whf542ds6j",
+          "lat": 27.249599397182465,
+          "lon": 92.91490137577057,
+          "distance_metres": 50
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1728,
+        "name": "尼乌木",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Segi Gusar Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1596307,
+        "longitude": 94.1571674
+      },
+      "name": "Approximate nearby: Bogne",
+      "source": {
+        "method": "reviewed-approximate-admin-conflict",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Bogne",
+        "exactIdentityVerified": false,
+        "identityNote": "User explicitly approved an approximate nearby label despite the documented administrative discrepancy. Original feature identity remains unverified; district and circle of the original coordinate are unchanged.",
+        "userApprovedApproximateConflict": true,
+        "administrativeConflict": {
+          "originalDistrict": "Upper Subansiri",
+          "originalSubdistrict": "Segi Gusar Circle",
+          "lgdDistrict": "Upper Subansiri",
+          "lgdSubdistrict": "Taliha Adc"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "262908",
+          "villageName": "Bogne",
+          "stateCode": "12",
+          "district": "Upper Subansiri",
+          "subdistrict": "Taliha Adc"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "172656",
+          "HAB_NAME": "Bogne",
+          "lat": 28.160013,
+          "lon": 94.157439,
+          "distance_metres": 50
+        },
+        "additionalEvidence": {
+          "kind": "bharatmaps-marker",
+          "reference": "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map",
+          "name": "Bogne",
+          "geohash": "wj4bnw6kqr",
+          "lat": 28.1601020693779,
+          "lon": 94.15619552135468,
+          "distance_metres": 109
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1862,
+        "name": "卡多",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Basar ADC",
+        "district": "Lepa Rada",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.9121114,
+        "longitude": 94.9243477
+      },
+      "name": "Approximate nearby: Saku (Lower Siang)",
+      "source": {
+        "method": "reviewed-approximate-admin-conflict",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Saku",
+        "exactIdentityVerified": false,
+        "identityNote": "User explicitly approved an approximate nearby label despite the documented administrative discrepancy. Original feature identity remains unverified; district and circle of the original coordinate are unchanged.",
+        "userApprovedApproximateConflict": true,
+        "administrativeConflict": {
+          "originalDistrict": "Lepa Rada",
+          "originalSubdistrict": "Basar ADC",
+          "lgdDistrict": "Lower Siang",
+          "lgdSubdistrict": "Koyu Eac"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263821",
+          "villageName": "Saku",
+          "stateCode": "12",
+          "district": "Lower Siang",
+          "subdistrict": "Koyu Eac"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333485",
+          "HAB_NAME": "Saku",
+          "lat": 27.912197,
+          "lon": 94.924692,
+          "distance_metres": 35
+        },
+        "additionalEvidence": {
+          "kind": "bharatmaps-marker",
+          "reference": "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map",
+          "name": "Saku",
+          "geohash": "whgwb11rf8",
+          "lat": 27.9120996594429,
+          "lon": 94.92370426654816,
+          "distance_metres": 63
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1503,
+        "name": "得吉",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Seppa HQ",
+        "district": "East Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.2957302,
+        "longitude": 93.1053478
+      },
+      "name": "Approximate nearby: Sede (Pakke Kessang)",
+      "source": {
+        "method": "reviewed-approximate-admin-conflict",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Sede",
+        "exactIdentityVerified": false,
+        "identityNote": "User explicitly approved an approximate nearby label despite the documented administrative discrepancy. Original feature identity remains unverified; district and circle of the original coordinate are unchanged.",
+        "userApprovedApproximateConflict": true,
+        "administrativeConflict": {
+          "originalDistrict": "East Kameng",
+          "originalSubdistrict": "Seppa HQ",
+          "lgdDistrict": "Pakke Kessang",
+          "lgdSubdistrict": "Pizirang Veo Circle"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "261974",
+          "villageName": "Sede",
+          "stateCode": "12",
+          "district": "Pakke Kessang",
+          "subdistrict": "Pizirang Veo Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333611",
+          "HAB_NAME": "Sede",
+          "lat": 27.2958333333333,
+          "lon": 93.1047222222222,
+          "distance_metres": 63
+        },
+        "additionalEvidence": {
+          "kind": "bharatmaps-marker",
+          "reference": "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map",
+          "name": "Sede",
+          "geohash": "whf5q8ypf9",
+          "lat": 27.295497357845306,
+          "lon": 93.10649693012238,
+          "distance_metres": 116
+        }
+      }
     }
   ]
 }

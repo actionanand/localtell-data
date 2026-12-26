@@ -258,3 +258,44 @@ python3 scripts/apply_arunachal_review.py \
   --mapping config/name-corrections/IN-AR-v3-review.json \
   --output-dir "$AUDIT/arunachal-review-lgd"
 ```
+
+## Seventh pass: four explicitly approved nearby labels with administrative discrepancies
+
+The user subsequently approved the following four additional **approximate**
+labels. LGD confirms the nearby village name and code; PMGSY reference points
+and Bharatmaps pointer geohashes independently place the nearby candidate
+within 150 m of the original record. This does not establish the identity of
+the original feature or a change of administrative jurisdiction.
+
+| Row | Display label | LGD code | PMGSY | Bharatmaps | Administrative discrepancy |
+| --- | --- | --- | --- | --- | --- |
+| 1507 | Approximate nearby: Lelung | 262013 | 37 m | 50 m | Seppa HQ vs Richukrong Circle, East Kameng |
+| 1728 | Approximate nearby: Bogne | 262908 | 50 m | 109 m | Segi Gusar Circle vs Taliha ADC, Upper Subansiri |
+| 1862 | Approximate nearby: Saku (Lower Siang) | 263821 | 35 m | 63 m | Lepa Rada / Basar ADC vs Lower Siang / Koyu EAC |
+| 1503 | Approximate nearby: Sede (Pakke Kessang) | 261974 | 63 m | 116 m | East Kameng / Seppa HQ vs Pakke Kessang / Pizirang Veo Circle |
+
+The explicit administrative-conflict review method requires recorded user
+approval, a matching record of the discrepancies, the same geographic evidence
+checks and the approximate prefix. Where districts differ, the nearby village's
+LGD district is included in the display label. The original district, circle,
+coordinates and geometry are not modified by these four name changes. The
+regular approximate-name method still rejects administrative conflicts.
+Distances to map pointer geohashes are approximate and do not prove that the
+source feature is the named settlement.
+
+Latest review: 49 English display-name changes (41 reviewed names and eight
+approximate labels); 197 remaining non-Latin names; 205 original settlement
+identities remain unresolved, including all eight approximate labels.
+The geographic validator passed for 2,561 places and 380 geometry rows;
+all 32 unit tests passed. The previous 240 district corrections and one
+conflicting boundary removal are retained. Existing English names remain
+unchanged. This is review-only; releaseReady remains false.
+
+Re-run from the original AR v3 release baseline with a fresh output directory:
+
+```sh
+python3 scripts/apply_arunachal_review.py \
+  --release-dir "$BASE" \
+  --mapping config/name-corrections/IN-AR-v3-review.json \
+  --output-dir "$AUDIT/arunachal-review-lgd-2"
+```

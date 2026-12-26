@@ -305,3 +305,84 @@ and distances, not contact details. Syntax and four synthetic
 classification cases passed. The actual school dataset has not been
 downloaded or tested in the cloud. No database, state boundary or
 release asset is modified.
+
+### Actual UDISE+ school review results (2026-12-26)
+
+The WSL2 report completed all 1,589 candidates. Its supplied register SHA-256
+matches the committed candidate register byte-for-byte
+(`b1294905e7ef36e962520a64a61b391273c9ab4429b18607e5aa66953b7c3a7a`).
+Every report ID, village code, name, district, circle and candidate
+coordinate was matched to the original register, every school classification
+was recomputed from the returned evidence fields, and all results were
+joined with the previous SOI register. The school archive itself was not
+available for independent checking in the cloud. Report SHA-256:
+`bc99b064ec38740c7c5c6cd49ede1c76b09cfef4a210848c979e1018fc30c271`.
+The source archive SHA-256 recorded by the WSL2 script is
+`2b9bf4940da8f1a376c8a01f6f3c697ee0acb386eec24af6c9a90e07bea2b6fc`.
+
+The source reported 4,266 Arunachal school rows, of which 2,721 are
+usable operational rural schools with village identities and coordinates.
+The remainder were excluded: 1,507 not operational/rural, 35 missing
+village identity, and three invalid/outside-bbox coordinates.
+
+| School result | Count |
+| --- | ---: |
+| Same village code, name, district; school within 150 m | 122 |
+| Same code, school within 150 m; metadata difference | 1 |
+| Same code, school farther than 150 m | 418 |
+| No same-code school | 1,048 |
+
+Eight of the 122 strict matches were in the prior 43 corroborated records.
+The other 114 are from the 1,538 previously inconclusive SOI records, all
+inside SOI polygons marked Data Partially Available. Their nearest strict
+same-code school distances range from 0.23 m to 147.37 m (median 66.64 m).
+The eight explicit SOI conflicts have no same-code school evidence and
+remain held. A lack of school evidence does not disprove any candidate.
+
+The sole school metadata discrepancy (Deriya, row 2839, LGD 262460)
+has a same-name, same-code school 99.73 m away under Capital Complex
+Itanagar rather than Papum Pare. The official [Capital Complex district
+website](https://itanagar.nic.in/about-district/) explains its separate
+administrative jurisdiction, which includes Naharlagun, within Papum
+Pare. The [2011 Census village directory](https://censusindia.gov.in/nada/index.php/catalog/180/download/370/DH_2011_1204_PART_A_DCHB_PAPUM_PARE.pdf#page=165)
+confirms Deriya in Naharlagun, code 262460. Keep the candidate's current
+name and Papum Pare district; count this as another corroborated locality.
+
+Six of the 114 strict school matches have historical SOI metadata
+differences. Current LGD spelling is retained for Duginalo (historical
+Doginalo, code 262823), New Thamlom (historical New Thamlom(Simrang),
+264088), and Sasum (historical Sasum I, 264174). These are supported
+by matching codes in the older Census village directories; Sasum II
+has a distinct code. Migo-Jara, Yakha and Miya retain Keyi Panyor because
+the 2024 state Gazette transfers their circles from Lower Subansiri.
+Do not change original candidate coordinates or names. References are
+recorded in the follow-up ledger.
+
+| Combined decision, without duplicates | Count |
+| --- | ---: |
+| Prior SOI corroborated candidates | 43 |
+| Newly corroborated by strict school proximity | 114 |
+| Deriya administrative discrepancy resolved | 1 |
+| Total corroborated for candidate review | 158 |
+| Pending: same-code school farther than 150 m | 406 |
+| Pending: no same-code school | 1,017 |
+| Held: explicit SOI polygon conflict | 8 |
+| Total pending/held | 1,431 |
+| Overall total | 1,589 |
+
+Of the 406 remaining same-code school cases, 95 have a same-name/district
+school between 150 and 300 m, 86 between 300 and 500 m, 84 between 500 m
+and 1 km, 135 farther than 1 km, and six with no exact normalized name
+and district match. Prioritize the first 95 for manual checks without
+relaxing the 150 m rule automatically.
+
+The [combined school review ledger](reviews/IN-AR-enrichment-school-followup.json)
+partitions all 1,589 existing candidate IDs without duplicating or
+committing raw school records/identifiers/coordinates. Schools are
+not settlement centers; source independence and redistribution terms
+remain unverified. This same-code-only review did not screen other-code
+schools nearby. The 158 are prioritized for a future conservative
+candidate, not approved for production; source rights and any remaining
+coordinate conflict screens must be checked before release.
+All earlier candidate, SOI and name-review ledgers are unchanged.
+No database or publication was modified.

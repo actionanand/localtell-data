@@ -1166,7 +1166,50 @@
           "subDistrict": "Hayuliang ADC",
           "distanceMetres": 1332
         }
-      ]
+      ],
+      "overtureDivisionsReview": {
+        "status": "CONTEXT_ONLY",
+        "suggestedName": "Kamba",
+        "distanceMetres": 483.4,
+        "sourceId": "38d3b905-083d-4a3a-95b3-3e773caa6d48",
+        "latitude": 28.0665856,
+        "longitude": 96.5608784,
+        "country": "IN",
+        "subtype": "locality",
+        "class": "hamlet",
+        "primaryName": "Kamba",
+        "englishName": null,
+        "sourceRecords": [
+          {
+            "dataset": "OpenStreetMap",
+            "recordId": "w963484526@2",
+            "license": "ODbL-1.0",
+            "version": "2026-11-09T00:00:00Z",
+            "updateTime": "2021-07-11T22:37:22Z"
+          },
+          {
+            "dataset": "OpenStreetMap",
+            "recordId": "n8912360092@1",
+            "license": "ODbL-1.0",
+            "version": "2026-11-09T00:00:00Z",
+            "updateTime": "2021-07-11T22:37:22Z"
+          },
+          {
+            "dataset": "OpenStreetMap",
+            "recordId": "n8912360092@1",
+            "license": "ODbL-1.0",
+            "version": "2026-11-09T00:00:00Z",
+            "updateTime": "2021-07-11T22:37:22Z"
+          }
+        ],
+        "sourceGeojsonSha256": "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a",
+        "reviewDate": "2026-12-26",
+        "existingEnglishRecordIds": [
+          677,
+          2220
+        ],
+        "reason": "Beyond 150 m; both nearby Kamba records already use English. PMGSY also reports Kamba 570 m away, not the original hamlet."
+      }
     },
     {
       "id": 1593,
@@ -3904,7 +3947,35 @@
           "subDistrict": "Hunli SDO",
           "distanceMetres": 1828
         }
-      ]
+      ],
+      "overtureDivisionsReview": {
+        "status": "CONTEXT_ONLY",
+        "suggestedName": "Amili",
+        "distanceMetres": 301.1,
+        "sourceId": "0df9ca17-e300-483d-a7e1-20c5d9e36285",
+        "latitude": 28.383075,
+        "longitude": 95.9308303,
+        "country": "IN",
+        "subtype": "locality",
+        "class": "village",
+        "primaryName": "Amili",
+        "englishName": "Amili",
+        "sourceRecords": [
+          {
+            "dataset": "OpenStreetMap",
+            "recordId": "n1437223036@2",
+            "license": "ODbL-1.0",
+            "version": "2026-11-09T00:00:00Z",
+            "updateTime": "2026-03-12T11:32:05Z"
+          }
+        ],
+        "sourceGeojsonSha256": "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a",
+        "reviewDate": "2026-12-26",
+        "existingEnglishRecordIds": [
+          174
+        ],
+        "reason": "Beyond 150 m; separate English Amili village already exists and SOI proposes Punli 329 m away."
+      }
     },
     {
       "id": 1834,
@@ -7779,6 +7850,34 @@
             "within150m": true
           }
         ]
+      },
+      "overtureDivisionsReview": {
+        "status": "CONTEXT_ONLY",
+        "suggestedName": "Chakzam",
+        "distanceMetres": 196.1,
+        "sourceId": "72083748-4215-49f1-a504-6d8c09b450ff",
+        "latitude": 27.557929,
+        "longitude": 91.9220578,
+        "country": "IN",
+        "subtype": "locality",
+        "class": "hamlet",
+        "primaryName": "Chakzam",
+        "englishName": "Chakzam",
+        "sourceRecords": [
+          {
+            "dataset": "OpenStreetMap",
+            "recordId": "n10289588615@6",
+            "license": "ODbL-1.0",
+            "version": "2026-11-09T00:00:00Z",
+            "updateTime": "2026-09-08T04:28:32Z"
+          }
+        ],
+        "sourceGeojsonSha256": "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a",
+        "reviewDate": "2026-12-26",
+        "existingEnglishRecordIds": [
+          1465
+        ],
+        "reason": "Chakzam settlement is 196.10 m away and already has an English record. Previous Chakzam Bridge POI 62.26 m away is a different feature type; original locality identity remains unverified."
       }
     },
     {
@@ -8356,7 +8455,35 @@
       "reviewCategory": "pending_bhuvan",
       "currentDisplayName": "加林定桥",
       "exactIdentityVerified": false,
-      "reason": "Bhuvan review not completed; collect evidence for original coordinate."
+      "reason": "Bhuvan review not completed; collect evidence for original coordinate.",
+      "overtureDivisionsReview": {
+        "status": "CONTEXT_ONLY",
+        "suggestedName": "Khelengteng",
+        "distanceMetres": 372.92,
+        "sourceId": "0a898c24-51c0-4749-8814-7a2b9401b94b",
+        "latitude": 27.700347,
+        "longitude": 91.7260819,
+        "country": "IN",
+        "subtype": "locality",
+        "class": "village",
+        "primaryName": "Khelengteng",
+        "englishName": "Khelengteng",
+        "sourceRecords": [
+          {
+            "dataset": "OpenStreetMap",
+            "recordId": "n13155796457@5",
+            "license": "ODbL-1.0",
+            "version": "2026-11-09T00:00:00Z",
+            "updateTime": "2025-12-04T06:25:24Z"
+          }
+        ],
+        "sourceGeojsonSha256": "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a",
+        "reviewDate": "2026-12-26",
+        "existingEnglishRecordIds": [
+          1673
+        ],
+        "reason": "Beyond 150 m; the Khelengteng settlement already has an English record. No exact feature identity established."
+      }
     },
     {
       "id": 2074,
@@ -8692,7 +8819,35 @@
       "reviewCategory": "pending_bhuvan",
       "currentDisplayName": "乃林芒",
       "exactIdentityVerified": false,
-      "reason": "Bhuvan review not completed; collect evidence for original coordinate."
+      "reason": "Bhuvan review not completed; collect evidence for original coordinate.",
+      "overtureDivisionsReview": {
+        "status": "CONTEXT_ONLY",
+        "suggestedName": "Socktsen",
+        "distanceMetres": 199.24,
+        "sourceId": "3c1e3627-17e0-42fd-a12f-5c4a6578cdf7",
+        "latitude": 27.7317783,
+        "longitude": 91.7136439,
+        "country": "IN",
+        "subtype": "locality",
+        "class": "village",
+        "primaryName": "Socktsen",
+        "englishName": "Socktsen",
+        "sourceRecords": [
+          {
+            "dataset": "OpenStreetMap",
+            "recordId": "n13157393820@8",
+            "license": "ODbL-1.0",
+            "version": "2026-11-09T00:00:00Z",
+            "updateTime": "2026-07-06T14:28:37Z"
+          }
+        ],
+        "sourceGeojsonSha256": "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a",
+        "reviewDate": "2026-12-26",
+        "existingEnglishRecordIds": [
+          1747
+        ],
+        "reason": "Beyond 150 m; separate English Socktsen village already exists."
+      }
     },
     {
       "id": 2103,
@@ -8724,7 +8879,41 @@
       "reviewCategory": "pending_bhuvan",
       "currentDisplayName": "库如达木错",
       "exactIdentityVerified": false,
-      "reason": "Bhuvan review not completed; collect evidence for original coordinate."
+      "reason": "Bhuvan review not completed; collect evidence for original coordinate.",
+      "overtureDivisionsReview": {
+        "status": "CONFLICT_REVIEW",
+        "suggestedName": "Khoitam",
+        "distanceMetres": 12.44,
+        "sourceId": "610bedb0-79f6-4d45-995a-edd16dbcd0ff",
+        "latitude": 27.315477950000002,
+        "longitude": 92.38636456578075,
+        "country": "IN",
+        "subtype": "locality",
+        "class": "hamlet",
+        "primaryName": "库如达木错",
+        "englishName": "Khoitam",
+        "sourceRecords": [
+          {
+            "dataset": "OpenStreetMap",
+            "recordId": "w1171063881@2",
+            "license": "ODbL-1.0",
+            "version": "2026-11-09T00:00:00Z",
+            "updateTime": "2025-09-19T16:20:34Z"
+          }
+        ],
+        "sourceGeojsonSha256": "49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a",
+        "reviewDate": "2026-12-26",
+        "existingEnglishRecordIds": [
+          1532
+        ],
+        "reason": "Same native primary name and OSM hamlet way name:en Khoitam, 12.44 m away; original polygon contains the Overture point. However existing English Khoitam village is 989 m away, PMGSY labels a point 72 m away Rahung, and the SOI Khoitam polygon is 1653 m away. Official Census and the state gazette confirm the spelling, not the original hamlet identity. Retain for conflict review; do not duplicate or change any English record.",
+        "references": [
+          "https://censusindia.mha.gov.in/nada/index.php/catalog/6437/study-description",
+          "https://printing.arunachal.gov.in/uploads/pdf/6a2128670589f_1780557927.pdf#page=86",
+          "https://soas-repository.worktribe.com/OutputFile/362482#page=2",
+          "https://www.openstreetmap.org/way/1171063881"
+        ]
+      }
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Arunachal Pradesh v5 — data attribution and publication checks
 
+**Published checkpoint (27 December 2026):** AR v5 is live in the existing [`cell-data-v3` release](https://github.com/actionanand/localtell-data/releases/tag/cell-data-v3). The maintainer verified the downloaded archive and manifest against the WSL2 candidate. The original AR v3 archive and pre-release manifest are retained in the [v3 backup release](https://github.com/actionanand/localtell-data/releases/tag/india-ar-baseline-v3). Version 4 was a local intermediate only. Device smoke testing and outstanding source-rights verification have not been independently confirmed. All 205 unresolved identities remain in the research ledger.
+
+The release asset attribution notice was uploaded with the archive and manifest. The pre-release QA record below is retained for traceability.
+
 The AR v5 QA package contains a derived geographic database built on the
 existing OpenStreetMap-derived LocalTell pack. This notice applies to the
 geographic data, not to the application or repository source code. It records

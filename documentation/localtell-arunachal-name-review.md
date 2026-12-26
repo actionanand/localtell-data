@@ -887,3 +887,57 @@ A synthetic parser test with the actual pinned AR baseline and all 205
 ledger rows passed (both format parsers, Chinese-language exclusion and no
 automatic approvals). Actual downloads were unavailable in the current
 execution environment, so real source coverage is not yet measured.
+
+### Actual Overture Places review — 2026-12-26
+
+The Overture download contained 15,761 features. After filtering, 15,233
+features passed the bounding-box/name/country checks and 3,616 were within
+the stored AR extent. The resulting report was verified against all 205
+ledger identities (IDs, original names, coordinates, districts, subdistricts
+and review categories). The NGA India archive download failed with a
+connection reset; it was **not** reviewed.
+
+- Original AR v3 compressed archive SHA-256:
+  `e2d5c185cf142b2459633d3692a91cf8a7f861b65ba04f4059816ba3fc42fab1`
+- Input ledger SHA-256:
+  `8632491dc175069cddba287d444d1d0e7b194f8976ccdfebcfca68feee2fe09e`
+- Overture Places GeoJSON SHA-256:
+  `dcf27c8f18e161e810609860c8b2779a29c8bc3039b3814b9524a33d205ad692`
+
+| Maximum distance | Outstanding records with at least one POI |
+| --- | ---: |
+| 25 m | 0 |
+| 50 m | 0 |
+| 150 m | 2 |
+| 500 m | 6 |
+| 1 km | 16 |
+| 2 km | 35 |
+
+Counts are cumulative; 170 records had no candidate within 2 km. Three POIs
+were within 150 m across the two records:
+
+| Original row ID | Lead | Distance | Review decision |
+| --- | --- | ---: | --- |
+| 1518 | Jigaon middle school | 97.36 m | Context only; not a settlement point |
+| 1518 | Jigaon Monastery | 108.07 m | Context only; not a settlement point |
+| 2019 | Chakzam Bridge | 62.26 m | Bridge, not a verified locality; investigate original feature type |
+
+Row 1518 is in West Kameng, Rupa SDO. Both Overture POIs are from Meta.
+Earlier Bhuvan and PMGSY research supports Jigaon as a contextual lead,
+but the PMGSY habitation point is about 243 m away, beyond the agreed
+150 m settlement threshold. Do not approve the village name from the
+school and monastery alone. Overture IDs:
+`69595eaf-0438-4eea-954e-9c038d2a5757`,
+`8db481c4-05e4-429b-89e8-2d3edf58c094`.
+
+Row 2019 is in Tawang district, Kitpi Circle. The Foursquare-derived
+Overture bridge ID is `6dcf3c36-fc01-497e-a872-96e09d4b470b`.
+Verify the original feature identity and type independently before using
+the English bridge name; a bridge must not silently become a settlement.
+
+**New approvals: 0.** Retain every outstanding identity in the ledger.
+The v4 candidate remains at 69 corrected names (41 exact and 28
+approximate), 177 unavailable-name placeholders and 240 district repairs.
+The 205-identity research queue remains unchanged (92 pending Bhuvan,
+85 deferred unresolved and 28 approximate identities awaiting confirmation).
+No database, mapping, ledger, release asset or app logic was changed.

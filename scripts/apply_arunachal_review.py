@@ -122,18 +122,34 @@ def apply(before, after, mapping):
                     (classify(prefix) or {}).get("kind") == "native-only" and
                     source.get("confirmedName") == name,
                     f"Protected mixed-script name: {rid}")
-        elif source.get("method") == "reviewed-approximate-nearby":
+        elif source.get("method") in ("reviewed-approximate-nearby", "reviewed-approximate-admin-conflict"):
             # This is a display label for a nearby registered settlement, not
             # an assertion that the original feature has that exact name.
             nearby = source["nearbyName"]
             lgd = source["lgd"]
             pm = source["pmgsyCorroboration"]
-            require(kind == "native-only" and name == APPROXIMATE_PREFIX + nearby and
+            district_matches = normalized_admin(lgd["district"]) == normalized_admin(expected[rid]["district"])
+            circle_matches = normalized_admin(lgd["subdistrict"]) == normalized_admin(row["sub_district"])
+            conflict = None
+            label = APPROXIMATE_PREFIX + nearby
+            if source["method"] == "reviewed-approximate-admin-conflict":
+                conflict = {"originalDistrict": expected[rid]["district"],
+                            "originalSubdistrict": row["sub_district"],
+                            "lgdDistrict": lgd["district"],
+                            "lgdSubdistrict": lgd["subdistrict"]}
+                require(not (district_matches and circle_matches) and
+                        source.get("administrativeConflict") == conflict and
+                        source.get("userApprovedApproximateConflict") is True,
+                        f"Invalid explicit administrative conflict: {rid}")
+                if not district_matches:
+                    label += f" ({lgd['district']})"
+            else:
+                require(district_matches and circle_matches,
+                        f"Unverified approximate nearby evidence: {rid}")
+            require(kind == "native-only" and name == label and
                     nearby == lgd["villageName"] == pm["HAB_NAME"] and
                     lgd["reference"] == LGD_REFERENCE and lgd["sha256"] == LGD_SHA256 and
                     lgd["stateCode"] == "12" and lgd["villageCode"].isdigit() and
-                    normalized_admin(lgd["district"]) == normalized_admin(expected[rid]["district"]) and
-                    normalized_admin(lgd["subdistrict"]) == normalized_admin(row["sub_district"]) and
                     pm["reference"] == SOURCE and pm["datasetGitBlob"] == BLOB and
                     pm["HAB_ID"].isdigit() and
                     metres(row["latitude"], row["longitude"], pm["lat"], pm["lon"]) ==
@@ -163,6 +179,8 @@ def apply(before, after, mapping):
                     f"Nearby existing English name: {rid}")
             approximate.append({"id": rid, "label": name, "nearbyName": nearby,
                                 "exactIdentityVerified": False})
+            if conflict is not None:
+                approximate[-1]["administrativeConflict"] = conflict
         elif source.get("method") == "reviewed-indian-name":
             # The external evidence is manually reviewed, never inferred merely
             # from the nearest reference point. Recheck row and evidence identity.

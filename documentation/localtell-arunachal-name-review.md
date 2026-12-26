@@ -155,3 +155,58 @@ and no nearby existing English duplicate. Other candidates are withheld:
 conflicting names, duplicate same-name objects, unverified aliases, distant
 namesakes, or potentially Chinese romanization. Expected review: 41 corrected
 names, 205 pending. No release assets are generated.
+
+## Sixth pass: BharatMaps visual review (2026-12-26)
+
+The supplied review archive recorded 33 attempted rows; one additional row
+(1503, Sede) had screenshot evidence but no saved result. The 205 source
+identities and geographic fields match the fifth-pass baseline. Four CSV rows
+had an extra field, six had the invalid status PNO_RESULT, and one had
+PMANUAL_REVIEW. These are review-file issues, not source database changes.
+After normalizing the review copy and recovering the extra evidence:
+28 manual reviews, 6 no-result attempts, 171 pending. No additional exact
+identity is established. The 41 accepted name mappings and 240 district
+corrections continue to be the only approved changes.
+
+The following names are prioritized, not approved corrections. Distances
+are approximate metres from the original row to PMGSY point and decoded
+BharatMaps cursor position respectively.
+
+| Row | Candidate | PMGSY / map distance (m) | Required follow-up |
+| --- | --- | ---: | --- |
+| 1845 | Tapo | 27 / 30 | Verify original hamlet identity; Census code 263679, Daring, documented in state Gazette and Census. |
+| 1507 | Lelung | 37 / 50 | Verify Richukrong vs Seppa HQ and same settlement. |
+| 1862 | Saku | 35 / 63 | Verify current Basar/Koyu circle and district; SOI code 263821. |
+| 2011 | Lebri | 24 / 78 | Confirm original hamlet identity; TRAI table records Baririjo, code 263286. |
+| 1728 | Bogne | 50 / 109 | Verify circle and river/boundary; nearby Bokjingboktemara is distinct. |
+| 1503 | Sede | 63 / 116 | Recovered map evidence; verify original point, not nearby Jollang. |
+| 2050 | Tagur | 32 / 133 | Verify original hamlet and actual settlement dot. |
+| 1553 | Rang | 44 / 206 | Distinguish hamlet from nearby village and verify boundary. |
+| 1998 | Lipusi | 43 / 316 | Search pin is not the actual settlement; verify identity. |
+
+Official geographic references for further review (confirm name and area,
+not an explicit crosswalk from original OSM name):
+- Tapo: https://censusindia.gov.in/nada/index.php/catalog/6441/study-description
+- Tapo, state Gazette: https://printing.arunachal.gov.in/uploads/pdf/6a21264300bff_1780557379.pdf#page=101
+- Lebri, TRAI: https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=164
+
+Additional review blockers:
+- Conflicting names: 1464 Bulu/Dulung/Pointong/Upper Malau; 1969 Aguli/Emuli/Immuli;
+  2037 Talo/Tala/Upper Tallo; 2333 Rahung/Khoitam; 1964 Yuron/Ayeso.
+- Distant displayed locations: 1977 Taloni, 1863 Tabi Ripo, 1780 Balapu II,
+  1607 Betchiling, 2020 Lubrang, 2029 Broksarthang, 1984 Alonung.
+- Locator only: 19 Chengele/Tralin, 361 Ediya, 1834 Ipilin, 2024 Chengele.
+- Wrong map area or apparent layer conflict: 1458 Aliney (143 km),
+  1818 Ajupu (137 km NIC), 1962 Apako (127 km NIC).
+- No usable result: 1970, 849, 1701, 797, 1651, 1910. Screenshot for 1701
+  uses filename prefix 1710; visible search matches 1701.
+
+Geohash and DIGIPIN consistency checks confirm coordinate encoding, not feature
+identity. The screenshot locator pin can differ from the settlement dot.
+Navigate to the original coordinate first, record separate candidates with
+their own codes/screenshots, verify administrative containment and obtain
+same-feature evidence before applying any rename. Use a CSV parser/writer
+rather than manually inserting commas. No map screenshots or map-derived
+geometry are imported or distributed here. The existing release gate and
+name evidence rules remain unchanged; no review candidate is promoted to
+the approved mapping and no release assets are generated.

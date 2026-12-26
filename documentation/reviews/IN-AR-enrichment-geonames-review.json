@@ -1,0 +1,8106 @@
+{
+  "reviewOnly": true,
+  "releaseReady": false,
+  "source": "https://download.geonames.org/export/dump/IN.zip",
+  "sourceSha256": "be0baa789c9179335203aa5db6e3c3050efbdbb96b3e3da94d1f9de37ce4b471",
+  "attribution": "GeoNames, CC BY 4.0, https://www.geonames.org/",
+  "summary": {
+    "populatedPlacePoints": 451,
+    "pmgsyDecisions": {
+      "no_matching_name": 1581,
+      "held": 8
+    },
+    "newPmgsyCorroborated": 0,
+    "combinedPmgsyCorroborated": 223,
+    "remainingPmgsy": 1366,
+    "soiOnlyDecisions": {
+      "no_matching_name": 23
+    },
+    "originalIdentityRecordsWithNearbyReference": 0
+  },
+  "pmgsyReview": [
+    {
+      "candidateId": 2563,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2564,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2565,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2566,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2567,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2568,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2569,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2570,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2571,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2572,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2573,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2574,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2575,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2576,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2577,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2578,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2579,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2580,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2581,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2582,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2583,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2584,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2585,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2586,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2587,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2588,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2589,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2590,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2591,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2592,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2593,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2594,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2595,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2596,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2597,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2598,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2599,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2600,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2601,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2602,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2603,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2604,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2605,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2606,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2607,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2608,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2609,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2610,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2611,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2612,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2613,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2614,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2615,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2616,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2617,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2618,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2619,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2620,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2621,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2622,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2623,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2624,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2625,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2626,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2627,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2628,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2629,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2630,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2631,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2632,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2633,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2634,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2635,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2636,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2637,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2638,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2639,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2640,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2641,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2642,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2643,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2644,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2645,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2646,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2647,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2648,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2649,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2650,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2651,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2652,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2653,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2654,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2655,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2656,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2657,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2658,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2659,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2660,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2661,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2662,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2663,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2664,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2665,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2666,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2667,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2668,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2669,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2670,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2671,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2672,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2673,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2674,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2675,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2676,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2677,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2678,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2679,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2680,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2681,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2682,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2683,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2684,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2685,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2686,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2687,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2688,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2689,
+      "priorCorroborated": false,
+      "decision": "held",
+      "geonamesId": 1257902,
+      "distanceMetres": 2377.92,
+      "reasons": [
+        "farther_than_150m"
+      ]
+    },
+    {
+      "candidateId": 2690,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2691,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2692,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2693,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2694,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2695,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2696,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2697,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2698,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2699,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2700,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2701,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2702,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2703,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2704,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2705,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2706,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2707,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2708,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2709,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2710,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2711,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2712,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2713,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2714,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2715,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2716,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2717,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2718,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2719,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2720,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2721,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2722,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2723,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2724,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2725,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2726,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2727,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2728,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2729,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2730,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2731,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2732,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2733,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2734,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2735,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2736,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2737,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2738,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2739,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2740,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2741,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2742,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2743,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2744,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2745,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2746,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2747,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2748,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2749,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2750,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2751,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2752,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2753,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2754,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2755,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2756,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2757,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2758,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2759,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2760,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2761,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2762,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2763,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2764,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2765,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2766,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2767,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2768,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2769,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2770,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2771,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2772,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2773,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2774,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2775,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2776,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2777,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2778,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2779,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2780,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2781,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2782,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2783,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2784,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2785,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2786,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2787,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2788,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2789,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2790,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2791,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2792,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2793,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2794,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2795,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2796,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2797,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2798,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2799,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2800,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2801,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2802,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2803,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2804,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2805,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2806,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2807,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2808,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2809,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2810,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2811,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2812,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2813,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2814,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2815,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2816,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2817,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2818,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2819,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2820,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2821,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2822,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2823,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2824,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2825,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2826,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2827,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2828,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2829,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2830,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2831,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2832,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2833,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2834,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2835,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2836,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2837,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2838,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2839,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2840,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2841,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2842,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2843,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2844,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2845,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2846,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2847,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2848,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2849,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2850,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2851,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2852,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2853,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2854,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2855,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2856,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2857,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2858,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2859,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2860,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2861,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2862,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2863,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2864,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2865,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2866,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2867,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2868,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2869,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2870,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2871,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2872,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2873,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2874,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2875,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2876,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2877,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2878,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2879,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2880,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2881,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2882,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2883,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2884,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2885,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2886,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2887,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2888,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2889,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2890,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2891,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2892,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2893,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2894,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2895,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2896,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2897,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2898,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2899,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2900,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2901,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2902,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2903,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2904,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2905,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2906,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2907,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2908,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2909,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2910,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2911,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2912,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2913,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2914,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2915,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2916,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2917,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2918,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2919,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2920,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2921,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2922,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2923,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2924,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2925,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2926,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2927,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2928,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2929,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2930,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2931,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2932,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2933,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2934,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2935,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2936,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2937,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2938,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2939,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2940,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2941,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2942,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2943,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2944,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2945,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2946,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2947,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2948,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2949,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2950,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2951,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2952,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2953,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2954,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2955,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2956,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2957,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2958,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2959,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2960,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2961,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2962,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2963,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2964,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2965,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2966,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2967,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2968,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2969,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2970,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2971,
+      "priorCorroborated": false,
+      "decision": "held",
+      "geonamesId": 12524296,
+      "distanceMetres": 232.46,
+      "reasons": [
+        "farther_than_150m"
+      ]
+    },
+    {
+      "candidateId": 2972,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2973,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2974,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2975,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2976,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2977,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2978,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2979,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2980,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2981,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2982,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2983,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2984,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2985,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2986,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2987,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2988,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2989,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2990,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2991,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2992,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2993,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2994,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2995,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2996,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2997,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2998,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 2999,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3000,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3001,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3002,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3003,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3004,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3005,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3006,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3007,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3008,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3009,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3010,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3011,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3012,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3013,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3014,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3015,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3016,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3017,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3018,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3019,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3020,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3021,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3022,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3023,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3024,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3025,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3026,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3027,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3028,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3029,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3030,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3031,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3032,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3033,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3034,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3035,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3036,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3037,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3038,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3039,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3040,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3041,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3042,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3043,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3044,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3045,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3046,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3047,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3048,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3049,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3050,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3051,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3052,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3053,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3054,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3055,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3056,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3057,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3058,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3059,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3060,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3061,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3062,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3063,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3064,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3065,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3066,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3067,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3068,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3069,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3070,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3071,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3072,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3073,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3074,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3075,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3076,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3077,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3078,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3079,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3080,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3081,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3082,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3083,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3084,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3085,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3086,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3087,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3088,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3089,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3090,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3091,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3092,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3093,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3094,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3095,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3096,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3097,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3098,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3099,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3100,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3101,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3102,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3103,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3104,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3105,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3106,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3107,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3108,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3109,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3110,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3111,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3112,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3113,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3114,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3115,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3116,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3117,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3118,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3119,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3120,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3121,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3122,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3123,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3124,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3125,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3126,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3127,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3128,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3129,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3130,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3131,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3132,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3133,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3134,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3135,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3136,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3137,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3138,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3139,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3140,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3141,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3142,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3143,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3144,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3145,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3146,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3147,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3148,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3149,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3150,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3151,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3152,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3153,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3154,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3155,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3156,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3157,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3158,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3159,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3160,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3161,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3162,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3163,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3164,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3165,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3166,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3167,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3168,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3169,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3170,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3171,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3172,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3173,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3174,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3175,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3176,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3177,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3178,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3179,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3180,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3181,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3182,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3183,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3184,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3185,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3186,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3187,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3188,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3189,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3190,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3191,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3192,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3193,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3194,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3195,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3196,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3197,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3198,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3199,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3200,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3201,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3202,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3203,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3204,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3205,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3206,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3207,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3208,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3209,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3210,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3211,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3212,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3213,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3214,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3215,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3216,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3217,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3218,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3219,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3220,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3221,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3222,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3223,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3224,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3225,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3226,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3227,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3228,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3229,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3230,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3231,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3232,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3233,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3234,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3235,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3236,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3237,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3238,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3239,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3240,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3241,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3242,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3243,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3244,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3245,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3246,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3247,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3248,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3249,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3250,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3251,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3252,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3253,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3254,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3255,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3256,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3257,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3258,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3259,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3260,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3261,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3262,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3263,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3264,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3265,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3266,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3267,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3268,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3269,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3270,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3271,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3272,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3273,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3274,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3275,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3276,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3277,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3278,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3279,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3280,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3281,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3282,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3283,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3284,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3285,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3286,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3287,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3288,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3289,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3290,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3291,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3292,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3293,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3294,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3295,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3296,
+      "priorCorroborated": true,
+      "decision": "held",
+      "geonamesId": 1256354,
+      "distanceMetres": 239.1,
+      "reasons": [
+        "farther_than_150m"
+      ]
+    },
+    {
+      "candidateId": 3297,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3298,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3299,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3300,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3301,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3302,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3303,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3304,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3305,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3306,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3307,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3308,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3309,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3310,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3311,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3312,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3313,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3314,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3315,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3316,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3317,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3318,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3319,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3320,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3321,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3322,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3323,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3324,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3325,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3326,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3327,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3328,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3329,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3330,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3331,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3332,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3333,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3334,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3335,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3336,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3337,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3338,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3339,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3340,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3341,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3342,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3343,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3344,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3345,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3346,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3347,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3348,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3349,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3350,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3351,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3352,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3353,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3354,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3355,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3356,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3357,
+      "priorCorroborated": false,
+      "decision": "held",
+      "geonamesId": 1252846,
+      "distanceMetres": 2572.18,
+      "reasons": [
+        "farther_than_150m"
+      ]
+    },
+    {
+      "candidateId": 3358,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3359,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3360,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3361,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3362,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3363,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3364,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3365,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3366,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3367,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3368,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3369,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3370,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3371,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3372,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3373,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3374,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3375,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3376,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3377,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3378,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3379,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3380,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3381,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3382,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3383,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3384,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3385,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3386,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3387,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3388,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3389,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3390,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3391,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3392,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3393,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3394,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3395,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3396,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3397,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3398,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3399,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3400,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3401,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3402,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3403,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3404,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3405,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3406,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3407,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3408,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3409,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3410,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3411,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3412,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3413,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3414,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3415,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3416,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3417,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3418,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3419,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3420,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3421,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3422,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3423,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3424,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3425,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3426,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3427,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3428,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3429,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3430,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3431,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3432,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3433,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3434,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3435,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3436,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3437,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3438,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3439,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3440,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3441,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3442,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3443,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3444,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3445,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3446,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3447,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3448,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3449,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3450,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3451,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3452,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3453,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3454,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3455,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3456,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3457,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3458,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3459,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3460,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3461,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3462,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3463,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3464,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3465,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3466,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3467,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3468,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3469,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3470,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3471,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3472,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3473,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3474,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3475,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3476,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3477,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3478,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3479,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3480,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3481,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3482,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3483,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3484,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3485,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3486,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3487,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3488,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3489,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3490,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3491,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3492,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3493,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3494,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3495,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3496,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3497,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3498,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3499,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3500,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3501,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3502,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3503,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3504,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3505,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3506,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3507,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3508,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3509,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3510,
+      "priorCorroborated": false,
+      "decision": "held",
+      "geonamesId": 8431959,
+      "distanceMetres": 1681.04,
+      "reasons": [
+        "farther_than_150m"
+      ]
+    },
+    {
+      "candidateId": 3511,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3512,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3513,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3514,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3515,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3516,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3517,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3518,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3519,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3520,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3521,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3522,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3523,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3524,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3525,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3526,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3527,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3528,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3529,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3530,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3531,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3532,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3533,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3534,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3535,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3536,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3537,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3538,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3539,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3540,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3541,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3542,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3543,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3544,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3545,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3546,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3547,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3548,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3549,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3550,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3551,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3552,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3553,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3554,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3555,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3556,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3557,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3558,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3559,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3560,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3561,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3562,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3563,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3564,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3565,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3566,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3567,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3568,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3569,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3570,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3571,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3572,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3573,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3574,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3575,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3576,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3577,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3578,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3579,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3580,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3581,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3582,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3583,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3584,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3585,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3586,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3587,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3588,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3589,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3590,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3591,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3592,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3593,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3594,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3595,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3596,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3597,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3598,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3599,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3600,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3601,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3602,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3603,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3604,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3605,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3606,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3607,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3608,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3609,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3610,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3611,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3612,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3613,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3614,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3615,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3616,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3617,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3618,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3619,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3620,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3621,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3622,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3623,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3624,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3625,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3626,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3627,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3628,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3629,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3630,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3631,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3632,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3633,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3634,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3635,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3636,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3637,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3638,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3639,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3640,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3641,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3642,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3643,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3644,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3645,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3646,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3647,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3648,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3649,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3650,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3651,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3652,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3653,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3654,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3655,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3656,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3657,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3658,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3659,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3660,
+      "priorCorroborated": false,
+      "decision": "held",
+      "geonamesId": 1270564,
+      "distanceMetres": 31530.85,
+      "reasons": [
+        "farther_than_150m",
+        "current_admin_polygon_mismatch"
+      ]
+    },
+    {
+      "candidateId": 3661,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3662,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3663,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3664,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3665,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3666,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3667,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3668,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3669,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3670,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3671,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3672,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3673,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3674,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3675,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3676,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3677,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3678,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3679,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3680,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3681,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3682,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3683,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3684,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3685,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3686,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3687,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3688,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3689,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3690,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3691,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3692,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3693,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3694,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3695,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3696,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3697,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3698,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3699,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3700,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3701,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3702,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3703,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3704,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3705,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3706,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3707,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3708,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3709,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3710,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3711,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3712,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3713,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3714,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3715,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3716,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3717,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3718,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3719,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3720,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3721,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3722,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3723,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3724,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3725,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3726,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3727,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3728,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3729,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3730,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3731,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3732,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3733,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3734,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3735,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3736,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3737,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3738,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3739,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3740,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3741,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3742,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3743,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3744,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3745,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3746,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3747,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3748,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3749,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3750,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3751,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3752,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3753,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3754,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3755,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3756,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3757,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3758,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3759,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3760,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3761,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3762,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3763,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3764,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3765,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3766,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3767,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3768,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3769,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3770,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3771,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3772,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3773,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3774,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3775,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3776,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3777,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3778,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3779,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3780,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3781,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3782,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3783,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3784,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3785,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3786,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3787,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3788,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3789,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3790,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3791,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3792,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3793,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3794,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3795,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3796,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3797,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3798,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3799,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3800,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3801,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3802,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3803,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3804,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3805,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3806,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3807,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3808,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3809,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3810,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3811,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3812,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3813,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3814,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3815,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3816,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3817,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3818,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3819,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3820,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3821,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3822,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3823,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3824,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3825,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3826,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3827,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3828,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3829,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3830,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3831,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3832,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3833,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3834,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3835,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3836,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3837,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3838,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3839,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3840,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3841,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3842,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3843,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3844,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3845,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3846,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3847,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3848,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3849,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3850,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3851,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3852,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3853,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3854,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3855,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3856,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3857,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3858,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3859,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3860,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3861,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3862,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3863,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3864,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3865,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3866,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3867,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3868,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3869,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3870,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3871,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3872,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3873,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3874,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3875,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3876,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3877,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3878,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3879,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3880,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3881,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3882,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3883,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3884,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3885,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3886,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3887,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3888,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3889,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3890,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3891,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3892,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3893,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3894,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3895,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3896,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3897,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3898,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3899,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3900,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3901,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3902,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3903,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3904,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3905,
+      "priorCorroborated": false,
+      "decision": "held",
+      "geonamesId": 1273278,
+      "distanceMetres": 761.93,
+      "reasons": [
+        "farther_than_150m"
+      ]
+    },
+    {
+      "candidateId": 3906,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3907,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3908,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3909,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3910,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3911,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3912,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3913,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3914,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3915,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3916,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3917,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3918,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3919,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3920,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3921,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3922,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3923,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3924,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3925,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3926,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3927,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3928,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3929,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3930,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3931,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3932,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3933,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3934,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3935,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3936,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3937,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3938,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3939,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3940,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3941,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3942,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3943,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3944,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3945,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3946,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3947,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3948,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3949,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3950,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3951,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3952,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3953,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3954,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3955,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3956,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3957,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3958,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3959,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3960,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3961,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3962,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3963,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3964,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3965,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3966,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3967,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3968,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3969,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3970,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3971,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3972,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3973,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3974,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3975,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3976,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3977,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3978,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3979,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3980,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3981,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3982,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3983,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3984,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3985,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3986,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3987,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3988,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3989,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3990,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3991,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3992,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3993,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3994,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3995,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3996,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3997,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3998,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 3999,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4000,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4001,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4002,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4003,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4004,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4005,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4006,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4007,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4008,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4009,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4010,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4011,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4012,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4013,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4014,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4015,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4016,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4017,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4018,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4019,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4020,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4021,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4022,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4023,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4024,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4025,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4026,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4027,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4028,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4029,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4030,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4031,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4032,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4033,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4034,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4035,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4036,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4037,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4038,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4039,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4040,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4041,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4042,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4043,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4044,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4045,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4046,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4047,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4048,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4049,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4050,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4051,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4052,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4053,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4054,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4055,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4056,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4057,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4058,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4059,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4060,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4061,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4062,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4063,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4064,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4065,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4066,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4067,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4068,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4069,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4070,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4071,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4072,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4073,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4074,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4075,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4076,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4077,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4078,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4079,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4080,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4081,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4082,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4083,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4084,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4085,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4086,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4087,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4088,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4089,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4090,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4091,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4092,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4093,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4094,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4095,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4096,
+      "priorCorroborated": false,
+      "decision": "held",
+      "geonamesId": 1263130,
+      "distanceMetres": 523.81,
+      "reasons": [
+        "farther_than_150m"
+      ]
+    },
+    {
+      "candidateId": 4097,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4098,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4099,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4100,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4101,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4102,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4103,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4104,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4105,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4106,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4107,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4108,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4109,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4110,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4111,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4112,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4113,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4114,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4115,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4116,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4117,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4118,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4119,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4120,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4121,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4122,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4123,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4124,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4125,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4126,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4127,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4128,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4129,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4130,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4131,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4132,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4133,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4134,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4135,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4136,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4137,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4138,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4139,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4140,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4141,
+      "priorCorroborated": true,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4142,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4143,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4144,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4145,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4146,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4147,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4148,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4149,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4150,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    },
+    {
+      "candidateId": 4151,
+      "priorCorroborated": false,
+      "decision": "no_matching_name"
+    }
+  ],
+  "soiOnlyReview": [
+    {
+      "soiId": 468274,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 469371,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 470207,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 479505,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 479602,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 480485,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 481985,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 483992,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 484348,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 484440,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 485008,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 485228,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 485343,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 485392,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 485992,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 486024,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 487374,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 487491,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 487557,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 488514,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 490117,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 490281,
+      "decision": "no_matching_name"
+    },
+    {
+      "soiId": 494145,
+      "decision": "no_matching_name"
+    }
+  ],
+  "originalIdentityLeads": [],
+  "newlyCorroboratedPmgsyIds": [],
+  "notes": "Exact normalized current name, unique populated-place reference, matched administrative polygons, 150 m and no competing names. Source independence unverified. No names or coordinates copied into candidate. Original identity leads remain context only."
+}

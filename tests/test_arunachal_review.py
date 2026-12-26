@@ -191,6 +191,71 @@ class ArunachalReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Historical name or coordinates mismatch"):
             self.apply()
 
+    def approximate_evidence(self):
+        from apply_arunachal_review import LGD_REFERENCE, LGD_SHA256
+        from review_arunachal_pmgsy import BLOB, SOURCE
+        change = self.mapping["nameChanges"][0]
+        change["name"] = "Approximate nearby: Londa"
+        change["source"] = {
+            "method": "reviewed-approximate-nearby", "reference": LGD_REFERENCE,
+            "nearbyName": "Londa", "exactIdentityVerified": False,
+            "identityNote": "Verified nearby name, not an exact settlement identity",
+            "lgd": {"reference": LGD_REFERENCE, "sha256": LGD_SHA256,
+                    "stateCode": "12", "villageCode": "123", "villageName": "Londa",
+                    "district": "Dibang Valley", "subdistrict": "Etalin Circle"},
+            "pmgsyCorroboration": {"reference": SOURCE, "datasetGitBlob": BLOB,
+                    "HAB_ID": "123", "HAB_NAME": "Londa", "lat": 28.5,
+                    "lon": 95.5, "distance_metres": 0},
+            "additionalEvidence": {"kind": "bharatmaps-marker",
+                    "reference": "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map",
+                    "name": "Londa", "lat": 28.5, "lon": 95.5, "distance_metres": 0},
+        }
+        return change
+
+    def test_approximate_display_and_count_separate(self):
+        self.approximate_evidence()
+        report = self.apply()
+        self.assertEqual(report["approximateNameChanges"], 1)
+        self.assertEqual(report["exactNameChanges"], 0)
+        self.assertEqual(report["pendingRecords"], 1)
+        self.assertEqual(report["identityReviewPendingRecords"], 2)
+        self.assertFalse(report["releaseReady"])
+        with sqlite3.connect(self.root / "review/AR-review.db") as conn:
+            self.assertEqual(conn.execute("SELECT name FROM place WHERE id=1").fetchone(),
+                             ("Approximate nearby: Londa",))
+            self.assertEqual(conn.execute("SELECT name FROM place WHERE id=2").fetchone(),
+                             ("English",))
+
+    def test_approximate_rejects_unqualified_name(self):
+        self.approximate_evidence()["name"] = "Londa"
+        with self.assertRaisesRegex(ValueError, "Unverified approximate nearby evidence"):
+            self.apply()
+
+    def test_approximate_rejects_over_distance(self):
+        evidence = self.approximate_evidence()["source"]["pmgsyCorroboration"]
+        from review_arunachal_pmgsy import metres
+        evidence["lat"] = 28.502
+        evidence["distance_metres"] = metres(28.5, 95.5, 28.502, 95.5)
+        with self.assertRaisesRegex(ValueError, "Unverified approximate nearby evidence"):
+            self.apply()
+
+    def test_approximate_rejects_district_conflict(self):
+        self.approximate_evidence()["source"]["lgd"]["district"] = "Upper Siang"
+        with self.assertRaisesRegex(ValueError, "Unverified approximate nearby evidence"):
+            self.apply()
+
+    def test_approximate_rejects_second_source_conflict(self):
+        self.approximate_evidence()["source"]["additionalEvidence"]["name"] = "Other"
+        with self.assertRaisesRegex(ValueError, "Invalid Bharatmaps nearby evidence"):
+            self.apply()
+
+    def test_approximate_accepts_soi_named_polygon_evidence(self):
+        from apply_arunachal_review import SOI_REFERENCE
+        source = self.approximate_evidence()["source"]
+        source["additionalEvidence"] = {"kind": "soi-polygon", "reference": SOI_REFERENCE,
+                                       "name": "Londa", "villageCode": "123", "distance_metres": 20}
+        self.assertEqual(self.apply()["approximateNameChanges"], 1)
+
     def test_reject_wrong_circle(self):
         self.mapping["districtChanges"][0]["circleId"] = 99
         with self.assertRaisesRegex(ValueError, "Circle/state"):

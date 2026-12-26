@@ -1,0 +1,3311 @@
+{
+  "reviewOnly": true,
+  "releaseReady": false,
+  "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/villages/SOI_VILLAGE_POINT.geojsonl.7z",
+  "sourceSha256": "e09ce17545cf0a546ca7523c44ca0e245a69b5be8592f62f9fc3fb4c40a6651e",
+  "pointExtractSha256": "b23d346138ea3733d001b851d2f6fffed97a42d44e3d122c6b9388fa90393043",
+  "summary": {
+    "sourcePoints": 3424,
+    "initialScreen": {
+      "no_unique_same_source_district_lgd_match": 2812,
+      "new_lgd_candidate": 92,
+      "pmgsy_farther": 124,
+      "existing_same_name_farther": 108,
+      "current_admin_polygon_mismatch_or_missing": 149,
+      "pmgsy_within_150m": 62,
+      "existing_same_name_within_150m": 42,
+      "new_name_near_existing_point": 10,
+      "invalid_label": 25
+    },
+    "pmgsyDecisions": {
+      "corroborated": 62
+    },
+    "newPmgsyCorroborated": 48,
+    "priorPmgsyCorroborated": 158,
+    "combinedPmgsyCorroborated": 206,
+    "remainingPmgsy": 1383,
+    "newVillageDecisions": {
+      "soi_lgd_only_new": 23,
+      "held": 67,
+      "pmgsy_corroborated_new": 2
+    },
+    "pendingNameDecisions": {
+      "held": 20,
+      "retain_approximate_corroborated": 6,
+      "propose_approximate_name": 1
+    }
+  },
+  "pmgsyCandidates": [
+    {
+      "id": 470985,
+      "name": "DEDZA",
+      "latitude": 27.2016549,
+      "longitude": 92.5668424,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261840",
+      "lgdName": "Dedza",
+      "district": "West Kameng",
+      "subdistrict": "Jamiri Circle",
+      "candidateId": 2693,
+      "distanceMetres": 49.46,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 472088,
+      "name": "RAMDAGANIA",
+      "latitude": 27.2697669,
+      "longitude": 92.7390395,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261847",
+      "lgdName": "Ramdagania",
+      "district": "West Kameng",
+      "subdistrict": "Thrizino ADC",
+      "candidateId": 2694,
+      "distanceMetres": 67.66,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 472357,
+      "name": "TASHI",
+      "latitude": 27.2135679,
+      "longitude": 93.6309499,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262553",
+      "lgdName": "Tashi",
+      "district": "Papum Pare",
+      "subdistrict": "Toru Circle",
+      "candidateId": 2879,
+      "distanceMetres": 67.06,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 472812,
+      "name": "NEPING",
+      "latitude": 27.2982626,
+      "longitude": 92.95208,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262059",
+      "lgdName": "Neping",
+      "district": "East Kameng",
+      "subdistrict": "Seppa HQ",
+      "candidateId": 2760,
+      "distanceMetres": 22.23,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 472831,
+      "name": "PANG",
+      "latitude": 27.2526641,
+      "longitude": 93.5027942,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262595",
+      "lgdName": "Pang",
+      "district": "Papum Pare",
+      "subdistrict": "Sagalee ADC",
+      "candidateId": 2900,
+      "distanceMetres": 149.06,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 473255,
+      "name": "WESSANG",
+      "latitude": 27.3217194,
+      "longitude": 93.0182029,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262025",
+      "lgdName": "Wessang",
+      "district": "East Kameng",
+      "subdistrict": "Seppa HQ",
+      "candidateId": 2754,
+      "distanceMetres": 130.96,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 473259,
+      "name": "GIZIRI",
+      "latitude": 27.3439208,
+      "longitude": 92.7481646,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261859",
+      "lgdName": "Giziri",
+      "district": "West Kameng",
+      "subdistrict": "Thrizino ADC",
+      "candidateId": 2699,
+      "distanceMetres": 51.38,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 473359,
+      "name": "CHANDAR",
+      "latitude": 27.3828169,
+      "longitude": 92.3424905,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261710",
+      "lgdName": "Chandar",
+      "district": "West Kameng",
+      "subdistrict": "Thembang Circle",
+      "candidateId": 2645,
+      "distanceMetres": 51.43,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 473410,
+      "name": "KHALIBOK",
+      "latitude": 27.3894319,
+      "longitude": 92.2992731,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261682",
+      "lgdName": "Khalibok",
+      "district": "West Kameng",
+      "subdistrict": "Dirang ADC",
+      "candidateId": 2639,
+      "distanceMetres": 64.03,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 473422,
+      "name": "TATATARA",
+      "latitude": 27.3293919,
+      "longitude": 93.053243,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262018",
+      "lgdName": "Tata Tara",
+      "district": "East Kameng",
+      "subdistrict": "Seppa HQ",
+      "candidateId": 2751,
+      "distanceMetres": 47.19,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 476051,
+      "name": "TALLO",
+      "latitude": 27.5139623,
+      "longitude": 92.9781351,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262117",
+      "lgdName": "Tallo",
+      "district": "East Kameng",
+      "subdistrict": "Bameng ADC",
+      "candidateId": 2773,
+      "distanceMetres": 26.3,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 476440,
+      "name": "POUBE SULLUNG",
+      "latitude": 27.5509317,
+      "longitude": 92.8745418,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262127",
+      "lgdName": "Poube Sullung",
+      "district": "East Kameng",
+      "subdistrict": "Bameng ADC",
+      "candidateId": 2778,
+      "distanceMetres": 66.06,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 477449,
+      "name": "PAFFA",
+      "latitude": 27.6028973,
+      "longitude": 93.0596508,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262190",
+      "lgdName": "Paffa",
+      "district": "East Kameng",
+      "subdistrict": "Khenawa Circle",
+      "candidateId": 2789,
+      "distanceMetres": 72.03,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 477726,
+      "name": "PABING",
+      "latitude": 27.6233169,
+      "longitude": 93.024291,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262193",
+      "lgdName": "Pabing",
+      "district": "East Kameng",
+      "subdistrict": "Khenawa Circle",
+      "candidateId": 2790,
+      "distanceMetres": 86.64,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 480478,
+      "name": "PISI",
+      "latitude": 27.5023329,
+      "longitude": 96.2354416,
+      "sourceDistrict": "CHANGLANG",
+      "sourceDistrictCode": "229",
+      "lgdCode": "264252",
+      "lgdName": "Pisi",
+      "district": "Changlang",
+      "subdistrict": "Miao ADC",
+      "candidateId": 3371,
+      "distanceMetres": 51.3,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 480713,
+      "name": "DUMBA MOSSANG",
+      "latitude": 27.5394868,
+      "longitude": 96.0419797,
+      "sourceDistrict": "CHANGLANG",
+      "sourceDistrictCode": "229",
+      "lgdCode": "264340",
+      "lgdName": "Dumba Mossang",
+      "district": "Changlang",
+      "subdistrict": "Diyun EAC",
+      "candidateId": 3405,
+      "distanceMetres": 138.45,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 482523,
+      "name": "LAIGI",
+      "latitude": 27.8477731,
+      "longitude": 94.368125,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263285",
+      "lgdName": "Laigi",
+      "district": "Upper Subansiri",
+      "subdistrict": "Baririjo Circle",
+      "candidateId": 3134,
+      "distanceMetres": 76.04,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 483230,
+      "name": "RUMTE",
+      "latitude": 27.9115981,
+      "longitude": 94.4226939,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263283",
+      "lgdName": "Rumte",
+      "district": "Upper Subansiri",
+      "subdistrict": "Baririjo Circle",
+      "candidateId": 3132,
+      "distanceMetres": 68.28,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 483498,
+      "name": "RONYA",
+      "latitude": 27.9495571,
+      "longitude": 94.3251395,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263296",
+      "lgdName": "Ronya",
+      "district": "Upper Subansiri",
+      "subdistrict": "Maro Circle",
+      "candidateId": 3141,
+      "distanceMetres": 147.05,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 483533,
+      "name": "KULO",
+      "latitude": 27.9409498,
+      "longitude": 94.4525904,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263288",
+      "lgdName": "Kulo",
+      "district": "Upper Subansiri",
+      "subdistrict": "Baririjo Circle",
+      "candidateId": 3135,
+      "distanceMetres": 21.27,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 483542,
+      "name": "KAMJA",
+      "latitude": 27.7573702,
+      "longitude": 96.344898,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266444",
+      "lgdName": "Kamja",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "candidateId": 3927,
+      "distanceMetres": 64.8,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 483549,
+      "name": "HYDER",
+      "latitude": 27.9436107,
+      "longitude": 94.4400276,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263291",
+      "lgdName": "Hyder",
+      "district": "Upper Subansiri",
+      "subdistrict": "Baririjo Circle",
+      "candidateId": 3138,
+      "distanceMetres": 77.51,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 483786,
+      "name": "KAMLANG NAGAR",
+      "latitude": 27.7799996,
+      "longitude": 96.3282892,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266460",
+      "lgdName": "Kamlang Nagar",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "candidateId": 3935,
+      "distanceMetres": 123.8,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 483787,
+      "name": "TAJIPARAM",
+      "latitude": 27.9762802,
+      "longitude": 94.3044181,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263201",
+      "lgdName": "Taji Param",
+      "district": "Upper Subansiri",
+      "subdistrict": "Dumporijo ADC",
+      "candidateId": 3108,
+      "distanceMetres": 98.34,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 483927,
+      "name": "DIGBAK",
+      "latitude": 27.9927802,
+      "longitude": 94.2638942,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263211",
+      "lgdName": "Digbak",
+      "district": "Upper Subansiri",
+      "subdistrict": "Dumporijo ADC",
+      "candidateId": 3110,
+      "distanceMetres": 87.37,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 484053,
+      "name": "KANJANG",
+      "latitude": 27.8025565,
+      "longitude": 96.3484489,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266432",
+      "lgdName": "Kanjang",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "candidateId": 3920,
+      "distanceMetres": 41.91,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 484200,
+      "name": "JERAM",
+      "latitude": 28.0264064,
+      "longitude": 94.17159,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263140",
+      "lgdName": "Jeram",
+      "district": "Upper Subansiri",
+      "subdistrict": "Daporijo Hq",
+      "candidateId": 3082,
+      "distanceMetres": 55.0,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 484254,
+      "name": "BATAK",
+      "latitude": 28.0310668,
+      "longitude": 94.1767612,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263142",
+      "lgdName": "Batak",
+      "district": "Upper Subansiri",
+      "subdistrict": "Daporijo Hq",
+      "candidateId": 3083,
+      "distanceMetres": 136.54,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 484418,
+      "name": "SIGA",
+      "latitude": 28.0547493,
+      "longitude": 94.0903712,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263059",
+      "lgdName": "Siga",
+      "district": "Upper Subansiri",
+      "subdistrict": "Chetam Peer Yapu Circle",
+      "candidateId": 3055,
+      "distanceMetres": 128.17,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 484816,
+      "name": "LIRUM",
+      "latitude": 28.0600677,
+      "longitude": 94.4895462,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263545",
+      "lgdName": "Lirum",
+      "district": "West Siang",
+      "subdistrict": "Liromoba EAC",
+      "candidateId": 3192,
+      "distanceMetres": 52.29,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 484971,
+      "name": "RISE",
+      "latitude": 28.0782274,
+      "longitude": 94.4731893,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263548",
+      "lgdName": "Rise",
+      "district": "West Siang",
+      "subdistrict": "Liromoba EAC",
+      "candidateId": 3195,
+      "distanceMetres": 115.72,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485004,
+      "name": "NAYAM",
+      "latitude": 28.1120911,
+      "longitude": 94.1416732,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262900",
+      "lgdName": "Nayam",
+      "district": "Upper Subansiri",
+      "subdistrict": "Taliha ADC",
+      "candidateId": 3003,
+      "distanceMetres": 116.16,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485009,
+      "name": "KAPEN",
+      "latitude": 28.0812903,
+      "longitude": 94.4894862,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263538",
+      "lgdName": "Kapen",
+      "district": "West Siang",
+      "subdistrict": "Liromoba EAC",
+      "candidateId": 3189,
+      "distanceMetres": 72.85,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485011,
+      "name": "PANBARI",
+      "latitude": 27.9168808,
+      "longitude": 96.1862893,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266395",
+      "lgdName": "Panbari",
+      "district": "Lohit",
+      "subdistrict": "Tezu HQ",
+      "candidateId": 3901,
+      "distanceMetres": 114.58,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485322,
+      "name": "KABANG",
+      "latitude": 27.9869705,
+      "longitude": 95.8090939,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266244",
+      "lgdName": "Kabang",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "candidateId": 3828,
+      "distanceMetres": 95.1,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485352,
+      "name": "MOYA RONYA",
+      "latitude": 28.112775,
+      "longitude": 94.5279907,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263546",
+      "lgdName": "Moya Ronya",
+      "district": "West Siang",
+      "subdistrict": "Liromoba EAC",
+      "candidateId": 3193,
+      "distanceMetres": 90.8,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485358,
+      "name": "IDULI",
+      "latitude": 27.9891524,
+      "longitude": 95.820633,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266242",
+      "lgdName": "Iduli",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "candidateId": 3826,
+      "distanceMetres": 121.35,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485499,
+      "name": "MONGKU",
+      "latitude": 28.0562114,
+      "longitude": 95.2828785,
+      "sourceDistrict": "EAST SIANG",
+      "sourceDistrictCode": "232",
+      "lgdCode": "263888",
+      "lgdName": "Mongku",
+      "district": "East Siang",
+      "subdistrict": "Pasighat HQ",
+      "candidateId": 3284,
+      "distanceMetres": 77.54,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485641,
+      "name": "TAPIYOR",
+      "latitude": 28.1372711,
+      "longitude": 94.5819254,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263560",
+      "lgdName": "Tapiyor",
+      "district": "West Siang",
+      "subdistrict": "Yomcha ADC",
+      "candidateId": 3197,
+      "distanceMetres": 9.78,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485695,
+      "name": "WAHAL",
+      "latitude": 27.9271919,
+      "longitude": 96.7578013,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266922",
+      "lgdName": "Wahal",
+      "district": "Anjaw district",
+      "subdistrict": "Hawai HQ",
+      "candidateId": 4133,
+      "distanceMetres": 66.43,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485791,
+      "name": "NGOPOK",
+      "latitude": 28.0658473,
+      "longitude": 95.4825257,
+      "sourceDistrict": "EAST SIANG",
+      "sourceDistrictCode": "232",
+      "lgdCode": "263919",
+      "lgdName": "Ngopok",
+      "district": "East Siang",
+      "subdistrict": "Namsing Circle",
+      "candidateId": 3297,
+      "distanceMetres": 82.82,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485853,
+      "name": "KANJI",
+      "latitude": 27.9512573,
+      "longitude": 96.6904477,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266770",
+      "lgdName": "Kanji",
+      "district": "Anjaw district",
+      "subdistrict": "Manchal Circle",
+      "candidateId": 4075,
+      "distanceMetres": 85.13,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 485985,
+      "name": "RIGIA",
+      "latitude": 28.2119034,
+      "longitude": 94.1351663,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262961",
+      "lgdName": "Rigia",
+      "district": "Upper Subansiri",
+      "subdistrict": "Taliha ADC",
+      "candidateId": 3013,
+      "distanceMetres": 131.1,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486020,
+      "name": "IDILI",
+      "latitude": 28.0646032,
+      "longitude": 95.733696,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266194",
+      "lgdName": "Idili",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "candidateId": 3802,
+      "distanceMetres": 38.79,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486038,
+      "name": "PAPA",
+      "latitude": 28.2232856,
+      "longitude": 94.0688292,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262973",
+      "lgdName": "Papa",
+      "district": "Upper Subansiri",
+      "subdistrict": "Taliha ADC",
+      "candidateId": 3019,
+      "distanceMetres": 103.79,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486073,
+      "name": "KATONG",
+      "latitude": 27.9775418,
+      "longitude": 96.6420444,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266764",
+      "lgdName": "Katong",
+      "district": "Anjaw district",
+      "subdistrict": "Manchal Circle",
+      "candidateId": 4070,
+      "distanceMetres": 142.0,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486092,
+      "name": "DEGIPOTOM",
+      "latitude": 28.1831506,
+      "longitude": 94.5789892,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263464",
+      "lgdName": "Degi Potom",
+      "district": "West Siang",
+      "subdistrict": "Darak Circle",
+      "candidateId": 3176,
+      "distanceMetres": 69.26,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486256,
+      "name": "RAGYI",
+      "latitude": 28.1880455,
+      "longitude": 94.6968249,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263610",
+      "lgdName": "Ragyi",
+      "district": "West Siang",
+      "subdistrict": "Aalo HQ",
+      "candidateId": 3205,
+      "distanceMetres": 139.97,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486389,
+      "name": "KHETONG",
+      "latitude": 27.9978999,
+      "longitude": 96.7415644,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266783",
+      "lgdName": "Khetong",
+      "district": "Anjaw district",
+      "subdistrict": "Manchal Circle",
+      "candidateId": 4085,
+      "distanceMetres": 74.5,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486399,
+      "name": "SIET",
+      "latitude": 27.9983918,
+      "longitude": 96.7480907,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266782",
+      "lgdName": "Siet",
+      "district": "Anjaw district",
+      "subdistrict": "Manchal Circle",
+      "candidateId": 4084,
+      "distanceMetres": 131.98,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486451,
+      "name": "MANGUNG",
+      "latitude": 28.0035695,
+      "longitude": 96.7513667,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266785",
+      "lgdName": "Mangung",
+      "district": "Anjaw district",
+      "subdistrict": "Manchal Circle",
+      "candidateId": 4087,
+      "distanceMetres": 72.59,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 486881,
+      "name": "PAGENALO",
+      "latitude": 28.3140186,
+      "longitude": 94.0534992,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262857",
+      "lgdName": "Pagenalo",
+      "district": "Upper Subansiri",
+      "subdistrict": "Siyum ADC",
+      "candidateId": 2991,
+      "distanceMetres": 100.38,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 487265,
+      "name": "RINGLING",
+      "latitude": 28.3715841,
+      "longitude": 93.8451593,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262829",
+      "lgdName": "Ringling",
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "candidateId": 2982,
+      "distanceMetres": 39.86,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 487402,
+      "name": "CHIDU",
+      "latitude": 28.2029448,
+      "longitude": 95.7814124,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266269",
+      "lgdName": "Chidu",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "candidateId": 3842,
+      "distanceMetres": 39.89,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 487417,
+      "name": "NEW CHIDU",
+      "latitude": 28.205668,
+      "longitude": 95.7718567,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266266",
+      "lgdName": "New Chidu",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "candidateId": 3840,
+      "distanceMetres": 149.3,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 487499,
+      "name": "KANGULIANG",
+      "latitude": 28.1319041,
+      "longitude": 96.5894285,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266812",
+      "lgdName": "Kanguliang",
+      "district": "Anjaw district",
+      "subdistrict": "Goiliang Circle",
+      "candidateId": 4102,
+      "distanceMetres": 145.1,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 487556,
+      "name": "DILLANG",
+      "latitude": 28.1358185,
+      "longitude": 96.6018618,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266814",
+      "lgdName": "Dillang",
+      "district": "Anjaw district",
+      "subdistrict": "Goiliang Circle",
+      "candidateId": 4103,
+      "distanceMetres": 41.01,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 487588,
+      "name": "ERU",
+      "latitude": 28.3857256,
+      "longitude": 94.0453854,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262877",
+      "lgdName": "Eru",
+      "district": "Upper Subansiri",
+      "subdistrict": "Siyum ADC",
+      "candidateId": 2997,
+      "distanceMetres": 36.17,
+      "priorCorroborated": true,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 487785,
+      "name": "DAGU",
+      "latitude": 28.4025562,
+      "longitude": 94.0726425,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262886",
+      "lgdName": "Dagu",
+      "district": "Upper Subansiri",
+      "subdistrict": "Siyum ADC",
+      "candidateId": 2999,
+      "distanceMetres": 100.99,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 487808,
+      "name": "TAPAT",
+      "latitude": 28.2619323,
+      "longitude": 95.6003642,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266323",
+      "lgdName": "Tapat",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Dambuk ADC",
+      "candidateId": 3866,
+      "distanceMetres": 37.01,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 488851,
+      "name": "RAMKU",
+      "latitude": 28.4322722,
+      "longitude": 95.1061304,
+      "sourceDistrict": "UPPER SIANG",
+      "sourceDistrictCode": "240",
+      "lgdCode": "264005",
+      "lgdName": "Ramku",
+      "district": "Upper Siang",
+      "subdistrict": "Geku EAC",
+      "candidateId": 3311,
+      "distanceMetres": 144.22,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    },
+    {
+      "id": 489833,
+      "name": "KOLUNG",
+      "latitude": 28.5396593,
+      "longitude": 95.1663867,
+      "sourceDistrict": "UPPER SIANG",
+      "sourceDistrictCode": "240",
+      "lgdCode": "264022",
+      "lgdName": "Kolung",
+      "district": "Upper Siang",
+      "subdistrict": "Mariyang ADC",
+      "candidateId": 3316,
+      "distanceMetres": 71.64,
+      "priorCorroborated": false,
+      "decision": "corroborated",
+      "reasons": []
+    }
+  ],
+  "newVillageCandidates": [
+    {
+      "id": 468274,
+      "name": "NEW KHELLONG",
+      "latitude": 27.0304867,
+      "longitude": 92.4132932,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261882",
+      "lgdName": "New Khellong",
+      "district": "West Kameng",
+      "subdistrict": "Kamengbari Doimara Circle",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 469371,
+      "name": "KANEBUNG",
+      "latitude": 27.0202764,
+      "longitude": 93.4199624,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262380",
+      "lgdName": "Kanebung",
+      "district": "Papum Pare",
+      "subdistrict": "Sangdupota Basar Nello Circle",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 469656,
+      "name": "DULANE",
+      "latitude": 27.0408865,
+      "longitude": 93.4047136,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262378",
+      "lgdName": "Dulane",
+      "district": "Papum Pare",
+      "subdistrict": "Sangdupota Basar Nello Circle",
+      "decision": "held",
+      "reasons": [
+        "similar_experimental_name_within_3km"
+      ]
+    },
+    {
+      "id": 470039,
+      "name": "KHAMIR",
+      "latitude": 27.0576328,
+      "longitude": 93.5097666,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262373",
+      "lgdName": "Khamir",
+      "district": "Papum Pare",
+      "subdistrict": "Sangdupota Basar Nello Circle",
+      "decision": "held",
+      "reasons": [
+        "experimental_point_within_150m",
+        "competing_pmgsy_name_within_150m",
+        "similar_experimental_name_within_3km"
+      ]
+    },
+    {
+      "id": 470207,
+      "name": "MOIN",
+      "latitude": 27.0668231,
+      "longitude": 93.5315016,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262370",
+      "lgdName": "Moin",
+      "district": "Papum Pare",
+      "subdistrict": "Sangdupota Basar Nello Circle",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 470472,
+      "name": "DAT",
+      "latitude": 27.0748459,
+      "longitude": 93.6410061,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262438",
+      "lgdName": "Dat",
+      "district": "Papum Pare",
+      "subdistrict": "Itanagar EAC",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther",
+        "similar_old_name_within_3km"
+      ]
+    },
+    {
+      "id": 470501,
+      "name": "NECHIPHU",
+      "latitude": 27.1654986,
+      "longitude": 92.579551,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261842",
+      "lgdName": "Nechiphu",
+      "district": "West Kameng",
+      "subdistrict": "Jamiri Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther",
+        "similar_old_name_within_3km"
+      ]
+    },
+    {
+      "id": 470698,
+      "name": "LENGKE",
+      "latitude": 27.1171753,
+      "longitude": 93.3469453,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262406",
+      "lgdName": "Lengke",
+      "district": "Papum Pare",
+      "subdistrict": "Sangdupota Basar Nello Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name"
+      ]
+    },
+    {
+      "id": 471539,
+      "name": "EMCHI",
+      "latitude": 27.1394119,
+      "longitude": 93.7703197,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262517",
+      "lgdName": "Emchi",
+      "district": "Papum Pare",
+      "subdistrict": "Gumto Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 471634,
+      "name": "DIKHIYANG",
+      "latitude": 27.2545036,
+      "longitude": 92.479168,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261805",
+      "lgdName": "Dikhiyang",
+      "district": "West Kameng",
+      "subdistrict": "Singchung ADC",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 471695,
+      "name": "SERA VILLAGE",
+      "latitude": 27.2639708,
+      "longitude": 92.4311583,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261747",
+      "lgdName": "Sera Village",
+      "district": "West Kameng",
+      "subdistrict": "Bomdila HQ",
+      "decision": "held",
+      "reasons": [
+        "competing_pmgsy_name_within_150m"
+      ]
+    },
+    {
+      "id": 471861,
+      "name": "MIDPU",
+      "latitude": 27.1659323,
+      "longitude": 93.7599541,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262503",
+      "lgdName": "Midpu",
+      "district": "Papum Pare",
+      "subdistrict": "Doimukh SDO",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 472529,
+      "name": "POSA",
+      "latitude": 27.2223904,
+      "longitude": 93.65018,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262534",
+      "lgdName": "Posa",
+      "district": "Papum Pare",
+      "subdistrict": "Toru Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 472813,
+      "name": "SUBU",
+      "latitude": 27.313322,
+      "longitude": 92.7683627,
+      "sourceDistrict": "WEST KAMENG",
+      "sourceDistrictCode": "242",
+      "lgdCode": "261852",
+      "lgdName": "Subu",
+      "district": "West Kameng",
+      "subdistrict": "Thrizino ADC",
+      "decision": "held",
+      "reasons": [
+        "experimental_point_within_150m",
+        "competing_pmgsy_name_within_150m"
+      ]
+    },
+    {
+      "id": 473542,
+      "name": "DEPO",
+      "latitude": 27.285537,
+      "longitude": 93.6698459,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262539",
+      "lgdName": "Depo",
+      "district": "Papum Pare",
+      "subdistrict": "Toru Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name"
+      ]
+    },
+    {
+      "id": 474483,
+      "name": "POSA",
+      "latitude": 27.3390895,
+      "longitude": 93.792591,
+      "sourceDistrict": "PAPUM-PARE",
+      "sourceDistrictCode": "237",
+      "lgdCode": "262534",
+      "lgdName": "Posa",
+      "district": "Papum Pare",
+      "subdistrict": "Toru Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther",
+        "similar_old_name_within_3km"
+      ]
+    },
+    {
+      "id": 476118,
+      "name": "TAYUNG",
+      "latitude": 27.5218525,
+      "longitude": 92.9543982,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262131",
+      "lgdName": "Tayung",
+      "district": "East Kameng",
+      "subdistrict": "Bameng ADC",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name"
+      ]
+    },
+    {
+      "id": 476977,
+      "name": "KAWA",
+      "latitude": 27.5741994,
+      "longitude": 93.0186371,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262108",
+      "lgdName": "Kawa",
+      "district": "East Kameng",
+      "subdistrict": "Bameng ADC",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 476998,
+      "name": "KAWA",
+      "latitude": 27.5760106,
+      "longitude": 93.007801,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262108",
+      "lgdName": "Kawa",
+      "district": "East Kameng",
+      "subdistrict": "Bameng ADC",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 477031,
+      "name": "BEYONG",
+      "latitude": 27.580894,
+      "longitude": 92.9774767,
+      "sourceDistrict": "EAST KAMENG",
+      "sourceDistrictCode": "231",
+      "lgdCode": "262098",
+      "lgdName": "Beyong",
+      "district": "East Kameng",
+      "subdistrict": "Bameng ADC",
+      "decision": "pmgsy_corroborated_new",
+      "reasons": []
+    },
+    {
+      "id": 477336,
+      "name": "MANI POLYANG",
+      "latitude": 27.5277941,
+      "longitude": 93.8487173,
+      "sourceDistrict": "LOWER SUBANSIRI ",
+      "sourceDistrictCode": "236",
+      "lgdCode": "264619",
+      "lgdName": "Manipolyang",
+      "district": "Lower Subansiri",
+      "subdistrict": "Ziro HQ",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 479505,
+      "name": "KHEREMPANI",
+      "latitude": 27.4682243,
+      "longitude": 95.9125253,
+      "sourceDistrict": "CHANGLANG",
+      "sourceDistrictCode": "229",
+      "lgdCode": "264375",
+      "lgdName": "Kherempani",
+      "district": "Changlang",
+      "subdistrict": "Bordumsa ADC",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 479602,
+      "name": "KHEREMMURA",
+      "latitude": 27.4778636,
+      "longitude": 95.8918011,
+      "sourceDistrict": "CHANGLANG",
+      "sourceDistrictCode": "229",
+      "lgdCode": "264384",
+      "lgdName": "Kherem Mura",
+      "district": "Changlang",
+      "subdistrict": "Bordumsa ADC",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 480485,
+      "name": "MUDOI",
+      "latitude": 27.5263682,
+      "longitude": 96.0048894,
+      "sourceDistrict": "CHANGLANG",
+      "sourceDistrictCode": "229",
+      "lgdCode": "264334",
+      "lgdName": "Mudoi",
+      "district": "Changlang",
+      "subdistrict": "Diyun EAC",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 481759,
+      "name": "KATHAN",
+      "latitude": 27.5934314,
+      "longitude": 96.3183179,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266457",
+      "lgdName": "Kathan",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 481918,
+      "name": "PANI",
+      "latitude": 27.8794261,
+      "longitude": 93.4421789,
+      "sourceDistrict": "KURUNG KUMEY",
+      "sourceDistrictCode": "233",
+      "lgdCode": "265437",
+      "lgdName": "Pani",
+      "district": "Kurung Kumey",
+      "subdistrict": "Koloriang HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther",
+        "similar_old_name_within_3km"
+      ]
+    },
+    {
+      "id": 481985,
+      "name": "RARE",
+      "latitude": 27.8852976,
+      "longitude": 93.4313232,
+      "sourceDistrict": "KURUNG KUMEY",
+      "sourceDistrictCode": "233",
+      "lgdCode": "265432",
+      "lgdName": "Rare",
+      "district": "Kurung Kumey",
+      "subdistrict": "Koloriang HQ",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 483303,
+      "name": "KALAI",
+      "latitude": 27.7228892,
+      "longitude": 96.4378492,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266440",
+      "lgdName": "Kalai",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 483318,
+      "name": "CIBI",
+      "latitude": 27.7358436,
+      "longitude": 96.3291143,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266445",
+      "lgdName": "Cibi",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 483847,
+      "name": "MECHE MARDE",
+      "latitude": 27.9833619,
+      "longitude": 94.2791047,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263208",
+      "lgdName": "Mechemarde",
+      "district": "Upper Subansiri",
+      "subdistrict": "Dumporijo ADC",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 483904,
+      "name": "MER",
+      "latitude": 27.8752303,
+      "longitude": 95.4923485,
+      "sourceDistrict": "EAST SIANG",
+      "sourceDistrictCode": "232",
+      "lgdCode": "263927",
+      "lgdName": "Mer",
+      "district": "East Siang",
+      "subdistrict": "Namsing Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 483955,
+      "name": "NAMGO",
+      "latitude": 27.796916,
+      "longitude": 96.3122371,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266464",
+      "lgdName": "Namgo",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 483972,
+      "name": "MANYULIANG",
+      "latitude": 27.8001751,
+      "longitude": 96.2956173,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266461",
+      "lgdName": "Manyuliang",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 483992,
+      "name": "SILLE",
+      "latitude": 27.9011873,
+      "longitude": 95.3031692,
+      "sourceDistrict": "EAST SIANG",
+      "sourceDistrictCode": "232",
+      "lgdCode": "263875",
+      "lgdName": "Sille",
+      "district": "East Siang",
+      "subdistrict": "Oyan Circle",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 484061,
+      "name": "MEDO CAMP",
+      "latitude": 27.8116687,
+      "longitude": 96.274471,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266466",
+      "lgdName": "Medo Camp",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 484074,
+      "name": "SAITAM",
+      "latitude": 28.0861917,
+      "longitude": 93.3576048,
+      "sourceDistrict": "KURUNG KUMEY",
+      "sourceDistrictCode": "233",
+      "lgdCode": "265785",
+      "lgdName": "Saitam",
+      "district": "Kurung Kumey",
+      "subdistrict": "Damin Circle",
+      "decision": "held",
+      "reasons": [
+        "similar_old_name_within_3km"
+      ]
+    },
+    {
+      "id": 484117,
+      "name": "MEDO VILLAGE",
+      "latitude": 27.8182203,
+      "longitude": 96.2612411,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266467",
+      "lgdName": "Medo Village",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 484348,
+      "name": "MAWAI",
+      "latitude": 27.8331222,
+      "longitude": 96.32853,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266435",
+      "lgdName": "Mawai",
+      "district": "Lohit",
+      "subdistrict": "Wakro Circle",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 484360,
+      "name": "PATUM",
+      "latitude": 28.0417248,
+      "longitude": 94.1778855,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263144",
+      "lgdName": "Patum",
+      "district": "Upper Subansiri",
+      "subdistrict": "Daporijo Hq",
+      "decision": "pmgsy_corroborated_new",
+      "reasons": []
+    },
+    {
+      "id": 484440,
+      "name": "DONI",
+      "latitude": 28.0535394,
+      "longitude": 94.135055,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263058",
+      "lgdName": "Doni",
+      "district": "Upper Subansiri",
+      "subdistrict": "Chetam Peer Yapu Circle",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 484546,
+      "name": "REMI",
+      "latitude": 27.9620929,
+      "longitude": 95.2385494,
+      "sourceDistrict": "EAST SIANG",
+      "sourceDistrictCode": "232",
+      "lgdCode": "263856",
+      "lgdName": "Remi",
+      "district": "East Siang",
+      "subdistrict": "Bilat Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 484825,
+      "name": "NGUKI",
+      "latitude": 28.0853131,
+      "longitude": 94.2205021,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263233",
+      "lgdName": "Nguki",
+      "district": "Upper Subansiri",
+      "subdistrict": "Segi Gusar Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 484909,
+      "name": "NGUKI",
+      "latitude": 28.0959683,
+      "longitude": 94.2133831,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263233",
+      "lgdName": "Nguki",
+      "district": "Upper Subansiri",
+      "subdistrict": "Segi Gusar Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 484916,
+      "name": "DANGLAT",
+      "latitude": 27.9153545,
+      "longitude": 96.1024655,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266381",
+      "lgdName": "Danglat",
+      "district": "Lohit",
+      "subdistrict": "Tezu HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485008,
+      "name": "GADIMESI",
+      "latitude": 28.0712311,
+      "longitude": 94.5982653,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263556",
+      "lgdName": "Gadi Mesi",
+      "district": "West Siang",
+      "subdistrict": "Yomcha ADC",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 485053,
+      "name": "DURALIANG",
+      "latitude": 27.9191621,
+      "longitude": 96.2102158,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266401",
+      "lgdName": "Duraliang",
+      "district": "Lohit",
+      "subdistrict": "Tezu HQ",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485101,
+      "name": "SERAM",
+      "latitude": 27.9970951,
+      "longitude": 95.4751655,
+      "sourceDistrict": "EAST SIANG",
+      "sourceDistrictCode": "232",
+      "lgdCode": "263923",
+      "lgdName": "Seram",
+      "district": "East Siang",
+      "subdistrict": "Namsing Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485115,
+      "name": "BAGBI",
+      "latitude": 28.1231594,
+      "longitude": 94.1431379,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262903",
+      "lgdName": "Bagbi",
+      "district": "Upper Subansiri",
+      "subdistrict": "Taliha ADC",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485178,
+      "name": "OLD HALI",
+      "latitude": 28.111628,
+      "longitude": 94.344503,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263268",
+      "lgdName": "Old Hali",
+      "district": "Upper Subansiri",
+      "subdistrict": "Gite Ripa Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485205,
+      "name": "SUNG",
+      "latitude": 27.8704453,
+      "longitude": 96.8264982,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266951",
+      "lgdName": "Sung",
+      "district": "Anjaw district",
+      "subdistrict": "Hawai HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485220,
+      "name": "JITU",
+      "latitude": 28.1424191,
+      "longitude": 94.0602632,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263016",
+      "lgdName": "Jitu",
+      "district": "Upper Subansiri",
+      "subdistrict": "Giba Circle",
+      "decision": "held",
+      "reasons": [
+        "experimental_point_within_150m",
+        "competing_pmgsy_name_within_150m",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485228,
+      "name": "MEKAILIANG",
+      "latitude": 27.9434332,
+      "longitude": 96.1475785,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266420",
+      "lgdName": "Mekailiang",
+      "district": "Lohit",
+      "subdistrict": "Tezu HQ",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 485343,
+      "name": "PARASURAM CEMENT PLANT",
+      "latitude": 27.9476779,
+      "longitude": 96.2176385,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266398",
+      "lgdName": "Parasuram Cement Plant",
+      "district": "Lohit",
+      "subdistrict": "Tezu HQ",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 485344,
+      "name": "KAMDI",
+      "latitude": 27.8869074,
+      "longitude": 96.7988811,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266925",
+      "lgdName": "Kamdi",
+      "district": "Anjaw district",
+      "subdistrict": "Hawai HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "competing_pmgsy_name_within_150m",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485346,
+      "name": "GAMKAK",
+      "latitude": 28.1076955,
+      "longitude": 94.5743457,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263557",
+      "lgdName": "Gamkak",
+      "district": "West Siang",
+      "subdistrict": "Yomcha ADC",
+      "decision": "held",
+      "reasons": [
+        "competing_pmgsy_name_within_150m"
+      ]
+    },
+    {
+      "id": 485370,
+      "name": "SUNG",
+      "latitude": 27.8825467,
+      "longitude": 96.8569294,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266951",
+      "lgdName": "Sung",
+      "district": "Anjaw district",
+      "subdistrict": "Hawai HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485385,
+      "name": "DERA",
+      "latitude": 28.1486021,
+      "longitude": 94.1658345,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263217",
+      "lgdName": "Dera",
+      "district": "Upper Subansiri",
+      "subdistrict": "Segi Gusar Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485392,
+      "name": "KUNDIL",
+      "latitude": 27.9945082,
+      "longitude": 95.7968667,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266274",
+      "lgdName": "Kundil",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 485395,
+      "name": "DERA",
+      "latitude": 28.1479463,
+      "longitude": 94.1812716,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "263217",
+      "lgdName": "Dera",
+      "district": "Upper Subansiri",
+      "subdistrict": "Segi Gusar Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485560,
+      "name": "BALEK",
+      "latitude": 28.0619702,
+      "longitude": 95.2874098,
+      "sourceDistrict": "EAST SIANG",
+      "sourceDistrictCode": "232",
+      "lgdCode": "263889",
+      "lgdName": "Balek",
+      "district": "East Siang",
+      "subdistrict": "Pasighat HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name"
+      ]
+    },
+    {
+      "id": 485582,
+      "name": "BALEK",
+      "latitude": 28.0187303,
+      "longitude": 95.7609631,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266165",
+      "lgdName": "Balek",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "competing_pmgsy_name_within_150m",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485711,
+      "name": "BLONG",
+      "latitude": 27.9265394,
+      "longitude": 96.7719627,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266921",
+      "lgdName": "Blong",
+      "district": "Anjaw district",
+      "subdistrict": "Hawai HQ",
+      "decision": "held",
+      "reasons": [
+        "competing_overture_name_within_150m"
+      ]
+    },
+    {
+      "id": 485734,
+      "name": "LOILIANG",
+      "latitude": 27.9903896,
+      "longitude": 96.183962,
+      "sourceDistrict": "LOHIT",
+      "sourceDistrictCode": "234",
+      "lgdCode": "266423",
+      "lgdName": "Loiliang",
+      "district": "Lohit",
+      "subdistrict": "Tezu HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 485815,
+      "name": "KALAI",
+      "latitude": 27.9354415,
+      "longitude": 96.7891404,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266911",
+      "lgdName": "Kalai",
+      "district": "Anjaw district",
+      "subdistrict": "Hawai HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name"
+      ]
+    },
+    {
+      "id": 485987,
+      "name": "RUTI",
+      "latitude": 27.9534198,
+      "longitude": 96.7813086,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266913",
+      "lgdName": "Ruti",
+      "district": "Anjaw district",
+      "subdistrict": "Hawai HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name"
+      ]
+    },
+    {
+      "id": 485992,
+      "name": "JEBA",
+      "latitude": 28.2104373,
+      "longitude": 94.1561052,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262924",
+      "lgdName": "Jeba",
+      "district": "Upper Subansiri",
+      "subdistrict": "Taliha ADC",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 486024,
+      "name": "GANGA CAMP",
+      "latitude": 28.2141896,
+      "longitude": 94.1537474,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262925",
+      "lgdName": "Ganga Camp",
+      "district": "Upper Subansiri",
+      "subdistrict": "Taliha ADC",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 486239,
+      "name": "HAMATONG",
+      "latitude": 27.9853686,
+      "longitude": 96.7228218,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266781",
+      "lgdName": "Hamatong",
+      "district": "Anjaw district",
+      "subdistrict": "Manchal Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "same_name_overture_coordinates_farther"
+      ]
+    },
+    {
+      "id": 486343,
+      "name": "KABU",
+      "latitude": 28.1896591,
+      "longitude": 94.7677706,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263603",
+      "lgdName": "Kabu",
+      "district": "West Siang",
+      "subdistrict": "Aalo HQ",
+      "decision": "held",
+      "reasons": [
+        "competing_pmgsy_name_within_150m"
+      ]
+    },
+    {
+      "id": 486475,
+      "name": "BALEK",
+      "latitude": 28.0995567,
+      "longitude": 95.8498926,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266165",
+      "lgdName": "Balek",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 486493,
+      "name": "BODAK",
+      "latitude": 28.1600426,
+      "longitude": 95.2577198,
+      "sourceDistrict": "EAST SIANG",
+      "sourceDistrictCode": "232",
+      "lgdCode": "263909",
+      "lgdName": "Bodak",
+      "district": "East Siang",
+      "subdistrict": "Mebo ADC",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 486546,
+      "name": "SIJIR RAKSAP",
+      "latitude": 28.2269906,
+      "longitude": 94.6090378,
+      "sourceDistrict": "WEST SIANG",
+      "sourceDistrictCode": "243",
+      "lgdCode": "263463",
+      "lgdName": "Sijir Raksap",
+      "district": "West Siang",
+      "subdistrict": "Darak Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 486876,
+      "name": "DUI",
+      "latitude": 28.3115681,
+      "longitude": 94.0770307,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262897",
+      "lgdName": "Dui",
+      "district": "Upper Subansiri",
+      "subdistrict": "Siyum ADC",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 486967,
+      "name": "KAMRA",
+      "latitude": 28.3119266,
+      "longitude": 94.1728005,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262992",
+      "lgdName": "Kamra",
+      "district": "Upper Subansiri",
+      "subdistrict": "Payeng Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 487374,
+      "name": "KOJIN",
+      "latitude": 28.376673,
+      "longitude": 93.9007497,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262835",
+      "lgdName": "Kojin",
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 487375,
+      "name": "CHEKE",
+      "latitude": 28.3745876,
+      "longitude": 93.9248574,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262805",
+      "lgdName": "Cheke",
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 487376,
+      "name": "DANGLAT",
+      "latitude": 28.1183933,
+      "longitude": 96.5869809,
+      "sourceDistrict": "ANJAW",
+      "sourceDistrictCode": "628",
+      "lgdCode": "266807",
+      "lgdName": "Danglat",
+      "district": "Anjaw district",
+      "subdistrict": "Goiliang Circle",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 487482,
+      "name": "CHARU",
+      "latitude": 28.3900516,
+      "longitude": 93.8841478,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262809",
+      "lgdName": "Charu",
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 487491,
+      "name": "MEDE",
+      "latitude": 28.4046859,
+      "longitude": 93.7260791,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262811",
+      "lgdName": "Mede",
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 487522,
+      "name": "CHARU",
+      "latitude": 28.3936877,
+      "longitude": 93.8896684,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262809",
+      "lgdName": "Charu",
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "decision": "held",
+      "reasons": [
+        "nonunique_statewide_lgd_name",
+        "nonunique_soi_name",
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 487537,
+      "name": "LO-KE",
+      "latitude": 28.4054817,
+      "longitude": 93.7724243,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262824",
+      "lgdName": "Loke",
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "decision": "held",
+      "reasons": [
+        "competing_pmgsy_name_within_150m"
+      ]
+    },
+    {
+      "id": 487557,
+      "name": "POYING",
+      "latitude": 28.405755,
+      "longitude": 93.7857939,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262825",
+      "lgdName": "Poying",
+      "district": "Upper Subansiri",
+      "subdistrict": "Nacho SDO",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 487661,
+      "name": "KAMPUNG",
+      "latitude": 28.3928244,
+      "longitude": 94.0453721,
+      "sourceDistrict": "UPPER SUBANSIRI",
+      "sourceDistrictCode": "241",
+      "lgdCode": "262878",
+      "lgdName": "Kampung",
+      "district": "Upper Subansiri",
+      "subdistrict": "Siyum ADC",
+      "decision": "held",
+      "reasons": [
+        "competing_pmgsy_name_within_150m"
+      ]
+    },
+    {
+      "id": 488095,
+      "name": "ELOPA",
+      "latitude": 28.2783828,
+      "longitude": 95.7426673,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266267",
+      "lgdName": "Elopa",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Roing HQ",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 488514,
+      "name": "CHETANI",
+      "latitude": 28.3007692,
+      "longitude": 96.0065331,
+      "sourceDistrict": "LOWER DIBANG VALLEY",
+      "sourceDistrictCode": "235",
+      "lgdCode": "266126",
+      "lgdName": "Chetani",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Desali Circle",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 489447,
+      "name": "KANO",
+      "latitude": 28.4199547,
+      "longitude": 95.9071539,
+      "sourceDistrict": "DIBANG VALLEY",
+      "sourceDistrictCode": "230",
+      "lgdCode": "266039",
+      "lgdName": "Kano",
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 490117,
+      "name": "EMBOLIN",
+      "latitude": 28.5053695,
+      "longitude": 95.8561524,
+      "sourceDistrict": "DIBANG VALLEY",
+      "sourceDistrictCode": "230",
+      "lgdCode": "266030",
+      "lgdName": "Embolin",
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 490205,
+      "name": "ENDOLIN",
+      "latitude": 28.5164168,
+      "longitude": 95.8679409,
+      "sourceDistrict": "DIBANG VALLEY",
+      "sourceDistrictCode": "230",
+      "lgdCode": "266031",
+      "lgdName": "Endolin",
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 490281,
+      "name": "ICHIGU",
+      "latitude": 28.5221442,
+      "longitude": 95.9053279,
+      "sourceDistrict": "DIBANG VALLEY",
+      "sourceDistrictCode": "230",
+      "lgdCode": "266035",
+      "lgdName": "Ichigu",
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    },
+    {
+      "id": 490336,
+      "name": "GOSANG",
+      "latitude": 28.6162832,
+      "longitude": 94.9955929,
+      "sourceDistrict": "UPPER SIANG",
+      "sourceDistrictCode": "240",
+      "lgdCode": "263990",
+      "lgdName": "Gosang",
+      "district": "Upper Siang",
+      "subdistrict": "Jengging Circle",
+      "decision": "held",
+      "reasons": [
+        "similar_old_name_within_3km"
+      ]
+    },
+    {
+      "id": 490631,
+      "name": "KINEKIBO",
+      "latitude": 28.648896,
+      "longitude": 94.9986466,
+      "sourceDistrict": "UPPER SIANG",
+      "sourceDistrictCode": "240",
+      "lgdCode": "263994",
+      "lgdName": "Kinekibo",
+      "district": "Upper Siang",
+      "subdistrict": "Jengging Circle",
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ]
+    },
+    {
+      "id": 494145,
+      "name": "PURUNG",
+      "latitude": 28.9651291,
+      "longitude": 94.8645802,
+      "sourceDistrict": "UPPER SIANG",
+      "sourceDistrictCode": "240",
+      "lgdCode": "263942",
+      "lgdName": "Purung",
+      "district": "Upper Siang",
+      "subdistrict": "Tuting ADC",
+      "decision": "soi_lgd_only_new",
+      "reasons": []
+    }
+  ],
+  "pendingNameEvidence": [
+    {
+      "id": 1503,
+      "currentDisplayName": "Approximate nearby: Sede (Pakke Kessang)",
+      "district": "East Kameng",
+      "subdistrict": "Seppa HQ",
+      "matches": [
+        {
+          "id": 472981,
+          "name": "SEDE",
+          "latitude": 27.2964927,
+          "longitude": 93.1064356,
+          "sourceDistrict": "EAST KAMENG",
+          "sourceDistrictCode": "231",
+          "distanceMetres": 136.9
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1505,
+      "currentDisplayName": "迪当",
+      "district": "West Kameng",
+      "subdistrict": "Rupa SDO",
+      "matches": [
+        {
+          "id": 470961,
+          "name": "GARBOA",
+          "latitude": 27.2181009,
+          "longitude": 92.3397563,
+          "sourceDistrict": "WEST KAMENG",
+          "sourceDistrictCode": "242",
+          "distanceMetres": 73.27
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_prior_bhuvan_label"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1518,
+      "currentDisplayName": "莫库新",
+      "district": "West Kameng",
+      "subdistrict": "Rupa SDO",
+      "matches": [
+        {
+          "id": 470534,
+          "name": "JIGAON",
+          "latitude": 27.1877513,
+          "longitude": 92.3286653,
+          "sourceDistrict": "WEST KAMENG",
+          "sourceDistrictCode": "242",
+          "distanceMetres": 101.11
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_existing_same_name_point",
+        "same_name_pmgsy_coordinates_farther",
+        "same_name_overture_coordinates_farther"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1533,
+      "currentDisplayName": "Approximate nearby: Mukuthing",
+      "district": "West Kameng",
+      "subdistrict": "Rupa SDO",
+      "matches": [
+        {
+          "id": 470845,
+          "name": "NEW MUKHUTHING",
+          "latitude": 27.2131049,
+          "longitude": 92.3049446,
+          "sourceDistrict": "WEST KAMENG",
+          "sourceDistrictCode": "242",
+          "distanceMetres": 111.22
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_previous_approximate_name"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1553,
+      "currentDisplayName": "Approximate nearby: Rang",
+      "district": "East Kameng",
+      "subdistrict": "Seppa HQ",
+      "matches": [
+        {
+          "id": 473875,
+          "name": "RANG",
+          "latitude": 27.3630003,
+          "longitude": 93.0268438,
+          "sourceDistrict": "EAST KAMENG",
+          "sourceDistrictCode": "231",
+          "distanceMetres": 74.1
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "262015",
+          "name": "Rang"
+        }
+      ],
+      "decision": "retain_approximate_corroborated",
+      "reasons": [],
+      "proposedName": null
+    },
+    {
+      "id": 1646,
+      "currentDisplayName": "陆松",
+      "district": "Dibang Valley",
+      "subdistrict": "Kronli (Arzoo circle)",
+      "matches": [
+        {
+          "id": 488622,
+          "name": "ICHCHI",
+          "latitude": 28.3388229,
+          "longitude": 95.7737992,
+          "sourceDistrict": "LOWER DIBANG VALLEY",
+          "sourceDistrictCode": "235",
+          "distanceMetres": 122.98
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1693,
+      "currentDisplayName": "Approximate nearby: Lachong",
+      "district": "West Kameng",
+      "subdistrict": "Thembang Circle",
+      "matches": [
+        {
+          "id": 473066,
+          "name": "LACHONG",
+          "latitude": 27.3581818,
+          "longitude": 92.4155717,
+          "sourceDistrict": "WEST KAMENG",
+          "sourceDistrictCode": "242",
+          "distanceMetres": 35.22
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "261702",
+          "name": "Lachong"
+        }
+      ],
+      "decision": "retain_approximate_corroborated",
+      "reasons": [],
+      "proposedName": null
+    },
+    {
+      "id": 1743,
+      "currentDisplayName": "纳克",
+      "district": "Upper Subansiri",
+      "subdistrict": "Siyum ADC",
+      "matches": [
+        {
+          "id": 486819,
+          "name": "TAKUNGPURING",
+          "latitude": 28.3083133,
+          "longitude": 94.0497765,
+          "sourceDistrict": "UPPER SUBANSIRI",
+          "sourceDistrictCode": "241",
+          "distanceMetres": 130.29
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_prior_bhuvan_label"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1797,
+      "currentDisplayName": "Approximate nearby: Khompu Nyoli",
+      "district": "Keyi Panyor",
+      "subdistrict": "Yazali Circle",
+      "matches": [
+        {
+          "id": 474811,
+          "name": "CHULYU",
+          "latitude": 27.3621581,
+          "longitude": 93.7727926,
+          "sourceDistrict": "LOWER SUBANSIRI ",
+          "sourceDistrictCode": "236",
+          "distanceMetres": 35.27
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "264908",
+          "name": "Chulyu"
+        }
+      ],
+      "decision": "held",
+      "reasons": [
+        "different_previous_approximate_name"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1850,
+      "currentDisplayName": "马尼地兰姆",
+      "district": "Lower Siang",
+      "subdistrict": "Sibe Circle",
+      "matches": [
+        {
+          "id": 482003,
+          "name": "YACHUGI",
+          "latitude": 27.7946199,
+          "longitude": 94.4737318,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 79.66
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_prior_bhuvan_label"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1859,
+      "currentDisplayName": "科纳",
+      "district": "Lepa Rada",
+      "subdistrict": "Daring Circle",
+      "matches": [
+        {
+          "id": 482822,
+          "name": "KOTARIA",
+          "latitude": 27.8326831,
+          "longitude": 94.8016281,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 115.47
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1860,
+      "currentDisplayName": "Approximate nearby: Jime",
+      "district": "Lepa Rada",
+      "subdistrict": "Daring Circle",
+      "matches": [
+        {
+          "id": 483300,
+          "name": "JIME",
+          "latitude": 27.8781456,
+          "longitude": 94.8688028,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 70.37
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "263683",
+          "name": "Jime"
+        }
+      ],
+      "decision": "retain_approximate_corroborated",
+      "reasons": [],
+      "proposedName": null
+    },
+    {
+      "id": 1862,
+      "currentDisplayName": "Approximate nearby: Saku (Lower Siang)",
+      "district": "Lepa Rada",
+      "subdistrict": "Basar ADC",
+      "matches": [
+        {
+          "id": 483714,
+          "name": "SAKU",
+          "latitude": 27.9119737,
+          "longitude": 94.9244124,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 16.58
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1879,
+      "currentDisplayName": "皮衣木克",
+      "district": "Kamle",
+      "subdistrict": "Kamporijo Circle",
+      "matches": [
+        {
+          "id": 481037,
+          "name": "TAMEN",
+          "latitude": 27.7572607,
+          "longitude": 94.0075917,
+          "sourceDistrict": "LOWER SUBANSIRI ",
+          "sourceDistrictCode": "236",
+          "distanceMetres": 105.97
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "265022",
+          "name": "Tamen"
+        }
+      ],
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1897,
+      "currentDisplayName": "Approximate nearby: Dupu (Including Cheying Camp)",
+      "district": "Siang",
+      "subdistrict": "Payum Circle",
+      "matches": [
+        {
+          "id": 489518,
+          "name": "DUPU",
+          "latitude": 28.5526891,
+          "longitude": 94.6006275,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 127.59
+        },
+        {
+          "id": 489507,
+          "name": "DUPU",
+          "latitude": 28.5519158,
+          "longitude": 94.5982098,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 138.38
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "multiple_nearby_soi_points",
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1913,
+      "currentDisplayName": "博马科",
+      "district": "East Siang",
+      "subdistrict": "Mebo ADC",
+      "matches": [
+        {
+          "id": 487227,
+          "name": "SIME",
+          "latitude": 28.2113463,
+          "longitude": 95.5324941,
+          "sourceDistrict": "EAST SIANG",
+          "sourceDistrictCode": "232",
+          "distanceMetres": 10.17
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_prior_bhuvan_label"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1937,
+      "currentDisplayName": "Approximate nearby: Dasi",
+      "district": "Upper Subansiri",
+      "subdistrict": "Chetam Peer Yapu Circle",
+      "matches": [
+        {
+          "id": 484460,
+          "name": "DASI",
+          "latitude": 28.0627812,
+          "longitude": 94.0541149,
+          "sourceDistrict": "UPPER SUBANSIRI",
+          "sourceDistrictCode": "241",
+          "distanceMetres": 29.07
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "263061",
+          "name": "Dasi"
+        }
+      ],
+      "decision": "retain_approximate_corroborated",
+      "reasons": [],
+      "proposedName": null
+    },
+    {
+      "id": 1964,
+      "currentDisplayName": "Approximate nearby: Youron",
+      "district": "Dibang Valley",
+      "subdistrict": "Anini Circle",
+      "matches": [
+        {
+          "id": 492394,
+          "name": "ERON",
+          "latitude": 28.7182083,
+          "longitude": 95.8676158,
+          "sourceDistrict": "DIBANG VALLEY",
+          "sourceDistrictCode": "230",
+          "distanceMetres": 58.17
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "different_previous_approximate_name"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1977,
+      "currentDisplayName": "买翁里",
+      "district": "Lower Dibang Valley",
+      "subdistrict": "Desali Circle",
+      "matches": [
+        {
+          "id": 488437,
+          "name": "DOPAVA",
+          "latitude": 28.2825191,
+          "longitude": 96.0950864,
+          "sourceDistrict": "LOWER DIBANG VALLEY",
+          "sourceDistrictCode": "235",
+          "distanceMetres": 38.19
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "competing_pmgsy_name_within_150m"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 1998,
+      "currentDisplayName": "林崩西",
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "matches": [
+        {
+          "id": 489098,
+          "name": "LIPUSI",
+          "latitude": 28.5350326,
+          "longitude": 94.2813593,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 76.09
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 2000,
+      "currentDisplayName": "洋布",
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "matches": [
+        {
+          "id": 488995,
+          "name": "YAPU",
+          "latitude": 28.5099717,
+          "longitude": 94.4421918,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 73.63
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "263432",
+          "name": "Yapu"
+        }
+      ],
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 2011,
+      "currentDisplayName": "Approximate nearby: Lebri",
+      "district": "Upper Subansiri",
+      "subdistrict": "Baririjo Circle",
+      "matches": [
+        {
+          "id": 482663,
+          "name": "LEBRI",
+          "latitude": 27.857155,
+          "longitude": 94.3975694,
+          "sourceDistrict": "UPPER SUBANSIRI",
+          "sourceDistrictCode": "241",
+          "distanceMetres": 81.56
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "263286",
+          "name": "Lebri"
+        }
+      ],
+      "decision": "retain_approximate_corroborated",
+      "reasons": [],
+      "proposedName": null
+    },
+    {
+      "id": 2037,
+      "currentDisplayName": "托库",
+      "district": "Keyi Panyor",
+      "subdistrict": "Yachuli ADC",
+      "matches": [
+        {
+          "id": 477347,
+          "name": "TALO",
+          "latitude": 27.5368696,
+          "longitude": 93.7531199,
+          "sourceDistrict": "LOWER SUBANSIRI ",
+          "sourceDistrictCode": "236",
+          "distanceMetres": 131.58
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "264879",
+          "name": "Talo"
+        }
+      ],
+      "decision": "held",
+      "reasons": [
+        "same_name_pmgsy_coordinates_farther"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 2043,
+      "currentDisplayName": "摩吉克",
+      "district": "Upper Subansiri",
+      "subdistrict": "Segi Gusar Circle",
+      "matches": [
+        {
+          "id": 484837,
+          "name": "BAYAR",
+          "latitude": 28.0910567,
+          "longitude": 94.17663,
+          "sourceDistrict": "UPPER SUBANSIRI",
+          "sourceDistrictCode": "241",
+          "distanceMetres": 110.07
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match"
+      ],
+      "proposedName": null
+    },
+    {
+      "id": 2046,
+      "currentDisplayName": "莫昔尔",
+      "district": "West Siang",
+      "subdistrict": "Yomcha ADC",
+      "matches": [
+        {
+          "id": 485272,
+          "name": "DABA GAMLIN",
+          "latitude": 28.1031438,
+          "longitude": 94.5512402,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 27.01
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "263553",
+          "name": "Daba Gamlin"
+        }
+      ],
+      "decision": "propose_approximate_name",
+      "reasons": [],
+      "proposedName": "Approximate nearby: Daba Gamlin"
+    },
+    {
+      "id": 2050,
+      "currentDisplayName": "Approximate nearby: Tagur",
+      "district": "Shi Yomi",
+      "subdistrict": "Tato EAC",
+      "matches": [
+        {
+          "id": 488802,
+          "name": "TAGUR",
+          "latitude": 28.4908993,
+          "longitude": 94.4038823,
+          "sourceDistrict": "WEST SIANG",
+          "sourceDistrictCode": "243",
+          "distanceMetres": 1.46
+        }
+      ],
+      "lgdMatches": [
+        {
+          "code": "263429",
+          "name": "Tagur"
+        }
+      ],
+      "decision": "retain_approximate_corroborated",
+      "reasons": [],
+      "proposedName": null
+    },
+    {
+      "id": 2333,
+      "currentDisplayName": "库如达木错",
+      "district": "West Kameng",
+      "subdistrict": "Thembang Circle",
+      "matches": [
+        {
+          "id": 472353,
+          "name": "RAHUNG",
+          "latitude": 27.316382,
+          "longitude": 92.3870206,
+          "sourceDistrict": "WEST KAMENG",
+          "sourceDistrictCode": "242",
+          "distanceMetres": 115.18
+        }
+      ],
+      "lgdMatches": [],
+      "decision": "held",
+      "reasons": [
+        "no_unique_current_lgd_name_and_admin_match",
+        "competing_overture_name_within_150m",
+        "different_existing_same_name_point",
+        "same_name_overture_coordinates_farther"
+      ],
+      "proposedName": null
+    }
+  ],
+  "newlyCorroboratedPmgsyIds": [
+    2639,
+    2645,
+    2693,
+    2694,
+    2699,
+    2751,
+    2754,
+    2760,
+    2773,
+    2778,
+    2789,
+    2790,
+    2879,
+    2900,
+    2982,
+    2999,
+    3003,
+    3013,
+    3019,
+    3082,
+    3110,
+    3132,
+    3135,
+    3138,
+    3141,
+    3176,
+    3189,
+    3192,
+    3193,
+    3195,
+    3197,
+    3205,
+    3297,
+    3311,
+    3316,
+    3371,
+    3828,
+    3840,
+    3842,
+    3866,
+    3920,
+    3927,
+    4070,
+    4075,
+    4084,
+    4087,
+    4103,
+    4133
+  ],
+  "notes": "Only cross-source review; never changes original coordinates, geometry, names or release. Approximate label proposals do not verify identity. Original unresolved ledger retained. Source redistribution rights still need verification."
+}

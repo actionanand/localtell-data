@@ -1,0 +1,200 @@
+{
+  "reviewOnly": true,
+  "date": "2026-12-26",
+  "sourceReportSha256": "494ab0033773852c907992571517382bdaa464e23ea11a518765e5be04c934fd",
+  "thresholdMetres": 150,
+  "summary": {
+    "previousCorroborated": 41,
+    "resolvedDiscrepancies": 2,
+    "corroborated": 43,
+    "conflictsHeld": 8,
+    "inconclusive": 1538,
+    "total": 1589
+  },
+  "records": [
+    {
+      "id": 3083,
+      "name": "Batak",
+      "lgdVillageCode": "263142",
+      "latitude": 28.02984,
+      "longitude": 94.17682,
+      "soiName": "Batok",
+      "soiDistanceMetres": 46.65,
+      "decision": "corroborated_spelling_variant_keep_lgd",
+      "evidence": [
+        "https://uppersubansiri.nic.in/village-panchayats/",
+        "https://printing.arunachal.gov.in/uploads/pdf/69e9c24482b1f_1776927300.pdf#page=14"
+      ],
+      "notes": "District administration uses Batok; state Gazette also uses Batak. Same LGD code, district and circle. Retain LGD spelling."
+    },
+    {
+      "id": 3553,
+      "name": "Neuliber",
+      "lgdVillageCode": "264991",
+      "latitude": 27.516286,
+      "longitude": 93.665236,
+      "soiName": "Neuliber",
+      "soiDistanceMetres": 118.35,
+      "decision": "corroborated_historical_district_keep_current",
+      "evidence": [
+        "https://printing.arunachal.gov.in/uploads/pdf/69dc989d61038_1776064669.pdf#page=3"
+      ],
+      "notes": "2024 district reorganisation expressly transfers Pistana from Lower Subansiri to Keyi Panyor. Retain current district."
+    },
+    {
+      "id": 2582,
+      "name": "Bemathang Gonpa",
+      "lgdVillageCode": "261474",
+      "latitude": 27.57370278,
+      "longitude": 91.83973333,
+      "containingVillage": "Bomba",
+      "containingCode": "261464",
+      "soiDistanceMetres": 4756.53,
+      "evidence": [
+        "https://censusindia.gov.in/nada/index.php/catalog/182/download/378/DH_2011_1201_PART_A_DCHB_TAWANG.pdf#page=135"
+      ],
+      "additionalCoordinateEvidence": [],
+      "decision": "hold_coordinate_conflict",
+      "notes": "Distinct village code in SOI. Do not rename to containing village, move the PMGSY point or import this experimental row into a conservative release. Seek further location evidence."
+    },
+    {
+      "id": 3395,
+      "name": "Injan I",
+      "lgdVillageCode": "264321",
+      "latitude": 27.423086,
+      "longitude": 96.056677,
+      "containingVillage": "New Lissang",
+      "containingCode": "264319",
+      "soiDistanceMetres": 1806.82,
+      "evidence": [
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/40932"
+      ],
+      "additionalCoordinateEvidence": [],
+      "decision": "hold_coordinate_conflict",
+      "notes": "Distinct village code in SOI. Do not rename to containing village, move the PMGSY point or import this experimental row into a conservative release. Seek further location evidence."
+    },
+    {
+      "id": 3467,
+      "name": "Sangepo",
+      "lgdVillageCode": "264656",
+      "latitude": 27.549435,
+      "longitude": 93.851447,
+      "containingVillage": "Gano",
+      "containingCode": "264689",
+      "soiDistanceMetres": 2415.88,
+      "evidence": [
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/6446/study-description"
+      ],
+      "additionalCoordinateEvidence": [],
+      "decision": "hold_coordinate_conflict",
+      "notes": "Distinct village code in SOI. Do not rename to containing village, move the PMGSY point or import this experimental row into a conservative release. Seek further location evidence."
+    },
+    {
+      "id": 3621,
+      "name": "Dokne Puri",
+      "lgdVillageCode": "265145",
+      "latitude": 27.79555,
+      "longitude": 94.04542778,
+      "containingVillage": "Put Milli",
+      "containingCode": "265126",
+      "soiDistanceMetres": 973.58,
+      "evidence": [
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/40934"
+      ],
+      "additionalCoordinateEvidence": [],
+      "decision": "hold_coordinate_conflict",
+      "notes": "Distinct village code in SOI. Do not rename to containing village, move the PMGSY point or import this experimental row into a conservative release. Seek further location evidence."
+    },
+    {
+      "id": 3697,
+      "name": "Bongkung",
+      "lgdVillageCode": "265547",
+      "latitude": 27.8363032058214,
+      "longitude": 93.72916543614,
+      "containingVillage": "Sangha",
+      "containingCode": "265519",
+      "soiDistanceMetres": 10881.28,
+      "evidence": [],
+      "additionalCoordinateEvidence": [
+        {
+          "source": "TRAI 2023",
+          "url": "https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=194",
+          "distanceMetres": 12888.8
+        },
+        {
+          "source": "USOF 2021",
+          "url": "https://usof.gov.in/upload/all_projects_documents/CTDP_for_NER/ap_2_districts_of_assam/Amendment/Date_29-10-2021_Bharti_hexaco_agreement.pdf",
+          "distanceMetres": 11012.4
+        }
+      ],
+      "decision": "hold_coordinate_conflict",
+      "notes": "Distinct village code in SOI. Do not rename to containing village, move the PMGSY point or import this experimental row into a conservative release. Seek further location evidence."
+    },
+    {
+      "id": 3699,
+      "name": "Bomahapa",
+      "lgdVillageCode": "265571",
+      "latitude": 27.82271246,
+      "longitude": 93.8682328,
+      "containingVillage": "Tungte",
+      "containingCode": "265565",
+      "soiDistanceMetres": 3343.49,
+      "evidence": [
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/40935"
+      ],
+      "additionalCoordinateEvidence": [
+        {
+          "source": "USOF 2021",
+          "url": "https://usof.gov.in/upload/all_projects_documents/CTDP_for_NER/ap_2_districts_of_assam/Amendment/Date_29-10-2021_Bharti_hexaco_agreement.pdf#page=99",
+          "distanceMetres": 3720.3
+        }
+      ],
+      "decision": "hold_coordinate_conflict",
+      "notes": "Distinct village code in SOI. Do not rename to containing village, move the PMGSY point or import this experimental row into a conservative release. Seek further location evidence."
+    },
+    {
+      "id": 3713,
+      "name": "Tagiaraha",
+      "lgdVillageCode": "265612",
+      "latitude": 27.85847809,
+      "longitude": 93.86659994,
+      "containingVillage": "Phoi",
+      "containingCode": "265622",
+      "soiDistanceMetres": 1487.25,
+      "evidence": [
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/6447"
+      ],
+      "additionalCoordinateEvidence": [
+        {
+          "source": "TRAI 2023",
+          "url": "https://trai.gov.in/sites/default/files/2024-09/Recommendations_23092023.pdf#page=196",
+          "distanceMetres": 250.9
+        }
+      ],
+      "decision": "hold_coordinate_conflict",
+      "notes": "Distinct village code in SOI. Do not rename to containing village, move the PMGSY point or import this experimental row into a conservative release. Seek further location evidence."
+    },
+    {
+      "id": 3818,
+      "name": "Sanggo",
+      "lgdVillageCode": "266231",
+      "latitude": 28.05418889,
+      "longitude": 95.76126389,
+      "containingVillage": "Idili",
+      "containingCode": "266194",
+      "soiDistanceMetres": 4449.92,
+      "evidence": [
+        "https://censusindia.mha.gov.in/nada/index.php/catalog/40937"
+      ],
+      "additionalCoordinateEvidence": [
+        {
+          "source": "USOF 2021",
+          "url": "https://usof.gov.in/upload/all_projects_documents/CTDP_for_NER/ap_2_districts_of_assam/Amendment/Date_29-10-2021_Bharti_hexaco_agreement.pdf#page=89",
+          "distanceMetres": 9442
+        }
+      ],
+      "decision": "hold_coordinate_conflict",
+      "notes": "Distinct village code in SOI. Do not rename to containing village, move the PMGSY point or import this experimental row into a conservative release. Seek further location evidence."
+    }
+  ]
+}

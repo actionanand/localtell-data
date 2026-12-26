@@ -5980,6 +5980,58 @@
           "distance_metres": 116
         }
       }
+    },
+    {
+      "original": {
+        "id": 1969,
+        "name": "岷东",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Anini Circle",
+        "district": "林芝市 ཉིང་ཁྲི་གྲོང་ཁྱེར།",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.7733786,
+        "longitude": 95.8573956
+      },
+      "name": "Approximate nearby: Aguli",
+      "source": {
+        "method": "reviewed-approximate-panchayat-context",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Aguli",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateContext": true,
+        "identityNote": "User approved this approximate name. LGD and the official district panchayat roster confirm Aguli in Anini; PMGSY locates it 18 m from the source point. Bhuvan shows a Matoli school, not an Aguli village marker. Exact feature identity remains unverified.",
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "265950",
+          "villageName": "Aguli",
+          "stateCode": "12",
+          "district": "Dibang Valley",
+          "subdistrict": "Anini"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "15852",
+          "HAB_NAME": "Aguli",
+          "lat": 28.773333,
+          "lon": 95.857222,
+          "distance_metres": 18
+        },
+        "additionalEvidence": {
+          "kind": "panchayat-and-bhuvan-school-context",
+          "reference": "https://dibangvalley.nic.in/mipi-anini-alinye-panchayat/",
+          "schoolReference": "https://dibangvalley.nic.in/public-utility-category/schools/",
+          "mapReference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "panchayat": "Matoli",
+          "schoolLabel": "Government 4 School Matoli",
+          "villageName": "Aguli",
+          "villageLocationVerified": false
+        }
+      }
     }
   ]
 }

@@ -175,3 +175,53 @@ including rejection of a modified name. The actual polygon archive and
 geospatial dependencies were not available in the cloud executor, so the
 real SOI matching still needs to be run in WSL2. Polygon association is
 additional corroboration, not individual field verification.
+
+### Actual SOI verification results (all 1,589 additions)
+
+WSL2 reproduced the exact candidate register, verified the SOI archive
+checksum and examined all 5,803 source features (5,799 usable polygons).
+The returned report was independently checked against every committed
+candidate ID, name, coordinate, district, circle and LGD code. Report
+SHA-256: `494ab0033773852c907992571517382bdaa464e23ea11a518765e5be04c934fd`.
+
+| SOI test outcome | Count |
+| --- | ---: |
+| Matching village code and name contains point | 1 |
+| Matching village code polygon within 150 m | 42 |
+| Different named village polygon contains point | 8 |
+| Matching village code polygon farther than 150 m | 1,538 |
+
+All 1,589 LGD codes exist in the SOI archive. However, 1,502 points lie
+only in polygons labelled Data Partially Available, 78 lie outside the
+available SOI polygons, and only 9 lie inside named polygons. This is
+not an independent confirmation of the coordinates of the inconclusive
+records, nor is missing polygon coverage proof of a wrong PMGSY point.
+Median distance to the same-code polygon is 1,931.50 m.
+
+Of the 43 containing/nearby records, 41 agree on normalized name, district
+and circle (one contained, forty nearby). Two require review:
+Batak/Batok (row 3083, 46.65 m, spelling discrepancy) and Neuliber (row
+3553, 118.35 m, district Keyi Panyor versus Lower Subansiri in SOI).
+
+The eight explicit conflicting containing polygons are:
+
+| Row | PMGSY/LGD name | SOI containing village |
+| --- | --- | --- |
+| 2582 | Bemathang Gonpa | Bomba |
+| 3395 | Injan I | New Lissang |
+| 3467 | Sangepo | Gano |
+| 3621 | Dokne Puri | Put Milli |
+| 3697 | Bongkung | Sangha |
+| 3699 | Bomahapa | Tungte |
+| 3713 | Tagiaraha | Phoi |
+| 3818 | Sanggo | Idili |
+
+See [per-record SOI review register](reviews/IN-AR-enrichment-soi-review.csv)
+for every candidate, code, distance, name/administrative agreement and
+review tier. These tiers are evidence for prioritization, not a production
+approval. Recommend starting with the 41 cross-source corroborated
+points for a conservative release candidate, reviewing the two close
+discrepancies and eight explicit conflicts individually, and seeking
+independent evidence for the 1,538 inconclusive points in batches.
+Do not move coordinates to a named polygon or delete original data
+without identity/location evidence. No changes to any pack or release.

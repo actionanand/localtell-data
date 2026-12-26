@@ -5553,6 +5553,205 @@
         ],
         "identityNote": "Original OSM name and English tag Ebalin persisted over versions 1–5, with less than 10 m movement, and version 6 retains the English tag. The 2006 Mathun Valley expedition map and Indian Lepidoptera catalogue independently name Ebalin in Dibang Valley. This is a corroborated historical hamlet name, not a claim of official Census spelling. Nearby SOI Abali polygon (396 m) and Census code 265919 do not establish identical locality; do not substitute Abali."
       }
+    },
+    {
+      "original": {
+        "id": 1845,
+        "name": "拉鲁",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Daring Circle",
+        "district": "Lepa Rada",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.8519688,
+        "longitude": 94.8011428
+      },
+      "name": "Approximate nearby: Tapo",
+      "source": {
+        "method": "reviewed-approximate-nearby",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Tapo",
+        "exactIdentityVerified": false,
+        "identityNote": "User approved an explicitly approximate nearby label; LGD and PMGSY agree with the additional geographic evidence. Original feature identity is not established.",
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263679",
+          "villageName": "Tapo",
+          "stateCode": "12",
+          "district": "Leparada",
+          "subdistrict": "Daring Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333259",
+          "HAB_NAME": "Tapo",
+          "lat": 27.852003,
+          "lon": 94.801412,
+          "distance_metres": 27
+        },
+        "additionalEvidence": {
+          "kind": "bharatmaps-marker",
+          "reference": "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map",
+          "name": "Tapo",
+          "geohash": "whgqmq0pct",
+          "lat": 27.85170167684555,
+          "lon": 94.80109512805939,
+          "distance_metres": 30
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2011,
+        "name": "卡木那",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Baririjo Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.8564226,
+        "longitude": 94.3975246
+      },
+      "name": "Approximate nearby: Lebri",
+      "source": {
+        "method": "reviewed-approximate-nearby",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Lebri",
+        "exactIdentityVerified": false,
+        "identityNote": "User approved an explicitly approximate nearby label; LGD and PMGSY agree with the additional geographic evidence. Original feature identity is not established.",
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263286",
+          "villageName": "Lebri",
+          "stateCode": "12",
+          "district": "Upper Subansiri",
+          "subdistrict": "Baririjo Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "624674",
+          "HAB_NAME": "Lebri",
+          "lat": 27.856255,
+          "lon": 94.397375,
+          "distance_metres": 24
+        },
+        "additionalEvidence": {
+          "kind": "bharatmaps-marker",
+          "reference": "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map",
+          "name": "Lebri",
+          "geohash": "whgnkp4w5n",
+          "lat": 27.856899797916412,
+          "lon": 94.39809858798981,
+          "distance_metres": 77
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2050,
+        "name": "立冈",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tato EAC",
+        "district": "Shi Yomi",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.4908955,
+        "longitude": 94.403868
+      },
+      "name": "Approximate nearby: Tagur",
+      "source": {
+        "method": "reviewed-approximate-nearby",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Tagur",
+        "exactIdentityVerified": false,
+        "identityNote": "User approved an explicitly approximate nearby label; LGD and PMGSY agree with the additional geographic evidence. Original feature identity is not established.",
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263429",
+          "villageName": "Tagur",
+          "stateCode": "12",
+          "district": "Shi Yomi",
+          "subdistrict": "Tato Eac"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1333140",
+          "HAB_NAME": "Tagur",
+          "lat": 28.491055,
+          "lon": 94.404145,
+          "distance_metres": 32
+        },
+        "additionalEvidence": {
+          "kind": "bharatmaps-marker",
+          "reference": "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map",
+          "name": "Tagur",
+          "geohash": "wj54h4x8w7",
+          "lat": 28.49040001630783,
+          "lon": 94.4051045179367,
+          "distance_metres": 133
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1937,
+        "name": "卡瑞",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chetam Peer Yapu Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0628944,
+        "longitude": 94.0538479
+      },
+      "name": "Approximate nearby: Dasi",
+      "source": {
+        "method": "reviewed-approximate-nearby",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Dasi",
+        "exactIdentityVerified": false,
+        "identityNote": "User approved an explicitly approximate nearby label; LGD and PMGSY agree with the additional geographic evidence. Original feature identity is not established.",
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "263061",
+          "villageName": "Dasi",
+          "stateCode": "12",
+          "district": "Upper Subansiri",
+          "subdistrict": "Chetam Peer Yapu Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "253507",
+          "HAB_NAME": "Dasi",
+          "lat": 28.062941,
+          "lon": 94.053086,
+          "distance_metres": 75
+        },
+        "additionalEvidence": {
+          "kind": "soi-polygon",
+          "reference": "https://nwdp.nwic.gov.in/dataset/village-boundary/resource/e47e23ab-7f6a-432a-8218-aa7e778e170c",
+          "name": "Dasi",
+          "villageCode": "263061",
+          "distance_metres": 20,
+          "featureId": 5784
+        }
+      }
     }
   ]
 }

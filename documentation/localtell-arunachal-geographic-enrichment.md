@@ -712,3 +712,58 @@ unresolved identity register remain intact. Continue trying to identify original
 names, prioritizing the held source conflicts and the area fallback rows.
 Do not delete an original record, invent a village name, or silently
 convert administrative area fallback to an exact settlement label.
+
+
+## Independent WSL2 reproduction and v5 QA packaging (27 December 2026)
+
+The maintainer's fresh live manifest confirmed AR is still v3, with the pinned
+original AR archive SHA-256. The local v4 intermediate was rebuilt (499/499
+coordinate regressions). WSL2 then independently reproduced the conservative
+enrichment (2,769 records, 2,338 old and 208 new checks), the TRAI follow-up
+(2,786 records, 2,546 previous and 17 new checks), and the placeholder-label
+review (2,563/2,563 coordinate checks, 176/176 target rows returned). All
+2,786 records and 380 geometry rows match the independently reviewed logical
+SHA-256 `4857ee67400f3e9ef1b6aad544143105af6726efa858e53b1b0fe8697d0deada`.
+SQLite file bytes can differ between environments; the logical digest is
+identical and each local physical checksum is verified by its own report.
+
+The maintainer requested targeting **v5 directly** (v4 remains an unpublished
+intermediate). [The v5 QA packager](../scripts/package_arunachal_enriched_v5.py)
+requires the pinned v3 live archive and manifest, validated review database,
+review report and matching logical checksum. It copies the database and
+changes only `pack_meta.pack_version` from 4 to 5. It compares the entire schema
+and every table, including RTree shadow rows, audits labels, runs the geographic
+validator, checks the gzip round trip and updates only the AR manifest entry
+and generation timestamp. No assets are uploaded and the catalog is unchanged.
+
+```bash
+# WORK refers to the temporary directory holding the reproduced candidate.
+# Obtain fresh live assets, not the intermediate v4 manifest.
+LIVE=$(mktemp -d)
+gh release download cell-data-v3 --repo actionanand/localtell-data \
+  --pattern manifest.json --pattern AR.db.gz --dir "$LIVE"
+
+python3 scripts/package_arunachal_enriched_v5.py \
+  --release-dir "$LIVE" \
+  --candidate "$WORK/final/AR-review.db" \
+  --candidate-report "$WORK/final/candidate-report.json" \
+  --output-dir "$WORK/ar-v5-qa"
+
+jq . "$WORK/ar-v5-qa/package-report.json"
+```
+
+The QA package test passed with v5 metadata and logical SHA-256
+`6b5ef9b859b541c924ec91a3ad969b92b91d2f02a73dd8c148419ac850414c6f`.
+Negative checks rejected an incomplete review result, a mismatched candidate
+file hash and a changed live pack version. Etalin Circle (28.763645,
+96.2347403) returned `Administrative area: Etalin Circle`; a Guwahati sample
+outside AR was rejected. No production release is claimed: the QA package
+report retains `releaseReady: false` and records that source-rights/provenance
+review, device update/display verification, maintainer approval and a fresh
+live baseline recheck remain necessary.
+
+All 173 administrative fallbacks are in the [coordinate register](localtell-arunachal-administrative-fallbacks.md).
+There are no records with the literal `Locality name unavailable`, but the
+205 original identities (173 administrative and 32 approximate) remain
+unresolved as exact settlement identities. Do not confuse a display fallback
+with field-verified place identity.

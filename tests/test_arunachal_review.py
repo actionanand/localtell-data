@@ -327,6 +327,60 @@ class ArunachalReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid contextual nearby evidence"):
             self.apply()
 
+    def bhuvan_address_evidence(self):
+        change = self.approximate_evidence()
+        source = change["source"]
+        source.update(method="reviewed-approximate-bhuvan-address",
+                      userApprovedApproximateAddress=True)
+        source["additionalEvidence"] = {
+            "kind": "bhuvan-reverse-address",
+            "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+            "addressName": "Londa", "district": "Dibang Valley", "subdistrict": "Etalin",
+            "queryLat": 28.5, "queryLon": 95.5,
+            "screenshot": "1-bhuvan-review.png", "screenshotSha256": "a" * 64,
+            "villageLocationVerified": False}
+        source["administrativeReview"] = {
+            "originalDistrict": "Dibang Valley", "originalSubdistrict": "Etalin Circle",
+            "lgdDistrict": "Dibang Valley", "lgdSubdistrict": "Etalin Circle",
+            "bhuvanDistrict": "Dibang Valley", "bhuvanSubdistrict": "Etalin"}
+        return change
+
+    def test_bhuvan_address_approximate_only(self):
+        self.bhuvan_address_evidence()
+        report = self.apply()
+        self.assertEqual(report["approximateNameChanges"], 1)
+        self.assertTrue(report["approximateNames"][0]["contextOnly"])
+        self.assertFalse(report["approximateNames"][0]["exactIdentityVerified"])
+
+    def test_bhuvan_address_requires_approval(self):
+        self.bhuvan_address_evidence()["source"]["userApprovedApproximateAddress"] = False
+        with self.assertRaisesRegex(ValueError, "Invalid explicit Bhuvan address review"):
+            self.apply()
+
+    def test_bhuvan_address_rejects_unreviewed_name(self):
+        self.bhuvan_address_evidence()["source"]["additionalEvidence"]["addressName"] = "Other"
+        with self.assertRaisesRegex(ValueError, "Unverified approximate nearby evidence"):
+            self.apply()
+
+    def test_bhuvan_address_rejects_wrong_coordinate(self):
+        self.bhuvan_address_evidence()["source"]["additionalEvidence"]["queryLat"] = 29.0
+        with self.assertRaisesRegex(ValueError, "Invalid contextual Bhuvan evidence"):
+            self.apply()
+
+    def test_bhuvan_address_rejects_cross_district(self):
+        source = self.bhuvan_address_evidence()["source"]
+        source["additionalEvidence"]["district"] = "Upper Siang"
+        source["administrativeReview"]["bhuvanDistrict"] = "Upper Siang"
+        with self.assertRaisesRegex(ValueError, "Invalid explicit Bhuvan address review"):
+            self.apply()
+
+    def test_bhuvan_address_circle_difference_requires_approval(self):
+        source = self.bhuvan_address_evidence()["source"]
+        source["lgd"]["subdistrict"] = "Anini"
+        source["administrativeReview"]["lgdSubdistrict"] = "Anini"
+        with self.assertRaisesRegex(ValueError, "Invalid explicit Bhuvan address review"):
+            self.apply()
+
     def test_approximate_rejects_second_source_conflict(self):
         self.approximate_evidence()["source"]["additionalEvidence"]["name"] = "Other"
         with self.assertRaisesRegex(ValueError, "Invalid Bharatmaps nearby evidence"):

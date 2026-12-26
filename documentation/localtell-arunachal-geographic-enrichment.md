@@ -133,3 +133,45 @@ identical archive bytes. A local test with a VACUUM-rebuilt database and
 different gzip compression succeeded, while deliberately changed names,
 coordinates, polygon geometry, RTree bounds and metadata were rejected.
 The WSL2 enrichment must be rerun and the resulting report checked.
+
+### WSL2 reproduction passed
+
+The independent rebuild successfully verified the pinned v4 logical SHA-256
+and all three source archives. It reproduced 1,589 additions, 4,150 total
+places, 380 unchanged geometries, all 2,338 original-coordinate checks and
+all 1,589 new-coordinate checks. The local experimental database SHA-256
+was `b4b2a6e2a591c9884b562673961e44785543d87a10067d907764442d9ba5353b`.
+The full repository suite previously passed all 104 tests. Physical archive
+hashes differ by environment; the logical baseline matched exactly.
+Neither a release-ready pack nor release assets were generated.
+
+### Independent SOI polygon cross-check
+
+Next compare the complete 1,589-record report with the committed register
+and the pinned Survey of India village polygon archive used in the earlier
+name review. This read-only script verifies all candidate IDs, names,
+coordinates, administrative metadata and source IDs against the register,
+then checks polygon containment and distance to the matching LGD village
+code. It retains different-code containment, overlapping polygons,
+placeholder coverage and missing-code cases separately. No record is
+automatically approved, renamed, removed or published.
+
+Set `OUT` to the WSL2 enrichment output directory and `SOI_ARCHIVE` to
+the retained original Survey of India ZIP. The source is EPSG:7755 and
+pinned by checksum. Use Python with Shapely 2 and pyproj.
+
+```sh
+python3 scripts/review_arunachal_enrichment_soi.py \
+  --enrichment-report "$OUT/enrichment-report.json" \
+  --candidate-register documentation/reviews/IN-AR-enrichment-experiment.csv \
+  --soi-zip "$SOI_ARCHIVE" \
+  --output "$OUT/soi-enrichment-review.json"
+
+jq 'del(.records)' "$OUT/soi-enrichment-review.json"
+```
+
+The register comparison and synthetic status classifications passed locally,
+including rejection of a modified name. The actual polygon archive and
+geospatial dependencies were not available in the cloud executor, so the
+real SOI matching still needs to be run in WSL2. Polygon association is
+additional corroboration, not individual field verification.

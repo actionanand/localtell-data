@@ -607,7 +607,92 @@
           "subDistrict": "Rupa SDO",
           "distanceMetres": 780
         }
-      ]
+      ],
+      "overturePlacesReview": {
+        "status": "CONTEXT_ONLY",
+        "suggestedName": "Jigaon",
+        "reason": "Jigaon is a strong contextual lead from Bhuvan, PMGSY and Overture. Two landmarks within 150 m, but PMGSY habitation point is 243 m away; settlement identity is not verified. Seek a matching settlement point or evidence of locality extent.",
+        "reportDate": "2026-12-26",
+        "reportSha256": "a9437c0bc1fdcd2144fb4a81c35160e6f8bbd799e5e91c9db17e4ec9e0641e18",
+        "sourceGeojsonSha256": "dcf27c8f18e161e810609860c8b2779a29c8bc3039b3814b9524a33d205ad692",
+        "inputLedgerSha256": "8632491dc175069cddba287d444d1d0e7b194f8976ccdfebcfca68feee2fe09e",
+        "candidates": [
+          {
+            "source": "Overture-Places",
+            "sourceId": "69595eaf-0438-4eea-954e-9c038d2a5757",
+            "name": "jigaon middle school",
+            "latitude": 27.18679792,
+            "longitude": 92.3299454,
+            "category": "middle_school",
+            "addresses": [
+              {
+                "locality": "Rupa SDO",
+                "region": "IN-AR",
+                "country": "IN",
+                "postcode": "790003"
+              }
+            ],
+            "sourceRecords": [
+              {
+                "dataset": "meta",
+                "record_id": "191636574819269",
+                "license": "CDLA-Permissive-2.0",
+                "version": "2026-12-07",
+                "update_time": "2026-12-07T00:00:00.000Z"
+              },
+              {
+                "dataset": "Overture",
+                "record_id": null,
+                "license": "CDLA-Permissive-2.0",
+                "version": "2026-12-11",
+                "update_time": "2026-12-11T15:27:28Z"
+              }
+            ],
+            "confidence": 0.6850578188896179,
+            "reference": "https://docs.overturemaps.org/guides/places/",
+            "candidateKind": "poi_context_only",
+            "distanceMetres": 97.36,
+            "within150m": true
+          },
+          {
+            "source": "Overture-Places",
+            "sourceId": "8db481c4-05e4-429b-89e8-2d3edf58c094",
+            "name": "Jigaon Monastery",
+            "latitude": 27.18609356,
+            "longitude": 92.32960438,
+            "category": "religious_organization",
+            "addresses": [
+              {
+                "locality": "Rupa SDO",
+                "region": "IN-AR",
+                "country": "IN",
+                "postcode": "790003"
+              }
+            ],
+            "sourceRecords": [
+              {
+                "dataset": "meta",
+                "record_id": "194413954469681",
+                "license": "CDLA-Permissive-2.0",
+                "version": "2026-12-07",
+                "update_time": "2026-12-07T00:00:00.000Z"
+              },
+              {
+                "dataset": "Overture",
+                "record_id": null,
+                "license": "CDLA-Permissive-2.0",
+                "version": "2026-12-11",
+                "update_time": "2026-12-11T15:27:28Z"
+              }
+            ],
+            "confidence": 0.6424949169158936,
+            "reference": "https://docs.overturemaps.org/guides/places/",
+            "candidateKind": "poi_context_only",
+            "distanceMetres": 108.07,
+            "within150m": true
+          }
+        ]
+      }
     },
     {
       "id": 1520,
@@ -7646,7 +7731,55 @@
       "reviewCategory": "pending_bhuvan",
       "currentDisplayName": "真卡尔桥",
       "exactIdentityVerified": false,
-      "reason": "Bhuvan review not completed; collect evidence for original coordinate."
+      "reason": "Bhuvan review not completed; collect evidence for original coordinate.",
+      "overturePlacesReview": {
+        "status": "CONTEXT_ONLY",
+        "suggestedName": "Chakzam Bridge",
+        "reason": "Chakzam Bridge is a plausible English name for the nearby bridge, 62.26 m away. Verify whether the source locality actually represents this bridge before changing name or feature type.",
+        "reportDate": "2026-12-26",
+        "reportSha256": "a9437c0bc1fdcd2144fb4a81c35160e6f8bbd799e5e91c9db17e4ec9e0641e18",
+        "sourceGeojsonSha256": "dcf27c8f18e161e810609860c8b2779a29c8bc3039b3814b9524a33d205ad692",
+        "inputLedgerSha256": "8632491dc175069cddba287d444d1d0e7b194f8976ccdfebcfca68feee2fe09e",
+        "candidates": [
+          {
+            "source": "Overture-Places",
+            "sourceId": "6dcf3c36-fc01-497e-a872-96e09d4b470b",
+            "name": "Chakzam Bridge",
+            "latitude": 27.55709,
+            "longitude": 91.923292,
+            "category": "bridge",
+            "addresses": [
+              {
+                "locality": "Tawang",
+                "region": "IN-AR",
+                "country": "IN",
+                "postcode": "790105"
+              }
+            ],
+            "sourceRecords": [
+              {
+                "dataset": "Foursquare",
+                "record_id": "69d5f806af5ef76b5170bdf1",
+                "license": "Apache-2.0",
+                "version": "2026-11-17",
+                "update_time": "2026-04-08T00:00:00.000"
+              },
+              {
+                "dataset": "Overture",
+                "record_id": null,
+                "license": "CDLA-Permissive-2.0",
+                "version": "2026-12-11",
+                "update_time": "2026-12-11T15:27:28Z"
+              }
+            ],
+            "confidence": 0.77,
+            "reference": "https://docs.overturemaps.org/guides/places/",
+            "candidateKind": "poi_context_only",
+            "distanceMetres": 62.26,
+            "within150m": true
+          }
+        ]
+      }
     },
     {
       "id": 2020,

@@ -1,6 +1,6 @@
 # Arunachal Pradesh — administrative-area fallback coordinate register
 
-**Review checkpoint: 27 December 2026.** This is the validated, non-release v5 review candidate. Published v4 is unchanged.
+**Review checkpoint: 27 December 2026.** This is the validated, non-release v5 review candidate. The live AR pack remains version 3 (verified by downloading the manifest on 27 December 2026). The v4 intermediate is a tested local candidate, not a published release.
 
 This register lists **all 173** remaining administrative-area display fallbacks across **21** districts. These are the original LocalTell place coordinates in decimal degrees (WGS84, EPSG:4326; latitude first, longitude second), not new coordinates from reference datasets, not administrative centroids, and not verified village or hamlet names. The stored district and level-6 administrative circle names were obtained by unique matching polygon containment. The label deliberately says `Administrative area: …` because no sufficiently corroborated specific settlement identity was established. The original coordinate, ID, place type and geography remain unchanged.
 

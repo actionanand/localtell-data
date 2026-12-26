@@ -82,8 +82,15 @@ Review artifacts:
 Use a separate work directory and virtual environment. Keep downloaded raw
 sources outside Git. Set `V4_ARCHIVE` to the tested AR v4 candidate archive
 from the existing name review guide, and `OVERTURE` to the retained
-Overture Divisions GeoJSON. If a pinned file differs, stop and review the
-input rather than bypassing the checksum.
+Overture Divisions GeoJSON. V4 logical baseline verification uses the pinned SHA-256 of its schema and
+all logical rows in pack_meta, place, place_geometry and place_geometry_rtree:
+`b54f22654c02ecbcc9ce382ab5edb4841861ad4df876de74687e02142bdc7d92`.
+SQLite physical page layout, compression headers and RTree shadow storage are
+not part of this fingerprint. SQLite integrity, foreign keys and the RTree
+are also checked. A physically different archive is accepted only when its
+logical fingerprint exactly matches the reference. The report records both
+the actual archive checksum and the reference archive checksum. All external
+datasets remain byte-checksum pinned.
 
 ```sh
 WORK=$(mktemp -d)
@@ -115,3 +122,14 @@ release against the actual latest published AR pack. Do not publish the
 experimental database directly. Continue outstanding name verification
 separately; the 177 placeholders and 28 approximate names are not changed
 by this experiment.
+
+## Independent WSL2 baseline check
+
+The v4 rebuild passed 499 coordinate regressions and all 104 repository
+unit tests, but the archive checksum differed from the reference. The initial
+enrichment attempt correctly stopped before adding any points. The updated
+builder validates the pinned logical fingerprint instead of requiring
+identical archive bytes. A local test with a VACUUM-rebuilt database and
+different gzip compression succeeded, while deliberately changed names,
+coordinates, polygon geometry, RTree bounds and metadata were rejected.
+The WSL2 enrichment must be rerun and the resulting report checked.

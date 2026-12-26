@@ -767,3 +767,25 @@ There are no records with the literal `Locality name unavailable`, but the
 205 original identities (173 administrative and 32 approximate) remain
 unresolved as exact settlement identities. Do not confuse a display fallback
 with field-verified place identity.
+
+
+### WSL2 v5 QA package checkpoint
+
+The maintainer reproduced the v5 QA package on the pinned live v3 manifest.
+Its logical SHA-256 matches the package test above, all 2,786 places and 380
+geometry rows match, and the package report confirms 0 unavailable-name
+placeholders and unchanged non-AR manifest entries. The WSL2 archive SHA-256
+is `96d0fff5b85e87483b09909424e513c89e37558a792ee43b5dddedd131f3cee6`;
+DB file SHA-256 is `38e08bd8df61c744b96d24998c1ed2aa44852c3c7d8702612794baf3f653f1d9`.
+Physical hashes may differ from other builds, while logical content matches.
+The source manifest SHA-256 is
+`a4c0a658d7c6b726615d0657b72eceaaa1c59175b717da92d55579b24169e38f`.
+
+See [v5 data attribution and outstanding publication checks](localtell-arunachal-v5-attribution.md).
+The current Android source compares installed and remote versions numerically,
+so a v3 installation can detect v5 without receiving v4. This is a code
+review, not an on-device smoke test. The original SOI endpoint could not be
+independently accessed to confirm upstream terms; the mirror explicitly
+lists the specific village point asset as CC0. Maintain the source-rights and
+on-device verification gates rather than declaring production clearance from
+a QA checksum. No release or configured pack version has been changed.

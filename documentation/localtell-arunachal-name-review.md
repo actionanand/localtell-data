@@ -299,3 +299,38 @@ python3 scripts/apply_arunachal_review.py \
   --mapping config/name-corrections/IN-AR-v3-review.json \
   --output-dir "$AUDIT/arunachal-review-lgd-2"
 ```
+
+## Eighth pass: Aguli (Bhuvan contextual review)
+
+Row 1969 is explicitly approved as `Approximate nearby: Aguli`.
+The original point is (28.7733786, 95.8573956), Anini Circle, Dibang Valley
+(after the previously reviewed district correction). PMGSY habitation
+15852 is at (28.773333, 95.857222), 18 m away. LGD village code 265950
+confirms Aguli in Anini, Dibang Valley. The district's official panchayat
+roster lists Aguli under Matoli:
+https://dibangvalley.nic.in/mipi-anini-alinye-panchayat/.
+The official school directory is
+https://dibangvalley.nic.in/public-utility-category/schools/.
+
+The user's Bhuvan screenshots show a Matoli school label, not an exact Aguli
+settlement marker. They provide administrative-area context only; no map-derived
+Aguli coordinate or distance is claimed. The contextual review exception is
+restricted to this explicitly approved record, checks the pinned LGD and PMGSY
+identities and a 25 m PMGSY distance limit, and preserves the approximate prefix.
+The normal second geographic source requirement remains unchanged for other records.
+
+Latest review: 50 English display-name changes (41 exact-name review changes,
+nine approximate labels), 196 remaining non-Latin names and 205 original
+settlement identities still unresolved. All 35 tests and the geographic validator
+passed (2,561 places, 380 geometry rows). The prior 240 district corrections and
+one conflicting boundary removal are retained. No existing English name or
+additional geometry is changed. This is review-only; releaseReady remains false.
+
+Re-run using the original AR v3 baseline and a fresh output directory:
+
+```sh
+python3 scripts/apply_arunachal_review.py \
+  --release-dir "$BASE" \
+  --mapping config/name-corrections/IN-AR-v3-review.json \
+  --output-dir "$AUDIT/arunachal-review-bhuvan-1"
+```

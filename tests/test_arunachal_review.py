@@ -244,6 +244,42 @@ class ArunachalReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Unverified approximate nearby evidence"):
             self.apply()
 
+    def conflict_evidence(self):
+        change = self.approximate_evidence()
+        source = change["source"]
+        source["method"] = "reviewed-approximate-admin-conflict"
+        source["lgd"]["district"] = "Upper Siang"
+        source["userApprovedApproximateConflict"] = True
+        source["administrativeConflict"] = {
+            "originalDistrict": "Dibang Valley", "originalSubdistrict": "Etalin Circle",
+            "lgdDistrict": "Upper Siang", "lgdSubdistrict": "Etalin Circle"}
+        change["name"] = "Approximate nearby: Londa (Upper Siang)"
+        return change
+
+    def test_explicit_admin_conflict_preserves_original_district(self):
+        change = self.conflict_evidence()
+        report = self.apply()
+        self.assertEqual(report["approximateNames"][0]["administrativeConflict"],
+                         change["source"]["administrativeConflict"])
+        with sqlite3.connect(self.root / "review/AR-review.db") as conn:
+            self.assertEqual(conn.execute("SELECT name,district FROM place WHERE id=1").fetchone(),
+                             (change["name"], "Dibang Valley"))
+
+    def test_explicit_admin_conflict_requires_approval(self):
+        self.conflict_evidence()["source"]["userApprovedApproximateConflict"] = False
+        with self.assertRaisesRegex(ValueError, "Invalid explicit administrative conflict"):
+            self.apply()
+
+    def test_explicit_admin_conflict_requires_correct_evidence(self):
+        self.conflict_evidence()["source"]["administrativeConflict"]["lgdDistrict"] = "Other"
+        with self.assertRaisesRegex(ValueError, "Invalid explicit administrative conflict"):
+            self.apply()
+
+    def test_explicit_admin_conflict_requires_district_label(self):
+        self.conflict_evidence()["name"] = "Approximate nearby: Londa"
+        with self.assertRaisesRegex(ValueError, "Unverified approximate nearby evidence"):
+            self.apply()
+
     def test_approximate_rejects_second_source_conflict(self):
         self.approximate_evidence()["source"]["additionalEvidence"]["name"] = "Other"
         with self.assertRaisesRegex(ValueError, "Invalid Bharatmaps nearby evidence"):

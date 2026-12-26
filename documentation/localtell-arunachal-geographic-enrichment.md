@@ -225,3 +225,83 @@ discrepancies and eight explicit conflicts individually, and seeking
 independent evidence for the 1,538 inconclusive points in batches.
 Do not move coordinates to a named polygon or delete original data
 without identity/location evidence. No changes to any pack or release.
+
+### Individual discrepancy review (2026-12-26)
+
+Two of the 43 close/containing cases are now corroborated (not field
+verified). Batak is the current LGD/PMGSY spelling; the Upper Subansiri
+district's village directory uses Batok and the January 15, 2026 state
+Gazette also uses Batak. SOI's same-code polygon is 46.65 m away.
+Neuliber's same-code polygon is 118.35 m away; the February 23, 2024
+state Gazette expressly transfers Pistana from Lower Subansiri to
+Keyi Panyor. Retain both candidate names, coordinates and current districts.
+
+* [District village directory](https://uppersubansiri.nic.in/village-panchayats/)
+* [January 2026 Gazette](https://printing.arunachal.gov.in/uploads/pdf/69e9c24482b1f_1776927300.pdf#page=14)
+* [District reorganisation Act, 2024](https://printing.arunachal.gov.in/uploads/pdf/69dc989d61038_1776064669.pdf#page=3)
+
+Checked name/code evidence for the eight other records. Census records
+confirm village identities but are not coordinate verification. A TRAI
+2023 habitation table and a USOF 2021 village list give further same-code
+coordinate evidence for four of these eight: Bongkung (11.0–12.9 km
+from PMGSY), Bomahapa (3.7 km), Tagiaraha (251 m) and Sanggo (9.4 km).
+These historical sources are not proven independent surveys; none
+justifies moving a point or overriding the SOI conflict. All eight
+remain held, including Tagiaraha which exceeds the 150 m criterion.
+
+| Updated review status | Count |
+| --- | ---: |
+| Cross-source corroborated (including two explained differences) | 43 |
+| Held due to explicit conflicting polygon | 8 |
+| Inconclusive SOI polygon coverage | 1,538 |
+| Total | 1,589 |
+
+See the [ten-record follow-up ledger](reviews/IN-AR-enrichment-soi-followup.json)
+for specific IDs, coordinates, competing codes, sources and decisions.
+The previous SOI CSV remains an unmodified historical audit. There is
+no change to the experimental database, originals, pending name review
+or published data. For a conservative future release, only consider the
+43 corroborated points after final release validation.
+
+### Additional Indian coordinate source: UDISE+ school GIS
+
+The Ministry of Education's [UDISE+](https://www.udiseplus.gov.in/)
+provides Know Your School and school GIS. A public third-party
+[coordinate mirror](https://github.com/DavidChristopherNelson/india-school-coordinates)
+contains GPS positions and explicit LGD village codes and names in the
+sample schema (lgdvillageId, lgdvillName), allowing a bulk, same-code
+cross-check. The full compressed file is approximately 156 MB; the
+script streams it without expanding the approximately 962 MB CSV.
+The mirror's redistribution license has not been established, and
+school locations are not village centers. Use only as supplementary
+review evidence; do not commit the raw dataset, contact information,
+or import school coordinates into a release. Prefer the official
+portal for manual confirmation and verify permitted reuse before
+any production data integration.
+
+Set WORK to an existing or fresh review directory outside the repository.
+
+```sh
+mkdir -p "$WORK"
+curl --fail --location --retry 2 --progress-bar \
+  https://github.com/DavidChristopherNelson/india-school-coordinates/releases/latest/download/schools_india_with_coords.csv.gz \
+  -o "$WORK/schools_india_with_coords.csv.gz"
+
+python3 scripts/review_arunachal_enrichment_schools.py \
+  --candidate-register documentation/reviews/IN-AR-enrichment-experiment.csv \
+  --schools "$WORK/schools_india_with_coords.csv.gz" \
+  --output "$WORK/arunachal-enrichment-school-review.json"
+
+jq 'del(.records)' "$WORK/arunachal-enrichment-school-review.json"
+```
+
+The script checks all 1,589 additions, filters to operational rural
+Arunachal schools, uses the explicit same LGD village code, and checks
+normalized village name, district and Haversine distance. The 150 m
+threshold is for corroboration only; metadata differences and farther
+or missing school records remain separately recorded. It saves the
+source/register checksums and only necessary village/school identifiers
+and distances, not contact details. Syntax and four synthetic
+classification cases passed. The actual school dataset has not been
+downloaded or tested in the cloud. No database, state boundary or
+release asset is modified.

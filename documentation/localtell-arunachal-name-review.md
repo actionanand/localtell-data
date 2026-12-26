@@ -819,3 +819,71 @@ staging script is deliberately version-specific; extend the release staging
 and validation for v5 with explicit tests against the latest published pack,
 preserving the already approved English names and all unresolved geometry.
 No release asset was uploaded by the candidate validation.
+
+## Additional open-source candidate research (NGA GNS and Overture Places)
+
+This is a read-only next-stage research method for the 205 outstanding
+identities, not a v4 release change. Use the pinned original AR v3 archive
+and the current review ledger. Download source datasets to a separate
+workspace, not into the repository. NGA's country file is documented at
+https://geonames.nga.mil/geonames/GNSData/; the published India file URL is
+https://geonames.nga.mil/geonames/GNSData/India.zip (availability may vary).
+If it does not download, select India on the official data page instead.
+NGA GNS is distinct from GeoNames.org, but source independence must be checked.
+The NGA name standard does not establish an official Indian settlement name.
+
+Overture's client: https://docs.overturemaps.org/getting-data/overturemaps-py/.
+Use its Places theme; this supplies contextual POIs, not a guaranteed
+settlement registry. Do not assume a school/business name equals a village
+name. Review attribution/licensing at https://docs.overturemaps.org/attribution/.
+Keep raw datasets outside Git; the research report omits contact information.
+The following bbox covers the current outstanding coordinates with a ~5 km
+margin; recalculate it for a different review set.
+
+```sh
+WORK=$(mktemp -d)
+LEDGER=documentation/reviews/IN-AR-v3-pending-review.json
+# Set BASELINE to the retained, original AR v3 AR.db.gz (not v4).
+# The review script verifies its pinned checksum before use.
+curl --fail --location --retry 2 --progress-bar \
+  https://geonames.nga.mil/geonames/GNSData/India.zip \
+  --output "$WORK/India.zip"
+python3 -m venv "$WORK/overture-env"
+"$WORK/overture-env/bin/python" -m pip install overturemaps
+"$WORK/overture-env/bin/overturemaps" download \
+  --bbox=91.56173,26.84522,97.32614,29.30298 \
+  -f geojson --type=place -o "$WORK/ar-overture-places.geojson"
+"$WORK/overture-env/bin/python" -m pip freeze > "$WORK/overture-versions.txt"
+sha256sum "$WORK/India.zip" "$WORK/ar-overture-places.geojson"
+```
+
+The two downloads are independent. If either fails, run the matching command
+with just the successful source option. Do not interpret an unavailable or
+unrecognized dataset as zero candidates.
+
+```sh
+python3 scripts/review_arunachal_open_sources.py \
+  --ledger "$LEDGER" --baseline "$BASELINE" \
+  --gns-zip "$WORK/India.zip" \
+  --overture "$WORK/ar-overture-places.geojson" \
+  --output "$WORK/arunachal-open-sources-review.json"
+```
+
+The script verifies the v3 archive checksum, all ledger original names and
+coordinates, and the stored AR extent. It filters GNS to populated-place
+records with Latin-script labels and rejects explicit non-Indian country
+codes and Chinese language codes; Overture is context-only and excludes
+explicit foreign country addresses. It reports all candidates within 150 m
+and up to five further candidates per source within 2 km. It includes source
+IDs, coordinates, distances, name type and available administrative/source
+metadata, input SHA-256 hashes and per-source coverage counts. Country
+metadata may be absent, and state containment is not district/circle
+verification or proof of Indian spelling. Check LGD/PMGSY/Survey of India
+and the original settlement identity before authorizing any name change.
+No candidate is automatically accepted, and no database, ledger or release
+asset is modified.
+
+A synthetic parser test with the actual pinned AR baseline and all 205
+ledger rows passed (both format parsers, Chinese-language exclusion and no
+automatic approvals). Actual downloads were unavailable in the current
+execution environment, so real source coverage is not yet measured.

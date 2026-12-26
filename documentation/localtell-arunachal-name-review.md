@@ -941,3 +941,60 @@ approximate), 177 unavailable-name placeholders and 240 district repairs.
 The 205-identity research queue remains unchanged (92 pending Bhuvan,
 85 deferred unresolved and 28 approximate identities awaiting confirmation).
 No database, mapping, ledger, release asset or app logic was changed.
+
+### Actual Overture Divisions review — 2026-12-26
+
+Downloaded the same bounding box using `overturemaps download --type=division`
+instead of `--type=place`. The GeoJSON SHA-256 is
+`49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a`.
+All 205 original names and coordinates were checked against the pinned AR v3
+archive before matching. Of 3,394 features, 2,289 had country code IN;
+1,925 of those lay within the stored state extent, of which 1,896 were
+locality/neighborhood-type points. All other country codes were excluded.
+Explicit English labels were preferred; Latin primary labels were retained
+only as leads. The Overture administrative hierarchy sometimes uses Chinese
+region labels even with country code IN; these labels are not imported.
+Most Indian records in this file derive from OSM, so Overture is not
+independent confirmation of those OSM labels.
+
+| Maximum distance | Outstanding identities with a Latin or English settlement lead |
+| --- | ---: |
+| 25 m | 1 |
+| 50 m | 1 |
+| 150 m | 1 |
+| 500 m | 6 |
+| 1 km | 22 |
+| 2 km | 61 |
+
+Cumulative counts; 144 identities had no qualifying lead within 2 km.
+Six nearest leads within 500 m were added to the pending ledger, preserving
+the original identities and previous evidence. All six have already-existing
+English settlement records within 3 km.
+
+| Row | Candidate | Distance | Existing English row IDs |
+| --- | --- | ---: | --- |
+| 2333 | Khoitam | 12.44 m | 1532 |
+| 2019 | Chakzam | 196.10 m | 1465 |
+| 2102 | Socktsen | 199.24 m | 1747 |
+| 1824 | Amili | 301.10 m | 174 |
+| 2072 | Khelengteng | 372.92 m | 1673 |
+| 1588 | Kamba | 483.40 m | 677, 2220 |
+
+Khoitam (2333) is an identity conflict, not a newly verified correction.
+The Overture feature derives from OSM way 1171063881, with the exact native
+primary name and English alias Khoitam; its point lies inside the original
+stored hamlet polygon. Previous OSM review found the same way. The
+2011 Census West Kameng village roster (code 261693) and Arunachal Pradesh
+Gazette (2007 land notification) corroborate the spelling:
+https://censusindia.mha.gov.in/nada/index.php/catalog/6437/study-description
+and https://printing.arunachal.gov.in/uploads/pdf/6a2128670589f_1780557927.pdf#page=86.
+However the separate existing English Khoitam village is 989 m away, PMGSY
+identifies a Rahung habitation point 72 m away, and the nearest named SOI
+Khoitam polygon is 1,653 m away. Retain the hamlet as unresolved until the
+conflict can be checked against local or official settlement evidence.
+Do not modify the existing English Khoitam or duplicate its name by guesswork.
+
+Chakzam (2019) is an already-named settlement 196.10 m away, distinct from
+the Overture Places bridge 62.26 m away. The five candidates beyond 150 m
+are not eligible under the current distance rule. No new approvals. The
+ledger retains all 205 records; v4 mapping and release remain unchanged.

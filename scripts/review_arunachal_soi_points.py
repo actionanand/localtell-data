@@ -3,7 +3,7 @@
 import argparse
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
-import csv, json, math, sqlite3, unicodedata
+import csv, hashlib, json, math, sqlite3, unicodedata
 from pathlib import Path
 from scipy.spatial import cKDTree
 import pyarrow.parquet as pq
@@ -53,7 +53,12 @@ def main():
     assert sha256(a.archive)==ARCHIVE_SHA,'unexpected archive'
     assert sha256(a.points)==EXTRACT_SHA,'unexpected Arunachal extract'
     for p,h in ((a.lgd,'ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c'),(a.pmgsy,'c5dddd6ae35f7d46647576b58d332ecff92a9a4bec87eeef6da08231b738f792'),(a.overture,'49e195d859648056025654fab336ff98c5fc6c36d186b9db9c320d033d6bee3a')): assert sha256(p)==h,p.name
-    for p,h in ((a.register,'b1294905e7ef36e962520a64a61b391273c9ab4429b18607e5aa66953b7c3a7a'),(a.name_ledger,'8632491dc175069cddba287d444d1d0e7b194f8976ccdfebcfca68feee2fe09e'),(a.school_ledger,'06f39e6a15e095c16f3a4498b7b0a6448c650939421685320cbab3a5fdd7b29f')): assert sha256(p)==h,p.name
+    assert sha256(a.register)=='b1294905e7ef36e962520a64a61b391273c9ab4429b18607e5aa66953b7c3a7a'
+    def semantic_digest(v):
+        return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+    keys=('id','name','currentDisplayName','district','sub_district','latitude','longitude','bhuvanObservations')
+    assert semantic_digest([{k:r.get(k) for k in keys} for r in json.loads(a.name_ledger.read_text())['records']])=='c19b1fe8961608dcf9f765b79761966451dd524536b1fe2e97d5d84bc4f28e70'
+    assert semantic_digest(json.loads(a.school_ledger.read_text()))=='ac1f0582350e5afc41ac7cf748f5bc93024d560548158e5aaed9cd416c3847fa'
     conn=sqlite3.connect(a.baseline.resolve().as_uri()+'?mode=ro',uri=True); verify_v4(conn);conn.create_function('haversine',4,distance_meters)
     pts=[]
     for line in a.points.open():

@@ -12,7 +12,11 @@ The current conservative v5 review candidate has **2,786 place records**:
 **173 administrative-area fallbacks** across 21 districts. There are zero
 `Locality name unavailable` labels. All 205 original unresolved identities
 remain in the research ledger. All 2,563 settlement coordinate regression
-checks passed. This is not a published v5 release.
+checks passed. This is not a published v5 release. The downloaded live manifest
+was checked on 27 December 2026: AR is still **version 3**. A local v4
+intermediate was independently rebuilt from the pinned v3 archive in WSL2
+and passed 499/499 coordinate regressions; it is not a published release.
+Use that local v4 candidate as the enrichment baseline, not the live v3 asset.
 
 - [All 173 administrative-area coordinates, grouped by district](localtell-arunachal-administrative-fallbacks.md)
 - [Machine-readable coordinate register (CSV)](reviews/IN-AR-administrative-area-fallbacks.csv)
@@ -448,7 +452,7 @@ as `Approximate nearby: Daba Gamlin`, replacing the v4 placeholder
 the original settlement identity; all 205 historical unresolved records
 remain in the original ledger. The `currentDisplayName` field in the new
 evidence report comes from that historical ledger and can differ from the
-v4 published placeholder. Examples of conflicts include Chulyu versus
+local v4 candidate placeholder. Examples of conflicts include Chulyu versus
 Khompu Nyoli and Sime versus Aohali; do not silently overwrite these.
 
 ### Verified conservative review database
@@ -596,8 +600,7 @@ identities are retained. A count of records is not a count of unique
 verified settlements across all source registers. The 12 new TRAI
 nearby-reference leads should be considered manually, not automatically
 assigned names. Source rights, independent corroboration and final
-coverage/accuracy review still gate a production v5 release. Existing
-v4 release and prior evidence remain intact.
+coverage/accuracy review still gate a production v5 release. The live AR v3 release, local v4 candidate and prior evidence remain intact.
 
 
 ## Targeted placeholder display review (27 December 2026)
@@ -704,8 +707,8 @@ python3 scripts/stage_arunachal_placeholder_labels.py \\
 The output directory must not exist. This is still a review-only
 database and does not produce a release asset. Before v5 publication,
 check all derived-source rights and validate any client display changes.
-Published v4, all previous ledgers and the original unresolved identity
-register remain intact. Continue trying to identify original settlement
+Published v3, the local v4 candidate, all previous ledgers and the original
+unresolved identity register remain intact. Continue trying to identify original settlement
 names, prioritizing the held source conflicts and the area fallback rows.
 Do not delete an original record, invent a village name, or silently
 convert administrative area fallback to an exact settlement label.

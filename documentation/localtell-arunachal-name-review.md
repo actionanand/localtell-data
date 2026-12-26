@@ -210,3 +210,51 @@ rather than manually inserting commas. No map screenshots or map-derived
 geometry are imported or distributed here. The existing release gate and
 name evidence rules remain unchanged; no review candidate is promoted to
 the approved mapping and no release assets are generated.
+
+## Sixth pass: LGD corroboration and explicitly approximate nearby labels
+
+LGD snapshot: https://ramseraph.github.io/opendata/lgd/ (observed 2026-12-08).
+Attribution: Local Government Directory, Government of India; archive maintained
+by ramseraph. The village roster Parquet SHA-256 is
+`ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c`.
+The roster contains 5,491 Arunachal Pradesh villages in 27 districts, but
+does not contain coordinates. Of 205 remaining rows, 41 have PMGSY candidates
+within 150 m; 30 have a matching LGD village name and district (including four
+rows with multiple such matches). These counts are not exact identity matches.
+
+The user approved four explicitly approximate nearby labels:
+
+| Row | Display label | LGD code | PMGSY distance | Additional evidence |
+| --- | --- | --- | --- | --- |
+| 1845 | Approximate nearby: Tapo | 263679 | 27 m | Bharatmaps marker ~30 m |
+| 2011 | Approximate nearby: Lebri | 263286 | 24 m | Bharatmaps marker ~77 m |
+| 2050 | Approximate nearby: Tagur | 263429 | 32 m | Bharatmaps marker ~133 m |
+| 1937 | Approximate nearby: Dasi | 263061 | 75 m | SOI named polygon 20 m away |
+
+The marker distances are computed from recorded pointer geohashes; the SOI
+distance is from the reviewed polygon report, not a new polygon calculation
+by the apply script. LGD district and subdistrict must match the reviewed
+row (case, spaces and punctuation normalized), and the script recomputes
+PMGSY and Bharatmaps distances from the stored coordinates. The script
+rejects an unqualified display name, conflicting source names or administrative
+identities, and an existing nearby English record with the same name.
+The underlying original settlement identity is still unverified for these four
+records. Keep the explicit approximate wording as part of the name; it does
+not imply exact settlement identity or change the coordinate, geometry or
+resolution method. Lelung and Bogne remain withheld pending further review.
+
+Expected review summary: 45 English display-name changes (41 previously
+reviewed names plus four approximate labels), 201 remaining non-Latin rows,
+205 outstanding exact identities including the four approximate labels,
+240 previously reviewed district corrections, and releaseReady=false.
+The original published AR v3 archive remains unchanged. Geographic validation
+and the 28 unit tests passed. No release assets were generated.
+
+Re-run the review with a fresh output directory:
+
+```sh
+python3 scripts/apply_arunachal_review.py \
+  --release-dir "$BASE" \
+  --mapping config/name-corrections/IN-AR-v3-review.json \
+  --output-dir "$AUDIT/arunachal-review-lgd"
+```

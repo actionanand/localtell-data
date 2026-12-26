@@ -22,7 +22,10 @@ The subsequent conservative enrichment and placeholder-display candidate has
 **173 administrative-area fallbacks** across 21 districts (zero unavailable-name
 placeholders). The original 205 exact identities remain unresolved. None of
 these area labels asserts an exact village name. The review-only v5 candidate
-is not published; v4 and all earlier evidence are unchanged.
+is not published. A fresh download of the live manifest on 27 December 2026
+confirmed AR remains **version 3**; the local intermediate v4 candidate
+was rebuilt in WSL2 and passed all 499 coordinate regression checks. The v4
+candidate has not been uploaded. All earlier evidence is unchanged.
 
 - [Complete administrative-area coordinate register](localtell-arunachal-administrative-fallbacks.md)
 - [CSV of all 173 original coordinates and boundary IDs](reviews/IN-AR-administrative-area-fallbacks.csv)

@@ -5,6 +5,20 @@ This is a **data-only, non-release experiment**, based on the tested v4
 candidate. It is not a v5 release. The previous name-correction branch and
 its outstanding 205-identity ledger are unchanged.
 
+## Latest review checkpoint (27 December 2026)
+
+The current conservative v5 review candidate has **2,786 place records**:
+2,581 ordinary named records, 32 explicitly approximate nearby labels and
+**173 administrative-area fallbacks** across 21 districts. There are zero
+`Locality name unavailable` labels. All 205 original unresolved identities
+remain in the research ledger. All 2,563 settlement coordinate regression
+checks passed. This is not a published v5 release.
+
+- [All 173 administrative-area coordinates, grouped by district](localtell-arunachal-administrative-fallbacks.md)
+- [Machine-readable coordinate register (CSV)](reviews/IN-AR-administrative-area-fallbacks.csv)
+- [Complete data-source inventory, download links, fingerprints and verification procedure](localtell-arunachal-data-sources.md)
+
+
 ## Sources and method
 
 * PMGSY Rural Connectivity Datasets, Ministry of Rural Development (2022),

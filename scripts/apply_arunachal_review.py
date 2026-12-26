@@ -122,7 +122,8 @@ def apply(before, after, mapping):
                     (classify(prefix) or {}).get("kind") == "native-only" and
                     source.get("confirmedName") == name,
                     f"Protected mixed-script name: {rid}")
-        elif source.get("method") in ("reviewed-approximate-nearby", "reviewed-approximate-admin-conflict"):
+        elif source.get("method") in ("reviewed-approximate-nearby", "reviewed-approximate-admin-conflict",
+                                     "reviewed-approximate-panchayat-context"):
             # This is a display label for a nearby registered settlement, not
             # an assertion that the original feature has that exact name.
             nearby = source["nearbyName"]
@@ -143,6 +144,14 @@ def apply(before, after, mapping):
                         f"Invalid explicit administrative conflict: {rid}")
                 if not district_matches:
                     label += f" ({lgd['district']})"
+            elif source["method"] == "reviewed-approximate-panchayat-context":
+                # A school label establishes context only. Allow the explicitly
+                # approved Aguli record, without inventing a second village point.
+                require(rid == 1969 and nearby == "Aguli" and
+                        district_matches and normalized_admin(row["sub_district"]) ==
+                        normalized_admin(lgd["subdistrict"] + " Circle") and
+                        source.get("userApprovedApproximateContext") is True,
+                        f"Invalid explicit panchayat context: {rid}")
             else:
                 require(district_matches and circle_matches,
                         f"Unverified approximate nearby evidence: {rid}")
@@ -157,7 +166,19 @@ def apply(before, after, mapping):
                     source["identityNote"].strip() and source["exactIdentityVerified"] is False,
                     f"Unverified approximate nearby evidence: {rid}")
             corroboration = source["additionalEvidence"]
-            if corroboration["kind"] == "bharatmaps-marker":
+            if source["method"] == "reviewed-approximate-panchayat-context":
+                require(corroboration["kind"] == "panchayat-and-bhuvan-school-context" and
+                        corroboration["reference"] == "https://dibangvalley.nic.in/mipi-anini-alinye-panchayat/" and
+                        corroboration["schoolReference"] == "https://dibangvalley.nic.in/public-utility-category/schools/" and
+                        corroboration["mapReference"] == "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php" and
+                        corroboration["panchayat"] == "Matoli" and
+                        corroboration["schoolLabel"] == "Government 4 School Matoli" and
+                        corroboration["villageName"] == nearby and
+                        lgd["villageCode"] == "265950" and pm["HAB_ID"] == "15852" and
+                        pm["distance_metres"] <= 25 and
+                        corroboration["villageLocationVerified"] is False,
+                        f"Invalid contextual nearby evidence: {rid}")
+            elif corroboration["kind"] == "bharatmaps-marker":
                 require(corroboration["reference"] == "https://bharatmaps.gov.in/BharatMapsMVC/Home/Map" and
                         corroboration["name"] == nearby and
                         metres(row["latitude"], row["longitude"],
@@ -181,6 +202,8 @@ def apply(before, after, mapping):
                                 "exactIdentityVerified": False})
             if conflict is not None:
                 approximate[-1]["administrativeConflict"] = conflict
+            if source["method"] == "reviewed-approximate-panchayat-context":
+                approximate[-1]["contextOnly"] = True
         elif source.get("method") == "reviewed-indian-name":
             # The external evidence is manually reviewed, never inferred merely
             # from the nearest reference point. Recheck row and evidence identity.

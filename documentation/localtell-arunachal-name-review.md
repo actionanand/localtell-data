@@ -15,7 +15,21 @@ stored Indian state, district and matching circle polygons to contain the point.
 Existing English locality names, state extent, other geometry, and pack metadata
 must remain unchanged. This is not a change to the published state boundary.
 
-## Current checkpoint (2026-12-26)
+## Latest v5 review checkpoint (2026-12-27)
+
+The subsequent conservative enrichment and placeholder-display candidate has
+2,786 records: 2,581 ordinary named, 32 approximate nearby labels and
+**173 administrative-area fallbacks** across 21 districts (zero unavailable-name
+placeholders). The original 205 exact identities remain unresolved. None of
+these area labels asserts an exact village name. The review-only v5 candidate
+is not published; v4 and all earlier evidence are unchanged.
+
+- [Complete administrative-area coordinate register](localtell-arunachal-administrative-fallbacks.md)
+- [CSV of all 173 original coordinates and boundary IDs](reviews/IN-AR-administrative-area-fallbacks.csv)
+- [Sources, actual download locations, reference maps and checksums](localtell-arunachal-data-sources.md)
+- [Latest geographic enrichment and validation history](localtell-arunachal-geographic-enrichment.md)
+
+## Historical v4 preparation checkpoint (2026-12-26)
 
 This section supersedes the historical pass counts below.
 

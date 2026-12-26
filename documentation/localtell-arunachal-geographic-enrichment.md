@@ -584,3 +584,114 @@ nearby-reference leads should be considered manually, not automatically
 assigned names. Source rights, independent corroboration and final
 coverage/accuracy review still gate a production v5 release. Existing
 v4 release and prior evidence remain intact.
+
+
+## Targeted placeholder display review (27 December 2026)
+
+The expanded 2,786-place review database contained 176
+`Locality name unavailable` rows and 29 prior approximate labels.
+This pass specifically reviews all 176 placeholder rows without changing
+the 2,581 ordinary named records or the 29 earlier approximate labels.
+Every placeholder coordinate was checked against the stored geometry:
+all 176 lie inside one matching state, one matching district and one
+matching level-6 administrative polygon. No existing named settlement
+in the candidate with the same district and circle is within 150 m;
+26 are within 1 km, 47 more are within 3 km, and 103 have none within
+3 km. Do not expand the 150 m reference threshold just to add names.
+
+### Further evidence
+
+The UDISE+ third-party school-coordinate mirror was downloaded and
+checked in the review workspace (about 156 MiB compressed). The source
+is [india-school-coordinates v1.0](https://github.com/DavidChristopherNelson/india-school-coordinates/releases/download/v1.0/schools_india_with_coords.csv.gz),
+archive SHA-256
+`2b9bf4940da8f1a376c8a01f6f3c697ee0acb386eec24af6c9a90e07bea2b6fc`,
+matching the earlier reported archive. Out of 4,266 Arunachal school
+rows, 2,759 are operational/rural, 2,724 include a village code and name,
+and 2,720 also have usable coordinates inside this pass's bounding box
+(26.5–29.6 N, 91–97.6 E). School coordinates are not village centres.
+Use only as context; source independence and redistribution permissions
+are not assumed. No raw school archive, school locations or identifiers
+are committed.
+
+For the 176 targets, the overlapping 150 m lead counts were: SOI 14,
+PMGSY 12, TRAI 6, school 5 and named Overture 1. Existing GeoNames review
+had no nearby original-identity leads. The five school-reference cases
+are records 1518, 1722, 1743, 2037 and 2042. Hold circle conflicts,
+competing village names and insufficient single-source leads. In
+particular, Jigaon's LGD circle differs from the stored circle (1518);
+1743 and 2037 have multiple different named references, and the nearby
+school for 2042 is insufficient to determine the settlement identity.
+The original 205 unresolved identities remain in the original ledger.
+
+Three placeholders have a sufficiently corroborated **approximate**
+named-vicinity label (not an exact name of the original feature):
+
+| Record | Label | Primary reference distance | Context |
+| --- | --- | ---: | --- |
+| 1722 | Approximate nearby: Talomriktak | 25.85 m (school) | LGD 262978, prior Bhuvan address, PMGSY same name at 448.48 m, [Arunachal state planning order confirms name and Taliha circle](https://www.arunachalplan.gov.in/wp-content/uploads/2026/03/Horticulture-Order-for-additional-allocation-of-Rs.-55.00-lakh-during-CFY-2025-26.pdf); not a settlement-centre distance |
+| 1879 | Approximate nearby: Tamen | 105.97 m (SOI) | LGD 265022, Bhuvan address, PMGSY 175.80 m and school 174.17 m support name as context outside threshold |
+| 2012 | Approximate nearby: Jibaying | 85.22 m (PMGSY) | LGD 262826, SOI similar spelling JIBA-AYING 216.25 m away in same circle, context only |
+
+The primary matching reference is within 150 m and in the same current
+administrative polygon; farther same-name or variant references are
+context only, never treated as within the threshold. No exact original
+identity is asserted. Other possible names are held where independent
+coordinate confirmation, matching LGD identity, or conflicting-name
+resolution is lacking. The evidence report includes the source decision
+and references for every original placeholder.
+
+### Administrative display fallback
+
+For the remaining 173 records, use the verified unique circle name
+prefixed by `Administrative area: `. Example: record 19 now displays
+`Administrative area: Etalin Circle`, not a claimed settlement name.
+The name field is used for backwards compatibility, while coordinates,
+place type, district, circle, state, ID, all geometry, spatial indexes,
+lookup priority and existing labels remain unchanged. Consequently older
+clients can still show a settlement type alongside the explicitly marked
+administrative area; it is an area-level fallback, not a village identity.
+Avoid treating these labels as confirmed settlements in future enrichment.
+A future client can render the prefix separately if desired.
+
+| Display-name category | Before this pass | After this pass |
+| --- | ---: | ---: |
+| Ordinary named records (not all independently verified) | 2,581 | 2,581 |
+| Approximate nearby name | 29 | 32 |
+| Administrative area fallback | 0 | 173 |
+| Locality name unavailable | 176 | 0 |
+| Total | 2,786 | 2,786 |
+
+The new non-release review database passed schema-v3 validation, SQLite
+integrity, RTree integrity, preservation of all 380 geometry rows, and
+all 2,563 settlement coordinate regressions (same returned ID and
+method). All 176 target coordinates return their own new display
+label. All 176 changed rows were former placeholders; no existing
+named record was changed. No non-Latin-script letters remain in the
+place names. The 205 original identities remain unresolved and recorded:
+this pass improves the display, not exact settlement identity accuracy.
+
+- [Per-record placeholder display mapping](reviews/IN-AR-placeholder-label-review.json)
+- [Candidate verification report](reviews/IN-AR-placeholder-label-candidate.json)
+- `scripts/review_arunachal_placeholder_labels.py` (pinned source review)
+- `scripts/stage_arunachal_placeholder_labels.py` (pinned mapping and prior DB)
+
+Rebuild the verified display candidate without downloading the source
+archives again by using the prior staged 2,786-place candidate and
+the committed mapping:
+
+```bash
+python3 scripts/stage_arunachal_placeholder_labels.py \\
+  --candidate "$PREVIOUS_REVIEW_DB" \\
+  --mapping documentation/reviews/IN-AR-placeholder-label-review.json \\
+  --output-dir "$REVIEW_OUTPUT"
+```
+
+The output directory must not exist. This is still a review-only
+database and does not produce a release asset. Before v5 publication,
+check all derived-source rights and validate any client display changes.
+Published v4, all previous ledgers and the original unresolved identity
+register remain intact. Continue trying to identify original settlement
+names, prioritizing the held source conflicts and the area fallback rows.
+Do not delete an original record, invent a village name, or silently
+convert administrative area fallback to an exact settlement label.

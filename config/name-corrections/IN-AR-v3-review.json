@@ -6032,6 +6032,638 @@
           "villageLocationVerified": false
         }
       }
+    },
+    {
+      "original": {
+        "id": 1464,
+        "name": "浦当",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Nafra EAC",
+        "district": "Bichom",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.4511886,
+        "longitude": 92.446352
+      },
+      "name": "Approximate nearby: Bulu",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Bulu",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "Bichom",
+          "originalSubdistrict": "Nafra EAC",
+          "lgdDistrict": "Bichom",
+          "lgdSubdistrict": "Nafra Adc",
+          "bhuvanDistrict": "Bichom",
+          "bhuvanSubdistrict": "Nafra"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "261736",
+          "villageName": "Bulu",
+          "stateCode": "12",
+          "district": "Bichom",
+          "subdistrict": "Nafra Adc"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "185331",
+          "HAB_NAME": "Bulu",
+          "lat": 27.4511389,
+          "lon": 92.4463928,
+          "distance_metres": 7
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Bulu",
+          "district": "Bichom",
+          "subdistrict": "Nafra",
+          "queryLat": 27.4511886,
+          "queryLon": 92.446352,
+          "screenshot": "1464-bhuvan-review.png",
+          "screenshotSha256": "9083ed5ab4ad96b64c809c12d8c9ced855dbdab1553fa563ca5ed09a2d819872",
+          "villageLocationVerified": false,
+          "reviewNotes": "Reverse address Bulu on unnamed road; no settlement coordinate or distance established. Hybrid shows buildings but no readable name."
+        },
+        "userApprovedCircleDifference": true
+      }
+    },
+    {
+      "original": {
+        "id": 1780,
+        "name": "吴旁",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Toru Circle",
+        "district": "Papum Pare",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.2215424,
+        "longitude": 93.5914318
+      },
+      "name": "Approximate nearby: Balapu II",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Balapu II",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "Papum Pare",
+          "originalSubdistrict": "Toru Circle",
+          "lgdDistrict": "Papum Pare",
+          "lgdSubdistrict": "Sagalee Adc",
+          "bhuvanDistrict": "Papum Pare",
+          "bhuvanSubdistrict": "Sagalee"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "262581",
+          "villageName": "Balapu -Ii",
+          "stateCode": "12",
+          "district": "Papum Pare",
+          "subdistrict": "Sagalee Adc"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1334926",
+          "HAB_NAME": "Balapu II",
+          "lat": 27.2217723943975,
+          "lon": 93.5915556277886,
+          "distance_metres": 28
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Balapu 2",
+          "district": "Papum Pare",
+          "subdistrict": "Sagalee",
+          "queryLat": 27.2215424,
+          "queryLon": 93.5914318,
+          "screenshot": "1780-bhuvan-review.png",
+          "screenshotSha256": "fee33e68e27e4936fd30eeabfcd9876e5ab467b3f0955250f9365f255ca860b7",
+          "villageLocationVerified": false,
+          "reviewNotes": "Reverse lookup reports Health Centre 75 m from clicked point and Balapu 2 address on Trans Arunachal Highway. Sagalee differs from input Toru Circle. Hybrid shows buildings near marker; Map Base Admin partly failed. No independently located settlement coordinate or distance; landmark does not establish exact identity."
+        },
+        "userApprovedCircleDifference": true
+      }
+    },
+    {
+      "original": {
+        "id": 1553,
+        "name": "元吉",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Seppa HQ",
+        "district": "East Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.362487,
+        "longitude": 93.0263653
+      },
+      "name": "Approximate nearby: Rang",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Rang",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "East Kameng",
+          "originalSubdistrict": "Seppa HQ",
+          "lgdDistrict": "East Kameng",
+          "lgdSubdistrict": "Seppa Hq",
+          "bhuvanDistrict": "East Kameng",
+          "bhuvanSubdistrict": "Seppa"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "262015",
+          "villageName": "Rang",
+          "stateCode": "12",
+          "district": "East Kameng",
+          "subdistrict": "Seppa Hq"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "909003",
+          "HAB_NAME": "Rang",
+          "lat": 27.362356,
+          "lon": 93.025946,
+          "distance_metres": 44
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Rang",
+          "district": "East Kameng",
+          "subdistrict": "Seppa",
+          "queryLat": 27.362487,
+          "queryLon": 93.0263653,
+          "screenshot": "1553-bhuvan-review.png",
+          "screenshotSha256": "1d4d678427c9a7c2b72ebbb895f86faa380dea97da59ffc042b81c39ac016c40",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan reports the school 193 m from clicked point and Rang address. Maps of India lists Rang village and gram panchayat with a rounded reference about 443 m from input; local equirectangular calculation. Precision and exact identity uncertain; Hybrid tiles failed."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1607,
+        "name": "白则林",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kalaktang ADC",
+        "district": "West Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.0543201,
+        "longitude": 92.1480119
+      },
+      "name": "Approximate nearby: Betchilling",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Betchilling",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "West Kameng",
+          "originalSubdistrict": "Kalaktang ADC",
+          "lgdDistrict": "West Kameng",
+          "lgdSubdistrict": "Kalaktang Adc",
+          "bhuvanDistrict": "West Kameng",
+          "bhuvanSubdistrict": "Kalaktang"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "261755",
+          "villageName": "Betchilling",
+          "stateCode": "12",
+          "district": "West Kameng",
+          "subdistrict": "Kalaktang Adc"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "127393",
+          "HAB_NAME": "Betchilling",
+          "lat": 27.0545825,
+          "lon": 92.1476689,
+          "distance_metres": 45
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Betchilling",
+          "district": "West Kameng",
+          "subdistrict": "Kalaktang",
+          "queryLat": 27.0543201,
+          "queryLon": 92.1480119,
+          "screenshot": "1607-bhuvan-review.png",
+          "screenshotSha256": "45a092773268d261e3cfc926bb61bf62bcb2c10175f29bebcda7c23a4f0d99d9",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan reverse lookup gives Betchilling address on an unnamed road; Hybrid shows a cluster of buildings at marker but Base Admin does not label it. Maps of India lists Betchilling village and gram panchayat with rounded reference about 2764 m from input using local equirectangular calculation. Reference precision and settlement extent are uncertain; exact identity is not established."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1693,
+        "name": "马尼堆",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Thembang Circle",
+        "district": "West Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.3583409,
+        "longitude": 92.4152633
+      },
+      "name": "Approximate nearby: Lachong",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Lachong",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "West Kameng",
+          "originalSubdistrict": "Thembang Circle",
+          "lgdDistrict": "West Kameng",
+          "lgdSubdistrict": "Thembang Circle",
+          "bhuvanDistrict": "West Kameng",
+          "bhuvanSubdistrict": "Thembang"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "261702",
+          "villageName": "Lachong",
+          "stateCode": "12",
+          "district": "West Kameng",
+          "subdistrict": "Thembang Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "611740",
+          "HAB_NAME": "Lachong",
+          "lat": 27.358056,
+          "lon": 92.414722,
+          "distance_metres": 62
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Lachong",
+          "district": "West Kameng",
+          "subdistrict": "Thembang",
+          "queryLat": 27.3583409,
+          "queryLon": 92.4152633,
+          "screenshot": "1693-bhuvan-review.png",
+          "screenshotSha256": "db31f22cbab308c1c3d9fe72f542a022e8f589f571f742b5e135dfc3f4f6cb14",
+          "villageLocationVerified": false,
+          "reviewNotes": "Reverse lookup returns Lachong address without a located settlement point or distance. Hybrid shows buildings at marker; Map and Base Admin show no settlement label. Exact identity remains uncertain."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1797,
+        "name": "苏",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Yazali Circle",
+        "district": "Keyi Panyor",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.3624737,
+        "longitude": 93.7728283
+      },
+      "name": "Approximate nearby: Khompu Nyoli",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Khompu Nyoli",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "Keyi Panyor",
+          "originalSubdistrict": "Yazali Circle",
+          "lgdDistrict": "Keyi Panyor",
+          "lgdSubdistrict": "Yazali Circle",
+          "bhuvanDistrict": "Keyi Panyor",
+          "bhuvanSubdistrict": "Yazali"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "264909",
+          "villageName": "Khompu Nyoli",
+          "stateCode": "12",
+          "district": "Keyi Panyor",
+          "subdistrict": "Yazali Circle"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1336802",
+          "HAB_NAME": "Khompu Nyoli",
+          "lat": 27.362639,
+          "lon": 93.773513,
+          "distance_metres": 70
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Khompu Nyoli",
+          "district": "Keyi Panyor",
+          "subdistrict": "Yazali",
+          "queryLat": 27.3624737,
+          "queryLon": 93.7728283,
+          "screenshot": "1797-bhuvan-review.png",
+          "screenshotSha256": "ef2d519c7e46f6e2d90b1ddef08e12fa222ed29f36724fb4c7d55685b5aadef3",
+          "villageLocationVerified": false,
+          "reviewNotes": "Reverse lookup gives Khompu Nyoli address on Chulyu Road and school 150 m from clicked point. Map labels Community Hall but no village name at marker. Hybrid shows buildings at marker. School does not establish settlement identity; settlement coordinate and distance unknown."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1663,
+        "name": "新地卡",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Dambuk ADC",
+        "district": "Lower Dibang Valley",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.2650727,
+        "longitude": 95.6477966
+      },
+      "name": "Approximate nearby: Tetong",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Tetong",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "Lower Dibang Valley",
+          "originalSubdistrict": "Dambuk ADC",
+          "lgdDistrict": "Lower Dibang Valley",
+          "lgdSubdistrict": "Dambuk Adc",
+          "bhuvanDistrict": "Lower Dibang Valley",
+          "bhuvanSubdistrict": "Dambuk"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "266314",
+          "villageName": "Tetong",
+          "stateCode": "12",
+          "district": "Lower Dibang Valley",
+          "subdistrict": "Dambuk Adc"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1336876",
+          "HAB_NAME": "Tetong",
+          "lat": 28.264239,
+          "lon": 95.647501,
+          "distance_metres": 97
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Tetong",
+          "district": "Lower Dibang Valley",
+          "subdistrict": "Dambuk",
+          "queryLat": 28.2650727,
+          "queryLon": 95.6477966,
+          "screenshot": "1663-bhuvan-review.png",
+          "screenshotSha256": "4e54cf969fa5815fd7c10501be3d79a19bab19190a82485861df6724f38b2766",
+          "villageLocationVerified": false,
+          "reviewNotes": "Office 360 m from clicked point; Tetong is its address. Hybrid shows buildings; Map tiles blank. Settlement identity and coordinates unestablished."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1779,
+        "name": "科提普",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sagalee ADC",
+        "district": "Papum Pare",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.2348772,
+        "longitude": 93.431876
+      },
+      "name": "Approximate nearby: Gotopu I",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Gotopu I",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "Papum Pare",
+          "originalSubdistrict": "Sagalee ADC",
+          "lgdDistrict": "Papum Pare",
+          "lgdSubdistrict": "Sagalee Adc",
+          "bhuvanDistrict": "Papum Pare",
+          "bhuvanSubdistrict": "Sagalee"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "262610",
+          "villageName": "Gotopu -I",
+          "stateCode": "12",
+          "district": "Papum Pare",
+          "subdistrict": "Sagalee Adc"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1412091",
+          "HAB_NAME": "Gotupu-I",
+          "lat": 27.2349945587734,
+          "lon": 93.4329153769113,
+          "distance_metres": 104
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Gotopu 1",
+          "district": "Papum Pare",
+          "subdistrict": "Sagalee",
+          "queryLat": 27.2348772,
+          "queryLon": 93.431876,
+          "screenshot": "1779-bhuvan-review.png",
+          "screenshotSha256": "47daf77a19218861721634cce37bbc537416ab731a7f3a2e7602faa16cde5860",
+          "villageLocationVerified": false,
+          "reviewNotes": "Reverse lookup returned Gotopu 1 address on Trans Arunachal Highway without a POI or independently located settlement point. Hybrid shows road works and buildings near marker; Map Base Admin shows an unlabeled polygon with some failed tiles. Exact identity and settlement distance remain unknown."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1458,
+        "name": "阿米里",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kronli (Arzoo circle)",
+        "district": "Dibang Valley",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.3999197,
+        "longitude": 95.9040857
+      },
+      "name": "Approximate nearby: Awali (132 Km)",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Awali (132 Km)",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "Dibang Valley",
+          "originalSubdistrict": "Kronli (Arzoo circle)",
+          "lgdDistrict": "Dibang Valley",
+          "lgdSubdistrict": "Kronli (Arzoo Circle)",
+          "bhuvanDistrict": "Dibang Valley",
+          "bhuvanSubdistrict": "Kronli Arzoo Circle"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "266047",
+          "villageName": "Awali (132 Km)",
+          "stateCode": "12",
+          "district": "Dibang Valley",
+          "subdistrict": "Kronli (Arzoo Circle)"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "1335994",
+          "HAB_NAME": "Awali",
+          "lat": 28.400479,
+          "lon": 95.903045,
+          "distance_metres": 119
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Awali",
+          "district": "Dibang Valley",
+          "subdistrict": "Kronli Arzoo Circle",
+          "queryLat": 28.3999197,
+          "queryLon": 95.9040857,
+          "screenshot": "1458-bhuvan-review.png",
+          "screenshotSha256": "3e5781463ecf874cc5d1e4c3daf99c5cbc9b5b2737952985d98b1f548031f143",
+          "villageLocationVerified": false,
+          "reviewNotes": "Reverse address Awali; village listed in circle but no location or distance established. Highway and buildings provide context only."
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1533,
+        "name": "绒囊堆错",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Rupa SDO",
+        "district": "West Kameng",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.2121851,
+        "longitude": 92.3053865
+      },
+      "name": "Approximate nearby: Mukuthing",
+      "source": {
+        "method": "reviewed-approximate-bhuvan-address",
+        "reference": "https://ramseraph.github.io/opendata/lgd/",
+        "nearbyName": "Mukuthing",
+        "exactIdentityVerified": false,
+        "userApprovedApproximateAddress": true,
+        "identityNote": "Explicitly approved approximate label: Bhuvan reverse address, LGD name, and PMGSY location corroborate a nearby registered village. Bhuvan does not establish an independent village point or exact original feature identity.",
+        "administrativeReview": {
+          "originalDistrict": "West Kameng",
+          "originalSubdistrict": "Rupa SDO",
+          "lgdDistrict": "West Kameng",
+          "lgdSubdistrict": "Rupa Sdo",
+          "bhuvanDistrict": "West Kameng",
+          "bhuvanSubdistrict": "Rupa"
+        },
+        "lgd": {
+          "reference": "https://ramseraph.github.io/opendata/lgd/",
+          "sha256": "ca1bdce689c60c251a34f59e7a52c53098552d16ce57239a47e8a63a05dd018c",
+          "observedOn": "2026-12-08",
+          "villageCode": "261790",
+          "villageName": "Mukuthing",
+          "stateCode": "12",
+          "district": "West Kameng",
+          "subdistrict": "Rupa Sdo"
+        },
+        "pmgsyCorroboration": {
+          "reference": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/ArunachalPradesh.zip",
+          "datasetGitBlob": "a7639d86e0c647894d6ee1694817fce264c6635b",
+          "HAB_ID": "722487",
+          "HAB_NAME": "Mukhuthing",
+          "lat": 27.2111886,
+          "lon": 92.3044228,
+          "distance_metres": 146
+        },
+        "additionalEvidence": {
+          "kind": "bhuvan-reverse-address",
+          "reference": "https://bhuvan-app1.nrsc.gov.in/bhuvan2d/bhuvan/bhuvan2d.php",
+          "addressName": "Mukuthing",
+          "district": "West Kameng",
+          "subdistrict": "Rupa",
+          "queryLat": 27.2121851,
+          "queryLon": 92.3053865,
+          "screenshot": "1533-bhuvan-review.png",
+          "screenshotSha256": "08a03dc6ce8132925905d237731305991d7640e7c5138b3a15061251e646a5c2",
+          "villageLocationVerified": false,
+          "reviewNotes": "Bhuvan address spells Mukhuthing. Hybrid shows buildings by road. Maps of India lists Mukuthing village and gram panchayat with rounded reference 1587 m from input; exact settlement identity remains uncertain."
+        }
+      }
     }
   ]
 }

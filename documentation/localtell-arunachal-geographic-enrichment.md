@@ -90,18 +90,18 @@ WORK=$(mktemp -d)
 python3 -m venv "$WORK/env"
 "$WORK/env/bin/python" -m pip install pyarrow scipy
 
-curl --fail --location --retry 2 \\
-  https://raw.githubusercontent.com/datameet/pmgsy-geosadak/master/data/Habitation/ArunachalPradesh.zip \\
+curl --fail --location --retry 2 \
+  https://raw.githubusercontent.com/datameet/pmgsy-geosadak/master/data/Habitation/ArunachalPradesh.zip \
   -o "$WORK/ArunachalPradesh.zip"
-curl --fail --location --retry 2 \\
-  https://ramseraph.github.io/opendata/lgd/data/villages.ca1bdce689c60c25.parquet \\
+curl --fail --location --retry 2 \
+  https://ramseraph.github.io/opendata/lgd/data/villages.ca1bdce689c60c25.parquet \
   -o "$WORK/villages.parquet"
 
-"$WORK/env/bin/python" scripts/enrich_arunachal_habitations.py \\
-  --v4-archive "$V4_ARCHIVE" \\
-  --pmgsy-zip "$WORK/ArunachalPradesh.zip" \\
-  --lgd-parquet "$WORK/villages.parquet" \\
-  --overture "$OVERTURE" \\
+"$WORK/env/bin/python" scripts/enrich_arunachal_habitations.py \
+  --v4-archive "$V4_ARCHIVE" \
+  --pmgsy-zip "$WORK/ArunachalPradesh.zip" \
+  --lgd-parquet "$WORK/villages.parquet" \
+  --overture "$OVERTURE" \
   --output-dir "$WORK/experiment"
 
 jq 'del(.additions)' "$WORK/experiment/enrichment-report.json"

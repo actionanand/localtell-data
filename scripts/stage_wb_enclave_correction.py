@@ -20,6 +20,7 @@ from shapely.ops import split, unary_union
 
 from apply_india_name_corrections import read_db, require, integrity, verify_unchanged
 from audit_india_names import COLUMNS
+from check_india_name_lookup import WB_POINTS, lookup
 from state_tools import sha256, gzip_deterministic, gzip_matches
 from test_locality_lookup import contains, parse_ring
 
@@ -213,7 +214,10 @@ def main():
             row=item["original"]
             result=subprocess.check_output([sys.executable,str(Path(__file__).with_name("test_locality_lookup.py")),str(db),"--lat",str(row["latitude"]),"--lon",str(row["longitude"])],text=True)
             require(result.strip()=="resolution_method: outside_pack","Enclave lookup failed")
-        print("[85%] Geographic validation passed; packaging QA candidate",flush=True)
+        checks = [(str(c["original"]["id"]), c["original"]["latitude"], c["original"]["longitude"]) for c in m["changes"]] + WB_POINTS
+        for label, lat, lon in checks:
+            require(lookup(names/"WB.db",lat,lon)==lookup(db,lat,lon),f"Name regression after geographic correction: {label}")
+        print(f"[85%] Geographic validation and {len(checks)} retained name regressions passed; packaging QA candidate",flush=True)
         archive=stage/"WB.db.gz"
         gzip_deterministic(db,archive)
         require(gzip_matches(db,archive),"Gzip round trip failed")
@@ -224,7 +228,7 @@ def main():
           "candidateSha256":name_entry["sha256"],"totalPlaces":5266,"nameChanges":14,
           "removedForeignPlaceIds":list(TARGETS),"clippedGeometryIds":list(CLIP),"removedEnclaveGeometryId":ENCLAVE,
           "geometryRows":geometry_count,"retainedRepresentativePointChecks":len(coords)-3,
-          "enclaveCoordinateChecks":3,"enclaveInteriorSamples":inside,"nearbyIndianSamples":outside,
+          "nameCoordinateRegressions":len(checks),"enclaveCoordinateChecks":3,"enclaveInteriorSamples":inside,"nearbyIndianSamples":outside,
           "otherRowsGeometryAndSchemaUnchanged":True,"geographicValidatorPassed":True,"gzipRoundTripPassed":True,
           "otherManifestEntriesUnchanged":True,"releasePublished":False,
           "note":"Stored OSM-derived enclave polygon used; not a new survey or a complete international border audit."}

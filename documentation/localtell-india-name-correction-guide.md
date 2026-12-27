@@ -1531,3 +1531,34 @@ compressed and uncompressed sizes and archive hash after verification.
 No production publication, config update or Web mirror synchronization
 is asserted at this stage. Broader coverage and subdivision geometry
 review remain pending.
+
+
+#### Sikkim v4 publication verified (2026-12-27)
+
+Maintainer pre-publication checks passed: fresh release manifest
+and SK v3 archive matched the pinned baseline byte-for-byte;
+the final archive checksum, version, sizes and unchanged other
+manifest entries were verified. The maintainer uploaded SK.db.gz
+and manifest.json to the existing `cell-data-v3` tag, then
+downloaded both again and compared each byte-for-byte with the
+validated final candidate. Both comparisons passed.
+
+Published SK v4:
+- SHA-256: `5eead4670f8e1f252d1b4b677acdaf856c0db3f6acc59a8f5f2738b64a82b977`.
+- Compressed bytes: 74,673; uncompressed bytes: 253,952.
+- 134 place rows, 18 geometry rows, 17 corrected records,
+  117 unchanged rows and one foreign administrative record removed.
+- All 139 coordinate regressions, geographic validation and
+  gzip checks passed; zero known foreign or generic CAMP labels.
+- GitHub release metadata independently confirms SK.db.gz
+  digest and compressed size, and the manifest asset digest
+  `f9a48e0b042d0cc871b56b1212facfc8e724e5fe995ad36e8fbedeecf7369f7b`.
+
+The original Sikkim naming and foreign-administrative findings
+are addressed in the published pack. Rows 17 and 18 explicitly
+use an administrative district fallback rather than verified
+individual locality names. Broader coverage, boundary and
+subdivision geometry review remain pending. No new config version
+change, master merge or Web mirror synchronization has been
+performed in this publication step. Verified local temporary
+downloads may now be removed when no longer needed for QA.

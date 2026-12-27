@@ -565,3 +565,92 @@ manifest for recovery and do not proceed if an upload fails.
 Re-download all three assets and compare with the staged bundle,
 then verify both manifest entries. This records local QA only;
 publication is not yet confirmed.
+
+
+### UK and JK publication verified
+
+Maintainer terminal output confirms the live manifest and both previous
+archives matched the pinned baseline, then UK.db.gz, JK.db.gz and
+the combined manifest were uploaded to `cell-data-v3`. The live
+assets were re-downloaded and compared byte-for-byte with the staged
+bundle. Both version-4 manifest entries and compressed SHA-256 values
+match the validated candidates above. The combined manifest
+SHA-256 `946fde1df293655d96596ad60965f9bbad8726fde2699b583e8ef982920bd910`
+is now the new reviewed publication baseline; retain the earlier
+workspace snapshot for provenance and recovery. Do not reuse the
+old manifest for additional releases.
+
+### WB targeted enclave reference check
+
+The WB enclave issue requires a local geographic fix, not a
+blanket change to West Bengal's geography. The nationwide
+screened WB v4 archive SHA-256 is
+`f5d778bd939f8e73f9de5dc391bc7c7728216169fb7ec824db30f809e65d634b`
+(5,266 places, 794 geometries). Its entry was unchanged by the
+UK/JK combined update. Download a fresh manifest and only WB
+archive from the current release; verify both pinned hashes.
+
+The earlier uploaded enclave report is not manifest-pinned.
+It gives 92 canonical state geometry rows, while the nationwide
+screening reported 106. Reconcile the actual published source
+rather than assuming previous geometry IDs still match.
+Match the three enclave records by exact displayed name, type
+and representative coordinate; compare the prior stored enclave
+ring SHA-256 `4833801dc42a89ee4027b7d158b500075ed28c4112a03463b73d95196d56b08b`
+and geometry ID 764, reporting any differences. Do not confuse
+the separate Dahagram record in Birbhum with this enclave.
+Inspect the *local* source state, district, sub-district and
+other geometries that intersect the imported enclave; check every
+nearby representative row and the Tin Bigha control.
+
+Independent sources consulted 27 December 2026:
+
+- Indian MEA LBA booklet, 1974 agreement and 1992 exchange of
+  letters, Annexures III–IV:
+  https://www.mea.gov.in/uploads/publicationdocs/24529_lba_mea_booklet_final.pdf
+  confirms Bangladesh retains Dahagram/Angarpota and the Tin Bigha
+  lease preserves Indian sovereignty (Annexure IV clause 1).
+  This is the legal-status source; it is not a digital surveyed
+  enclave polygon.
+- Bangladesh Population and Housing Census 2022, Lalmonirhat
+  community report, geocode list:
+  https://file-rangpur.portal.gov.bd/uploads/2337d3e3-3c1f-4999-a723-f83c93e0304d/687/34d/c73/68734dc738bba803757917.pdf#page=25
+  identifies Dahagram Union under Patgram Upazila, Lalmonirhat.
+- Bangladesh DGHS government ArcGIS All_Union layer:
+  https://gis.dghs.gov.bd/server/rest/services/Hosted/All_Union/FeatureServer/0
+  public ADM4 polygons (query the local envelope only). Alternative
+  publicly documented union layer if the government endpoint is
+  inaccessible:
+  https://services.arcgis.com/5T5nSi527N4F7luB/ArcGIS/rest/services/bgd_adm4_union/FeatureServer/0 .
+  Its metadata identifies union polygons but the alternate publisher
+  is not asserted to be the legal boundary authority. Preserve the
+  exact returned source, checksum and properties; compare rather
+  than substitute its polygons.
+- Pinned SOI-derived state layer from the previous diagnostics:
+  https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/states
+  (same extracted checksum as above).
+- https://mapcarta.com/N6127940028/Map provides an OSM-derived
+  Tin Bigha locality representative point, used as a diagnostic
+  control only, not a survey or corridor polygon.
+
+Use `scripts/review_wb_enclave_references.py` with the fresh
+release snapshot, pinned SOI reference, and a locally downloaded
+GeoJSON union query. The small analysis envelope is
+88.90,26.26,89.01,26.36 (longitude/latitude). The script verifies
+source hashes and schema/row counts, diagnoses overlap of the
+stored enclave with stored WB, SOI WB and the independently
+identified Bangladesh union geometry, reports the actual
+intersecting source geometry IDs, all local representative
+records and corridor membership. Diagnostic repairs are
+in-memory only. If union reference access is unavailable,
+run without the Bangladesh options and explicitly note that
+independent comparison is incomplete. The pinned SOI state
+reference may itself be generalized; compare discrepancies
+before selecting an exact exclusion. Do not subtract a guessed
+polygon or convert leased Indian territory to foreign land.
+The schema stores simple rings, so any future exclusion must
+be represented with equivalent hole-free geometry parts,
+preserving lookup behaviour outside the affected area.
+No database edits or version changes at this stage.
+Python compilation passed; actual Shapely/pyproj and WB
+source review must run in the maintainer's environment.

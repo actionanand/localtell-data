@@ -710,3 +710,135 @@ specific enclave. The assistant verified the source-document
 history, historical ring checksum and Python compilation;
 actual postpublication reference comparison remains pending.
 No WB release change, new version or second clipping is needed.
+
+
+### WB v4 postpublication verification passed — no action
+
+Maintainer WSL output after commit `460e7a3` confirmed the
+current published WB v4 (5,266 places and 794 geometry rows):
+`previousCorrectionVerified=true`, `priorRingStillPresent=false`,
+no actual enclave geometry IDs, and zero current meaningful
+enclave overlaps. The historical ring area is 18.978985797 km²;
+its intersection with stored WB is only 0.000000033 km²
+(about 0.033 m², negligible numerical residual). The current
+state geometry count is 106, not the intermediate candidate's 92.
+The pinned SOI-derived state reference includes all of the old
+enclave, whereas the alternative ArcGIS Bangladesh union has
+area 19.023455465 km² and overlaps the historical ring over
+18.687524538 km². These are distinct generalized reference
+representations, not mutually exact surveyed borders. Do not
+replace the published state geometry with either reference.
+The approximate Tin Bigha control (26.30089, 88.98396) passes:
+inside stored WB and SOI, outside both the historic enclave and
+the supplied Bangladesh union; Cooch Behar and Mekliganj
+contain it. The report is read-only and the DB was not modified.
+See the preceding source URLs, TLS fallback and historical
+checksum for provenance. No WB v5 or repeat clipping is required
+for this particular issue. Keep the local review report
+`$WORK/wb-enclave-reference-review.json` as supporting evidence.
+
+### Next targeted district review — seven unchanged v4 packs
+
+The 36-pack screening has already been completed. Only ten
+previously identified administrative objects, with meaningful
+potential district-level effects, are selected for the next
+pass. All seven selected packs are already version 4; a label
+in a screened inventory is a candidate, not grounds for
+deleting a legitimate locality or altering an entire pack.
+
+| Pack | Administrative object (source ID) | Exact district field assignments (all row types) | Contained settlement representatives |
+| --- | --- | ---: | ---: |
+| AS | peterpanenkoek (1846) | 0 | 0 |
+| AS | Karimganj (1870) | 113 | 107 |
+| CG | Kalahandi (5041) | 0 | 0 |
+| GJ | Jhabua (3773) | 1 | 0 |
+| MH | Karnataka - Maharashtra border (33834) | 2 | 1 |
+| MH | Seoni (34161) | 0 | 10 |
+| OD | Srikakulam (13318) | 52 | 48 |
+| RJ | Rewari (36428) | 0 | 1 |
+| RJ | Shivpuri (36455) | 52 | 51 |
+| TN | Puducherry (22395) | 25 | 15 |
+
+Exact equality counts are from the pinned nationwide priority
+evidence. Counts of assigned rows and geometrically contained
+settlements are different measures; do not add them as total
+corrections. Tamil Nadu also has other level-4 objects;
+the canonical Tamil Nadu state gate and any-level-4 gate must
+be reported separately. Puducherry is a legitimate Indian UT
+with noncontiguous territory, not a foreign name to remove
+from its own pack. Do not assume every boundary-adjacent row
+belongs to the state whose archive currently contains it.
+
+Sources and scope (consulted 27 December 2026):
+- Assam General Administration Department, official renaming
+  notification:
+  https://gad.assam.gov.in/home.php/document-details/notification-issued-regarding-renaming-district-sribhumi
+  and Governor's 2025 address:
+  https://parliamentaryaffairs.assam.gov.in/sites/default/files/public_utility/honorable_governors_address_2025_english.pdf#page=45 .
+  The district and town renaming to Sribhumi is separate from
+  revenue circle nomenclature. The district contact page
+  https://sribhumi.assam.gov.in/contact-us still uses Karimganj
+  Revenue Circle. Capture exact old/new name, district and
+  sub-district fields before deciding what to change. Never
+  perform a blanket replacement of Karimganj.
+- Official district portals for the other-state labels:
+  https://kalahandi.odisha.gov.in/,
+  https://jhabua.nic.in/,
+  https://seoni.nic.in/,
+  https://srikakulam.ap.gov.in/,
+  https://rewari.gov.in/,
+  https://shivpuri.nic.in/ and https://py.gov.in/.
+  These attest the administrative entities, not the exact
+  position or identity of each affected settlement.
+- Official district context for the possible local alternatives:
+  https://gajapati.odisha.gov.in/en/about-district/about-us
+  and https://viluppuram.nic.in/about-district/ .
+  Puducherry Glance 2024 village list:
+  https://statistics.py.gov.in/sites/default/files/puducherry-glance-2024.pdf#page=64 .
+  Villianur is a genuine Puducherry taluk; do not arbitrarily
+  reassign its label to a Tamil Nadu locality without evidence.
+- Independent diagnostic state layer: the same pinned SOI-derived
+  layer from https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/states
+  (SHA-256 `4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b`).
+  As the WB comparison demonstrated, this is not an exact
+  surveyed local boundary and gaps/overlaps require additional
+  official evidence rather than automatic geometric clipping.
+
+`scripts/review_india_cross_state_districts.py` checks the
+previous nationwide baseline and the post-UK/JK manifest,
+confirming only those two manifest entries changed. The seven
+archives are reused from the verified earlier snapshot only
+because their entries are identical in both manifests. It
+verifies their archive hashes, sizes, version, SQLite integrity,
+record and geometry counts, prior target identities, geometry
+ownership, exact district assignments and contained settlement
+IDs. It compares the selected polygons and affected representative
+points with stored administrative coverage, canonical state gate,
+and pinned home/other-state references. Area calculations repair
+invalid polygons in memory only; lookup evidence uses the source
+ring convention and original RTree. Point distances and area
+figures are diagnostic, not authority for moving settlement
+coordinates or determining jurisdiction.
+
+Run with the existing workspace variables (no new statewide
+download or full nationwide pass needed):
+
+```bash
+git pull --ff-only && \
+python3 scripts/review_india_cross_state_districts.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WBBASE/manifest.json" \
+  --priority-evidence "$WORK/india-priority-evidence.json" \
+  --soi-states "$SOI" \
+  --output "$WORK/india-cross-state-district-review.json"
+```
+
+Compare the actual output before proposing any changes. All ten
+target identities, archive version, record/geometry counts,
+canonical state object counts and prior assignment/containment
+counts were checked against the submitted reports; Python
+compilation passed. Full source DB and Shapely/pyproj execution
+remain pending on the maintainer's WSL. No source records,
+geometries, manifest entries or released assets are changed.
+Defer all unrelated flags, optional spelling variants, coverage
+gaps, and lower-priority geometry-only issues until warranted.

@@ -523,3 +523,45 @@ upload; if anything changed, stop and review. Upload both
 candidate archives and the single combined manifest only
 after approval, then re-download and compare exact bytes.
 No release modification occurs in these scripts.
+
+
+### Validated UK/JK combined bundle (publication pending)
+
+Maintainer WSL execution completed successfully: the JK candidate
+passed all 173 coordinate regressions and schema-v3 validation;
+UK passed all 38. The combined prepublication bundle passed both
+candidate archive and QA checks. Exactly 34 remaining Indian pack
+entries are unchanged.
+
+| Asset | SHA-256 | Compressed bytes |
+| --- | --- | ---: |
+| UK.db.gz v4 | `201bd5fb1aeb321ad49998f41060999c5745569ba3cf9131363e6b6bc25a7190` | 886308 |
+| JK.db.gz v4 | `9bec211cb026a214e8a1e29c2751141689d28c038ed3a23176df579f0fb02bf0` | 548270 |
+| Combined manifest.json | `946fde1df293655d96596ad60965f9bbad8726fde2699b583e8ef982920bd910` | — |
+
+Baseline manifest SHA-256:
+`b1474f7cf0654bba1a4a5f967f7ae6cec4e6c89c32185803d374cf8343142346`.
+
+QA report SHA-256:
+UK `1af3fa220eda60e4dd05fb84e424ec894e5e3cfccfcd2abeaf92351fa145237b`;
+JK `c9afcfc795c5e62677fc070d34c51184fd41535c70375b45bcd6bcb6ec6941cd`.
+Coordinate report SHA-256:
+UK `d3a1a81d6cbedc1a09f16169919ee00e1ea5194c41b4797f67b164e4aab58af6`;
+JK `1cb3ed75b13adb32ecd6a9a228a4fe302fc7f4716faa199ae705fbfa8a80b6ad`.
+
+Together: 19,336 → 19,333 places; 196 changed, 19,137 unchanged,
+three imported administrative objects removed, 524 → 521 geometry
+rows, 211 coordinate regressions passed. 154 district fields and
+52 display-name fields changed (10 UK overlap). No settlement
+coordinate, retained geometry, state boundary, or schema changes.
+Both reports show zero remaining identified suspect/generic labels.
+
+Publication gate: verify the submitted bundle checksums and compare
+a fresh download of the live manifest and UK/JK archives byte-for-byte
+to the pinned baseline. Stop on any mismatch. Upload UK and JK
+archives first and the combined manifest last; GitHub release asset
+replacement is not atomic, so retain the original archives and
+manifest for recovery and do not proceed if an upload fails.
+Re-download all three assets and compare with the staged bundle,
+then verify both manifest entries. This records local QA only;
+publication is not yet confirmed.

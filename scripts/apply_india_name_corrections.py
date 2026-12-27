@@ -112,11 +112,15 @@ def run(release_dir, mapping_path, output_dir):
                     require(isinstance(latin, str) and latin == latin.strip() and any(c.isalpha() for c in latin) and classify(latin) is None and latin.isprintable(), f"Invalid Latin spelling: {ident}")
                     evidence = change["source"]
                     method = evidence["method"]
-                    require(method in ("osm-tag", "user-reviewed-romanization"), f"Unapproved source method: {ident}")
+                    require(method in ("osm-tag", "user-reviewed-romanization", "source-supported-romanization"), f"Unapproved source method: {ident}")
                     require(evidence["osmType"] in ("node", "way", "relation") and type(evidence["osmId"]) is int, f"Missing source object: {ident}")
                     require(native in evidence["names"].values(), f"Source native name mismatch: {ident}")
                     if method == "osm-tag":
                         require(evidence["names"].get(evidence["nameTag"]) == latin, f"Source tag mismatch: {ident}")
+                    elif method == "source-supported-romanization":
+                        refs = evidence.get("referenceUrls")
+                        require(isinstance(refs, list) and bool(refs) and all(isinstance(url, str) and url.startswith("https://") for url in refs), f"Missing romanization references: {ident}")
+                        require(isinstance(evidence.get("notes"), str) and bool(evidence["notes"].strip()), f"Missing romanization review notes: {ident}")
                     geometry_count = 0
                     if evidence["osmType"] != "node":
                         rings = [parse_ring(r[0]) for r in before.execute("SELECT geometry FROM place_geometry WHERE place_id=?", (ident,))]

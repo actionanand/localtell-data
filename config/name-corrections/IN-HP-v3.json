@@ -1,0 +1,205 @@
+{
+  "packId": "HP",
+  "sourceVersion": 3,
+  "sourceSha256": null,
+  "sourceManifestSha256": null,
+  "expectedRecords": null,
+  "manifestBinding": "Bind source hashes and expectedRecords from verified HP v3 audit; source report has no pack checksum or count.",
+  "reviewedOsmAt": "2026-12-27T11:43:20.850800+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 609,
+        "name": "मोरङ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Moorang",
+        "district": "Kinnaur",
+        "state": "Himachal Pradesh",
+        "state_code": "IN-HP",
+        "latitude": 31.5980476,
+        "longitude": 78.4478753
+      },
+      "romanized": "Morang",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 2377985058,
+        "distanceMeters": 0,
+        "latitude": 31.5980476,
+        "longitude": 78.4478753,
+        "nameTag": "name:en",
+        "names": {
+          "alt_name": "Morang",
+          "name": "मोरङ",
+          "name:en": "Morang",
+          "name:ne": "मोरङ"
+        },
+        "placeType": "village",
+        "notes": "Exact native name, coordinate and classification in OSM."
+      }
+    },
+    {
+      "original": {
+        "id": 655,
+        "name": "चरंग",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Moorang",
+        "district": "Kinnaur",
+        "state": "Himachal Pradesh",
+        "state_code": "IN-HP",
+        "latitude": 31.4386189,
+        "longitude": 78.5763856
+      },
+      "romanized": "Charang",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 2831320180,
+        "distanceMeters": 0,
+        "latitude": 31.4386189,
+        "longitude": 78.5763856,
+        "nameTag": "name:en",
+        "names": {
+          "name": "चरंग",
+          "name:en": "Charang"
+        },
+        "placeType": "village",
+        "notes": "Exact native name, coordinate and classification in OSM."
+      }
+    },
+    {
+      "original": {
+        "id": 1549,
+        "name": "बलमुई",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Brahmaur",
+        "district": "Chamba",
+        "state": "Himachal Pradesh",
+        "state_code": "IN-HP",
+        "latitude": 32.4664058,
+        "longitude": 76.6141925
+      },
+      "romanized": "Balmui",
+      "source": {
+        "method": "source-supported-romanization",
+        "osmType": "node",
+        "osmId": 7869490792,
+        "distanceMeters": 0,
+        "latitude": 32.4664058,
+        "longitude": 76.6141925,
+        "names": {
+          "name": "बलमुई"
+        },
+        "placeType": "hamlet",
+        "notes": "Exact OSM native name and coordinate; government annual report identifies Balmui (Hadsar), Bharmour and village directory pairs बलमुई with Balmui. Nearby GeoNames-derived listing corroborates spelling and area, not an exact coordinate; retain stored coordinate and hamlet classification.",
+        "referenceUrls": [
+          "https://emerginghimachal.hp.gov.in/themes/backend/uploads/Annualreport15-16.pdf#page=95",
+          "https://www.onefivenine.com/india/villages/Chamba/Bharmour/Balmui",
+          "https://mapcarta.com/33796384"
+        ]
+      }
+    },
+    {
+      "original": {
+        "id": 10393,
+        "name": "गिल्डिंग",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Udaipur",
+        "district": "Lahaul and Spiti",
+        "state": "Himachal Pradesh",
+        "state_code": "IN-HP",
+        "latitude": 32.6641115,
+        "longitude": 76.7255195
+      },
+      "romanized": "Gilding",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 8624123538,
+        "distanceMeters": 0,
+        "latitude": 32.6641115,
+        "longitude": 76.7255195,
+        "nameTag": "name:en",
+        "names": {
+          "name": "गिल्डिंग",
+          "name:en": "Gilding"
+        },
+        "placeType": "hamlet",
+        "notes": "Exact native name, coordinate and classification in OSM."
+      }
+    }
+  ],
+  "pendingGeographicReview": [
+    {
+      "original": {
+        "id": 14329,
+        "name": "度母谷",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Sangla",
+        "district": "Kinnaur",
+        "state": "Himachal Pradesh",
+        "state_code": "IN-HP",
+        "latitude": 31.1085671,
+        "longitude": 78.9744441
+      },
+      "source": {
+        "type": "node",
+        "id": 13173471336,
+        "latitude": 31.1085671,
+        "longitude": 78.9744441,
+        "distanceMetres": 0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "度母谷",
+          "name:en": "Dhumku",
+          "place": "locality"
+        }
+      },
+      "reason": "OSM English Dhumku but published references associate Dhumku with Uttarkashi, Uttarakhand, at a nearby different coordinate. Compare both state polygons before any change.",
+      "referenceUrls": [
+        "https://moef.gov.in/uploads/2017/06/Chapter%20C%20-%20Tourism.pdf#page=41",
+        "https://en.wikipedia.org/wiki/Dhumku",
+        "https://www.himalayanclub.org/hj/47/7/two-is-company/"
+      ]
+    },
+    {
+      "original": {
+        "id": 14344,
+        "name": "巴戈克",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Spiti",
+        "district": "Lahaul and Spiti",
+        "state": "Himachal Pradesh",
+        "state_code": "IN-HP",
+        "latitude": 32.2163437,
+        "longitude": 78.5121024
+      },
+      "source": {
+        "type": "node",
+        "id": 13718841682,
+        "latitude": 32.2163437,
+        "longitude": 78.5121024,
+        "distanceMetres": 0,
+        "matchingNameKeys": [
+          "name",
+          "name:zh"
+        ],
+        "tags": {
+          "name": "巴戈克",
+          "name:zh": "巴戈克",
+          "place": "locality"
+        }
+      },
+      "reason": "No independently verified local/Indian name; do not promote a Chinese transliteration or invent a nearby identity. Check state boundaries and further place-name evidence.",
+      "referenceUrls": []
+    }
+  ]
+}

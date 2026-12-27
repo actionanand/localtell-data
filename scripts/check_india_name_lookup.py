@@ -125,6 +125,15 @@ CG_POINTS = [
 ]
 
 
+AP_POINTS = [
+    ("Padmanabhaswamy Temple Hill mixed-script inside", 17.9939916, 83.3282953),
+    ("Visakhapatnam inside", 17.6868, 83.2185),
+    ("Vijayawada inside", 16.5062, 80.6480),
+    ("Chennai outside", 13.0827, 80.2707),
+    ("Hyderabad outside", 17.3850, 78.4867),
+]
+
+
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
                                     str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
@@ -151,7 +160,9 @@ def main():
     points = []
     for change in mapping["changes"]:
         row = change["original"]
-        names.setdefault(row["name"], set()).add(f"{row['name']} ({change['romanized']})")
+        replacement = (change["replacementName"] if change["source"]["method"] == "reviewed-mixed-label-cleanup"
+                       else f"{row['name']} ({change['romanized']})")
+        names.setdefault(row["name"], set()).add(replacement)
         points.append((str(row["id"]), row["latitude"], row["longitude"]))
     if pack == "TN":
         points.extend(TN_POINTS)
@@ -171,6 +182,8 @@ def main():
         points.extend(WB_POINTS)
     elif pack == "AS":
         points.extend(AS_POINTS)
+    elif pack == "AP":
+        points.extend(AP_POINTS)
     elif pack == "CG":
         points.extend(CG_POINTS)
     elif pack == "UP":
@@ -192,6 +205,9 @@ def main():
             if pack == "UP" and mapping["sourceVersion"] == 4 and label == "820":
                 if not new.startswith("name: बड़ा भरवांरा (Bada Bharwara)\n"):
                     raise SystemExit(f"FAIL corrected Bada Bharwara lookup:\n{new}")
+            if pack == "AP" and label == "36422":
+                if not new.startswith("name: Radhakrishna Nagar రాధాకృష్ణ నగర్, Andhra Pradesh Housing Board Colony, Srikakulam, Andhra Pradesh 532001\n"):
+                    raise SystemExit(f"FAIL corrected Radhakrishna Nagar lookup:\n{new}")
             outside = "resolution_method: outside_pack" in new
             if new not in expected or ("outside" in label and not outside) or ("inside" in label and outside):
                 raise SystemExit(f"FAIL {label}:\nBEFORE\n{old}\nAFTER\n{new}")

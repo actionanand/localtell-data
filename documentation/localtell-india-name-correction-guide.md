@@ -1459,3 +1459,30 @@ archive checksum and the full name inventory. No production
 release or config change has been performed. Local execution
 against the actual pinned candidate is still required; only
 syntax and synthetic positive/negative checks have passed here.
+
+
+The maintainer's Overpass POST request returned HTTP 406 twice;
+the Git pull succeeded, but staging did not start. For these
+two known node IDs, use the official
+[OpenStreetMap API v0.6 multi-fetch JSON endpoint](https://wiki.openstreetmap.org/wiki/API_v0.6#Multi_fetch:_GET_/api/0.6/[nodes%7Cways%7Crelations]%3F)
+instead (read-only GET):
+```sh
+curl -fsSL --retry 3 --max-time 60 \
+  -H 'Accept: application/json' \
+  -A 'LocalTell geographic QA (https://github.com/actionanand/localtell-data)' \
+  'https://api.openstreetmap.org/api/0.6/nodes.json?nodes=342098449,342098454' \
+  -o "$WORK/sk-camp-osm.json" &&
+python3 scripts/stage_sikkim_camp_names.py \
+  --release-dir "$BASE" \
+  --candidate-dir "$WORK/sk-candidate-v4" \
+  --boundary-report "$WORK/sikkim-boundary-review.json" \
+  --osm-nodes "$WORK/sk-camp-osm.json" \
+  --output-dir "$WORK/sk-final-v4"
+```
+The direct API and Overpass JSON both expose node elements,
+coordinates and tags. Direct API responses may not have an
+Overpass snapshot timestamp, so a null `osmBaseTimestamp` is
+expected; node timestamps, versions and tags are preserved in
+`sourceNodes` along with the downloaded file checksum. The
+direct request has not yet been verified in the maintainer's
+environment.

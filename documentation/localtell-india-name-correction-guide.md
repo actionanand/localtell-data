@@ -419,3 +419,27 @@ admin representative coordinates must still resolve inside Bihar.
 The geographic validator and gzip verification must pass before
 considering publication. This targeted cleanup does not resolve all
 border reference discrepancies.
+
+#### Bihar v4 publication (2026-12-27)
+
+Maintainer-reported local QA passed: eight corrected names, 2,213
+unchanged place rows, three erroneous Nepal admin records and their
+three own geometries removed, 2,221 total places and 674 geometry
+rows. All 20 coordinate regressions passed, including all eight
+corrected representative names and the three former foreign admin
+representative points (Naurangia, Akhta and Babuan, Bihar). The
+existing state boundary, other rows, geometry, schema and other
+manifest entries were preserved. Five reference discrepancies remain
+documented for separate review. Geographic validation and gzip
+round-trip verification passed.
+
+The maintainer uploaded BR.db.gz and manifest.json to release
+`cell-data-v3`, then downloaded both again, compared the manifest
+byte-for-byte and verified the archive SHA-256.
+
+Published pack version: 4. Compressed bytes: 1,640,384; uncompressed
+bytes: 5,406,720. Archive SHA-256:
+`507dde8406fcef0793507dc0c6a2285f1120093e80ff0b8ae890c346ea7803b9`.
+This is a targeted name and geographic correction, not a full border
+audit. Temporary local downloads can be removed after verification;
+the committed review ledgers and reproduction scripts are retained.

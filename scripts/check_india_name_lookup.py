@@ -116,6 +116,15 @@ UP_V4_RETAINED_POINTS = [
 ]
 
 
+CG_POINTS = [
+    ("Avanti Bai mixed-script inside", 21.2209161, 81.3438329),
+    ("Raipur inside", 21.2514, 81.6296),
+    ("Bilaspur inside", 22.0797, 82.1409),
+    ("Nagpur outside", 21.1458, 79.0882),
+    ("Bhubaneswar outside", 20.2961, 85.8245),
+]
+
+
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
                                     str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
@@ -162,6 +171,8 @@ def main():
         points.extend(WB_POINTS)
     elif pack == "AS":
         points.extend(AS_POINTS)
+    elif pack == "CG":
+        points.extend(CG_POINTS)
     elif pack == "UP":
         if mapping["sourceVersion"] == 4:
             points.extend(UP_V4_RETAINED_POINTS + UP_POINTS[1:])

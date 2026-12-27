@@ -259,3 +259,154 @@ Compilation and candidate-count/identity checks against the supplied
 report passed in the assistant workspace. Actual DB and SOI
 execution is pending on WSL. No correction script, new release
 version or publication has been approved or performed yet.
+
+
+### Submitted UK/JK boundary audit and UK OSM decisions
+
+The maintainer's boundary diagnostic executed successfully using the
+pinned SOI reference and original nationwide archives. The submitted
+`uk-jk-boundary-review.json` SHA-256 is
+`2292ea8f31c0dc479ee76ea5880977844b6f67f48e744829597297b25b583728`.
+`uk-osm-review.json` SHA-256 is
+`b07315dfedfde05f6c34f53c3ea00fdddc2539ae1807cecd9311b474affc0669`;
+OSM base timestamps 2026-12-27T16:42:38Z, GET Overpass
+`https://overpass-api.de/api/interpreter`. All 13 requested UK
+name rows returned candidates; do not mistake batch-wide same-name
+matches for precise coordinate identity.
+
+UK: all 31 targeted rows lie inside both the stored state and
+the SOI-derived reference. Two *unrelated* representative points
+are outside that reference but inside the stored state: Neelang
+(ID 766, 69.65 m from reference border) and Phadej (ID 1034,
+206.42 m). Preserve them unchanged; these are discrepancies
+between reference layers, not demonstrated invalid villages.
+Diagnostic repaired area comparison: stored UK 53,425.723823
+km²; SOI UK 53,416.725687 km². Their differences do not
+authorize clipping or redrawing the state.
+
+- Foreign prefecture ID 14424 geometry 121: invalid ring,
+  diagnostic area 3,125.260387 km² with 2,849.686151 km²
+  overlapping the SOI reference; contains 26 settlement
+  representative points. Remove just this imported non-Indian
+  administrative object and its geometry/RTree row; correct the
+  26 district assignments using the verified Indian district
+  and sub-district memberships described above.
+- Dadeldhura ID 14425 geometry 122: invalid ring, diagnostic
+  area 51.611649 km², 39.510186 km² overlapping the SOI
+  reference; no contained settlement representatives. Remove
+  only that imported administrative object and its geometry/RTree.
+  Retain Champawat/Purnagiri/state boundaries unchanged.
+- All 26 district-correction points have one Indian district
+  and one matching Indian sub-district polygon; preserve the
+  existing spelling `Pithoragarh district` as used in this pack.
+
+UK name mapping (all replacement coordinates and place types
+unchanged). Exact OSM node identities match at 0 m unless stated.
+
+| Row ID | Source OSM object | New display name | Evidence |
+| --- | --- | --- | --- |
+| 13748 | node 9025672708 | Tinktia Changdum | Existing OSM English tag, not independently verified official name. |
+| 13749 | node 9143602784 | Administrative area: Munsiari tehsil | No verified Indian name on exact node; administrative fallback. |
+| 13761 | node 9416805230 | Topidunga | OSM English tag, supported by an Indian botanical observation. |
+| 13762 | node 9470376886 | Chota Hoti | OSM English tag; OSM cites SOI mapsheet 62-B (sheet not independently inspected). |
+| 13765 | node 9830507064 | Administrative area: Puraula | Generic Hamlet only. |
+| 13818 | node 9870024600 | Administrative area: Tharali | Generic Hamlet only. |
+| 14248 | node 13159636833 | Administrative area: Bhatwari | No verified alternative name. |
+| 14249 | node 13159642510 | Administrative area: Bhatwari | No verified alternative name; already had correct district. |
+| 14250 | node 13173449446 | Administrative area: Joshimath Tehsil | No verified alternative name. |
+| 14251 | node 13173449447 | Barahoti | OSM English tag, confirmed Indian local usage by WII. |
+| 14252 | node 13173460763 | Pulam Sumda | Exact OSM English tag, corroborated regional usage. |
+| 14253 | node 13173463728 | Lapthal | OSM English tag, confirmed Indian local usage by WII. |
+| 14314 | way 229592080 | Pulam Sumda | Way bounding-box centre 11.8 m from stored representative, same label and type; corroborating paired node. Not an exact-coordinate point identity. Preserve both source features and any owned geometry. |
+
+Fallbacks are a display decision, not fabricated Indian settlement
+names. Untagged nearby objects and uncertain phonetic romanizations
+are not substituted. Preserve Hindi and other legitimate regional
+names. Tinktia Changdum is supported only by the existing OSM
+English tag and the OSM-derived external listing; candidate display
+label, not an assertion of official identity. Do not infer a legal
+boundary from any OSM-derived listing or source's country label.
+
+Additional sources checked on 27 December 2026:
+
+- https://mapcarta.com/N9025672708 — OSM-derived corroboration of
+  Tinktia Changdum source identity; not independent naming or
+  boundary evidence.
+- https://efloraofindia.com/efi/thylacospermum-caespitosum/ —
+  Topidunga usage in Pithoragarh, not a surveyed exact point.
+- https://mapcarta.com/14899912 — OSM-derived Barahoti/Chota Hoti
+  local usage.
+- https://herbarium.wii.gov.in/herbarium-detail%26txtrecordid%3DMjAxNzE%3D
+  — Wildlife Institute of India herbarium, Barahoti, Chamoli.
+- https://herbarium.wii.gov.in/herbarium-detail%26txtrecordid%3DMjY1NTk%3D
+  — WII herbarium, Lapthal, Pithoragarh.
+- https://indiandefencereview.com/the-last-indian-villages-on-tibet-border/
+  — corroborates the Indian usage of Pulam Sumda and Nilang/Nelang;
+  not an exact-coordinate or legal boundary authority.
+- https://www.openstreetmap.org/copyright — OSM attribution.
+- The previous government tehsil sources remain applicable.
+
+Stage a *separate review-only UK v4 candidate*, no release upload:
+
+```bash
+git pull --ff-only && \
+python3 scripts/stage_uttarakhand_final_names.py \
+  --release-dir "$BASE" \
+  --boundary-report "$WORK/uk-jk-review/uk-jk-boundary-review.json" \
+  --osm-report "$WORK/uk-jk-review/uk-osm-review.json" \
+  --output-dir "$WORK/uk-final-v4"
+```
+
+Expected UK: 14,510 → 14,508 places; 29 changed records,
+14,479 unchanged, 2 removed administrative records; 26 district
+fields, 13 name fields (10 overlap); 211 → 209 geometry/RTree
+rows; 38 targeted coordinate regressions, including removed
+administrative representative points, the two preserved boundary
+discrepancies and five controls. State gate and every retained
+geometry remain unchanged. Compare complete logical tables and
+lookup winner IDs with the baseline, verify schema, integrity,
+no residual reviewed foreign or generic labels, manifest delta
+and gzip round trip. Preserve the exact original labels in the
+audit evidence; secure_delete/VACUUM remove obsolete SQLite free
+pages in the candidate. The script passed Python compilation,
+pinned report validation and a synthetic lookup identity test;
+actual UK source database staging remains pending local execution.
+
+JK: all 4,826 representative points lie in both references, and
+all 168 reviewed targets agree. Geometry 312 of foreign division
+4825 is invalid, with diagnostic overlap with the SOI reference
+2,685.731476 km². Proposed district assignments are now supported
+by both the stored Indian hierarchy and boundary reference; retain
+all legitimate settlements and Indian names. Stored and SOI state
+areas differ materially: 42,165.917218 vs 54,611.542294 km².
+That boundary coverage question is explicitly deferred; no
+alteration to the state polygon or interpretation of sovereignty.
+The terminal reports 39 JK OSM checks completed but the actual
+`jk-osm-review.json` was not supplied in this turn. Do not stage
+or publish JK until the exact generic-name evidence is inspected.
+
+### West Bengal enclave report — separate geographic defect
+
+The additional submitted `wb-enclave-review.json` (SHA-256
+`75adcd7762eb06150480ab30bb27731195cdb3aed4dd360a723fd5f05dbd141a`)
+reports WB v4 read-only analysis. Dahagram, Angarpota and Dahagram
+Union rows 850, 1543, 5266 fall within stored enclave geometry 764.
+The enclave is entirely covered by stored state geometry 126,
+district geometry 120 and sub-district geometry 399. This is not
+a script or transliteration problem: India's MEA Land Boundary
+Agreement booklet identifies Dahagram and Angarpota as Bangladesh
+enclaves with Tin Bigha access; see
+https://www.mea.gov.in/uploads/publicationdocs/24529_lba_mea_booklet_final.pdf#page=7
+and Indian Supreme Court case document
+https://api.sci.gov.in/jonew/judis/7513.pdf#page=10.
+The separate row 4138 Dahagram in Birbhum is not one of these
+enclave records; do not assume it is the same geographic entity.
+The report lacks a release archive/manifest checksum, and the
+stored enclave ring alone is not an independent jurisdiction
+reference. Removing the three labels/rows by itself would not
+fix the false Indian state gate. A separate pinned SOI/official
+boundary comparison, correct handling of enclave exclusions in
+the schema's simple rings, and inside/outside/corridor regression
+tests are necessary. Preserve the Tin Bigha Corridor and all
+legitimate Indian locations unless verified otherwise. No WB
+edits or release changes are proposed yet.

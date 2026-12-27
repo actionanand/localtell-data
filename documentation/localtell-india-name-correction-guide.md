@@ -207,3 +207,19 @@ the pinned source archive hash. Preserve all other manifest entries,
 verify all 23 affected coordinates plus six regression checks, and
 compare the live release manifest byte-for-byte again before publishing.
 Temporary local paths are deliberately omitted.
+
+### Haryana follow-up
+
+Use `config/name-corrections/IN-HR-v3.json` with the pinned published
+HR v3 archive. Expected 2,684 places, 16 native-only names corrected,
+2,668 unchanged. All 16 villages matched one OSM node with identical
+coordinates, exact original name and place type. Fifteen use the
+OSM `name:en` tag. Balana (row 642) uses the documented English
+village name from the Central Ground Water Board
+(https://www.cgwb.gov.in/sites/default/files/inline-files/jan_2023_data_for_website.pdf#page=136)
+and GeoNames (https://www.geonames.org/1277648/balana.html).
+Preserve the full original Punjabi names, including Puadh. Bind the
+mapping to the verified local audit manifest SHA-256 as for Punjab.
+Verify all 16 corrected coordinates and five additional inside/outside
+checks. Preserve all rows, schema, geometry and indexes except the
+reviewed name fields and pack version; no release until checks pass.

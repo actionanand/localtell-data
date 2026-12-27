@@ -1,0 +1,662 @@
+{
+  "packId": "PB",
+  "sourceVersion": 3,
+  "sourceSha256": "e2c290777821113f6300f6443592df07e58ea26e1bb2d1cb05320bbfea0f542c",
+  "sourceManifestSha256": null,
+  "expectedRecords": 8059,
+  "manifestBinding": "Bind to manifestSha256 from the verified local single-pack audit before staging; source PB archive hash is fixed.",
+  "reviewedOsmAt": "2026-12-27T07:24:58.224481+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 353,
+        "name": "ਭਰਥਲਾ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Samrala Tahsil",
+        "district": "Ludhiana",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 30.8577167,
+        "longitude": 76.1713551
+      },
+      "romanized": "Bharthala",
+      "source": {
+        "osmType": "node",
+        "osmId": 1866807911,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ਭਰਥਲਾ",
+          "name:en": "Bharthala",
+          "name:pa": "ਭਰਥਲਾ",
+          "name:pnb": "بھرتھلا"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 923,
+        "name": "ਰਾਜਾ ਥਲ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Amritsar I Tahsil",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.5369433,
+        "longitude": 74.6259649
+      },
+      "romanized": "Raja Thal",
+      "source": {
+        "osmType": "node",
+        "osmId": 3312099634,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ਰਾਜਾ ਥਲ",
+          "name:en": "Raja Thal",
+          "name:pa": "ਰਾਜਾ ਥਲ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2386,
+        "name": "ਹਰੀਪੁਰ ਹਿੰਦੂਆਂ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Dera Bassi Tahsil",
+        "district": "Sahibzada Ajit Singh Nagar",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 30.5913769,
+        "longitude": 76.8896896
+      },
+      "romanized": "Haripur Hinduan",
+      "source": {
+        "osmType": "node",
+        "osmId": 5997981582,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "alt_name:en": "Haripur Hindwan",
+          "name": "ਹਰੀਪੁਰ ਹਿੰਦੂਆਂ",
+          "name:en": "Haripur Hinduan",
+          "name:pa": "ਹਰੀਪੁਰ ਹਿੰਦੂਆਂ",
+          "name:pnb": "ہریپور ہِندواں"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7076,
+        "name": "ਸਕੋਲ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Pathankot Tahsil",
+        "district": "Pathankot",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 32.2982367,
+        "longitude": 75.32935
+      },
+      "romanized": "Sakol",
+      "source": {
+        "osmType": "node",
+        "osmId": 8920483126,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ਸਕੋਲ",
+          "name:en": "Sakol",
+          "name:pa": "ਸਕੋਲ",
+          "name:pnb": "سکول"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7226,
+        "name": "ਮੋਰੋਂ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Phillaur Tahsil",
+        "district": "Jalandhar",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.0847512,
+        "longitude": 75.9166904
+      },
+      "romanized": "Moron",
+      "source": {
+        "osmType": "node",
+        "osmId": 9962919959,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "alt_name": "ਪਿੰਡ ਮੋਰੋਂ",
+          "alt_name:en": "Morran",
+          "alt_name:pa": "ਪਿੰਡ ਮੋਰੋਂ",
+          "alt_name:pnb": "پنڈ موروں",
+          "name": "ਮੋਰੋਂ",
+          "name:en": "Moron",
+          "name:etymology:pa": "ਮੋਰ",
+          "name:etymology:pnb": "مور",
+          "name:etymology:pra-brah": "𑀫𑁄𑀭",
+          "name:etymology:pra-deva": "मोर",
+          "name:etymology:sa": "मयूर",
+          "name:etymology:wikidata": "Q61865",
+          "name:etymology:wikidata:form": "Lexeme:L691820#F12",
+          "name:etymology:wikidata:sense": "Lexeme:L691820#S1",
+          "name:pa": "ਮੋਰੋਂ",
+          "name:pnb": "موروں"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7245,
+        "name": "ਖਾਨਪੁਰ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Nawanshahr Tahsil",
+        "district": "Shaheed Bhagat Singh Nagar",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.1577067,
+        "longitude": 75.9322635
+      },
+      "romanized": "Khanpur",
+      "source": {
+        "osmType": "node",
+        "osmId": 9962920046,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ਖਾਨਪੁਰ",
+          "name:en": "Khanpur",
+          "name:pa": "ਖਾਨਪੁਰ",
+          "name:pnb": "خان پور"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7304,
+        "name": "باہروال",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Banga Tahsil",
+        "district": "Shaheed Bhagat Singh Nagar",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.195219,
+        "longitude": 75.9673261
+      },
+      "romanized": "Baharwal",
+      "source": {
+        "osmType": "node",
+        "osmId": 9963038429,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "باہروال",
+          "name:en": "Baharwal"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7447,
+        "name": "دار الیسر",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8300056,
+        "longitude": 75.3725327
+      },
+      "romanized": "Dharampura",
+      "source": {
+        "osmType": "node",
+        "osmId": 11415574421,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "دار الیسر",
+          "name:en": "Dharampura"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7448,
+        "name": "دار الشکر",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8304887,
+        "longitude": 75.3759015
+      },
+      "romanized": "Darul Shukr",
+      "source": {
+        "osmType": "node",
+        "osmId": 11415574422,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "دار الشکر"
+        },
+        "referenceUrls": [
+          "https://www.alislam.org/library/books/qadian-diary?page=129"
+        ],
+        "notes": "Historical Qadian account explicitly identifies Mohalla Darul-Shukr; spelling rendered without hyphen."
+      }
+    },
+    {
+      "original": {
+        "id": 7454,
+        "name": "دار الصنعت",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8331338,
+        "longitude": 75.3811995
+      },
+      "romanized": "Darul Sanaat",
+      "source": {
+        "osmType": "node",
+        "osmId": 11750789854,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "دار الصنعت"
+        },
+        "referenceUrls": [
+          "https://akhbarbadr.in/Files-Bangla/2025/BBA20250626.pdf#page=10",
+          "https://www.alhakam.org/28-february-5-march"
+        ],
+        "notes": "Local vocational training institution uses this Roman spelling in Qadian. It corroborates spelling, not the neighbourhood extent or an official administrative name. Exact OSM node supplies locality identity."
+      }
+    },
+    {
+      "original": {
+        "id": 7455,
+        "name": "دار الفتوح",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8207255,
+        "longitude": 75.3775882
+      },
+      "romanized": "Darul Futuh",
+      "source": {
+        "osmType": "node",
+        "osmId": 11760375783,
+        "distanceMeters": 0.0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "دار الفتوح"
+        },
+        "referenceUrls": [
+          "https://www.ahmadipedia.org/content/institution/19",
+          "https://www.alislam.org/library/books/qadian-diary?page=129"
+        ],
+        "notes": "Qadian hospital history names Dar-ul-Futuh area; historical account also names Mohalla Darul-Futooh."
+      }
+    },
+    {
+      "original": {
+        "id": 7464,
+        "name": "دار الرحمت",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8249016,
+        "longitude": 75.3740977
+      },
+      "romanized": "Dharampura",
+      "source": {
+        "osmType": "node",
+        "osmId": 12205930147,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "دار الرحمت",
+          "name:en": "Dharampura"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7465,
+        "name": "دار العلوم",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8283306,
+        "longitude": 75.3764912
+      },
+      "romanized": "Krishan Nagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 12205930148,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "دار العلوم",
+          "name:en": "Krishan Nagar"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7466,
+        "name": "دار الفضل",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8272675,
+        "longitude": 75.3820862
+      },
+      "romanized": "Sant Nagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 12205930149,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "دار الفضل",
+          "name:en": "Sant Nagar"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7467,
+        "name": "دار البرکات",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8252318,
+        "longitude": 75.3843871
+      },
+      "romanized": "Partap Nagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 12205930150,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "دار البرکات",
+          "name:en": "Partap Nagar"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7468,
+        "name": "دار السعة",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8272022,
+        "longitude": 75.3653213
+      },
+      "romanized": "Bhagatpura",
+      "source": {
+        "osmType": "node",
+        "osmId": 12205930151,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "دار السعة",
+          "name:en": "Bhagatpura"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7473,
+        "name": "محلہ باب الابواب",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.8186228,
+        "longitude": 75.3797293
+      },
+      "romanized": "Arjunpura",
+      "source": {
+        "osmType": "node",
+        "osmId": 12462680171,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "alt_name": "باب الابواب;ارجن پورہ",
+          "name": "محلہ باب الابواب",
+          "name:en": "Arjunpura"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7484,
+        "name": "ਦਾਉਕੇ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Amritsar I Tahsil",
+        "district": "Amritsar",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.5192949,
+        "longitude": 74.5962142
+      },
+      "romanized": "Dauke",
+      "source": {
+        "osmType": "node",
+        "osmId": 13110085592,
+        "distanceMeters": 0.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ਦਾਉਕੇ",
+          "name:en": "Dauke"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 7931,
+        "name": "دار العلوم",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.827205023789368,
+        "longitude": 75.37723713870899
+      },
+      "romanized": "Krishan Nagar",
+      "source": {
+        "osmType": "way",
+        "osmId": 1315256808,
+        "distanceMeters": 72.5,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "alt_name": "محلہ دار العلوم غربی;محلہ کرشن نگر;دار العلوم غربی;دارالعلوم",
+          "alt_name:en": "Krishan Nagar",
+          "name": "دار العلوم",
+          "name:en": "Krishan Nagar"
+        },
+        "notes": "Unique matching way in the report; distance is to bounding-box centre, not a live geometry containment check. Candidate builder must verify the stored polygon contains its representative point."
+      }
+    },
+    {
+      "original": {
+        "id": 7933,
+        "name": "دار الشکر",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.831543974849744,
+        "longitude": 75.37530454262647
+      },
+      "romanized": "Darul Shukr",
+      "source": {
+        "osmType": "way",
+        "osmId": 1409344476,
+        "distanceMeters": 10.4,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "دار الشکر"
+        },
+        "referenceUrls": [
+          "https://www.alislam.org/library/books/qadian-diary?page=129"
+        ],
+        "notes": "Historical Qadian account explicitly identifies Mohalla Darul-Shukr; spelling rendered without hyphen. Unique matching way in the report; distance is to bounding-box centre, not a live geometry containment check. Candidate builder must verify the stored polygon contains its representative point."
+      }
+    },
+    {
+      "original": {
+        "id": 7934,
+        "name": "دار الانوار",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.816541654407846,
+        "longitude": 75.38598227157757
+      },
+      "romanized": "Civil Line Mohalla",
+      "source": {
+        "osmType": "way",
+        "osmId": 1409614899,
+        "distanceMeters": 74.1,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "دار الانوار",
+          "name:en": "Civil Line Mohalla"
+        },
+        "notes": "Unique matching way in the report; distance is to bounding-box centre, not a live geometry containment check. Candidate builder must verify the stored polygon contains its representative point."
+      }
+    },
+    {
+      "original": {
+        "id": 7937,
+        "name": "محلہ باب الابواب",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.81679567712488,
+        "longitude": 75.38001099272577
+      },
+      "romanized": "Arjunpura",
+      "source": {
+        "osmType": "way",
+        "osmId": 1410562756,
+        "distanceMeters": 2.0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "alt_name": "باب الابواب;ارجن پورہ",
+          "name": "محلہ باب الابواب",
+          "name:en": "Arjunpura"
+        },
+        "notes": "Unique matching way in the report; distance is to bounding-box centre, not a live geometry containment check. Candidate builder must verify the stored polygon contains its representative point."
+      }
+    },
+    {
+      "original": {
+        "id": 7938,
+        "name": "دار الیسر",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Batala Tahsil",
+        "district": "Gurdaspur",
+        "state": "Punjab",
+        "state_code": "IN-PB",
+        "latitude": 31.830101647773823,
+        "longitude": 75.3731403272196
+      },
+      "romanized": "Dharampura",
+      "source": {
+        "osmType": "way",
+        "osmId": 1410562757,
+        "distanceMeters": 9.1,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "دار الیسر",
+          "name:en": "Dharampura"
+        },
+        "notes": "Unique matching way in the report; distance is to bounding-box centre, not a live geometry containment check. Candidate builder must verify the stored polygon contains its representative point."
+      }
+    }
+  ],
+  "unchangedMixedScript": [
+    {
+      "id": 7476,
+      "name": "Duhra ਦੂਹੜਾ",
+      "reason": "Already contains English; preserve unchanged."
+    }
+  ]
+}

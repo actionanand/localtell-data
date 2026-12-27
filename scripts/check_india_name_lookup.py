@@ -142,6 +142,15 @@ OD_POINTS = [
 ]
 
 
+JH_POINTS = [
+    ("Gumla OSM node inside", 23.0426077, 84.5422286),
+    ("Ranchi inside", 23.3441, 85.3096),
+    ("Jamshedpur inside", 22.8046, 86.2029),
+    ("Patna outside", 25.5941, 85.1376),
+    ("Kolkata outside", 22.5726, 88.3639),
+]
+
+
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
                                     str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
@@ -190,6 +199,8 @@ def main():
         points.extend(WB_POINTS)
     elif pack == "AS":
         points.extend(AS_POINTS)
+    elif pack == "JH":
+        points.extend(JH_POINTS)
     elif pack == "OD":
         points.extend(OD_POINTS)
     elif pack == "AP":
@@ -215,6 +226,9 @@ def main():
             if pack == "UP" and mapping["sourceVersion"] == 4 and label == "820":
                 if not new.startswith("name: बड़ा भरवांरा (Bada Bharwara)\n"):
                     raise SystemExit(f"FAIL corrected Bada Bharwara lookup:\n{new}")
+            if pack == "JH" and label == "6581":
+                if not new.startswith("name: گوملا (Gumla)\n"):
+                    raise SystemExit(f"FAIL corrected Gumla lookup:\n{new}")
             if pack == "AP" and label == "36422":
                 if not new.startswith("name: Radhakrishna Nagar రాధాకృష్ణ నగర్, Andhra Pradesh Housing Board Colony, Srikakulam, Andhra Pradesh 532001\n"):
                     raise SystemExit(f"FAIL corrected Radhakrishna Nagar lookup:\n{new}")

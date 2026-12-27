@@ -627,8 +627,8 @@ and recorded disposition before it is considered complete.
 
 | Pack | Original place rows | Broader review |
 | --- | ---: | --- |
-| AN (Andaman and Nicobar Islands) | 85 | Pending |
-| CH (Chandigarh) | 74 | Pending |
+| AN (Andaman and Nicobar Islands) | 85 | Targeted review complete; v4 published (coverage follow-up pending) |
+| CH (Chandigarh) | 74 | In progress: pinned read-only quality review |
 | DH (Dadra and Nagar Haveli and Daman and Diu) | 46 | Pending |
 | DL (Delhi) | 1,061 | Pending |
 | GA (Goa) | 1,196 | Pending |
@@ -1870,3 +1870,69 @@ coverage verification has been asserted. No application version
 change, master merge or web mirror synchronization has been
 performed in this step. Retain the original baseline and evidence
 until no longer needed for reproduction or rollback.
+
+
+### Chandigarh broader quality review (2026-12-27)
+
+Chandigarh (CH) is next in the 13-pack original zero-script-finding
+queue. Its original audit counted 74 places. This is not a naming
+or coverage guarantee. The current release API reports CH.db.gz
+compressed size 5,330 bytes and SHA-256
+`26414777abb11374454a049a20eb9864373968d0efaadbf015ee02335a002d42`.
+The observed manifest asset SHA-256 after AN v4 publication is
+`b1474f7cf0654bba1a4a5f967f7ae6cec4e6c89c32185803d374cf8343142346`.
+Download a new manifest and CH archive; verify the actual pack
+version and entry, and do not reuse the AN baseline.
+
+Initial official reference register (accessed 2026-12-27):
+- [Chandigarh Administration](https://chandigarh.gov.in/) and
+  [Statistical Abstract 2025, administrative structure](https://chandigarh.gov.in/cadmin/uploads/statabstract2025opt.pdf#page=4):
+  the Union Territory comprises one district. Distinguish the UT,
+  district, city, municipal wards and administrative subdivisions
+  rather than treating repeated names across hierarchy levels as
+  duplicates.
+- [Chandigarh Administration, Sub Divisional Magistrate (Central)](https://chandigarh.gov.in/sites/default/files/updation2025/dc25-2656RR-3110.pdf#page=7):
+  identifies East, South and Central administrative subdivisions.
+  This does not establish that these are the pack's level-6
+  geometries or revenue tehsils; verify that hierarchy separately.
+- [Census 2011 Chandigarh District Census Handbook, Part A](https://censusindia.gov.in/nada/index.php/catalog/324)
+  and [Part B](https://censusindia.gov.in/nada/index.php/catalog/325):
+  village/town directory and population reference; useful for
+  confirming historical locality names, not a present-day boundary
+  or municipal status guarantee.
+- [Chandigarh Administration Statistical Abstract 2018](https://chandigarh.gov.in/sites/default/files/stat18/Abstract2018/stat18-T1.pdf#page=12):
+  reports thirteen villages' inclusion within municipal limits
+  by the 30 November 2018 notification. Do not erase the former
+  village names or equate a municipal ward with a locality solely
+  because the administrative status changed.
+
+Review every record in the small pack, including sector numbers,
+village spelling variants, residential colony names, placeholders,
+foreign or adjacent-state contamination, duplicate candidates and
+missing hierarchy. Numbered sectors are legitimate geographic
+names, not generic placeholders. Retain proper names used in India
+unless identity-specific authoritative evidence supports a change.
+Validate stored geometry ownership and spatial indexes; do not
+infer independent UT boundary accuracy from internal validity.
+
+Run the existing read-only diagnostic:
+
+```sh
+WORK=$(mktemp -d "$HOME/chandigarh-name-review.XXXXXX")
+BASE="$WORK/published"
+mkdir -p "$BASE"
+
+gh release download cell-data-v3 \
+  --repo actionanand/localtell-data \
+  --pattern manifest.json --pattern CH.db.gz --dir "$BASE" && \
+python3 scripts/review_india_pack_quality.py \
+  --pack CH --release-dir "$BASE" \
+  --output "$WORK/chandigarh-quality-review.json" \
+  --include-all-records
+```
+
+Retain the report and baseline for targeted government/OSM
+identity checks, if needed. No CH corrections, candidate, release
+asset replacement or version bump have been performed. If no
+defects are confirmed, document a no-change outcome instead of
+publishing an unnecessary version.

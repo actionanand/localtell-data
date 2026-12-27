@@ -1,0 +1,506 @@
+{
+  "packId": "WB",
+  "sourceVersion": 3,
+  "sourceSha256": "206aa0d704889814b20af73ecb2fd398ac191b927ab9624a2a228adc7898e72a",
+  "sourceManifestSha256": null,
+  "expectedRecords": 5269,
+  "manifestBinding": "Bind to manifestSha256 from verified local single-pack audit. Name-only candidate not release-ready; resolve separate geographic review first.",
+  "reviewedOsmAt": "2026-12-27T07:49:12.712789+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 303,
+        "name": "হিলি",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hilli",
+        "district": "Dakshin Dinajpur",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 25.2807979,
+        "longitude": 89.0033726
+      },
+      "romanized": "Hili",
+      "source": {
+        "osmType": "node",
+        "osmId": 1472108326,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "হিলি",
+          "name:bn": "হিলি",
+          "name:en": "Hili",
+          "name:hi": "हिली"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1118,
+        "name": "চাতরা",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Serampur Uttarpara",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 22.7632805,
+        "longitude": 88.3340093
+      },
+      "romanized": "Chatra",
+      "source": {
+        "osmType": "node",
+        "osmId": 8248548276,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "চাতরা"
+        },
+        "referenceUrls": [
+          "https://wbpolice.gov.in/writereaddata/wbp/List_Post_Offices.pdf#page=6"
+        ],
+        "notes": "West Bengal Police postal directory identifies Chatra, Hooghly South."
+      }
+    },
+    {
+      "original": {
+        "id": 1119,
+        "name": "মাহেশ",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Serampur Uttarpara",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 22.7361063,
+        "longitude": 88.351582
+      },
+      "romanized": "Mahesh",
+      "source": {
+        "osmType": "node",
+        "osmId": 8248562969,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "মাহেশ"
+        },
+        "referenceUrls": [
+          "https://hooghly.nic.in/tourist-place/mahesh-jagannath-temple/"
+        ],
+        "notes": "Hooghly district official website identifies Mahesh locality in Serampore."
+      }
+    },
+    {
+      "original": {
+        "id": 1120,
+        "name": "বল্লভপুর",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Serampur Uttarpara",
+        "district": "Hooghly",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 22.7454958,
+        "longitude": 88.3524845
+      },
+      "romanized": "Ballavpur",
+      "source": {
+        "osmType": "node",
+        "osmId": 8248564448,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "বল্লভপুর"
+        },
+        "referenceUrls": [
+          "https://school.banglarshiksha.gov.in/ws/website/index/19122700903"
+        ],
+        "notes": "West Bengal education portal uses Ballavpur in Serampore, Hooghly."
+      }
+    },
+    {
+      "original": {
+        "id": 1127,
+        "name": "কুস্থল",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gangajalghati",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 23.4781052,
+        "longitude": 87.0472358
+      },
+      "romanized": "Kusthal",
+      "source": {
+        "osmType": "node",
+        "osmId": 8341272625,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "কুস্থল"
+        },
+        "referenceUrls": [
+          "https://wbagrimarketingboard.gov.in/Galary%20Images/Market_ALL%20District/M_Bankura/bankura.pdf#page=38"
+        ],
+        "notes": "West Bengal agricultural marketing board lists Kusthal in Gangajalghati. Preserve this mapped name; a nearly coincident Kusthalia node is a separate existing record and is not edited."
+      }
+    },
+    {
+      "original": {
+        "id": 1128,
+        "name": "অমরকানন",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Gangajalghati",
+        "district": "Bankura",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 23.3939714,
+        "longitude": 87.110119
+      },
+      "romanized": "Amarkanan",
+      "source": {
+        "osmType": "node",
+        "osmId": 8341473075,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "অমরকানন"
+        },
+        "referenceUrls": [
+          "https://bankura.gov.in/public-utility/amarkanan-rh/"
+        ],
+        "notes": "Bankura district official portal uses Amarkanan, Gangajalghati, PIN 722133."
+      }
+    },
+    {
+      "original": {
+        "id": 1142,
+        "name": "জোঁকা",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Bongaon",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 23.1598676,
+        "longitude": 88.8587067
+      },
+      "romanized": "Jonka",
+      "source": {
+        "osmType": "node",
+        "osmId": 9033787074,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "জোঁকা",
+          "name:bn": "জোঁকা",
+          "name:en": "Jonka"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1143,
+        "name": "উত্তর দেয়াড়া",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Baduria",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 22.7221054,
+        "longitude": 88.7910975
+      },
+      "romanized": "Uttar Diara",
+      "source": {
+        "osmType": "node",
+        "osmId": 9033797768,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "উত্তর দেয়াড়া",
+          "name:bn": "উত্তর দেয়াড়া"
+        },
+        "referenceUrls": [
+          "https://censusindia.gov.in/nada/index.php/catalog/29915/download/33096/25479_1971_TWE.pdf#page=72"
+        ],
+        "notes": "Census village directory identifies Uttar Diara, Baduria."
+      }
+    },
+    {
+      "original": {
+        "id": 1144,
+        "name": "খামারপাড়া",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Baduria",
+        "district": "North 24 Parganas",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 22.7144182,
+        "longitude": 88.7894671
+      },
+      "romanized": "Khamarpara",
+      "source": {
+        "osmType": "node",
+        "osmId": 9033797769,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "খামারপাড়া",
+          "name:bn": "খামারপাড়া"
+        },
+        "referenceUrls": [
+          "https://wbmsme.gov.in/sites/all/themes/anonymous/dist_map/north_24_pgs_district.pdf#page=49"
+        ],
+        "notes": "West Bengal government Baduria village resource directory lists Khamarpara."
+      }
+    },
+    {
+      "original": {
+        "id": 1212,
+        "name": "जोरेपोखरी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Jorebunglow Sukiapokhri",
+        "district": "Darjeeling",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 26.9908763,
+        "longitude": 88.1572352
+      },
+      "romanized": "Jorepokhri",
+      "source": {
+        "osmType": "node",
+        "osmId": 9347252543,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "जोरेपोखरी",
+          "name:en": "Jorepokhri",
+          "name:ne": "जोरेपोखरी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 4012,
+        "name": "জালালপুর",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Dubrajpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 23.7665798,
+        "longitude": 87.3778181
+      },
+      "romanized": "Jalalpur",
+      "source": {
+        "osmType": "node",
+        "osmId": 13304498505,
+        "distanceMeters": 0,
+        "nameTag": "alt_name:en",
+        "method": "osm-tag",
+        "names": {
+          "alt_name:en": "Jalalpur",
+          "name": "জালালপুর"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 4157,
+        "name": "মহাম্মদপুরনগর",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Dubrajpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 23.8050821,
+        "longitude": 87.4917017
+      },
+      "romanized": "Mahammadpurnagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 13311220128,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "মহাম্মদপুরনগর",
+          "name:en": "Mahammadpurnagar"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 4158,
+        "name": "তুরুকবারিহাট",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Suri - I",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 23.8125165,
+        "longitude": 87.4957073
+      },
+      "romanized": "Turukbarihat",
+      "source": {
+        "osmType": "node",
+        "osmId": 13311220129,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "তুরুকবারিহাট",
+          "name:en": "Turukbarihat"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 4159,
+        "name": "সাহাপুর",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Dubrajpur",
+        "district": "Birbhum",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 23.7949328,
+        "longitude": 87.4947283
+      },
+      "romanized": "Sahapur",
+      "source": {
+        "osmType": "node",
+        "osmId": 13311232827,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "সাহাপুর",
+          "name:en": "Sahapur"
+        }
+      }
+    }
+  ],
+  "pendingGeographicReview": [
+    {
+      "original": {
+        "id": 850,
+        "name": "দহগ্রাম",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mekliganj",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 26.3040722,
+        "longitude": 88.945511
+      },
+      "reason": "Dahagram and Angarpota belong to Bangladesh according to the 1974 Land Boundary Agreement, paragraph 14; separate geographic review required.",
+      "referenceUrls": [
+        "https://www.mea.gov.in/Portal/LegalTreatiesDoc/BG74B2547.pdf#page=4"
+      ],
+      "osmCandidates": [
+        {
+          "type": "node",
+          "id": 6127940033,
+          "latitude": 26.3040722,
+          "longitude": 88.945511,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name",
+            "name:bn"
+          ],
+          "tags": {
+            "addr:country": "BD",
+            "alt_name": "দহগ্রাম-আঙ্গোরপোতা",
+            "name": "দহগ্রাম",
+            "name:bn": "দহগ্রাম",
+            "name:en": "Dahagram",
+            "name:fa": "دهگرام",
+            "name:ur": "دہگرام",
+            "place": "village",
+            "wikidata": "Q3347229",
+            "wikipedia": "bn:দহগ্রাম ইউনিয়ন"
+          }
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": 1543,
+        "name": "আঙ্গোরপোতা",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mekliganj",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 26.3252271,
+        "longitude": 88.9341759
+      },
+      "reason": "Dahagram and Angarpota belong to Bangladesh according to the 1974 Land Boundary Agreement, paragraph 14; separate geographic review required.",
+      "referenceUrls": [
+        "https://www.mea.gov.in/Portal/LegalTreatiesDoc/BG74B2547.pdf#page=4"
+      ],
+      "osmCandidates": [
+        {
+          "type": "node",
+          "id": 10083658903,
+          "latitude": 26.3252271,
+          "longitude": 88.9341759,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name",
+            "name:bn"
+          ],
+          "tags": {
+            "addr:country": "BD",
+            "name": "আঙ্গোরপোতা",
+            "name:bn": "আঙ্গোরপোতা",
+            "name:en": "Angorpota",
+            "name:fa": "آنگورپوتا",
+            "name:ur": "آنگورپوتا",
+            "place": "village"
+          }
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": 5266,
+        "name": "দহগ্রাম ইউনিয়ন",
+        "place_type": "administrative_boundary",
+        "admin_level": "8",
+        "sub_district": "Mekliganj",
+        "district": "Cooch Behar",
+        "state": "West Bengal",
+        "state_code": "IN-WB",
+        "latitude": 26.301309938624588,
+        "longitude": 88.94819839330125
+      },
+      "reason": "Dahagram and Angarpota belong to Bangladesh according to the 1974 Land Boundary Agreement, paragraph 14; separate geographic review required.",
+      "referenceUrls": [
+        "https://www.mea.gov.in/Portal/LegalTreatiesDoc/BG74B2547.pdf#page=4"
+      ],
+      "osmCandidates": []
+    }
+  ]
+}

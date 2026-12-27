@@ -875,3 +875,32 @@ Jaipur/Jodhpur inside, Ahmedabad/Delhi outside. Geographic validator,
 schema/geometry/index equality and gzip integrity must pass.
 Candidate not yet validated or published; broader coverage review
 remains pending.
+
+
+#### Rajasthan polygon lookup follow-up
+
+The first candidate passed geographic validation (four changed
+names, 36,808 places); Tejaran Nagar passed its shared-polygon gate.
+The stricter lookup test revealed that two separately stored village
+polygons take precedence over the corrected point rows. Maintainer
+read-only diagnostics confirmed the following original point and
+winning polygon pairs, both in Nokha Tehsil, Bikaner:
+- 36133 -> 36399 (geometry 99), Sheorano Ki Dhaniya.
+- 36135 -> 36398 (geometry 98), Godron Ki Dhaniya.
+
+Stage a fresh final v4 candidate using
+`scripts/stage_rajasthan_polygon_names.py`. Pin the verified
+original archive and first candidate archive hashes; compare all
+logical contents. Confirm that each original village coordinate
+falls within the identified winning polygon, and that its place
+type and administrative fields agree. Align the point and polygon
+labels for Sheorano; for Godaron, retain both source-backed Latin
+spellings in the same display label:
+`गोदारों की ढाणीयां (Godaron Ki Dhaniya / Godron Ki Dhaniya)`.
+This preserves the existing polygon spelling as a variant, not a
+claim of two separate places or official spellings. No geometry,
+coordinates, classification or record count changes; no deletion
+or merge. Expect six changed place rows and 36,802 unchanged, with
+12 lookup regressions including both polygon representative points.
+Pachkui remains unchanged. All validators and checks must pass
+before publication. Retain the first candidate until final QA.

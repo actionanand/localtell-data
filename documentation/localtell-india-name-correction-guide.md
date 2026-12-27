@@ -1031,3 +1031,36 @@ the mapping. Broader geographic review remains pending.
 The Shapely transform deprecation warning is non-blocking and
 may be addressed during script maintenance. Temporary downloads
 may now be removed. Proceed with Ladakh.
+
+
+### Ladakh follow-up (2026-12-27)
+
+The maintainer's audit reported 1,291 LA v3 places and six
+native-only name findings. All six have exact-coordinate OSM
+node matches. Two provide English names on the same node:
+- 251, تیاقشی (Tyakshi), OSM node 3174025778.
+- 1233, محلہ اسمتھی (Smithi), OSM node 13591695404.
+
+Preserve the native names and use the exact OSM English tags.
+The four remaining rows, 696 琼琼, 1228 穷琼, 1229 索巴惹布徒涉场
+and 1230 波尔噶巴隆, have no English aliases in the supplied
+OSM evidence. They are distinct source nodes, not proven
+duplicates. Retain their exact original records and source
+tags in config/name-corrections/IN-LA-v3.json. Mapcarta
+(https://mapcarta.com/N13173642338) repeats OSM data and
+identifies Nyoma as the broader area; it is not independent
+confirmation of a locality identity. Do not guess a name,
+merge records, relocate points or infer foreign status from
+script alone. Compare the stored administrative polygons and
+SOI Ladakh reference using scripts/review_ladakh_boundaries.py.
+This comparison does not establish sovereignty, effective
+administration or a surveyed locality name. A verified
+administrative fallback may be considered after inspecting
+the report; exact identity remains a separate research task.
+
+Bind the two source hashes from the local verified LA v3
+audit; expected record count is 1,291. Run the read-only
+boundary diagnostic before staging or releasing. No
+candidate or release produced yet. Preserve all valid
+geometry and metadata. Future broader geographic and name
+quality audits remain pending.

@@ -152,10 +152,18 @@ def run(release_dir, mapping_path, output_dir):
                         require(isinstance(refs, list) and bool(refs) and all(isinstance(url, str) and url.startswith("https://") for url in refs), f"Missing romanization references: {ident}")
                         require(isinstance(evidence.get("notes"), str) and bool(evidence["notes"].strip()), f"Missing romanization review notes: {ident}")
                     geometry_count = 0
-                    if not municipal and evidence["osmType"] != "node":
+                    source_polygon_gate = evidence.get("requireSourcePointInStoredPolygon") is True
+                    if not municipal and evidence["osmType"] == "node" and evidence.get("distanceMeters", 0) > 150:
+                        require(source_polygon_gate, f"Distant source node requires stored polygon corroboration: {ident}")
+                    if not municipal and (evidence["osmType"] != "node" or source_polygon_gate):
                         rings = [parse_ring(r[0]) for r in before.execute("SELECT geometry FROM place_geometry WHERE place_id=?", (ident,))]
                         geometry_count = len(rings)
                         require(geometry_count and any(contains(ring, expected["latitude"], expected["longitude"]) for ring in rings), f"Stored polygon cannot confirm representative point: {ident}")
+                        if source_polygon_gate:
+                            require(any(contains(ring, expected["latitude"], expected["longitude"])
+                                        and contains(ring, evidence["latitude"], evidence["longitude"])
+                                        for ring in rings), f"Source node and stored representative point are not in the same stored polygon: {ident}")
+                            print(f"[QA] Stored polygon confirms both source and representative points: {ident}", flush=True)
                     new = change["replacementName"] if cleanup else f"{native} ({latin})"
                     require(after.execute("UPDATE place SET name=? WHERE id=? AND name=?", (new, ident, native)).rowcount == 1, f"Unexpected write count: {ident}")
                     replacements[ident] = new

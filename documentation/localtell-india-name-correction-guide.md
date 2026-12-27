@@ -280,3 +280,19 @@ This uses the existing OSM-derived enclave polygon, not an independently
 surveyed border or a comprehensive international boundary audit. Actual
 local QA and a fresh release-manifest recheck are prerequisites for
 publication. No geographic candidate was published at this stage.
+
+#### West Bengal v4 publication (2026-12-27)
+
+Maintainer-reported local QA and published release verification passed:
+5,266 places, 794 geometry rows, 14 reviewed names, three out-of-scope
+records excluded; 5,266 retained representative checks, 19 name
+regressions, three enclave coordinate checks, 171 enclave interior
+samples and 383 nearby Indian samples passed. The geographic validator,
+gzip round trip and unchanged other manifest entries passed. The release
+asset and freshly downloaded manifest were verified after upload.
+
+Published pack version: 4, compressed bytes: 1,793,516, uncompressed
+bytes: 5,660,672. Archive SHA-256:
+`f5d778bd939f8e73f9de5dc391bc7c7728216169fb7ec824db30f809e65d634b`.
+Release tag: `cell-data-v3`. This is a targeted correction, not a full
+border audit.

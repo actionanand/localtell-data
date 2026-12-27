@@ -109,7 +109,8 @@ def run(release_dir, mapping_path, output_dir):
                     require(expected["place_type"] in SETTLEMENT_TYPES and expected["admin_level"] is None, f"Administrative name requires separate review: {ident}")
                     require(expected["state_code"] == "IN-" + pack, f"Wrong state code: {ident}")
                     cleanup = change["source"]["method"] == "reviewed-mixed-label-cleanup"
-                    require((classify(native) or {}).get("kind") == ("mixed-script" if cleanup else "native-only"), f"Existing Latin/mixed name protected: {ident}")
+                    alias = change["source"]["method"] == "reviewed-mixed-label-alias"
+                    require((classify(native) or {}).get("kind") == ("mixed-script" if cleanup or alias else "native-only"), f"Existing Latin/mixed name protected: {ident}")
                     require(isinstance(latin, str) and latin == latin.strip() and any(c.isalpha() for c in latin) and classify(latin) is None and latin.isprintable(), f"Invalid Latin spelling: {ident}")
                     evidence = change["source"]
                     method = evidence["method"]
@@ -129,6 +130,22 @@ def run(release_dir, mapping_path, output_dir):
                                 and evidence.get("placeType") == expected["place_type"]
                                 and evidence.get("names", {}).get("name") == latin,
                                 "Missing exact-coordinate OSM corroboration")
+                    elif alias:
+                        require((pack, version, ident, native, latin) ==
+                                ("TR", 3, 85, "পশ্চিম কালাজরি R.F. পার্ট", "Paschim Kalajari R.F. Part"),
+                                "Mixed-label alias exception restricted to reviewed Tripura row")
+                        require(change.get("replacementName") == "পশ্চিম কালাজরি R.F. পার্ট (Paschim Kalajari R.F. Part / West Kalajari R.F. Part)"
+                                and evidence.get("maintainerApproved") is True
+                                and evidence.get("names", {}).get("name") == native
+                                and evidence.get("names", {}).get("name:en") == "Paschim Kalajari R.F. part"
+                                and evidence.get("translatedAlias") == "West Kalajari R.F. Part",
+                                "Unexpected Tripura label or source evidence")
+                        require(evidence.get("osmType") == "node" and evidence.get("osmId") == 12138120130
+                                and evidence.get("distanceMeters") == 0
+                                and evidence.get("latitude") == expected["latitude"] == 23.4137539
+                                and evidence.get("longitude") == expected["longitude"] == 91.8057349
+                                and evidence.get("placeType") == expected["place_type"] == "village",
+                                "Missing exact-coordinate Tripura corroboration")
                     elif municipal:
                         require((pack, version, ident, native, latin) ==
                                 ("UP", 4, 820, "बड़ा भरवांरा", "Bada Bharwara")
@@ -164,7 +181,7 @@ def run(release_dir, mapping_path, output_dir):
                                         and contains(ring, evidence["latitude"], evidence["longitude"])
                                         for ring in rings), f"Source node and stored representative point are not in the same stored polygon: {ident}")
                             print(f"[QA] Stored polygon confirms both source and representative points: {ident}", flush=True)
-                    new = change["replacementName"] if cleanup else f"{native} ({latin})"
+                    new = change["replacementName"] if cleanup or alias else f"{native} ({latin})"
                     require(after.execute("UPDATE place SET name=? WHERE id=? AND name=?", (new, ident, native)).rowcount == 1, f"Unexpected write count: {ident}")
                     replacements[ident] = new
                     audit.append({"id": ident, "old": native, "new": new, "source": evidence, "storedPolygonCount": geometry_count})

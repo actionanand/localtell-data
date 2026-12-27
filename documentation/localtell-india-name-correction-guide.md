@@ -250,3 +250,33 @@ coverage, and other contained records with
 publish West Bengal v4 until geographic scope and lookups have been
 verified; removing names alone may not fix a state polygon that
 includes the enclave.
+
+#### Targeted enclave correction and QA
+
+The local read-only review confirmed that exactly three stored place
+representative coordinates lie within the stored Dahagram Union polygon
+(geometry 764, area approximately 0.001715172836555 square degrees).
+Three administrative geometries fully overlap it: 120 (Cooch Behar),
+126 (West Bengal), and 399 (Mekliganj). The name-only candidate passed
+all 19 coordinate regressions.
+
+Run `scripts/stage_wb_enclave_correction.py` against the verified
+published WB v3 release, bound mapping, and name-only candidate, with a
+new output directory. Shapely is required. The script removes the three
+out-of-scope records and geometry 764 from the new candidate only,
+subtracts the reviewed enclave polygon from the three identified
+geometries, and splits holes into simple exterior rings compatible with
+the existing schema-v3 reader. Source and intermediate data remain
+unchanged; the original identities remain in the committed mapping.
+Expected place count: 5,266; geometry count depends on ring splitting.
+
+The script checks all retained representative points for unchanged state
+membership, the three enclave coordinates for outside-pack results,
+sample locations inside and around the enclave, and all 19 name
+regressions again. It verifies unchanged non-target rows, geometry,
+spatial index entries, schema, other manifest pack entries, and archive
+integrity. Review `enclave-correction-report.json` before publishing.
+This uses the existing OSM-derived enclave polygon, not an independently
+surveyed border or a comprehensive international boundary audit. Actual
+local QA and a fresh release-manifest recheck are prerequisites for
+publication. No geographic candidate was published at this stage.

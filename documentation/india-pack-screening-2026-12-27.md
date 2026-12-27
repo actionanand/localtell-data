@@ -580,7 +580,12 @@ is now the new reviewed publication baseline; retain the earlier
 workspace snapshot for provenance and recovery. Do not reuse the
 old manifest for additional releases.
 
-### WB targeted enclave reference check
+### WB targeted enclave reference check (superseded)
+
+**Correction to the initial interpretation:** the supplied enclave report was
+from the name-only intermediate v4 candidate, prior to the already-published
+geographic correction. See the following verification section. The reference
+sources remain useful; the proposed new clipping work is not required.
 
 The WB enclave issue requires a local geographic fix, not a
 blanket change to West Bengal's geography. The nationwide
@@ -654,3 +659,54 @@ preserving lookup behaviour outside the affected area.
 No database edits or version changes at this stage.
 Python compilation passed; actual Shapely/pyproj and WB
 source review must run in the maintainer's environment.
+
+
+### WB already corrected — verify rather than repeat
+
+The maintainer successfully downloaded the current pinned manifest and WB
+archive; the archive matched the nationwide baseline. The Bangladesh DGHS
+endpoint failed TLS certificate validation (expired certificate). No TLS
+verification bypass was used; the alternate ArcGIS union layer returned a
+nonempty GeoJSON FeatureCollection. The first review stopped at missing
+historical row 850, before producing a report or modifying a database.
+
+Rechecking the existing guide
+`documentation/localtell-india-name-correction-guide.md`, section
+"West Bengal v4 publication (2026-12-27)", and
+`scripts/stage_wb_enclave_correction.py` explains the failure.
+WB v4 with archive SHA-256
+`f5d778bd939f8e73f9de5dc391bc7c7728216169fb7ec824db30f809e65d634b`
+was **already published with the enclave correction**. Its name-only
+intermediate also carried version 4, hence the older report could not
+be identified by version alone. The original 5,269 places/767
+geometries became 5,266 places/794 geometries after the three
+foreign records were removed and the three overlapping
+administrative polygons were split into hole-free parts. The
+earlier successful publication verified 5,266 retained points,
+19 name regressions, three enclave controls, 171 enclave
+interior samples and 383 nearby samples. The original report's
+92 state geometries versus the published nationwide 106 are
+consistent with that earlier geographic modification.
+Do not stage another WB version for the same issue.
+
+The new read-only script now uses a checksum-pinned historical
+witness copied from the submitted pre-correction report:
+`documentation/reviews/IN-WB-v3-dahagram-enclave-ring.json`
+(SHA-256 `35dbc30b9a8358d537e3fdecdde6ee9a981c4c9219175dbf4dc6161e9df4279a`).
+It verifies the three prior IDs and matching source rows are
+absent, the three original coordinates fail the published WB
+state gate, the old ring is absent, and no current geometry
+overlaps the historical enclave beyond the same square-degree
+tolerance used by the original staging script. It reports
+SOI and optional Bangladesh union overlap and an approximate
+corridor control separately. Reference disagreements are not
+automatic grounds for another correction; the exact surveyed
+boundary was not independently established by these datasets.
+
+Run the same previous review invocation after pulling the
+fixed script. It now produces a `previousCorrectionVerified`
+result. If it passes, WB needs no further action for this
+specific enclave. The assistant verified the source-document
+history, historical ring checksum and Python compilation;
+actual postpublication reference comparison remains pending.
+No WB release change, new version or second clipping is needed.

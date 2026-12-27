@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only comparison of the published WB enclave issue with independent references."""
+"""Read-only verification of the already-published WB v4 enclave correction."""
 import argparse
 from contextlib import closing
 import gzip
@@ -26,6 +26,9 @@ SOURCE="f5d778bd939f8e73f9de5dc391bc7c7728216169fb7ec824db30f809e65d634b"
 SOI="4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b"
 PRIOR="75adcd7762eb06150480ab30bb27731195cdb3aed4dd360a723fd5f05dbd141a"
 PRIOR_RING="4833801dc42a89ee4027b7d158b500075ed28c4112a03463b73d95196d56b08b"
+WITNESS_SHA="35dbc30b9a8358d537e3fdecdde6ee9a981c4c9219175dbf4dc6161e9df4279a"
+WITNESS=Path(__file__).resolve().parent.parent/"documentation/reviews/IN-WB-v3-dahagram-enclave-ring.json"
+EPS=1e-10 # same square-degree tolerance as the original v4 stage
 PRIOR_TARGETS=[
     (850,"দহগ্রাম","village",26.3040722,88.945511),
     (1543,"আঙ্গোরপোতা","village",26.3252271,88.9341759),
@@ -86,6 +89,15 @@ def main():
     a=p.parse_args()
     require(not a.output.exists(),"Choose a fresh review output")
     require(bool(a.bangladesh_unions)==bool(a.bangladesh_source),"Supply both Bangladesh file and source, or neither")
+    require(sha256(WITNESS)==WITNESS_SHA,"Wrong historical enclave witness")
+    witness=json.loads(WITNESS.read_text(encoding="utf-8"))
+    require(witness["priorEnclaveReportSha256"]==PRIOR and witness["geometryId"]==764
+            and witness["placeId"]==5266 and hashlib.sha256(witness["ring"].encode()).hexdigest()==PRIOR_RING,
+            "Historical ring evidence mismatch")
+    old_ring=parse_ring(witness["ring"])
+    enclave=Polygon([(x,y) for y,x in old_ring])
+    require(enclave.is_valid and WINDOW.covers(enclave) and abs(enclave.area-0.0017151728365550124)<=EPS,
+            "Historical enclave polygon differs")
     manifest_path=a.release_dir/"manifest.json"
     require(sha256(manifest_path)==MANIFEST,"Unexpected current published manifest; do not mix baselines")
     require(sha256(a.soi_states)==SOI,"Wrong previously pinned SOI reference")
@@ -120,10 +132,13 @@ def main():
                 found=[r for r in rows.values() if r["name"]==name and r["place_type"]==ptype
                        and r["latitude"] is not None and r["longitude"] is not None
                        and abs(r["latitude"]-y)<1e-7 and abs(r["longitude"]-x)<1e-7]
-                require(len(found)==1,f"Expected one matching source row for prior ID {old_id}")
-                targets.append({"priorId":old_id,"sourceIdMatches":found[0]["id"]==old_id,"record":found[0]})
-            owner=targets[2]["record"]
-            require(owner["admin_level"]=="8","Unexpected imported union classification")
+                historical=next(r for r in witness["records"] if r["id"]==old_id)
+                require(historical["name"]==name and historical["place_type"]==ptype
+                        and historical["latitude"]==y and historical["longitude"]==x,"Historical row witness differs")
+                targets.append({"priorId":old_id,"priorRecord":historical,
+                                "priorIdStillPresent":old_id in rows,"matchingPublishedRows":found})
+            historical_ids={r["id"] for r in witness["records"]}
+            require(historical_ids=={850,1543,5266},"Unexpected historical record inventory")
             geoms=[]; state_count=0; state_owners=set(); count=0
             for gid,pid,raw in conn.execute("SELECT id,place_id,geometry FROM place_geometry ORDER BY id"):
                 count+=1; r=rows[pid]
@@ -142,10 +157,8 @@ def main():
             require(count==794,"Wrong screened WB geometry count")
             require(len(state_owners)==1 and rows[next(iter(state_owners))]["name"]=="West Bengal",
                     "Unexpected canonical state owner")
-            owned=[g for g in geoms if g["owner"]["id"]==owner["id"]]
-            require(owned,"Missing imported union geometry")
-            enclave=unary_union([g["geometry"] for g in owned])
-            require(WINDOW.covers(enclave),"Enclave extends beyond diagnostic window")
+            owned=[g for g in geoms if g["owner"]["id"]==5266
+                   or hashlib.sha256(g["raw"].encode()).hexdigest()==PRIOR_RING]
             states=[g for g in geoms if g["owner"]["id"] in state_owners]
             state_local=unary_union([g["geometry"].intersection(WINDOW) for g in states])
             # RTree query plus ray-cast to reproduce client membership, including
@@ -159,7 +172,7 @@ def main():
                 hits=[local_by_id[i] for i in gids]
                 return {"latitude":y,"longitude":x,
                         "insideStoredWBLookupState":any(g["owner"]["id"] in state_owners for g in hits),
-                        "insideStoredEnclave":any(g["owner"]["id"]==owner["id"] for g in hits),
+                        "insideHistoricalEnclave":contains(old_ring,y,x),
                         "insideSOIReference":bool(soi.covers(point)),
                         "insideBangladeshReference":bool(bd.covers(point)) if bd is not None else None,
                         "containingAdministrativePolygons":[{"geometryId":g["id"],"placeId":g["owner"]["id"],
@@ -170,22 +183,26 @@ def main():
                 y,x=r["latitude"],r["longitude"]
                 if y is None or x is None or not WINDOW.covers(Point(x,y)): continue
                 local_rows.append({"record":r,**point_review(y,x)})
-            target_ids={a0["record"]["id"] for a0 in targets}
-            require(target_ids<={r["record"]["id"] for r in local_rows},"Missing targeted point evidence")
             for t in targets:
-                t.update(point_review(t["record"]["latitude"],t["record"]["longitude"]))
+                t.update(point_review(t["priorRecord"]["latitude"],t["priorRecord"]["longitude"]))
             corridor=point_review(*CORRIDOR)
             intersections=[]
             for g in geoms:
                 inter=g["geometry"].intersection(enclave)
-                if inter.is_empty or inter.area<=0: continue
+                if inter.is_empty or inter.area<=EPS: continue
                 intersections.append({"geometryId":g["id"],"record":g["owner"],
                     "valid":g["valid"],"overlapKm2":area(inter),
                     "sourceRingSha256":hashlib.sha256(g["raw"].encode()).hexdigest(),
                     "interiorRingCount":sum(len(p.interiors) for p in
                         ([g["geometry"]] if g["geometry"].geom_type=="Polygon" else g["geometry"].geoms))})
+            current_overlap=state_local.intersection(enclave).area
+            retained_in_enclave=[r for r in local_rows if r["insideHistoricalEnclave"]]
+            prior_fix_verified=(all(not t["priorIdStillPresent"] and not t["matchingPublishedRows"]
+                                    and not t["insideStoredWBLookupState"] for t in targets)
+                                and not owned and not retained_in_enclave
+                                and current_overlap<=EPS and not intersections)
             summary={
-                "storedEnclaveKm2":area(enclave),
+                "historicalEnclaveKm2":area(enclave),
                 "enclaveInsideStoredWBKm2":area(enclave.intersection(state_local)),
                 "enclaveInsideSOIKm2":area(enclave.intersection(soi_local)),
                 "enclaveOutsideSOIKm2":area(enclave.difference(soi_local)),
@@ -209,20 +226,26 @@ def main():
                     "records":len(rows),"geometryRows":count,"stateGeometryCount":state_count,
                     "priorReportedStateGeometryCount":92,"priorReportedEnclaveGeometryId":764,
                     "actualEnclaveGeometryIds":[g["id"] for g in owned],
-                    "priorRingMatches":len(owned)==1 and hashlib.sha256(owned[0]["raw"].encode()).hexdigest()==PRIOR_RING,
+                    "historicalWitnessSha256":WITNESS_SHA,
+                    "priorRingStillPresent":any(hashlib.sha256(g["raw"].encode()).hexdigest()==PRIOR_RING for g in owned),
+                    "previousCorrectionVerified":prior_fix_verified,
+                    "currentMeaningfulEnclaveOverlapGeometryCount":len(intersections),
+                    "retainedRepresentativeRecordsInsideHistoricalEnclave":retained_in_enclave,
                     "targetRecords":targets,"areaComparisonKm2":summary,"localRows":local_rows,
                     "intersectingGeometries":intersections,"corridorControl":corridor,
                     "corridorControlSource":"https://mapcarta.com/N6127940028/Map",
                     "localWindowLonLat":list(WINDOW.bounds),"bangladeshReference":bd_report,
                     "referenceGeometries":reference_geometries,
                     "reviewOnly":True,"databaseModified":False,
-                    "note":"Diagnostic comparison only. Treaty establishes enclave status and Indian corridor sovereignty; these reference polygons and the OSM-derived control do not establish a surveyed boundary. Do not use a polygon exclusion or delete rows until local agreement and corridor preservation are reviewed."}
+                    "note":"WB v4 previously removed the three historical imported objects and clipped the reviewed enclave. This is verification of that existing fix, not a new correction. The independent references and approximate OSM control are diagnostic only, not surveyed boundaries. Do not redraw Indian territory merely because reference layers disagree."}
     a.output.parent.mkdir(parents=True,exist_ok=True)
     a.output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({k:report[k] for k in ("packId","sourceVersion","records","geometryRows","stateGeometryCount",
-        "priorReportedStateGeometryCount","actualEnclaveGeometryIds","priorRingMatches","areaComparisonKm2",
+        "priorReportedStateGeometryCount","actualEnclaveGeometryIds","priorRingStillPresent","previousCorrectionVerified",
+        "currentMeaningfulEnclaveOverlapGeometryCount","areaComparisonKm2",
         "corridorControl","reviewOnly","databaseModified")},ensure_ascii=False,indent=2),flush=True)
     print(f"Read-only WB comparison complete: {a.output}",flush=True)
+    require(report["previousCorrectionVerified"],"Previous enclave correction requires additional review; no database was modified")
 
 
 if __name__=="__main__":

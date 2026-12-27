@@ -1739,3 +1739,87 @@ record-level proposals are not yet applied; the OSM source
 review and candidate validation remain pending. No new release
 asset, manifest, version, client configuration or geometry has
 been changed.
+
+#### AN source identity verification and final candidate (2026-12-27)
+
+The maintainer successfully ran the GET-based OSM review. All 28
+targeted labels were matched on the same source objects: 26 nodes
+at exactly zero distance and two ways with bounding-box centres
+within 7 metres of their stored representative points. Way
+centres alone are not proof of geometry equivalence. The audit
+was read-only, with OSM base timestamp 2026-12-27T14:23:14Z
+for all three batches. Keep both original JSON evidence files:
+- Quality report SHA-256:
+  `83a1b938afb586dffdc614ac409d8df247c23a88224caa25d4d3589582b3ab23`.
+- OSM review SHA-256:
+  `d91b366fb2aff74c038675020171be1437057a2c974456490169ae8aec4012db`.
+- Source endpoint: https://overpass-api.de/api/interpreter
+  (GET, 500 m review radius).
+
+The report confirms city node 293673885 maintains an old primary
+OSM name but has `official_name=Sri Vijaya Puram`, consistent
+with the MHA announcement above. The three Swaraj Dweep villages
+match nodes 380183744, 380192673 and 5241632627. Historical OSM
+`is_in` aliases and multilingual name tags are source QA
+evidence only; they are not imported into the candidate.
+
+Additional disposition and independent source evidence:
+
+| Record(s) | Decision | Evidence/limitation |
+| --- | --- | --- |
+| 45 Tee Top | Retain | [ICAR July 2026 village reference](https://icar.gov.in/index.php/hi/node/25657) explicitly identifies Tee Top in Car Nicobar. |
+| 48 Jirkatang Camp No. 7 | Retain | [Census 2011 South Andaman PCA](https://censusindia.gov.in/nada/index.php/catalog/6831), village code 645498; this is a specific named place, not a generic CAMP label. |
+| 58 Shoal Bay 19 | Retain | [Census 2011 District Census Handbook, Part A p. 336](https://censusindia.gov.in/nada/index.php/catalog/1434/download/4511/DH_2011_3500_PART_A_DCHB_ANDAMAN_NICOBAR_ISLANDS.pdf#page=336) lists Shoal Bay 19 (FC), village code 645496. |
+| 54 Uttara Jetty, 55 Gandhighat Jetty | Retain names | [NHIDCL bridge description](https://www.nhidcl.com/index.php/en/blog/andaman-nicobar-islands) identifies Uttara and Gandhi Ghat Jetty as distinct locations. [Government harbour works tender](https://eprocure.gov.in/eprocure/app?component=view&page=WebTenderStatusLists&service=direct&sp=SPc5MWF9jn5m%2FUzvRhqWx%2BQ%3D%3D) uses Gandhighat. The classification as a settlement/town is not independently verified; separate feature-type review is pending. |
+| 67 Dak Tayal, 68 Trinkat | Retain names, not a claim of verified hamlet status | OSM exact nodes support both names. [Imperial Gazetteer of India, Andaman and Nicobar Islands, p. 27](https://library.bjp.org/jspui/bitstream/123456789/1926/1/The-Imperial%20Gazetteer%20of%20India%20Andman%20and%20Nicobar%20island.pdf#page=38) documents Dak Tayal as a river name; [Botanical Survey of India, Flora of Great Nicobar, p. 5](https://bsi.gov.in/uploads/documents/Public_Information/publication/books/district_flora_latest/Flora%20of%20Great%20Nicobar%20Island.pdf#page=11) documents Trinkat Champlong. Feature-type and settlement identity validation remain pending. |
+| 69 Marine colony | Retain existing named neighbourhood | Exact OSM node; [Directorate of Shipping Services tender](https://dss.andamannicobar.gov.in/ShipAndamanWebSite/docs/tenders/2025_DSS_18483_1.pdf#page=1) independently attests the residential name Marine Colony in Sri Vijaya Puram, but its Dollygunj reference is not conclusive evidence for the exact mapped point near Aberdeen Bazaar. |
+| 71 Pereira Enclave | Retain named neighbourhood | Matching OSM way, no alternate name supported; no arbitrary replacement of a locally used proper name. |
+| 70 facility description | Replace with `Administrative area: South Andaman district` | Matching OSM way carries only the generic facility name and place=locality, with no proper alternate locality label. Stored state/district/tehsil polygon containment supports the district-level fallback. It is an explicit area display label, not a new settlement name. Keep ID, representative coordinate, place type and stored geometry unchanged; facility/type and polygon coverage review remain separate. |
+| 22/63 Taylerabad/Taylorabad, 23/49 Tusonabad/Tusnabad | Retain distinct records | Exact different OSM nodes with different coordinates and place types. The [district revenue directory](https://southandaman.nic.in/villages/) supports Taylorabad and Tusnabad, but does not identify the exact alternate locality nodes. Do not merge or relocate records without identity-specific evidence. |
+| 2, 5, 6, 7, 15, 18, 19, 24, 25, 62 | Retain | All match exact current OSM nodes. Government spelling variants are not a demonstrated one-to-one feature identity correction. No speculative transliteration or renaming. |
+
+The approved scope is 20 distinct records: 17 legacy tehsil field
+updates, three missing tehsil assignments, four name-field updates
+(capital 17, Krishna Nagar 50, generic facility fallback 70 and
+the level-6 tehsil name 82). No row is removed and all 754
+geometry/RTree rows are preserved. No known Chinese or obsolete
+city/tehsil display label is introduced. The original provider
+source labels can remain in provenance documentation.
+
+Stage a separate AN v4 candidate from the same pinned v3 files:
+
+```sh
+git pull --ff-only
+python3 scripts/stage_andaman_final_names.py \
+  --release-dir "$BASE" \
+  --quality-report "$WORK/andaman-quality-review.json" \
+  --osm-report "$WORK/andaman-osm-name-check.json" \
+  --output-dir "$WORK/an-final-v4"
+```
+
+The script pins both reports and the archive/manifest, checks
+all 85 complete source row identities and all 28 source matches,
+recomputes relevant containment against the stored polygons,
+applies only reviewed field updates, compares all logical tables
+(including RTree shadows) and schema, runs the existing geographic
+validator, and compares 85 original representative coordinate
+lookups plus four outside-pack controls. Only the intended
+labels can differ in lookup output; resolution methods and
+distances must stay unchanged. The five corrected locality
+representatives must resolve to their intended displayed names
+and updated tehsil. Version and manifest archive fields change
+only in the candidate; gzip round-trip must pass.
+
+Expected candidate: 85 places, 20 changed and 65 unchanged,
+zero removed rows, 754 geometry rows, 89 coordinate regressions,
+zero known suspect display labels and zero missing settlement
+tehsil fields. Three existing Swaraj Dweep level-6 geometry
+coverage gaps (28, 29, 50) remain. This review does not establish
+full settlement coverage or independently validate coastline,
+boundary extents and all feature classifications. The staging
+script passed Python syntax, actual uploaded report checks,
+all 85 expected lookup transformations and synthetic positive/
+negative logical table comparisons. Actual archive execution
+is still pending in the maintainer's WSL environment. Do not
+publish before candidate review, release manifest concurrency
+checks and final QA.

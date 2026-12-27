@@ -629,7 +629,7 @@ and recorded disposition before it is considered complete.
 | --- | ---: | --- |
 | AN (Andaman and Nicobar Islands) | 85 | Targeted review complete; v4 published (coverage follow-up pending) |
 | CH (Chandigarh) | 74 | Targeted review complete; v3 retained (coverage follow-up pending) |
-| DH (Dadra and Nagar Haveli and Daman and Diu) | 46 | Pending |
+| DH (Dadra and Nagar Haveli and Daman and Diu) | 46 | In progress: pinned read-only quality review |
 | DL (Delhi) | 1,061 | Pending |
 | GA (Goa) | 1,196 | Pending |
 | LD (Lakshadweep) | 23 | Pending |
@@ -1998,3 +1998,54 @@ The targeted broader naming review is complete, not a full
 geographic coverage certification. No master merge, application
 config change or web mirror synchronization has been performed.
 Proceed to DH in the original queue.
+
+
+### Dadra and Nagar Haveli and Daman and Diu broader quality review (2026-12-27)
+
+DH is next in the original 13-pack zero-script-finding queue.
+The original count was 46 place rows. Release API metadata
+reports DH.db.gz compressed size 18,055 bytes and SHA-256
+`19896ec88bca6f530c8dcfb5781c439fc11a86e4f2a2ccc149a97c0c4d13641c`.
+Download a fresh manifest and archive, independently verify
+the actual pack version and contents; no assumption of
+settlement or boundary completeness.
+
+Initial official references:
+- [India Code: Dadra and Nagar Haveli and Daman and Diu
+  (Merger of Union territories) Act, 2019](https://www.indiacode.nic.in/indiacode/handle/123456789/13079?view_type=browse),
+  effective 26 January 2020. The combined official UT name
+  is Dadra and Nagar Haveli and Daman and Diu.
+- [UT Administration FAQ](https://ddd.gov.in/faqs/):
+  three districts (Dadra and Nagar Haveli, Daman, Diu);
+  Daman is the capital.
+- [UT Administration at a glance](https://ddd.gov.in/ut-at-a-glance/):
+  references the three districts and their distinct municipal
+  areas (Silvassa, Daman, Diu). Official local usage includes
+  legitimate historical names and multiple local languages.
+  Portuguese origin alone is not proof of a foreign place.
+- [UT Administration district page](https://ddd.gov.in/dadra-nagar-haveli/):
+  further administrative contacts; distinguish revenue units,
+  SDM jurisdictions and municipal areas before changing
+  any existing subdistrict field.
+
+Inspect all three geographical components and their stored
+administrative geometry, including potentially outdated
+pre-merger UT labels and neighbouring Gujarat/Maharashtra
+contamination. Do not assume similarly named districts and
+subdistricts are duplicate rows, or infer external boundary
+accuracy from internal geometry validity. Confirm source
+identities and current official names before any correction.
+
+```sh
+WORK=$(mktemp -d "$HOME/dh-name-review.XXXXXX")
+BASE="$WORK/published"
+mkdir -p "$BASE"
+gh release download cell-data-v3 --repo actionanand/localtell-data \
+  --pattern manifest.json --pattern DH.db.gz --dir "$BASE" && \
+python3 scripts/review_india_pack_quality.py \
+  --pack DH --release-dir "$BASE" \
+  --output "$WORK/dh-quality-review.json" --include-all-records
+```
+
+No correction, version bump or publication is authorized by
+the read-only review. Record a no-change result if appropriate.

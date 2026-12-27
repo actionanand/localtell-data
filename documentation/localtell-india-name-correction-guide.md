@@ -310,3 +310,21 @@ original script and use the display name "ریلوے کالونی (Railway Colon
 Record the source row identity and candidate evidence from the fresh audit
 before applying this approval. No database changes or publication at this
 stage.
+
+The uploaded review confirms all 15 native-only records have one exact
+OSM node with identical coordinates, original name, and settlement
+type. Thirteen use `name:en`, Beltola uses `name:as-Latn`, and Railway
+Colony uses the maintainer-approved conventional spelling. Mayang uses
+the primary English tag; Mayong is its recorded alternative. No
+geographic changes are proposed.
+
+Protect both existing mixed-script names: row 513 (Bagicha Ali /
+Garden Street phonetic spelling) and row 1854 (Dakhin Udaipur, Hojai,
+already containing English; no exact match). They are recorded in
+`retainedMixedScript` in `config/name-corrections/IN-AS-v3.json`.
+Expected 2,070 total, 15 changed and 2,055 unchanged records (other
+fields, schema, geometry and indexes unchanged). Bind the source
+manifest hash from the verified audit as above. Require 21 lookup
+regressions: 15 approved names, both protected mixed-script names,
+two Assam inside checks and two outside checks. Stage only; publish
+after local validation and a fresh manifest recheck.

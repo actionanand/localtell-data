@@ -572,3 +572,31 @@ identity of row 820 is not recovered; municipal and government
 sources corroborate its romanization, not an exact surveyed
 settlement centre. Broader geographic and coverage review remains
 planned. Temporary downloads may now be removed.
+
+### Chhattisgarh follow-up
+
+The local CG v3 audit found eight affected names among 5,210
+places (seven native-only, one mixed-script). All eight have a
+unique same-name and same-type OSM candidate. Five native-only
+rows match exact node coordinates; two village ways (Mudpar 5007
+and Ganiyari 5008) have nearby bounding-box centres (29.1 m and
+23.0 m respectively). Require the stored polygon containment gate
+for both way rows; do not move their representative points.
+
+Four proposed names use the OSM English tag: Rajendra Prasad
+Chowk Kohka, Banbandha (not the tentative Bambandha), Mudpar and
+Ganiyari. The other three use district government roster spellings:
+Ganjenar, Gumma and Udlatarai (not tentative Udalatarai), from
+https://sukma.gov.in/en/village-panchayats/ . The government
+roster supports the spelling in Chhindgarh, not a change in
+settlement type or independent verification of exact coordinates.
+Keep row 1040 (Avanti Bai Chowk, already bilingual) unchanged.
+
+Use `config/name-corrections/IN-CG-v3.json` with the pinned
+CG v3 archive and fresh verified audit manifest binding. Expected
+5,210 places, seven changed names, 5,203 unchanged, no coordinate
+or geometry changes. Require 12 coordinate regressions: seven
+reviewed points, one protected mixed-script point, two inside
+and two outside controls. Run geographic validation and archive
+verification before publication. No CG candidate has been
+published at this stage.

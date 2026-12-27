@@ -795,3 +795,31 @@ Compressed bytes: 965,305; uncompressed bytes: 3,096,576.
 The original Jharkhand naming finding is addressed; the broader
 geographic and data-quality review remains pending. Temporary
 downloads may now be removed. Proceed with Tripura.
+
+
+### Tripura follow-up
+
+TR v3 local audit found one mixed-script name among 165 places.
+Row 85 (পশ্চিম কালাজরি R.F. পার্ট), village in Karbook, Gomati district,
+matches OSM node 12138120130 at exactly the original coordinate
+(23.4137539, 91.8057349), with identical native label and place type.
+OSM name:en is Paschim Kalajari R.F. part. Normalize Part
+capitalization and retain the maintainer-approved translated
+alias West Kalajari R.F. Part, not independently attested as
+an official name. Keep the abbreviation R.F. unexpanded.
+The complete display label is:
+`পশ্চিম কালাজরি R.F. পার্ট (Paschim Kalajari R.F. Part / West Kalajari R.F. Part)`.
+
+Use `config/name-corrections/IN-TR-v3.json` and bind both hashes
+from the locally verified TR v3 audit summary. The uploaded OSM
+review did not contain the source archive hash, so it is not
+independently pinned in the mapping. Staging requires manifest
+and archive checksum agreement, exact original row identity,
+and a narrowly scoped mixed-label exception for this record.
+Only the name and pack version may change. Expect 165 places,
+one changed name and 164 unchanged; require five coordinate
+regressions (corrected row, Agartala and Udaipur inside, Dhaka
+and Silchar outside), geographic validation and gzip integrity.
+No candidate validated or published yet. The unusually small
+settlement count warrants separate coverage review; no claim
+of complete geographic coverage.

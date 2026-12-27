@@ -964,3 +964,41 @@ shadows a corrected label, investigate before release. Use
 to diagnose the six coordinates; not a legal boundary determination
 or confirmation of specific locality identity. No candidate
 validated or published; broader review remains pending.
+
+
+#### Himachal boundary review and proposed final labels
+
+Maintainer QA passed all ten initial coordinate regressions,
+14,598 places and 231 geometry rows. The submitted SOI comparison
+records all six coordinates inside the stored HP and reference HP
+boundaries, none inside UK. The source archive SHA-256 is
+`45778d02b5e8ddd6ef25150f4ebcc8bbb122e0bebd8502de7a792027fe33fa0b`
+and SOI reference SHA-256 is
+`4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b`.
+
+Row 14329, original 度母谷, coordinate 31.1085671, 78.9744441,
+is 48.95 m inside HP relative to the SOI comparison, close to
+UK. Keep stored location and assign Dhumku, the OSM English
+name on the exact same node. External references identify a
+nearby different coordinate in Uttarakhand, so this is an OSM
+display label rather than independently verified official identity.
+Retain border discrepancy for future review.
+
+Row 14344, original 巴戈克, coordinate 32.2163437, 78.5121024,
+is 2,603.61 m from the SOI HP boundary. Further name searches
+found no credible Indian/English equivalent; the external
+Mapcarta listing repeats the OSM Chinese name. Apply
+`Administrative area: Spiti` only if the stored state, district
+and sub-district polygons confirm that area. Preserve original
+source label and coordinate in the review mapping and record
+the exact locality identity as unverified. This is a user-facing
+fallback consistent with the Arunachal approach, not a new
+settlement name.
+
+Use `scripts/stage_himachal_final_names.py` to reproduce the
+pinned boundary review, verify both candidates and all original
+rows, and confirm the administrative polygons. Expect six changed
+names, 14,592 unchanged and all ten coordinate checks, unchanged
+geometry, schema and indexes, archive validation. No location
+moved or removed. If the administrative proof fails, stop and
+review. No final candidate validated or released yet.

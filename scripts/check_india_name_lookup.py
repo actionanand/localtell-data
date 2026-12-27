@@ -151,6 +151,14 @@ JH_POINTS = [
 ]
 
 
+TR_POINTS = [
+    ("Agartala inside", 23.8315, 91.2868),
+    ("Udaipur inside", 23.5330, 91.4830),
+    ("Dhaka outside", 23.8103, 90.4125),
+    ("Silchar outside", 24.8333, 92.7789),
+]
+
+
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
                                     str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
@@ -177,7 +185,7 @@ def main():
     points = []
     for change in mapping["changes"]:
         row = change["original"]
-        replacement = (change["replacementName"] if change["source"]["method"] == "reviewed-mixed-label-cleanup"
+        replacement = (change["replacementName"] if change["source"]["method"] in ("reviewed-mixed-label-cleanup", "reviewed-mixed-label-alias")
                        else f"{row['name']} ({change['romanized']})")
         names.setdefault(row["name"], set()).add(replacement)
         points.append((str(row["id"]), row["latitude"], row["longitude"]))
@@ -199,6 +207,8 @@ def main():
         points.extend(WB_POINTS)
     elif pack == "AS":
         points.extend(AS_POINTS)
+    elif pack == "TR":
+        points.extend(TR_POINTS)
     elif pack == "JH":
         points.extend(JH_POINTS)
     elif pack == "OD":
@@ -226,6 +236,9 @@ def main():
             if pack == "UP" and mapping["sourceVersion"] == 4 and label == "820":
                 if not new.startswith("name: बड़ा भरवांरा (Bada Bharwara)\n"):
                     raise SystemExit(f"FAIL corrected Bada Bharwara lookup:\n{new}")
+            if pack == "TR" and label == "85":
+                if not new.startswith("name: পশ্চিম কালাজরি R.F. পার্ট (Paschim Kalajari R.F. Part / West Kalajari R.F. Part)\n"):
+                    raise SystemExit(f"FAIL complete Tripura label lookup:\n{new}")
             if pack == "JH" and label == "6581":
                 if not new.startswith("name: گوملا (Gumla)\n"):
                     raise SystemExit(f"FAIL corrected Gumla lookup:\n{new}")

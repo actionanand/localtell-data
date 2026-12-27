@@ -1562,3 +1562,70 @@ subdivision geometry review remain pending. No new config version
 change, master merge or Web mirror synchronization has been
 performed in this publication step. Verified local temporary
 downloads may now be removed when no longer needed for QA.
+
+
+### Andaman and Nicobar Islands broader quality review (2026-12-27)
+
+The original AN audit reported 85 places and zero non-Latin-script
+findings. This is the first small pack in the pending 13-pack
+zero-script-finding review queue. The published AN archive metadata
+on release `cell-data-v3` reports 561,392 compressed bytes and
+SHA-256 `e6e7bdcf79b8037ff172f5a57ac12f5ce48d5260b927e5d0d516f7fd1cfd38a6`.
+Download the current manifest and archive into a fresh work folder;
+do not reuse the Sikkim baseline or assume the original count is
+still current. No publication or version bump has been performed.
+
+Official naming/hierarchy references reviewed:
+- [Ministry of Home Affairs, PIB, 13 September 2024](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2054647&lang=2&reg=3)
+  records the capital's new name Sri Vijaya Puram (formerly Port Blair).
+- [PIB, 23 January 2023](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1892959&lang=2&reg=3)
+  records the 2018 renames: Ross Island to Netaji Subhas Chandra Bose
+  Dweep, Neil Island to Shaheed Dweep, and Havelock Island to Swaraj
+  Dweep. Match the actual mapped feature before replacing a legacy
+  name; other places, institutions or subdistricts may still use a
+  historical label legitimately.
+- [North and Middle Andaman district](https://northmiddle.andaman.nic.in/about-district/)
+  lists Diglipur, Mayabunder and Rangat.
+- [South Andaman tehsil directory](https://southandaman.nic.in/tehsil/)
+  lists Port Blair, Ferrargunj and Little Andaman. Capital renaming
+  does not by itself prove that the tehsil's formal administrative
+  name has changed.
+- [Nicobar district tehsil statistics](https://nicobars.andaman.nic.in/tehsil-statistics/)
+  lists Car Nicobar, Nancowry and Great Nicobar; the district's
+  [subdivision/block page](https://nicobars.andaman.nic.in/subdivision-blocks/)
+  also uses Campbell Bay for its block. Treat hierarchy variants
+  as review candidates, not automatic corrections.
+
+Run the new reusable read-only quality audit with Shapely available:
+
+```sh
+WORK=$(mktemp -d "$HOME/andaman-name-review.XXXXXX")
+BASE="$WORK/published"
+mkdir -p "$BASE"
+gh release download cell-data-v3 --repo actionanand/localtell-data \
+  --pattern manifest.json --pattern AN.db.gz --dir "$BASE"
+python3 scripts/review_india_pack_quality.py \
+  --pack AN --release-dir "$BASE" \
+  --output "$WORK/andaman-quality-review.json" --include-all-records
+```
+
+It verifies the live manifest entry, archive SHA-256 and sizes,
+pack/version/schema, SQLite integrity, and opens only a temporary
+decompressed copy read-only. It inventories every populated name
+field, flags generic/missing/malformed/legacy labels, potential
+duplicate names and coincident settlement points, reviews every
+geometry owner, ring validity and RTree index, and checks
+representative containment using the existing client lookup ring
+test. For AN it additionally flags district/subdistrict labels
+outside the reviewed source lists. Include all records for this
+small pack to allow manual review even where automated checks do
+not flag anything.
+
+Upload `andaman-quality-review.json` for review. Keep the working
+directory until final disposition. Flags are not proof of error;
+administrative representative coordinates can lie offshore in
+multipart island packs, and historical variants can be legitimate.
+This diagnostic does not compare an independent SOI coastline or
+district reference; obtain those only for supported geographic
+follow-up, and document their provenance. No corrections, completeness
+claims or archive changes at this stage.

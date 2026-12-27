@@ -1,0 +1,65 @@
+{
+  "packId": "OD",
+  "sourceVersion": 3,
+  "sourceSha256": "d73f05e84e2b83eff9380e71d0a4512e982756f63f6c6599c43fa061eaa0e6af",
+  "sourceManifestSha256": null,
+  "expectedRecords": 13798,
+  "manifestBinding": "Bind to manifestSha256 from verified local single-pack audit; source OD archive hash is fixed.",
+  "reviewedOsmAt": "2026-12-27T09:34:51.773475+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 1103,
+        "name": "ବଣିଆ ସାହି",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Khordha Sadar",
+        "district": "Khordha",
+        "state": "Odisha",
+        "state_code": "IN-OD",
+        "latitude": 20.1475292,
+        "longitude": 85.5101252
+      },
+      "romanized": "Bania Sahii",
+      "source": {
+        "osmType": "node",
+        "osmId": 5863915241,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ବଣିଆ ସାହି",
+          "name:en": "Bania Sahii"
+        },
+        "notes": "Preserve source English spelling including double i."
+      }
+    },
+    {
+      "original": {
+        "id": 13207,
+        "name": "ଟଭାଗୋଲରାଗଡ଼",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kakatpur",
+        "district": "Puri",
+        "state": "Odisha",
+        "state_code": "IN-OD",
+        "latitude": 20.0224437,
+        "longitude": 86.1670162
+      },
+      "romanized": "Tavagolaragarh",
+      "source": {
+        "osmType": "node",
+        "osmId": 13925399155,
+        "distanceMeters": 0,
+        "nameTag": "alt_name",
+        "method": "osm-tag",
+        "names": {
+          "alt_name": "Tavagolaragarh",
+          "name": "ଟଭାଗୋଲରାଗଡ଼"
+        },
+        "notes": "Use existing Latin alternate name on exact OSM feature; not a separate official spelling claim."
+      }
+    }
+  ]
+}

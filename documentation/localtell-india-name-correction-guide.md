@@ -1002,3 +1002,32 @@ names, 14,592 unchanged and all ten coordinate checks, unchanged
 geometry, schema and indexes, archive validation. No location
 moved or removed. If the administrative proof fails, stop and
 review. No final candidate validated or released yet.
+
+
+#### Himachal Pradesh v4 publication (2026-12-27)
+
+Maintainer local QA independently reproduced the boundary review,
+confirmed both state assignments, and verified the Spiti fallback
+against stored administrative polygons: state 14480 (level 4),
+district 14468 (level 5), sub-district 14512 (level 6).
+All ten coordinate regression tests passed, including the six
+corrected labels at their original coordinates. The final candidate
+contains 14,598 places (six changed names, 14,592 unchanged) and
+231 geometry rows. Schema, coordinates, geometry, spatial indexes
+and all other rows were preserved; geographic and gzip checks passed.
+
+The maintainer published HP v4 to `cell-data-v3`, downloaded the
+new manifest and archive, compared the manifest byte-for-byte and
+verified archive SHA-256:
+`2ef28beed691288678438fc3a4d6d5c24f8dac5b27f24db9dedb626fc3168b3c`.
+Compressed bytes: 854,100; uncompressed bytes: 2,637,824.
+All six original display-name findings are addressed. Row 14344
+(32.2163437, 78.5121024) has the verified administrative fallback
+Administrative area: Spiti, not a verified exact locality name.
+Row 14329 (31.1085671, 78.9744441) displays Dhumku from its exact
+OSM node but remains flagged for independent near-boundary
+identity corroboration. Both original source labels remain in
+the mapping. Broader geographic review remains pending.
+The Shapely transform deprecation warning is non-blocking and
+may be addressed during script maintenance. Temporary downloads
+may now be removed. Proceed with Ladakh.

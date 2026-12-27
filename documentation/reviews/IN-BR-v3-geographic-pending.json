@@ -1,0 +1,282 @@
+{
+  "packId": "BR",
+  "sourceVersion": 3,
+  "sourceSha256": "a81db5897d2fd8dbe154ed427e30c6b9e2b68c7db05138a5aa2b5e0b9adda411",
+  "sourceManifestSha256": null,
+  "expectedRecords": 2224,
+  "reviewedOsmAt": "2026-12-27T08:20:13.763528+00:00",
+  "reviewOnly": true,
+  "releaseReady": false,
+  "reviewNote": "Name spellings approved; geographic scope must be checked against reference boundaries before converting to release mapping.",
+  "referenceForForeignDistricts": "https://election.gov.np/ecn/uploads/userfiles/maps/NEPAL_PROVINCEMAP.pdf#page=1",
+  "changes": [
+    {
+      "original": {
+        "id": 377,
+        "name": "सिक्टी",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Sikti",
+        "district": "Araria District",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.4078645,
+        "longitude": 87.5512364
+      },
+      "romanized": "Sikti",
+      "source": {
+        "osmType": "node",
+        "osmId": 2164598178,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "सिक्टी",
+          "name:bn": "সিকটি",
+          "name:en": "Sikti",
+          "name:ne": "सिक्टी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 599,
+        "name": "महेशपट्टी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Narpatganj",
+        "district": "Araria District",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.4795561,
+        "longitude": 87.0739441
+      },
+      "romanized": "Maheshpatti",
+      "source": {
+        "osmType": "node",
+        "osmId": 4927238320,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "महेशपट्टी",
+          "name:en": "Mahespatti",
+          "name:ne": "महेशपट्टी"
+        },
+        "notes": "Maintainer approved Maheshpatti; OSM name:en is Mahespatti. Preserve original native spelling."
+      }
+    },
+    {
+      "original": {
+        "id": 603,
+        "name": "गौसुरपट्टी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Basantpur",
+        "district": "Supaul",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.4892284,
+        "longitude": 87.0473326
+      },
+      "romanized": "Gausurpatti",
+      "source": {
+        "osmType": "node",
+        "osmId": 4927238324,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "गौसुरपट्टी",
+          "name:en": "Gausurpatti",
+          "name:ne": "गौसुरपट्टी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 622,
+        "name": "बाल्चन्द",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kursakanta",
+        "district": "Araria District",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.3674177,
+        "longitude": 87.4168395
+      },
+      "romanized": "Balchand",
+      "source": {
+        "osmType": "node",
+        "osmId": 4956221140,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "बाल्चन्द",
+          "name:en": "Balchanda",
+          "name:ne": "बाल्चन्द"
+        },
+        "notes": "Maintainer approved Balchand; OSM name:en is Balchanda. Preserve original native spelling."
+      }
+    },
+    {
+      "original": {
+        "id": 1048,
+        "name": "लौकाही",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Laukahi",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.4763353,
+        "longitude": 86.559627
+      },
+      "romanized": "Laukahi",
+      "source": {
+        "osmType": "node",
+        "osmId": 6969738385,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "लौकाही",
+          "name:en": "Laukahi",
+          "name:ne": "लौकाही"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1117,
+        "name": "लडानिया",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ladania",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.6108795,
+        "longitude": 86.3211143
+      },
+      "romanized": "Ladaniya",
+      "source": {
+        "osmType": "node",
+        "osmId": 7119075962,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "लडानिया",
+          "name:en": "Ladania",
+          "name:ne": "लडानिया"
+        },
+        "notes": "Maintainer approved Ladaniya; OSM name:en is Ladania. Preserve original native spelling."
+      }
+    },
+    {
+      "original": {
+        "id": 1131,
+        "name": "तेर्हगाछ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Terhagachh",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.3943492,
+        "longitude": 87.6741171
+      },
+      "romanized": "Terhagachh",
+      "source": {
+        "osmType": "node",
+        "osmId": 7119676416,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "तेर्हगाछ",
+          "name:en": "Terhagachh",
+          "name:ne": "तेर्हगाछ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1258,
+        "name": "दरबार",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Jainagar",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.5501247,
+        "longitude": 86.1588943
+      },
+      "romanized": "Darbar",
+      "source": {
+        "osmType": "node",
+        "osmId": 9078571111,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "दरबार",
+          "name:en": "Dorbar",
+          "name:ne": "दरबार"
+        },
+        "notes": "Maintainer approved Darbar; OSM name:en is Dorbar. Preserve original native spelling."
+      }
+    }
+  ],
+  "pendingGeographicReview": [
+    {
+      "original": {
+        "id": 1687,
+        "name": "चितवन जिल्ला",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Ramnagar",
+        "district": "West Champaran",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 27.43888345,
+        "longitude": 84.23684735
+      },
+      "reason": "Nepal district confirmed by Nepal Election Commission provincial map. Stored geometry and Bihar state overlap must be reviewed before removal."
+    },
+    {
+      "original": {
+        "id": 1688,
+        "name": "सर्लाही जिल्ला",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Sonbarsa",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.857287215909963,
+        "longitude": 85.62986487463509
+      },
+      "reason": "Nepal district confirmed by Nepal Election Commission provincial map. Stored geometry and Bihar state overlap must be reviewed before removal."
+    },
+    {
+      "original": {
+        "id": 1689,
+        "name": "सुनसरी जिल्ला",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Narpatganj",
+        "district": "Araria District",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.495326650000003,
+        "longitude": 87.0756918
+      },
+      "reason": "Nepal district confirmed by Nepal Election Commission provincial map. Stored geometry and Bihar state overlap must be reviewed before removal."
+    }
+  ]
+}

@@ -729,3 +729,19 @@ six lookup regressions (two reviewed points, Bhubaneswar and
 Puri inside, Kolkata and Visakhapatnam outside), geographic
 validator and archive integrity. No coordinate, geometry,
 schema or unrelated record changes. No publication yet.
+
+#### Odisha v4 publication (2026-12-27)
+
+Maintainer local validation and all six coordinate regressions
+passed: two changed names, 13,796 unchanged records, 13,798
+total places and 647 geometry rows. Both corrected representative
+lookups return the reviewed OSM spellings at zero distance.
+The coordinates, geometry, schema, spatial indexes and other
+rows were unchanged. The maintainer uploaded OD v4 to
+`cell-data-v3`, downloaded the manifest and archive again,
+compared the manifest byte-for-byte and verified archive SHA-256:
+`e4cc14a156d23d5abbb2c70cb2d1ab57766e0a1338641dcefb3ab4cfb064d177`.
+Compressed bytes: 1,897,298; uncompressed bytes: 5,976,064.
+Both original naming findings were handled; broader geographic
+and data-quality review remains pending. Temporary downloads may
+now be removed.

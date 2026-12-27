@@ -1,0 +1,195 @@
+{
+  "packId": "LA",
+  "sourceVersion": 3,
+  "sourceSha256": null,
+  "sourceManifestSha256": null,
+  "expectedRecords": 1291,
+  "reviewedOsmAt": "2026-12-27T11:54:39.192871+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 251,
+        "name": "تیاقشی",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": null,
+        "district": "Nubra",
+        "state": "Ladakh",
+        "state_code": "IN-LA",
+        "latitude": 34.8776044,
+        "longitude": 76.8167354
+      },
+      "romanized": "Tyakshi",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 3174025778,
+        "distanceMeters": 0,
+        "latitude": 34.8776044,
+        "longitude": 76.8167354,
+        "nameTag": "name:en",
+        "names": {
+          "alt_name": "Tyaksi;Taksi;",
+          "alt_name:ur": "تیاکشی",
+          "name": "تیاقشی",
+          "name:en": "Tyakshi",
+          "name:ur": "تیاقشی"
+        },
+        "placeType": "village",
+        "notes": "Exact original name, coordinate and place classification. Retain native label; English spelling from same OSM node."
+      }
+    },
+    {
+      "original": {
+        "id": 1233,
+        "name": "محلہ اسمتھی",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": null,
+        "district": "Nubra",
+        "state": "Ladakh",
+        "state_code": "IN-LA",
+        "latitude": 34.5841983,
+        "longitude": 77.4804094
+      },
+      "romanized": "Smithi",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 13591695404,
+        "distanceMeters": 0,
+        "latitude": 34.5841983,
+        "longitude": 77.4804094,
+        "nameTag": "name:en",
+        "names": {
+          "name": "محلہ اسمتھی",
+          "name:en": "Smithi"
+        },
+        "placeType": "neighbourhood",
+        "notes": "Exact original name, coordinate and place classification. Retain native label; English spelling from same OSM node."
+      }
+    }
+  ],
+  "pendingGeographicReview": [
+    {
+      "original": {
+        "id": 696,
+        "name": "琼琼",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": null,
+        "district": "Leh district",
+        "state": "Ladakh",
+        "state_code": "IN-LA",
+        "latitude": 32.8466138,
+        "longitude": 79.2879752
+      },
+      "source": {
+        "type": "node",
+        "id": 8991458686,
+        "latitude": 32.8466138,
+        "longitude": 79.2879752,
+        "distanceMetres": 0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "琼琼",
+          "place": "locality"
+        }
+      },
+      "reason": "Chinese-only original label; no English alias on exact OSM node. Compare administrative reference layers before assigning fallback or changing state assignment; retain source label and coordinate.",
+      "referenceUrls": []
+    },
+    {
+      "original": {
+        "id": 1228,
+        "name": "穷琼",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": null,
+        "district": "Leh district",
+        "state": "Ladakh",
+        "state_code": "IN-LA",
+        "latitude": 32.8379675,
+        "longitude": 79.2569381
+      },
+      "source": {
+        "type": "node",
+        "id": 13173642338,
+        "latitude": 32.8379675,
+        "longitude": 79.2569381,
+        "distanceMetres": 0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "穷琼",
+          "place": "locality"
+        }
+      },
+      "reason": "Chinese-only original label; no English alias on exact OSM node. Compare administrative reference layers before assigning fallback or changing state assignment; retain source label and coordinate.",
+      "referenceUrls": []
+    },
+    {
+      "original": {
+        "id": 1229,
+        "name": "索巴惹布徒涉场",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": null,
+        "district": "Leh district",
+        "state": "Ladakh",
+        "state_code": "IN-LA",
+        "latitude": 32.8725458,
+        "longitude": 79.3114739
+      },
+      "source": {
+        "type": "node",
+        "id": 13173642339,
+        "latitude": 32.8725458,
+        "longitude": 79.3114739,
+        "distanceMetres": 0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "索巴惹布徒涉场",
+          "place": "locality"
+        }
+      },
+      "reason": "Chinese-only original label; no English alias on exact OSM node. Compare administrative reference layers before assigning fallback or changing state assignment; retain source label and coordinate.",
+      "referenceUrls": []
+    },
+    {
+      "original": {
+        "id": 1230,
+        "name": "波尔噶巴隆",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": null,
+        "district": "Leh district",
+        "state": "Ladakh",
+        "state_code": "IN-LA",
+        "latitude": 32.8211817,
+        "longitude": 79.2658093
+      },
+      "source": {
+        "type": "node",
+        "id": 13183820533,
+        "latitude": 32.8211817,
+        "longitude": 79.2658093,
+        "distanceMetres": 0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "波尔噶巴隆",
+          "place": "locality"
+        }
+      },
+      "reason": "Chinese-only original label; no English alias on exact OSM node. Compare administrative reference layers before assigning fallback or changing state assignment; retain source label and coordinate.",
+      "referenceUrls": []
+    }
+  ]
+}

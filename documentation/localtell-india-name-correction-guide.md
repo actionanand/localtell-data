@@ -328,3 +328,16 @@ manifest hash from the verified audit as above. Require 21 lookup
 regressions: 15 approved names, both protected mixed-script names,
 two Assam inside checks and two outside checks. Stage only; publish
 after local validation and a fresh manifest recheck.
+
+#### Assam v4 publication (2026-12-27)
+
+Local candidate validation and all 21 lookup regressions passed:
+15 changed names, 2,055 unchanged rows, 2,070 total places and 259
+geometry rows. The two protected mixed-script records remained
+unchanged. Schema, geometry and spatial indexes were preserved.
+The maintainer uploaded the archive and manifest to `cell-data-v3`,
+then verified the freshly downloaded manifest and archive checksum.
+
+Published pack version: 4. Compressed bytes: 817,640; uncompressed
+bytes: 2,531,328. Archive SHA-256:
+`d0e6f641a0c12a57de37ad7f1544b4873d43cba11a5919c7573d757f5dddd0f3`.

@@ -89,6 +89,19 @@ class IndiaCorrectionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"archive mismatch"):
             self.apply()
 
+    def test_source_supported_romanization_requires_evidence(self):
+        evidence = self.mapping["changes"][0]["source"]
+        evidence["method"] = "source-supported-romanization"
+        evidence["nameTag"] = None
+        with self.assertRaisesRegex(ValueError, "Missing romanization references"):
+            self.apply()
+        evidence["referenceUrls"] = ["https://example.org/reference"]
+        with self.assertRaisesRegex(ValueError, "Missing romanization review notes"):
+            self.apply()
+        evidence["notes"] = "Synthetic reference for test only"
+        result = self.apply()
+        self.assertEqual(result["changedRecords"], 1)
+
     def test_reject_unverified_source_tag(self):
         self.mapping["changes"][0]["romanized"] = "Different"
         with self.assertRaisesRegex(ValueError,"Source tag mismatch"):

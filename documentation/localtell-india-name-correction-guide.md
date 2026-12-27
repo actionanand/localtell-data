@@ -692,3 +692,19 @@ point, retained temple hill label, two inside, two outside).
 Preserve all geometry, coordinates, schema and other rows.
 A new pack version is appropriate for the confirmed label defect.
 No AP release issued at this stage.
+
+#### Andhra Pradesh v4 publication (2026-12-27)
+
+Maintainer local validation and all six coordinate regressions passed:
+one corrected label, 37,313 unchanged records, 37,314 total places,
+and 817 geometry rows. The approved full clean Radhakrishna Nagar
+label returned at the original coordinate; the bilingual temple
+hill label remained intact. Schema, geometry and spatial indexes
+were unchanged. The maintainer published AP v4 to `cell-data-v3`,
+downloaded the new manifest and archive, compared the manifest
+byte-for-byte and verified the published archive SHA-256:
+`15329dd60b1f90184f466b3c3d78688fa431036aec98fa61cb86653e23f85aa6`.
+Compressed bytes: 2,972,788; uncompressed bytes: 9,539,584.
+Both original findings are addressed or retained as already
+bilingual. Broader naming and geographic review remains pending.
+Temporary downloads may now be removed.

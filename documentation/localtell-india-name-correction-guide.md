@@ -1174,3 +1174,144 @@ to justify subtracting its area from the state. Keep valid
 coordinates and existing correctly named boundaries. No
 source rows or geometry have been changed, no new candidate
 or release has been created. Await local diagnostic results.
+
+
+#### Sikkim boundary diagnostic and approved targeted correction (2026-12-27)
+
+The maintainer supplied the read-only `sikkim-boundary-review.json` (135
+place records, 19 geometry rows). Every tested representative coordinate
+was inside the stored Sikkim state geometry and the SOI reference.
+All 16 affected rows contain the existing Mangan district (119), Sikkim
+state (122) and Chungthang subdivision (125) polygons. The erroneous
+foreign prefecture-level record 123 also contains their representative
+points. Geometry 7, owned solely by 123, is invalid before diagnostic
+repair; its repaired projected area is 3,493.295176 km², of which
+3,398.774372 km² overlaps the SOI Sikkim reference, 3,410.507120 km²
+overlaps stored Sikkim and 3,304.229342 km² overlaps stored Mangan.
+This is a foreign administrative object erroneously included in the
+Indian pack, not a new Indian district or an indication that these
+settlements are foreign.
+
+The existing stored state extent area is 7,103.681877 km² versus
+7,098.365293 km² in the SOI reference (15.226306 km² stored outside
+reference and 9.909722 km² reference outside stored). These measured
+differences are diagnostic, not legal border determinations. Do not
+clip legitimate Indian polygons by the foreign polygon or use it as
+an extent mask. State geometry 6, Mangan geometry 3 and Chungthang
+geometry 9 remain byte-for-byte identical; all other Indian geometries
+remain unchanged. Broader boundary alignment and missing subdivisions
+(Dzongu, Kabi, etc.) are separate geographic coverage work.
+
+Pinned local inputs:
+- SK v3 gzip SHA-256: `2abde7448a5fe07dbb1f7315c178e0696a254703167e5eaa1c45408835fe6db7`.
+- India manifest SHA-256: `9f49fb1cc1afecee7ba5aed172db3e2dc2966f084d4983457afb81a7169aac58`.
+- Extracted SOI states GeoJSONL SHA-256: `4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b`.
+
+**Correction decision:** Only Indian geographic entities and their
+established locally used names should occur in the SK pack. The foreign
+district label is replaced with `Mangan` for these 15 retained records;
+all existing settlement names, subdistricts, types and coordinates are
+preserved. Do not retain the foreign label as an alias or bilingual
+display label. Delete place 123 (the foreign level-5 administrative
+object), its invalid geometry 7 and that geometry's RTree entry. Do not
+rename 123 as Mangan: that would introduce a duplicate district with a
+wrong footprint. Original foreign spelling, OSM evidence and deletion
+decision are retained only in the historical review material, never in the
+distributed database or manifest.
+
+| Rows | Existing settlement / boundary name(s) | Action |
+|---|---|---|
+| 38, 39, 40 | Pegong, Chatten, Lachen | district = Mangan |
+| 55, 56, 57, 58 | Katao, Lachung, Yumesamdong, Yumthang | district = Mangan |
+| 77, 103, 109 | Nanga, Bamzey, Thangu | district = Mangan |
+| 111, 112, 115 | Chhubakha, Dombang, Chungthang | district = Mangan |
+| 119, 125 | Mangan (level 5), Chungthang (level 6) | district = Mangan |
+| 123 / geometry 7 | Foreign level-5 administrative object | Remove place, geometry and index only |
+
+##### Source register (reviewed 2026-12-27)
+
+Source precedence: Government of Sikkim / district administration for
+Indian names and hierarchy; Survey of India-derived reference for the
+state containment diagnostic; exact-coordinate OSM source records for
+the mapped settlement identity; additional government references for
+local spellings. Sources were used to corroborate names and hierarchy,
+not imported as new polygons or treated as independently surveyed
+coordinates.
+
+| Source | Information used |
+|---|---|
+| [Government of Sikkim Gazette no. 445](https://www.sikkim.gov.in/uploads/Gazette/445_20240809.pdf#page=1), notification dated 21 November 2023 | Refers to the 2021 district reorganization and lists the six districts: Gangtok, Pakyong, Gyalshing, Soreng, Mangan, Namchi. No foreign district belongs in Sikkim. |
+| [Government of Sikkim state map](https://www.sikkim.gov.in/uploads/DeptUploads/Sikkim_Map_20230106.pdf#page=1) | The six districts and northern Mangan district; reference map only. |
+| [Mangan DAC subdivisions and blocks](https://mangan.nic.in/subdivision-blocks/) and [Chungthang subdivision](https://mangan.nic.in/chungthang-sub-division/) | Chungthang is a subdivision of Mangan (North Sikkim), not a foreign district. |
+| [Mangan DAC district profile](https://mangan.nic.in/district-profile/) | Corroborates Chungthang, Lachen and Lachung. |
+| [Sikkim Education Department school list, p. 2](https://education.sikkim.gov.in/GeneralSection/UploadedFiles/NoticeBoard/110115.pdf#page=2) | Pegong and Chatten spellings. |
+| [Sikkim Tourism advisory](https://sikkimtourism.gov.in/DownloadableFiles/Notifications/12e5c03e-9fc5-40f5-9b04-21444c814868_Notice.pdf#page=1) | Lachung, Yumthang and Yumesamdong (Zero Point). Existing OSM point retained; advisory does not independently confirm its exact coordinate. |
+| [Sikkim IPR on the Finance Commission's visit to Lachung](https://www.sikkim.gov.in/media/news-announcement/news-info?name=16th+Finance+Commission+Delegation+Visits+Lachung) | Katao spelling and regional context. |
+| [Mangan DAC Thangu Valley](https://mangan.nic.in/tourist-place/thangu-valley/) | Thangu is a place in northern Sikkim, near Lachen. |
+| [State CAMPA Sikkim RFP, 2024, p. 42](https://sikkim.gov.in/uploads//tenders/RFP_ToR_State-CAMPA-Sikkim_29_20241116.pdf#page=42) | Thangu–Bamzey road under Lachen range; supports Indian usage of Bamzey. Does not independently verify settlement type. |
+| [Sikkim Gazette no. 260, 27 June 2017](https://www.sikkim.gov.in/uploads/Gazette/260_20240902.pdf#page=1) | Dombang and Chhubakha in the Lachung area of North Sikkim. |
+| [Sikkim State Disaster Management Authority, GLOF programme, Figure 2](https://www.ssdma.nic.in/Uploads/projects/NATIONAL%20GLOF%20RISK%20MITIGATION%20PROGRAMME%20%28NGRMP%29.pdf#page=5) | Map labels include Nanga, Katao, Chungthang, Lachen, Lachung and Thangu. |
+| [Mapcarta Nanga](https://mapcarta.com/N4571035579) | Confirms the matching OSM node and spelling/location; OSM-derived, not independent confirmation. |
+| [Gangtok DAC Changu Lake](https://gangtokdistrict.nic.in/tourist-place/changu-lake/) and [Incredible India Tsomgo Lake](https://www.incredibleindia.gov.in/en/sikkim/gangtok/tsomgo-lake) | Changu is a locally used alternative to Tsomgo. Existing Changgu spelling is not evidence of a foreign name, hence not removed or renamed in this correction. |
+| [Survey of India portal](https://onlinemaps.surveyofindia.gov.in/AboutPortal.aspx) and [ramSeraph SOI state mirror](https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/states), asset `SOI_States.geojsonl.7z` | Reference origin and actual local asset used for the boundary check; the extracted file is checksum-pinned above. |
+| [OSM Overpass API](https://overpass-api.de/api/interpreter), [OpenStreetMap attribution](https://www.openstreetmap.org/copyright) | Exact-name and coordinate matches from the 2026-12-27 query, source object IDs, tags and timestamps are preserved in `documentation/reviews/IN-SK-v3-geographic-pending.json`. |
+| [Xigazê encyclopedia entry](https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/xigaze) and [Shigatse](https://en.wikipedia.org/wiki/Shigatse) | Identifies the foreign label as Shigatse/Xigazê, not an Indian district; used solely to identify the offending record. |
+
+All 13 mapped settlement labels already have exact-coordinate OSM
+matches in the original review. The corroboration above is evidence of
+Indian naming usage, not a claim that each exact OSM point or place
+classification is independently official. Retain established Bhutia,
+Lepcha, Nepali and other local names rather than discarding names that
+merely sound non-English or look culturally related to neighbouring
+regions. This does not constitute a blanket script-based deletion policy.
+
+##### Local staging and release gate
+
+Use the same shell variables `BASE` (verified published release folder)
+and `WORK` (SOI reference and diagnostic report) from the completed
+read-only review. Run:
+
+```sh
+git pull --ff-only
+python3 scripts/stage_sikkim_final_names.py \
+  --release-dir "$BASE" \
+  --review documentation/reviews/IN-SK-v3-geographic-pending.json \
+  --boundary-report "$WORK/sikkim-boundary-review.json" \
+  --soi-states "$WORK/soi-states.geojsonl" \
+  --output-dir "$WORK/sk-candidate-v4"
+```
+
+Expected 134 records (15 changed districts, 119 unchanged, one removed)
+and 18 geometry/RTree rows, SK pack version 3 → 4, unchanged schema.
+The script verifies the pinned manifest, archive and reference;
+independently reproduces the entire submitted report; verifies the
+reviewed row identities, geometry ownership and Indian containment;
+modifies a temporary copy only; compares all retained logical rows,
+geometry, RTree entries and unrelated tables; vacuums the new database
+to remove old label bytes; rejects any additional CJK/known foreign
+aliases requiring review; checks the six district boundary names and
+all populated district values against the official list; runs the
+geographic validator; compares all 135 original representative
+coordinate lookups (including the removed foreign polygon's centroid)
+plus four control lookups, allowing only the specific district
+correction; checks gzip round-trip; creates a candidate manifest,
+`name-correction-report.json` and `coordinate-regressions.json`.
+
+Review the full retained name inventory in the report before publishing,
+including Latin labels and subdistricts; automated suspect-name checks
+are not complete proof of each individual locality's official name.
+The coordinate-regression report contains original values for audit
+only. Neither QA report is a distributed pack asset. A zero-finding
+audit plus the targeted correction does not prove complete name or
+boundary coverage. Sikkim has unusually few stored settlements.
+A future rebuild should filter foreign administrative relations by
+Indian jurisdiction/source identity *before* hierarchy assignment,
+using official district boundaries and subdistrict data, and rerun
+the geographic/name QA; do not rely on name/script filtering alone.
+
+No candidate from the real archive has been validated here, and no
+release, config version bump, Web mirror refresh or master merge has
+been performed. The staging script passed syntax, uploaded-report
+gates and a synthetic SQLite correction/negative test. Complete local
+QA with the actual source archive, inspect inventory, recheck the live
+manifest byte-for-byte, then publish only after that review passes.

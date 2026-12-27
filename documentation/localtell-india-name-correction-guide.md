@@ -628,7 +628,7 @@ and recorded disposition before it is considered complete.
 | Pack | Original place rows | Broader review |
 | --- | ---: | --- |
 | AN (Andaman and Nicobar Islands) | 85 | Targeted review complete; v4 published (coverage follow-up pending) |
-| CH (Chandigarh) | 74 | In progress: pinned read-only quality review |
+| CH (Chandigarh) | 74 | Targeted review complete; v3 retained (coverage follow-up pending) |
 | DH (Dadra and Nagar Haveli and Daman and Diu) | 46 | Pending |
 | DL (Delhi) | 1,061 | Pending |
 | GA (Goa) | 1,196 | Pending |
@@ -1936,3 +1936,65 @@ identity checks, if needed. No CH corrections, candidate, release
 asset replacement or version bump have been performed. If no
 defects are confirmed, document a no-change outcome instead of
 publishing an unnecessary version.
+
+
+#### Chandigarh completed: no-change disposition (2026-12-27)
+
+The uploaded read-only quality report has SHA-256
+`9f3441dd6cc04b61f182b0101d1893b7722abfcd742f17440bb3613cab084416`.
+It confirms published CH v3, the exact archive and manifest digests
+above, 74 place rows and three geometry rows. No flagged records,
+geometry findings, orphan RTree IDs, same-normalized-name/type/
+district duplicates or coincident settlement coordinates were
+reported. All 74 representative coordinates are inside stored
+administrative polygons 72 (level 4), 73 (level 5) and 74 (level 6).
+Only those three administrative rows own geometry (IDs 1, 2, 3).
+
+Manual review of the full inventory:
+- 71 non-administrative rows: one city, 14 villages, 55 suburbs
+  (54 numbered sectors plus Burail), one neighbourhood (Maloya).
+  All four name fields were inspected; no apparent foreign/Chinese
+  label, generic placeholder, corrupted address fragment or
+  unpopulated settlement hierarchy was found.
+- The [Chandigarh Master Plan 2031 village chapter, pp. 3 and 9
+  of PDF](https://chandigarh.gov.in/sites/default/files/documents/villages.pdf)
+  supports Kajheri, Palsora, Badheri, Buterla, Burail, and the
+  recorded peripheral village names. It uses both Daria/Dariya
+  and Attawa variants. The [Chandigarh Housing Board October 2025
+  notice](https://chandigarh.gov.in/sites/default/files/updation2025/chb25-awarnescamp-0810.pdf)
+  explicitly uses Atawa in Sector 42, so retain existing row 6;
+  no automatic spelling change to Attawa. The
+  [2021 municipal election report, ward table](https://chandigarh.gov.in/files/GEMCC-2021/Election-Report-2021.pdf#page=21)
+  corroborates Badheri, Buterla, Kajheri, Maloya and other
+  locality names.
+- [Master Plan 2031 land-use table](https://chandigarh.gov.in/sites/default/files/documents/land-use.pdf#page=21)
+  specifically lists Sector 26E and the area west of Sector 38.
+  [Municipal election report ward table](https://chandigarh.gov.in/files/GEMCC-2021/Election-Report-2021.pdf#page=21)
+  includes Sector 38 West, 55, 56 and 63: retain the existing
+  numbered labels. Do not conflate sectors 26 and 26E, or
+  sectors 38 and 38 West.
+- [Census 2011 district highlights](https://censusindia.gov.in/nada/index.php/catalog/325/download/950/DH_2011_0401_PART_B_DCHB_CHANDIGARH.pdf#page=21)
+  establishes a single district and tehsil. The
+  [Integrated Government Online Directory, sourced from LGD](https://igod.gov.in/district/Zjg3tXQBW7DqAzx4Vr2t/sub_districts)
+  lists one subdistrict, Chandigarh. The three SDM subdivisions
+  are a different administrative layer. Retain Chandigarh in
+  the district and sub_district fields and the three distinct
+  level-4/5/6 administrative records; same labels and near-identical
+  representative points are intentional across these levels.
+
+Disposition: zero confirmed label or hierarchy changes. Retain
+all 74 rows, three geometry/RTree rows and published v3 unchanged.
+No staging script, new version, candidate, release upload or
+changed-pack coordinate regression was necessary. The local
+report verified archive size/hash, decompression, SQLite integrity
+and internal spatial containment. It is not independent UT
+boundary verification or exact source-object matching for every
+point. Several settlements referenced in the master plan,
+including Manimajra and Mauli Jagran, are absent from the
+current name inventory; settlement coverage and classification
+of formerly rural villages after municipal inclusion need a
+separate coverage review. Preserve the report for provenance.
+The targeted broader naming review is complete, not a full
+geographic coverage certification. No master merge, application
+config change or web mirror synchronization has been performed.
+Proceed to DH in the original queue.

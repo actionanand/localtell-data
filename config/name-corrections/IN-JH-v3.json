@@ -1,0 +1,49 @@
+{
+  "packId": "JH",
+  "sourceVersion": 3,
+  "sourceSha256": "bb7ac52c8cc5bc488e309f944d40a427927b688db4df8ed8a3b63ba8e1f1aa71",
+  "sourceManifestSha256": null,
+  "expectedRecords": 6878,
+  "manifestBinding": "Bind to manifestSha256 from verified local single-pack audit; source JH archive hash is fixed.",
+  "reviewedOsmAt": "2026-12-27T09:48:42.816956+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 6581,
+        "name": "گوملا",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Gumla",
+        "district": "Gumla",
+        "state": "Jharkhand",
+        "state_code": "IN-JH",
+        "latitude": 23.041901006488814,
+        "longitude": 84.5447176686758
+      },
+      "romanized": "Gumla",
+      "source": {
+        "osmType": "node",
+        "osmId": 1630011711,
+        "distanceMeters": 266.5,
+        "latitude": 23.0426077,
+        "longitude": 84.5422286,
+        "requireSourcePointInStoredPolygon": true,
+        "nameTag": "name",
+        "method": "osm-tag",
+        "names": {
+          "name": "Gumla",
+          "name:ar": "قوملا",
+          "name:az-Arab": "قوملا",
+          "name:azb": "قوملا",
+          "name:fa": "گوملا",
+          "name:hi": "गुमला",
+          "name:ja": "グムラー",
+          "name:ks": "گوملا",
+          "name:sat": "ᱜᱩᱢᱞᱟ",
+          "name:ur": "گوملا"
+        },
+        "notes": "Same town and Urdu name in OSM; source node differs by 266.5 m. Require both representative and source points inside the same stored polygon before any correction. Preserve the original coordinate."
+      }
+    }
+  ]
+}

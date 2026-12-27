@@ -1,0 +1,44 @@
+{
+  "packId": "TR",
+  "sourceVersion": 3,
+  "sourceSha256": null,
+  "sourceManifestSha256": null,
+  "expectedRecords": 165,
+  "manifestBinding": "Bind both source archive SHA-256 and manifest SHA-256 from verified local TR v3 audit; exact row identity and archive content verified when staging.",
+  "reviewedOsmAt": "2026-12-27T10:02:56.016453+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 85,
+        "name": "পশ্চিম কালাজরি R.F. পার্ট",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Karbook",
+        "district": "Gomati",
+        "state": "Tripura",
+        "state_code": "IN-TR",
+        "latitude": 23.4137539,
+        "longitude": 91.8057349
+      },
+      "romanized": "Paschim Kalajari R.F. Part",
+      "replacementName": "পশ্চিম কালাজরি R.F. পার্ট (Paschim Kalajari R.F. Part / West Kalajari R.F. Part)",
+      "source": {
+        "method": "reviewed-mixed-label-alias",
+        "osmType": "node",
+        "osmId": 12138120130,
+        "distanceMeters": 0,
+        "latitude": 23.4137539,
+        "longitude": 91.8057349,
+        "nameTag": "name:en",
+        "names": {
+          "name": "পশ্চিম কালাজরি R.F. পার্ট",
+          "name:en": "Paschim Kalajari R.F. part"
+        },
+        "placeType": "village",
+        "maintainerApproved": true,
+        "translatedAlias": "West Kalajari R.F. Part",
+        "notes": "Unique exact OSM name, coordinate and village type. Normalize Part capitalization; maintainer requests translated alias West Kalajari R.F. Part in same display field. Alias is a translation, not an independently attested official name. Retain R.F. without expansion."
+      }
+    }
+  ]
+}

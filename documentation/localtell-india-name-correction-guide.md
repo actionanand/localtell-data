@@ -745,3 +745,32 @@ Compressed bytes: 1,897,298; uncompressed bytes: 5,976,064.
 Both original naming findings were handled; broader geographic
 and data-quality review remains pending. Temporary downloads may
 now be removed.
+
+
+### Jharkhand follow-up
+
+The JH v3 audit found one native-only name among 6,878 places:
+row 6581, گوملا (Gumla), town in Gumla district and sub-district.
+The reviewed OSM node 1630011711 has name=Gumla, name:ur=گوملا,
+name:fa=گوملا, name:ks=گوملا and place=town. The unique candidate
+is 266.5 metres from the stored representative coordinate, beyond
+the normal 150-metre tolerance. The spelling is supported, but
+identity must be corroborated before applying the correction.
+
+The mapping `config/name-corrections/IN-JH-v3.json` pins the original
+JH v3 archive and requires a fresh audit manifest binding. The
+application script must confirm that the original representative
+point and source node are both inside the same stored settlement
+polygon belonging to row 6581. If the gate fails, stop and retain
+the record for further review rather than moving the coordinate or
+guessing its identity. If it passes, append Gumla to the existing
+native name; expect 6,878 places, one changed name and 6,877
+unchanged records, with all coordinates, geometry, schema and
+spatial indexes preserved.
+
+Require six lookup regressions: original Gumla point (must return
+the corrected label), OSM source point, Ranchi and Jamshedpur
+inside, Patna and Kolkata outside. Also require the geographic
+validator and archive integrity checks. This is a proposed
+candidate only, not a completed local validation or publication.
+Broader naming and geographic review remains pending.

@@ -928,3 +928,39 @@ must check winning settlement polygons at corrected point locations
 as well as individual row names. Broader geographic review remains
 pending. Temporary downloads may now be removed. Proceed with
 Himachal Pradesh.
+
+
+### Himachal Pradesh follow-up
+
+The uploaded HP audit review contains six exact-coordinate OSM
+matches. Accept Morang (row 609, node 2377985058), Charang
+(655, node 2831320180) and Gilding (10393, node 8624123538)
+from existing English tags. Balmui (1549, node 7869490792)
+has an exact native OSM match but no English tag. Government
+industrial annual report 2015-16 identifies Balmui (Hadsar),
+Bharmour, and a village directory pairs Balmui with बलमुई.
+Use Balmui as source-supported romanization, not a new surveyed
+coordinate. See the mapping for reference URLs. Preserve native
+names and all existing classifications and coordinates.
+
+Do not automatically change row 14329 度母谷: OSM English Dhumku
+is supported in external references, but they identify a locality
+in Uttarkashi, Uttarakhand at a nearby different coordinate.
+Compare SOI HP and UK state boundaries before any reassignment.
+Row 14344 巴戈克 has no independently verified local English name;
+do not guess or promote Chinese phonetic romanization as an Indian
+name. Both original rows and source evidence are retained in the
+mapping's pendingGeographicReview section; no deletion.
+
+Use `config/name-corrections/IN-HP-v3.json` with both hashes and
+record count bound from the verified local HP v3 audit. The
+uploaded OSM report does not contain pack count or archive hash.
+Expect four name changes and otherwise unchanged logical contents.
+Require ten lookup regressions including exact corrected labels
+(winning polygon or point), unchanged pending locations, Shimla
+and Manali inside, Chandigarh and Dehradun outside. If a polygon
+shadows a corrected label, investigate before release. Use
+`scripts/review_himachal_boundaries.py` against SOI state layers
+to diagnose the six coordinates; not a legal boundary determination
+or confirmation of specific locality identity. No candidate
+validated or published; broader review remains pending.

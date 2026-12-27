@@ -74,6 +74,15 @@ HR_POINTS = [
 ]
 
 
+WB_POINTS = [
+    ("Kolkata inside", 22.5726, 88.3639),
+    ("Durgapur inside", 23.5204, 87.3119),
+    ("Siliguri inside", 26.7271, 88.3953),
+    ("Ranchi outside", 23.3441, 85.3096),
+    ("Dhaka outside", 23.8103, 90.4125),
+]
+
+
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
                                     str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
@@ -116,6 +125,8 @@ def main():
         points.extend(PB_POINTS)
     elif pack == "HR":
         points.extend(HR_POINTS)
+    elif pack == "WB":
+        points.extend(WB_POINTS)
     with tempfile.TemporaryDirectory(prefix="india-name-lookup-") as tmp:
         baseline = Path(tmp) / "baseline.db"
         with gzip.open(source, "rb") as inp, baseline.open("wb") as out:

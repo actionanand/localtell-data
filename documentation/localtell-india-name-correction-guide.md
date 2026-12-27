@@ -708,3 +708,24 @@ Compressed bytes: 2,972,788; uncompressed bytes: 9,539,584.
 Both original findings are addressed or retained as already
 bilingual. Broader naming and geographic review remains pending.
 Temporary downloads may now be removed.
+
+### Odisha follow-up
+
+OD v3 local audit found two native-only names among 13,798
+places. Both uniquely match current OSM village nodes with
+identical original names, place types and representative
+coordinates. Row 1103 (ବଣିଆ ସାହି, Khordha) uses the existing
+name:en value Bania Sahii, including the double i. Row 13207
+(ଟଭାଗୋଲରାଗଡ଼, Puri) uses the existing Latin alt_name
+Tavagolaragarh. Preserve these source spellings rather than
+tentative romanizations, and preserve the full native labels.
+These are source-backed naming corrections, not a claim of
+official spellings or independent field verification.
+
+Use `config/name-corrections/IN-OD-v3.json` with the pinned
+OD v3 archive and fresh audit manifest binding. Expected
+13,798 places, two changed names, 13,796 unchanged. Require
+six lookup regressions (two reviewed points, Bhubaneswar and
+Puri inside, Kolkata and Visakhapatnam outside), geographic
+validator and archive integrity. No coordinate, geometry,
+schema or unrelated record changes. No publication yet.

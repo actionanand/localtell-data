@@ -159,6 +159,16 @@ TR_POINTS = [
 ]
 
 
+RJ_POINTS = [
+    ("Pachkui mixed-script inside", 27.2266396400031, 76.93341007502887),
+    ("Tejaran Nagar source node inside", 27.9526438, 73.2801305),
+    ("Jaipur inside", 26.9124, 75.7873),
+    ("Jodhpur inside", 26.2389, 73.0243),
+    ("Ahmedabad outside", 23.0225, 72.5714),
+    ("Delhi outside", 28.6139, 77.2090),
+]
+
+
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
                                     str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
@@ -207,6 +217,8 @@ def main():
         points.extend(WB_POINTS)
     elif pack == "AS":
         points.extend(AS_POINTS)
+    elif pack == "RJ":
+        points.extend(RJ_POINTS)
     elif pack == "TR":
         points.extend(TR_POINTS)
     elif pack == "JH":
@@ -236,6 +248,11 @@ def main():
             if pack == "UP" and mapping["sourceVersion"] == 4 and label == "820":
                 if not new.startswith("name: बड़ा भरवांरा (Bada Bharwara)\n"):
                     raise SystemExit(f"FAIL corrected Bada Bharwara lookup:\n{new}")
+            if pack == "RJ" and label.isdigit():
+                reviewed = next(c for c in mapping["changes"] if str(c["original"]["id"]) == label)
+                full = f"{reviewed['original']['name']} ({reviewed['romanized']})"
+                if not new.startswith("name: " + full + "\n"):
+                    raise SystemExit(f"FAIL corrected Rajasthan lookup {label}:\n{new}")
             if pack == "TR" and label == "85":
                 if not new.startswith("name: পশ্চিম কালাজরি R.F. পার্ট (Paschim Kalajari R.F. Part / West Kalajari R.F. Part)\n"):
                     raise SystemExit(f"FAIL complete Tripura label lookup:\n{new}")

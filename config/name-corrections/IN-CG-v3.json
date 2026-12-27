@@ -1,0 +1,234 @@
+{
+  "packId": "CG",
+  "sourceVersion": 3,
+  "sourceSha256": "9ebbe33ebab8c3a6b452a169af813b79c4d0e00da9101b6a2487e43bfe4cfd80",
+  "sourceManifestSha256": null,
+  "expectedRecords": 5210,
+  "manifestBinding": "Bind to manifestSha256 from verified local single-pack audit; source CG archive hash is fixed.",
+  "reviewedOsmAt": "2026-12-27T09:13:19.029592+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 142,
+        "name": "राजेंद्र प्रसाद चौक कोहका",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Durg Tahsil",
+        "district": "Durg",
+        "state": "Chhattisgarh",
+        "state_code": "IN-CG",
+        "latitude": 21.2166479,
+        "longitude": 81.3482238
+      },
+      "romanized": "Rajendra Prasad Chowk Kohka",
+      "source": {
+        "osmType": "node",
+        "osmId": 3098364733,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "राजेंद्र प्रसाद चौक कोहका",
+          "name:en": "Rajendra Prasad Chowk Kohka"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 358,
+        "name": "बंबंधा",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Pali Tahsil",
+        "district": "Korba",
+        "state": "Chhattisgarh",
+        "state_code": "IN-CG",
+        "latitude": 22.4013538,
+        "longitude": 82.3817298
+      },
+      "romanized": "Banbandha",
+      "source": {
+        "osmType": "node",
+        "osmId": 6302767548,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "बंबंधा",
+          "name:en": "Banbandha"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 690,
+        "name": "गँजेनार",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Chhindgarh Tahsil",
+        "district": "Sukma",
+        "state": "Chhattisgarh",
+        "state_code": "IN-CG",
+        "latitude": 18.5401433,
+        "longitude": 81.8393469
+      },
+      "romanized": "Ganjenar",
+      "source": {
+        "osmType": "node",
+        "osmId": 8019500221,
+        "distanceMeters": 0,
+        "nameTag": "name",
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "गँजेनार"
+        },
+        "referenceUrls": [
+          "https://sukma.gov.in/en/village-panchayats/"
+        ],
+        "notes": "Sukma district government locates this spelling in Chhindgarh block. Exact OSM node establishes original mapped identity; the district roster supports spelling, not a change of place type or independent coordinate survey."
+      }
+    },
+    {
+      "original": {
+        "id": 691,
+        "name": "गुम्मा",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Chhindgarh Tahsil",
+        "district": "Sukma",
+        "state": "Chhattisgarh",
+        "state_code": "IN-CG",
+        "latitude": 18.557089,
+        "longitude": 81.87038
+      },
+      "romanized": "Gumma",
+      "source": {
+        "osmType": "node",
+        "osmId": 8019500222,
+        "distanceMeters": 0,
+        "nameTag": "name",
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "गुम्मा"
+        },
+        "referenceUrls": [
+          "https://sukma.gov.in/en/village-panchayats/"
+        ],
+        "notes": "Sukma district government locates this spelling in Chhindgarh block. Exact OSM node establishes original mapped identity; the district roster supports spelling, not a change of place type or independent coordinate survey."
+      }
+    },
+    {
+      "original": {
+        "id": 724,
+        "name": "उदलातराई",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chhindgarh Tahsil",
+        "district": "Sukma",
+        "state": "Chhattisgarh",
+        "state_code": "IN-CG",
+        "latitude": 18.4669764,
+        "longitude": 81.7180941
+      },
+      "romanized": "Udlatarai",
+      "source": {
+        "osmType": "node",
+        "osmId": 8026209262,
+        "distanceMeters": 0,
+        "nameTag": "name",
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "उदलातराई"
+        },
+        "referenceUrls": [
+          "https://sukma.gov.in/en/village-panchayats/"
+        ],
+        "notes": "Sukma district government locates this spelling in Chhindgarh block. Exact OSM node establishes original mapped identity; the district roster supports spelling, not a change of place type or independent coordinate survey."
+      }
+    },
+    {
+      "original": {
+        "id": 5007,
+        "name": "मुड़पार",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tilda Tahsil",
+        "district": "Raipur",
+        "state": "Chhattisgarh",
+        "state_code": "IN-CG",
+        "latitude": 21.37499942744492,
+        "longitude": 81.87132948488464
+      },
+      "romanized": "Mudpar",
+      "source": {
+        "osmType": "way",
+        "osmId": 260654631,
+        "distanceMeters": 29.1,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "मुड़पार",
+          "name:en": "Mudpar",
+          "name:hi": "मुड़पार"
+        },
+        "notes": "Same-name village way with nearby bounding-box centre; original representative point must be within stored polygon. Preserve geometry and coordinates."
+      }
+    },
+    {
+      "original": {
+        "id": 5008,
+        "name": "गनियारी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tilda Tahsil",
+        "district": "Raipur",
+        "state": "Chhattisgarh",
+        "state_code": "IN-CG",
+        "latitude": 21.370392789575018,
+        "longitude": 81.85470997804418
+      },
+      "romanized": "Ganiyari",
+      "source": {
+        "osmType": "way",
+        "osmId": 260656039,
+        "distanceMeters": 23,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "गनियारी",
+          "name:en": "Ganiyari"
+        },
+        "notes": "Same-name village way with nearby bounding-box centre; original representative point must be within stored polygon. Preserve geometry and coordinates."
+      }
+    }
+  ],
+  "retainedMixedScript": [
+    {
+      "original": {
+        "id": 1040,
+        "name": "रानी अवन्ति बाई चौक कोहका Avanti bai chowk Kohka Bhilai",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Durg Tahsil",
+        "district": "Durg",
+        "state": "Chhattisgarh",
+        "state_code": "IN-CG",
+        "latitude": 21.2209161,
+        "longitude": 81.3438329
+      },
+      "source": {
+        "osmType": "node",
+        "osmId": 8893295681,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "रानी अवन्ति बाई चौक कोहका Avanti bai chowk Kohka Bhilai",
+          "name:en": "Avanti bai chowk Kohka Bhilai",
+          "name:hi": "रानी अवन्ति बाई चौक कोहका"
+        }
+      },
+      "reason": "Already includes source English spelling, retain exact original text."
+    }
+  ]
+}

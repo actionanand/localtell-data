@@ -616,3 +616,52 @@ Compressed bytes: 1,089,331; uncompressed bytes: 3,362,816.
 All original naming findings were addressed or retained as already
 bilingual. This is a naming-only correction, not full geographic
 validation of the state. Temporary downloads may now be removed.
+
+### Required follow-up for the 13 zero-script-finding packs
+
+The maintainer explicitly requested that all original zero-finding
+packs also be completed. These are the original audit counts, not
+coverage guarantees or certificates of correct names. Each requires
+a fresh pinned-release, read-only broader naming/data-quality review
+and recorded disposition before it is considered complete.
+
+| Pack | Original place rows | Broader review |
+| --- | ---: | --- |
+| AN (Andaman and Nicobar Islands) | 85 | Pending |
+| CH (Chandigarh) | 74 | Pending |
+| DH (Dadra and Nagar Haveli and Daman and Diu) | 46 | Pending |
+| DL (Delhi) | 1,061 | Pending |
+| GA (Goa) | 1,196 | Pending |
+| LD (Lakshadweep) | 23 | Pending |
+| ML (Meghalaya) | 426 | Pending |
+| MN (Manipur) | 1,614 | Pending |
+| MP (Madhya Pradesh) | 31,575 | Pending |
+| MZ (Mizoram) | 274 | Pending |
+| NL (Nagaland) | 666 | Pending |
+| PY (Puducherry) | 112 | Pending |
+| TS (Telangana) | 15,902 | Pending |
+
+Do not treat English-only strings as inherently correct. Screen
+for malformed or contaminated labels (including address fragments,
+postal codes, repeated administrative text and unrelated terms),
+missing names, placeholder text, suspicious duplicates and
+geographic inconsistencies. Flag candidates rather than
+automatically rewriting or deleting records. Only publish changed
+packs after evidence-based corrections and QA; explicitly document
+a no-change outcome for packs with no confirmed defects. Keep
+separate progress for initial script review, broader naming/data
+quality review, and settlement coverage. All 36 packs remain in
+scope for broader review, including previously published name
+corrections.
+
+### Andhra Pradesh initial review
+
+Maintainer local audit: 37,314 places, two mixed-script findings
+and no native-only findings. Padmanabhaswamy Temple Hill has one
+exact-name OSM candidate. The Radhakrishna Nagar record (36422)
+contains apparent address and unrelated weather text and has no
+exact-name OSM candidate. Review full report, alternate source
+identity and original coordinates before approving a targeted
+mixed-label correction. Do not classify both records as already
+clean merely because they contain Latin script. No data change
+or publication yet.

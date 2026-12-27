@@ -600,3 +600,19 @@ reviewed points, one protected mixed-script point, two inside
 and two outside controls. Run geographic validation and archive
 verification before publication. No CG candidate has been
 published at this stage.
+
+#### Chhattisgarh v4 publication (2026-12-27)
+
+Maintainer-reported validation and all 12 lookup regressions passed:
+seven changed names, 5,203 unchanged records, 5,210 places and 219
+geometry rows. Both reviewed village polygon lookups passed and
+the existing bilingual Avanti Bai label was preserved. Schema,
+coordinates, geometries and spatial indexes were unchanged.
+The maintainer published CG v4 to `cell-data-v3`, downloaded the
+new manifest and archive, compared the manifest byte-for-byte and
+verified the archive SHA-256:
+`f2edd5888384d106cdd6e1eb77c77fd249a63f8a05aa48bceed1b14ef61d6941`.
+Compressed bytes: 1,089,331; uncompressed bytes: 3,362,816.
+All original naming findings were addressed or retained as already
+bilingual. This is a naming-only correction, not full geographic
+validation of the state. Temporary downloads may now be removed.

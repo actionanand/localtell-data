@@ -904,3 +904,27 @@ or merge. Expect six changed place rows and 36,802 unchanged, with
 12 lookup regressions including both polygon representative points.
 Pachkui remains unchanged. All validators and checks must pass
 before publication. Retain the first candidate until final QA.
+
+
+#### Rajasthan v4 publication (2026-12-27)
+
+Maintainer local QA verified both point/polygon pair identities
+and all six corrected rows, including both Godaron spelling
+variants and the retained bilingual Pachkui label. All 12
+coordinate regression tests passed, including both polygon
+representative points and both Tejaran coordinates. The final
+candidate contains 36,808 places (six changed, 36,802 unchanged)
+and 543 geometry rows. Schema, coordinates, geometry and spatial
+indexes remained unchanged; geographic validator and gzip
+round-trip passed.
+
+The maintainer published the final RJ v4 candidate to
+`cell-data-v3`, downloaded the manifest and archive, compared
+the manifest byte-for-byte and verified archive SHA-256:
+`b2353c2c819de1495a77829c0322789e068ee60d4c15892a8debac0c6cfac9eb`.
+Compressed bytes: 2,951,061; uncompressed bytes: 8,708,096.
+All five original naming findings were addressed. Future audits
+must check winning settlement polygons at corrected point locations
+as well as individual row names. Broader geographic review remains
+pending. Temporary downloads may now be removed. Proceed with
+Himachal Pradesh.

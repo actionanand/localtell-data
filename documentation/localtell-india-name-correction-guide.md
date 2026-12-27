@@ -171,3 +171,39 @@ against a fresh India manifest and GJ archive. The lookup check
 includes all 1,082 changed coordinates, Ahmedabad, Bhuj, Vapi, and
 outside points at Silvassa, Udaipur and Mumbai. Do not publish if any
 check fails, and do not reuse a stale manifest.
+
+### Punjab follow-up
+
+Use `config/name-corrections/IN-PB-v3.json` with the verified Punjab v3
+archive (SHA-256 pinned in the mapping). Audit result: 8,059 places,
+24 affected rows, 23 native-only and one mixed-script.
+Keep the existing Duhra mixed-script name unchanged. The candidate
+updates 23 rows, leaving 8,036 unchanged. All 24 matched OSM by name;
+18 corrected rows match exact point coordinates, and five match a unique
+same-name settlement way with a nearby bounding-box centre (within 75 m).
+The way rows must pass the existing stored-polygon representative-point
+gate. These are name corrections, not new coordinates, boundary edits or
+claims of official naming. Preserve Arabic-script names as well as
+Gurmukhi names.
+
+Nineteen rows use exact OSM English tags. Four use documented Latin
+spellings: two Darul Shukr rows, Darul Sanaat and Darul Futuh. The
+Qadian Diary (https://www.alislam.org/library/books/qadian-diary?page=129)
+documents Darul Shukr and Darul Futooh, with Darul Futuh also supported
+by the Qadian hospital history (https://www.ahmadipedia.org/content/institution/19).
+Darul Sanaat is corroborated by the local vocational institution's
+published spelling (https://akhbarbadr.in/Files-Bangla/2025/BBA20250626.pdf#page=10)
+and historical reporting (https://www.alhakam.org/28-february-5-march);
+this confirms Roman spelling, not independent neighbourhood boundaries.
+The OSM node establishes the mapped locality. These source-supported
+romanizations are distinguishable from OSM English tags in the mapping.
+
+The Punjab archive is pinned independently of the rolling India
+manifest. Set the template's `sourceManifestSha256` locally to the
+`manifestSha256` from a freshly verified single-pack audit of the
+downloaded manifest. The candidate builder checks that hash, the pinned
+Punjab archive and every original row before any changes. Do not change
+the pinned source archive hash. Preserve all other manifest entries,
+verify all 23 affected coordinates plus six regression checks, and
+compare the live release manifest byte-for-byte again before publishing.
+Temporary local paths are deliberately omitted.

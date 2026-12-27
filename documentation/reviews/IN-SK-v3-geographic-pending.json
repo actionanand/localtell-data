@@ -1,0 +1,724 @@
+{
+  "packId": "SK",
+  "source": "https://overpass-api.de/api/interpreter",
+  "retrievedUtc": "2026-12-27T13:37:53.110112+00:00",
+  "osmBaseTimestamps": [
+    "2026-12-27T13:36:35Z",
+    "2026-12-27T13:36:35Z"
+  ],
+  "radiusMetres": 500,
+  "reviewOnly": true,
+  "databaseModified": false,
+  "counts": {
+    "review_exact_name": 14,
+    "review_no_exact_name": 2
+  },
+  "records": [
+    {
+      "record": {
+        "packId": "SK",
+        "id": 38,
+        "name": "Pegong",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.58942,
+        "longitude": 88.65006,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 342098766,
+          "latitude": 27.58942,
+          "longitude": 88.65006,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Pegong",
+            "place": "locality"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 39,
+        "name": "Chatten",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.71576,
+        "longitude": 88.55942,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 342098791,
+          "latitude": 27.71576,
+          "longitude": 88.55942,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Chatten",
+            "place": "locality"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 40,
+        "name": "Lachen",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.7306136,
+        "longitude": 88.5495009,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 342098800,
+          "latitude": 27.7306136,
+          "longitude": 88.5495009,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "addr:postcode": "737120",
+            "name": "Lachen",
+            "name:ne": "लाचेन",
+            "name:zh": "拉钦",
+            "place": "town",
+            "postal_code": "737120",
+            "wikidata": "Q3215806"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 55,
+        "name": "Katao",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.6714244,
+        "longitude": 88.8140893,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 1328010316,
+          "latitude": 27.6714244,
+          "longitude": 88.8140893,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Katao",
+            "name:ne": "कतो",
+            "place": "village"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 56,
+        "name": "Lachung",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.6897097,
+        "longitude": 88.7425876,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 1328010317,
+          "latitude": 27.6897097,
+          "longitude": 88.7425876,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name",
+            "name:en"
+          ],
+          "tags": {
+            "addr:postcode": "737120",
+            "alt_name": "Lachoong",
+            "name": "Lachung",
+            "name:en": "Lachung",
+            "name:hi": "लाचुंग",
+            "name:ne": "लाचुङ",
+            "name:uk": "Лачунґ",
+            "name:zh": "拉冲",
+            "place": "town",
+            "postal_code": "737120",
+            "wikidata": "Q3635042",
+            "wikipedia": "en:Lachung"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 57,
+        "name": "Yumesamdong",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.912735,
+        "longitude": 88.7124714,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 1328019543,
+          "latitude": 27.912735,
+          "longitude": 88.7124714,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "alt_name": "Zero Point",
+            "name": "Yumesamdong",
+            "name:ne": "युमेसोडोन्ग",
+            "place": "locality"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 58,
+        "name": "Yumthang",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.804261,
+        "longitude": 88.7033191,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 1328019544,
+          "latitude": 27.804261,
+          "longitude": 88.7033191,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Yumthang",
+            "place": "locality",
+            "tourism": "attraction",
+            "wikidata": "Q8061162"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 77,
+        "name": "Nanga",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.5409131,
+        "longitude": 88.6220462,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 4571035579,
+          "latitude": 27.5409131,
+          "longitude": 88.6220462,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "GNS:id": "-2105653",
+            "alt_name": "Nagg Tel",
+            "name": "Nanga",
+            "name:zh": "南嘎",
+            "place": "village",
+            "source": "GNS"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 103,
+        "name": "Bamzey",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.9014906,
+        "longitude": 88.5446814,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 9978572311,
+          "latitude": 27.9014906,
+          "longitude": 88.5446814,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "alt_name": "Bamzay",
+            "name": "Bamzey",
+            "place": "hamlet"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 109,
+        "name": "Thangu",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.8924989,
+        "longitude": 88.5359631,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 12258040622,
+          "latitude": 27.8924989,
+          "longitude": 88.5359631,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "alt_name": "Tanggu;Thanggu",
+            "name": "Thangu",
+            "name:en": "Thangu Valley",
+            "name:zh": "唐古",
+            "place": "village",
+            "source": "https://www.himalaya-info.org/images/Images%20Landkarten/Map%20Sikkim.jpg",
+            "wikidata": "Q60768408",
+            "wikipedia": "en:Thangu Valley"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 111,
+        "name": "Chhubakha",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.8241475,
+        "longitude": 88.815369,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 12498173446,
+          "latitude": 27.8241475,
+          "longitude": 88.815369,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "alt_name": "Chubaka;Chubakha",
+            "name": "Chhubakha",
+            "place": "hamlet",
+            "source": "https://www.himalaya-info.org/images/Images%20Landkarten/Map%20Sikkim.jpg"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 112,
+        "name": "Dombang",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.7456823,
+        "longitude": 88.777401,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 12498173447,
+          "latitude": 27.7456823,
+          "longitude": 88.777401,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "alt_name": "Domang;Dambung",
+            "name": "Dombang",
+            "name:hi": "दम्बुंग",
+            "place": "hamlet"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 115,
+        "name": "Chungthang",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.604236,
+        "longitude": 88.6465196,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 13148720740,
+          "latitude": 27.604236,
+          "longitude": 88.6465196,
+          "distanceMetres": 0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "addr:postcode": "737120",
+            "name": "Chungthang",
+            "name:fa": "چونگتانگ",
+            "name:hi": "चुंगथांग",
+            "name:ko": "충탕",
+            "name:ne": "चुङथाङ",
+            "name:ur": "چنگتھانگ",
+            "place": "village",
+            "postal_code": "737120"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 119,
+        "name": "Mangan",
+        "place_type": "administrative_boundary",
+        "admin_level": "5",
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.74280849003161,
+        "longitude": 88.52636910935492,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [],
+      "nearestOtherPlaces": [],
+      "status": "review_no_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 123,
+        "name": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "place_type": "administrative_boundary",
+        "admin_level": "5",
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.78263928097047,
+        "longitude": 88.56633916680923,
+        "findings": {
+          "name": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          },
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [],
+      "nearestOtherPlaces": [],
+      "status": "review_no_exact_name"
+    },
+    {
+      "record": {
+        "packId": "SK",
+        "id": 125,
+        "name": "Chungthang",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Chungthang",
+        "district": "日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།",
+        "state": "Sikkim",
+        "state_code": "IN-SK",
+        "latitude": 27.808175247251985,
+        "longitude": 88.546553411253,
+        "findings": {
+          "district": {
+            "kind": "native-only",
+            "scripts": [
+              "CJK",
+              "TIBETAN"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 13148720740,
+          "latitude": 27.604236,
+          "longitude": 88.6465196,
+          "distanceMetres": 24720.4,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "addr:postcode": "737120",
+            "name": "Chungthang",
+            "name:fa": "چونگتانگ",
+            "name:hi": "चुंगथांग",
+            "name:ko": "충탕",
+            "name:ne": "चुङथाङ",
+            "name:ur": "چنگتھانگ",
+            "place": "village",
+            "postal_code": "737120"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    }
+  ],
+  "referenceUrls": [
+    "https://mangan.nic.in/subdivision-blocks/",
+    "https://mangan.nic.in/",
+    "https://en.wikipedia.org/wiki/Shigatse"
+  ],
+  "proposedDistrict": "Mangan",
+  "note": "Read-only geographic review required. Do not rename or delete foreign polygon before examining containment and overlap."
+}

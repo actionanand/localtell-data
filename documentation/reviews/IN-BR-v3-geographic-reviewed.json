@@ -1,0 +1,648 @@
+{
+  "packId": "BR",
+  "sourceVersion": 3,
+  "sourceSha256": "a81db5897d2fd8dbe154ed427e30c6b9e2b68c7db05138a5aa2b5e0b9adda411",
+  "sourceManifestSha256": "10f9e14e7e8194a19e366c26c9f9aa348c0d95f7cc6b4d52b3f1592253fe5169",
+  "reviewOnly": true,
+  "databaseModified": false,
+  "referenceSources": {
+    "soi": {
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/states",
+      "sha256": "4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b",
+      "properties": {
+        "STATE": "BIHĀR",
+        "State_LGD": 10,
+        "Shape_Leng": 2980745.4907,
+        "Shape_Area": 90616372590.8,
+        "STATE_C": "BIHAR"
+      },
+      "originalGeometryValid": true
+    },
+    "nepal": {
+      "url": "https://geoapps.icimod.org/arcgis/rest/services/Nepal/NepalAdmin/MapServer/2",
+      "sha256": "e8590eed21c39ce7a6f65f6af8c7a8051b2bf740fb18cc077a47f31d2a7e3f43",
+      "districts": [
+        "bara",
+        "bhaktapur",
+        "bhojpur",
+        "chitwan",
+        "dhading",
+        "dhankuta",
+        "dhanusha",
+        "dolakha",
+        "ilam",
+        "jhapa",
+        "kabhrepalanchok",
+        "kathmandu",
+        "khotang",
+        "lalitpur",
+        "mahottari",
+        "makawanpur",
+        "morang",
+        "nuwakot",
+        "okhaldhunga",
+        "panchthar",
+        "parsa",
+        "ramechhap",
+        "rasuwa",
+        "rautahat",
+        "sankhuwasabha",
+        "saptari",
+        "sarlahi",
+        "sindhuli",
+        "sindhupalchok",
+        "siraha",
+        "solukhumbu",
+        "sunsari",
+        "taplejung",
+        "terhathum",
+        "udayapur"
+      ],
+      "invalidOriginalDistricts": []
+    }
+  },
+  "stateComparison": {
+    "storedAreaKm2": 94157.035488,
+    "soiAreaKm2": 94157.052394,
+    "storedOutsideSOIKm2": 66.855408,
+    "soiOutsideStoredKm2": 66.872315,
+    "storedOverlapNepalReferenceKm2": 12.503673,
+    "stateGeometryIds": [
+      82
+    ],
+    "invalidStoredStateGeometryIds": []
+  },
+  "foreignDistrictGeometryReview": {
+    "1687": {
+      "geometryIds": [
+        112
+      ],
+      "allStoredRingsValid": false,
+      "areaKm2": 209.723094,
+      "insideStoredBiharKm2": 89.005487,
+      "insideSOIBiharKm2": 88.483129,
+      "insideNamedNepalDistrictKm2": 121.26028,
+      "insideNepalReferenceKm2": 121.336087,
+      "overlappingStoredGeometries": [
+        {
+          "geometryId": 82,
+          "placeId": 1657,
+          "name": "Bihar",
+          "adminLevel": "4",
+          "valid": true,
+          "overlapKm2": 89.005487
+        },
+        {
+          "geometryId": 83,
+          "placeId": 1658,
+          "name": "West Champaran",
+          "adminLevel": "5",
+          "valid": true,
+          "overlapKm2": 89.005487
+        },
+        {
+          "geometryId": 117,
+          "placeId": 1692,
+          "name": "Sidhaw",
+          "adminLevel": "6",
+          "valid": true,
+          "overlapKm2": 0.002077
+        },
+        {
+          "geometryId": 123,
+          "placeId": 1698,
+          "name": "Ramnagar",
+          "adminLevel": "6",
+          "valid": true,
+          "overlapKm2": 89.008727
+        }
+      ]
+    },
+    "1688": {
+      "geometryIds": [
+        113
+      ],
+      "allStoredRingsValid": false,
+      "areaKm2": 46.98276,
+      "insideStoredBiharKm2": 37.019369,
+      "insideSOIBiharKm2": 36.650233,
+      "insideNamedNepalDistrictKm2": 9.936288,
+      "insideNepalReferenceKm2": 10.366076,
+      "overlappingStoredGeometries": [
+        {
+          "geometryId": 77,
+          "placeId": 1653,
+          "name": "Sitamarhi",
+          "adminLevel": "5",
+          "valid": true,
+          "overlapKm2": 37.019369
+        },
+        {
+          "geometryId": 82,
+          "placeId": 1657,
+          "name": "Bihar",
+          "adminLevel": "4",
+          "valid": true,
+          "overlapKm2": 37.019369
+        },
+        {
+          "geometryId": 202,
+          "placeId": 1774,
+          "name": "Parihar",
+          "adminLevel": "6",
+          "valid": true,
+          "overlapKm2": 0.033304
+        },
+        {
+          "geometryId": 203,
+          "placeId": 1775,
+          "name": "Sonbarsa",
+          "adminLevel": "6",
+          "valid": true,
+          "overlapKm2": 34.524204
+        },
+        {
+          "geometryId": 204,
+          "placeId": 1776,
+          "name": "Majorganj",
+          "adminLevel": "6",
+          "valid": true,
+          "overlapKm2": 2.452934
+        }
+      ]
+    },
+    "1689": {
+      "geometryIds": [
+        114
+      ],
+      "allStoredRingsValid": false,
+      "areaKm2": 138.451194,
+      "insideStoredBiharKm2": 69.366246,
+      "insideSOIBiharKm2": 69.403212,
+      "insideNamedNepalDistrictKm2": 68.988683,
+      "insideNepalReferenceKm2": 69.08736,
+      "overlappingStoredGeometries": [
+        {
+          "geometryId": 40,
+          "placeId": 1616,
+          "name": "BABUAN",
+          "adminLevel": null,
+          "valid": true,
+          "overlapKm2": 0.510138
+        },
+        {
+          "geometryId": 41,
+          "placeId": 1617,
+          "name": "Babuan, Bihar",
+          "adminLevel": null,
+          "valid": true,
+          "overlapKm2": 5.145523
+        },
+        {
+          "geometryId": 76,
+          "placeId": 1652,
+          "name": "Supaul",
+          "adminLevel": "5",
+          "valid": true,
+          "overlapKm2": 43.796801
+        },
+        {
+          "geometryId": 82,
+          "placeId": 1657,
+          "name": "Bihar",
+          "adminLevel": "4",
+          "valid": true,
+          "overlapKm2": 69.366246
+        },
+        {
+          "geometryId": 86,
+          "placeId": 1661,
+          "name": "Araria District",
+          "adminLevel": "5",
+          "valid": true,
+          "overlapKm2": 25.543286
+        },
+        {
+          "geometryId": 557,
+          "placeId": 2109,
+          "name": "Basantpur",
+          "adminLevel": "6",
+          "valid": true,
+          "overlapKm2": 43.796801
+        },
+        {
+          "geometryId": 657,
+          "placeId": 2205,
+          "name": "Forbesganj",
+          "adminLevel": "6",
+          "valid": true,
+          "overlapKm2": 0.000738
+        },
+        {
+          "geometryId": 658,
+          "placeId": 2206,
+          "name": "Narpatganj",
+          "adminLevel": "6",
+          "valid": true,
+          "overlapKm2": 25.538243
+        }
+      ]
+    }
+  },
+  "affectedRecords": [
+    {
+      "record": {
+        "id": 377,
+        "name": "सिक्टी",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Sikti",
+        "district": "Araria District",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.4078645,
+        "longitude": 87.5512364
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 80.84,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 599,
+        "name": "महेशपट्टी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Narpatganj",
+        "district": "Araria District",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.4795561,
+        "longitude": 87.0739441
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 1245.25,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 603,
+        "name": "गौसुरपट्टी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Basantpur",
+        "district": "Supaul",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.4892284,
+        "longitude": 87.0473326
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 3741.32,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 622,
+        "name": "बाल्चन्द",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kursakanta",
+        "district": "Araria District",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.3674177,
+        "longitude": 87.4168395
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 5872.34,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 1048,
+        "name": "लौकाही",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Laukahi",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.4763353,
+        "longitude": 86.559627
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 2477.92,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 1117,
+        "name": "लडानिया",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ladania",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.6108795,
+        "longitude": 86.3211143
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 989.81,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 1131,
+        "name": "तेर्हगाछ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Terhagachh",
+        "district": "Kishanganj",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.3943492,
+        "longitude": 87.6741171
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 2067.29,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 1258,
+        "name": "दरबार",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Jainagar",
+        "district": "Madhubani",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.5501247,
+        "longitude": 86.1588943
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 6110.62,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 1687,
+        "name": "चितवन जिल्ला",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Ramnagar",
+        "district": "West Champaran",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 27.43888345,
+        "longitude": 84.23684735
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 1529.67,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 1688,
+        "name": "सर्लाही जिल्ला",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Sonbarsa",
+        "district": "Sitamarhi",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.857287215909963,
+        "longitude": 85.62986487463509
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 1018.52,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    },
+    {
+      "record": {
+        "id": 1689,
+        "name": "सुनसरी जिल्ला",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Narpatganj",
+        "district": "Araria District",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 26.495326650000003,
+        "longitude": 87.0756918
+      },
+      "insideSOIBihar": true,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 850.66,
+      "nepalDistrictReferenceMatches": [],
+      "insideStoredBiharLookup": true
+    }
+  ],
+  "allOutsideSOIRepresentativeRecords": [
+    {
+      "record": {
+        "id": 982,
+        "name": "Susta",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sidhaw",
+        "district": "West Champaran",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 27.3574273,
+        "longitude": 83.8687706
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 228.05,
+      "nepalDistrictReferenceMatches": []
+    },
+    {
+      "record": {
+        "id": 1298,
+        "name": "Baijnāthpur",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Barahat",
+        "district": "Banka",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 24.8395067,
+        "longitude": 87.1016371
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 106.97,
+      "nepalDistrictReferenceMatches": []
+    },
+    {
+      "record": {
+        "id": 1301,
+        "name": "Barhia Kita",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Barahat",
+        "district": "Banka",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 24.8526553,
+        "longitude": 87.1081335
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 298.91,
+      "nepalDistrictReferenceMatches": []
+    },
+    {
+      "record": {
+        "id": 1302,
+        "name": "Khutnahi",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Barahat",
+        "district": "Banka",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 24.8447493,
+        "longitude": 87.1045125
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 299.58,
+      "nepalDistrictReferenceMatches": []
+    },
+    {
+      "record": {
+        "id": 1306,
+        "name": "Jasmatpur",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Dhuraiya",
+        "district": "Banka",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 24.8568848,
+        "longitude": 87.1109927
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 4.27,
+      "nepalDistrictReferenceMatches": []
+    }
+  ],
+  "referenceDisagreementRecords": [
+    {
+      "record": {
+        "id": 982,
+        "name": "Susta",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sidhaw",
+        "district": "West Champaran",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 27.3574273,
+        "longitude": 83.8687706
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 228.05,
+      "nepalDistrictReferenceMatches": []
+    },
+    {
+      "record": {
+        "id": 1298,
+        "name": "Baijnāthpur",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Barahat",
+        "district": "Banka",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 24.8395067,
+        "longitude": 87.1016371
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 106.97,
+      "nepalDistrictReferenceMatches": []
+    },
+    {
+      "record": {
+        "id": 1301,
+        "name": "Barhia Kita",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Barahat",
+        "district": "Banka",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 24.8526553,
+        "longitude": 87.1081335
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 298.91,
+      "nepalDistrictReferenceMatches": []
+    },
+    {
+      "record": {
+        "id": 1302,
+        "name": "Khutnahi",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Barahat",
+        "district": "Banka",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 24.8447493,
+        "longitude": 87.1045125
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 299.58,
+      "nepalDistrictReferenceMatches": []
+    },
+    {
+      "record": {
+        "id": 1306,
+        "name": "Jasmatpur",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Dhuraiya",
+        "district": "Banka",
+        "state": "Bihar",
+        "state_code": "IN-BR",
+        "latitude": 24.8568848,
+        "longitude": 87.1109927
+      },
+      "insideSOIBihar": false,
+      "insideStoredBiharDiagnostic": true,
+      "distanceToSOIBiharBoundaryMetres": 4.27,
+      "nepalDistrictReferenceMatches": []
+    }
+  ],
+  "note": "Reference comparisons use EPSG:32645 metres and diagnostic validity repairs; reference differences are not automatically legal border errors. No records or polygons changed."
+}

@@ -1,0 +1,72 @@
+{
+  "packId": "AP",
+  "sourceVersion": 3,
+  "sourceSha256": "3fcf336ebbabab6eda3fea642c190b7624e2282066940616994d623edcb04d64",
+  "sourceManifestSha256": null,
+  "expectedRecords": 37314,
+  "manifestBinding": "Bind to manifestSha256 from verified local single-pack audit; source AP archive hash fixed.",
+  "reviewedOsmAt": "2026-12-27T09:21:30.953906+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 36422,
+        "name": "Radhakrishna Nagar రాధాకృష్ణ నగర్ Andhra Pradesh Housing Board Colony Srikakulam, Andhra Pradesh 532001 Srikakulam, Andhra Pradesh weather",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Srikakulam",
+        "district": "Srikakulam",
+        "state": "Andhra Pradesh",
+        "state_code": "IN-AP",
+        "latitude": 18.2754862,
+        "longitude": 83.8959882
+      },
+      "romanized": "Radhakrishna Nagar",
+      "replacementName": "Radhakrishna Nagar రాధాకృష్ణ నగర్, Andhra Pradesh Housing Board Colony, Srikakulam, Andhra Pradesh 532001",
+      "source": {
+        "method": "reviewed-mixed-label-cleanup",
+        "osmType": "node",
+        "osmId": 14056063927,
+        "distanceMeters": 0,
+        "latitude": 18.2754862,
+        "longitude": 83.8959882,
+        "nameTag": "name",
+        "names": {
+          "name": "Radhakrishna Nagar"
+        },
+        "placeType": "neighbourhood",
+        "maintainerApproved": true,
+        "referenceUrls": [
+          "https://www.onefivenine.com/india/villages/Srikakulam/Srikakulam/Andhra-Pradesh-Housing-Board-Colony",
+          "https://housing.com/pin-code/andhra-pradesh-housing-board-colony-srikakulam-pin-code-532001",
+          "https://housing.com/pin-code/radha-krishna-nagar-colony-srikakulam-pin-code-532001"
+        ],
+        "notes": "Current OSM node matches the stored coordinate and neighbourhood type, but its name is now Radhakrishna Nagar rather than the longer original. External address directories corroborate the address components, not a surveyed coordinate. Maintainer approved preserving valid address text, adding punctuation, and removing repeated city/state and unrelated weather suffix. No coordinate or boundary change."
+      }
+    }
+  ],
+  "retainedMixedScript": [
+    {
+      "original": {
+        "id": 36015,
+        "name": "Padmanabhaswamy Temple Hill | పద్మనాభస్వామి ఆలయం కొండ",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Padmanabham",
+        "district": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "state_code": "IN-AP",
+        "latitude": 17.9939916,
+        "longitude": 83.3282953
+      },
+      "source": {
+        "osmType": "node",
+        "osmId": 13614343102,
+        "distanceMeters": 0,
+        "names": {
+          "name": "Padmanabhaswamy Temple Hill | పద్మనాభస్వామి ఆలయం కొండ"
+        }
+      },
+      "reason": "Exact current OSM name match and already bilingual; retain."
+    }
+  ]
+}

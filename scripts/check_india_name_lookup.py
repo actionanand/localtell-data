@@ -134,6 +134,14 @@ AP_POINTS = [
 ]
 
 
+OD_POINTS = [
+    ("Bhubaneswar inside", 20.2961, 85.8245),
+    ("Puri inside", 19.8135, 85.8312),
+    ("Kolkata outside", 22.5726, 88.3639),
+    ("Visakhapatnam outside", 17.6868, 83.2185),
+]
+
+
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
                                     str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
@@ -182,6 +190,8 @@ def main():
         points.extend(WB_POINTS)
     elif pack == "AS":
         points.extend(AS_POINTS)
+    elif pack == "OD":
+        points.extend(OD_POINTS)
     elif pack == "AP":
         points.extend(AP_POINTS)
     elif pack == "CG":

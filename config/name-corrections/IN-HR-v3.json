@@ -1,0 +1,449 @@
+{
+  "packId": "HR",
+  "sourceVersion": 3,
+  "sourceSha256": "78f98c9bda2776452c044abb083a4dc8e315d310cd1529ef3a38807ace946992",
+  "sourceManifestSha256": null,
+  "expectedRecords": 2684,
+  "manifestBinding": "Bind to manifestSha256 from the verified local single-pack audit before staging; source HR archive hash is fixed.",
+  "reviewedOsmAt": "2026-12-27T07:38:26.741568+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 642,
+        "name": "ਬਲਾਣਾ ਪੁਆਧ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ambala",
+        "district": "Ambala",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 30.3204553,
+        "longitude": 76.7294816
+      },
+      "romanized": "Balana",
+      "source": {
+        "osmType": "node",
+        "osmId": 1883828093,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "ਬਲਾਣਾ ਪੁਆਧ",
+          "name:hi": "बलाना",
+          "name:pa": "ਬਲਾਣਾ"
+        },
+        "referenceUrls": [
+          "https://www.cgwb.gov.in/sites/default/files/inline-files/jan_2023_data_for_website.pdf#page=136",
+          "https://www.geonames.org/1277648/balana.html"
+        ],
+        "notes": "Central Ground Water Board identifies Balana in Ambala-I at 30.3208333, 76.7291667 (about 52 m from the exact OSM village node); GeoNames corroborates the name in Ambala. Use the documented English village name Balana while preserving the complete original Punjabi name, including Puadh."
+      }
+    },
+    {
+      "original": {
+        "id": 2063,
+        "name": "रन्याला पटकपुर",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.9345732,
+        "longitude": 77.0917335
+      },
+      "romanized": "Ranyala Patakpur",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787367,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "रन्याला पटकपुर",
+          "name:en": "Ranyala Patakpur",
+          "name:hi": "रन्याला पटकपुर"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2064,
+        "name": "बनारसी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.9372108,
+        "longitude": 77.0716154
+      },
+      "romanized": "Banarsi",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787368,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "बनारसी",
+          "name:en": "Banarsi",
+          "name:hi": "बनारसी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2065,
+        "name": "उमरी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.9604288,
+        "longitude": 77.0854351
+      },
+      "romanized": "Umri",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787369,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "उमरी",
+          "name:en": "Umri",
+          "name:hi": "उमरी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2066,
+        "name": "सुखपुरी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.9538113,
+        "longitude": 77.0796755
+      },
+      "romanized": "Sukhpuri",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787370,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "सुखपुरी",
+          "name:en": "Sukhpuri",
+          "name:hi": "सुखपुरी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2067,
+        "name": "रीठठ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.963068,
+        "longitude": 77.1045758
+      },
+      "romanized": "Rithath",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787371,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "रीठठ",
+          "name:en": "Rithath",
+          "name:hi": "रीठठ"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2068,
+        "name": "मारोरा",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.9112287,
+        "longitude": 77.0577
+      },
+      "romanized": "Marora",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787374,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "मारोरा",
+          "name:en": "Marora",
+          "name:hi": "मारोरा"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2069,
+        "name": "खानपुर घाटी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.9086705,
+        "longitude": 77.0830994
+      },
+      "romanized": "Khanpur Ghati",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787375,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "खानपुर घाटी",
+          "name:en": "Khanpur Ghati",
+          "name:hi": "खानपुर घाटी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2070,
+        "name": "बसाई",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.8796083,
+        "longitude": 77.0462839
+      },
+      "romanized": "Basai",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787376,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "बसाई",
+          "name:en": "Basai",
+          "name:hi": "बसाई"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2071,
+        "name": "मोह्लाका",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.8758905,
+        "longitude": 77.038127
+      },
+      "romanized": "Mohlaka",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787377,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "मोह्लाका",
+          "name:en": "Mohlaka",
+          "name:hi": "मोह्लाका"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2072,
+        "name": "खेरली कलान",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.8645937,
+        "longitude": 77.0422024
+      },
+      "romanized": "Kherli Kalan",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787378,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "खेरली कलान",
+          "name:en": "Kherli Kalan",
+          "name:hi": "खेरली कलान"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2073,
+        "name": "गुजर नंगला",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.8596167,
+        "longitude": 77.0358149
+      },
+      "romanized": "Gujar Nangla",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787379,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "गुजर नंगला",
+          "name:en": "Gujar Nangla",
+          "name:hi": "गुजर नंगला"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2074,
+        "name": "शेखपुर",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.8577981,
+        "longitude": 77.0320907
+      },
+      "romanized": "Shekhpur",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787380,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "शेखपुर",
+          "name:en": "Shekhpur",
+          "name:hi": "शेखपुर"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2075,
+        "name": "महूं",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ferozepur Jhirka",
+        "district": "Nuh",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 27.8336177,
+        "longitude": 77.0409898
+      },
+      "romanized": "Mahoon",
+      "source": {
+        "osmType": "node",
+        "osmId": 8901787381,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "महूं",
+          "name:en": "Mahoon",
+          "name:hi": "महूं"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2076,
+        "name": "पोंदरी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hathin",
+        "district": "Palwal",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 28.1077264,
+        "longitude": 77.1439775
+      },
+      "romanized": "Pondri",
+      "source": {
+        "osmType": "node",
+        "osmId": 8902297360,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "पोंदरी",
+          "name:en": "Pondri",
+          "name:hi": "पोंदरी"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2121,
+        "name": "ਭੜੀ ਪੁਆਧ",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ambala",
+        "district": "Ambala",
+        "state": "Haryana",
+        "state_code": "IN-HR",
+        "latitude": 30.3051988,
+        "longitude": 76.706747
+      },
+      "romanized": "Bhari",
+      "source": {
+        "osmType": "node",
+        "osmId": 10289774010,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ਭੜੀ ਪੁਆਧ",
+          "name:en": "Bhari",
+          "name:hi": "भड़ी"
+        }
+      }
+    }
+  ],
+  "unchangedMixedScript": []
+}

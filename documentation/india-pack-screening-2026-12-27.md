@@ -410,3 +410,116 @@ the schema's simple rings, and inside/outside/corridor regression
 tests are necessary. Preserve the Tin Bigha Corridor and all
 legitimate Indian locations unless verified otherwise. No WB
 edits or release changes are proposed yet.
+
+
+### UK completed staging and JK OSM decisions
+
+The maintainer's UK run passed schema-v3 validation, all 38
+coordinate regressions, full logical-table checks and gzip round
+trip. Reported candidate archive SHA-256:
+`201bd5fb1aeb321ad49998f41060999c5745569ba3cf9131363e6b6bc25a7190`.
+14,508 places, 209 geometry/RTree rows; 29 changed, 14,479
+unchanged and two removed administrative objects. The staging
+report has zero remaining reviewed suspect/generic labels and
+`reviewOnly=true`, `releasePublished=false`. No publication
+was performed.
+
+The subsequently supplied JK OSM report SHA-256 is
+`b6ec5ec47695833297e39158cfc620075906f8b023944beaa3ca4af9ff598ee8`.
+It uses the Overpass GET source (all four base timestamps
+2026-12-27T16:42:38Z). Each of the 39 rows has exactly one
+matching node at its original coordinates with only
+`name=Hamlet` and `place=hamlet`. Other batch-wide exact-name
+matches at different coordinates are not identity proof.
+Nearby named features do not establish the identity of these
+points; no invented settlement names or proximity substitutions.
+Preserve all 39 coordinates, place types and original hierarchy
+fields; display verified administrative-area fallbacks instead.
+
+| Original hierarchy | Number | New name |
+| --- | ---: | --- |
+| Udhampur district / Ramnagar | 31 | Administrative area: Ramnagar |
+| Shopian / Shopian | 3 | Administrative area: Shopian |
+| Budgam / Khag tehsil | 1 | Administrative area: Khag tehsil |
+| Doda / Doda | 1 | Administrative area: Doda |
+| Kathua district / Bani | 1 | Administrative area: Bani |
+| Anantnag / Kokernag Tehsil | 1 | Administrative area: Kokernag Tehsil |
+| Srinagar / no stored sub-district | 1 | Administrative area: Srinagar district |
+
+Official district references accessed 27 December 2026:
+https://udhampur.nic.in/tehsil/,
+https://shopian.nic.in/administrative-setup/,
+https://budgam.nic.in/tehsil/,
+https://doda.nic.in/tehsil/,
+https://kathua.nic.in/tehsil/,
+https://anantnag.nic.in/no-of-tehsils/,
+https://srinagar.nic.in/tehsil/.
+The government lists corroborate the Indian administrative names,
+not individual unidentified hamlets. Row 3820 has district
+containment but no verified tehsil containment; leave its
+`sub_district` null and use district-level display fallback.
+No additional settlement name is invented or inferred.
+
+For the 129 records containing the imported Muzaffarabad
+Division label, remove only administrative object 4825 and
+its invalid geometry/RTree row 312. Correct 128 district values:
+127 to Kupwara (122 settlements and five retained administrative
+objects), one to the existing stored spelling Bandipore
+(row 505, Gurez). Use the official Kupwara and Bandipora tehsil
+references documented above and the two matching geometric
+references. All genuine Urdu names remain intact. The foreign
+administrative label, not the language, is the reviewed defect.
+The broader state-boundary coverage difference is deferred;
+retain the state geometry, all other administrative geometries
+and every original settlement coordinate and geometry.
+
+Expected JK v4: 4,826 → 4,825 places; 167 changed (128
+district assignments + 39 display names, disjoint), 4,658
+unchanged, one removed administrative object; 313 → 312
+geometry/RTree records, 173 targeted/control coordinate
+regressions. Verify the full logical table contents, schema,
+state gate and lookup winner IDs, remove obsolete SQLite free
+pages, and verify the deterministic compressed candidate.
+The JK staging script passed compilation and actual supplied
+report validation (all 168 source row identities within the
+reports, 128 district mappings, 39 unique OSM node matches).
+Execution on the real source DB is pending on WSL.
+
+### Stage JK and prepare a combined local release bundle
+
+Use the same pinned baseline `BASE` and `WORK` as UK.
+Do not publish either individual generated manifest: both
+were derived from the same baseline, so uploading them
+sequentially would overwrite the other pack's manifest entry.
+
+```bash
+git pull --ff-only && \
+python3 scripts/stage_jammu_kashmir_final_names.py \
+  --release-dir "$BASE" \
+  --boundary-report "$WORK/uk-jk-review/uk-jk-boundary-review.json" \
+  --osm-report "$WORK/uk-jk-review/jk-osm-review.json" \
+  --output-dir "$WORK/jk-final-v4" && \
+python3 scripts/prepare_uk_jk_release_bundle.py \
+  --release-dir "$BASE" \
+  --uk-candidate-dir "$WORK/uk-final-v4" \
+  --jk-candidate-dir "$WORK/jk-final-v4" \
+  --output-dir "$WORK/uk-jk-release-v4"
+```
+
+The bundle checks both baseline hashes, the individual manifest
+deltas, UK candidate pinned to the successful run, each candidate
+archive checksum and round trip, QA report counts and flags,
+regression report counts, metadata and database integrity.
+It assembles one manifest changing **only** UK/JK to pack version
+4 and preserves the other 34 entries. The output contains
+`UK.db.gz`, `JK.db.gz`, `manifest.json` and
+`publication-review.json`. The assembly script passed Python
+compilation and a synthetic manifest overlap-protection test;
+actual assembly pending the maintainer's WSL staging.
+Review the printed summary before any release operation.
+Re-download the live manifest and the two old archives and
+compare with the pinned original baseline immediately before
+upload; if anything changed, stop and review. Upload both
+candidate archives and the single combined manifest only
+after approval, then re-download and compare exact bytes.
+No release modification occurs in these scripts.

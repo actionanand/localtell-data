@@ -223,3 +223,30 @@ mapping to the verified local audit manifest SHA-256 as for Punjab.
 Verify all 16 corrected coordinates and five additional inside/outside
 checks. Preserve all rows, schema, geometry and indexes except the
 reviewed name fields and pack version; no release until checks pass.
+
+### West Bengal follow-up (release blocked pending geographic review)
+
+The initial WB v3 audit found 17 native-only records among 5,269 places.
+Fourteen Indian settlement rows have exact OSM node identity, coordinate
+and type matches. Seven have English OSM tags (including one
+`alt_name:en`), seven have documented English spellings from government
+sources in the mapping. Preserve the original script. The name-only
+candidate changes 14 rows, leaves 5,255 unchanged, and must pass
+14 affected-coordinate and five additional checks. Bind to the local
+verified audit manifest SHA-256 as for Punjab and Haryana.
+
+Rows 850 (Dahagram), 1543 (Angorpota), 5266 (Dahagram Union boundary)
+must not be treated as Indian settlements. The 1974 India-Bangladesh Land
+Boundary Agreement paragraph 14 explicitly identifies Dahagram and
+Angarpota as Bangladesh enclaves
+(https://www.mea.gov.in/Portal/LegalTreatiesDoc/BG74B2547.pdf#page=4).
+The two OSM village nodes also carry `addr:country=BD`. The generic name
+review query searches place tags, not all administrative relations, so
+the union's unmatched query is not evidence that it disappeared.
+Keep all three in the pending geographic register, with no changes in
+the name-only candidate. Inspect the stored union polygon, state
+coverage, and other contained records with
+`scripts/review_wb_enclave.py` before planning the correction. Do not
+publish West Bengal v4 until geographic scope and lookups have been
+verified; removing names alone may not fix a state polygon that
+includes the enclave.

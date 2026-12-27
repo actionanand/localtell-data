@@ -1378,3 +1378,84 @@ The Shapely transform deprecation warning is non-blocking.
 No release, Web mirror synchronization or config version change
 has yet been verified. Preserve the candidate while resolving the
 generic-label review and rechecking the live manifest.
+
+
+##### Generic locality labels — final staging decision (2026-12-27)
+
+The maintainer's read-only query identified two point-only localities:
+
+| Place ID | Original label | Latitude | Longitude | Stored district / subdistrict | Geometry count | OSM node |
+|---:|---|---:|---:|---|---:|---:|
+| 17 | CAMP | 27.42462 | 88.09525 | Gyalshing / Gyalshing | 0 | 342098449 |
+| 18 | CAMP 2 | 27.37656 | 88.10211 | Gyalshing / Gyalshing | 0 | 342098454 |
+
+The exact names, types and coordinates match the OSM-derived
+[Camp listing](https://mapcarta.com/N342098449) and
+[Camp 2 listing](https://mapcarta.com/N342098454).
+Neither source establishes a distinct, independently verified
+Indian proper locality name. Nearby Danfebir, Phedi, Malla Deora
+and Yampung are not interchangeable with the two points.
+Direct OSM node pages were unavailable in the research tool;
+the local Overpass query below checks both nodes and their tags
+before staging. Absence of a verified alternate name is not proof
+that no local name exists.
+
+The [Gyalshing district website](https://gyalshing.nic.in/subdivision-blocks/)
+and [Sikkim Land Revenue district page](https://www.sikkimlrdm.gov.in/lrd/West/West.html)
+confirm Gyalshing district and the current Gyalshing, Dentam and
+Yuksom subdivisions. Mapcarta describes CAMP 2 as being in Yuksom;
+this is not an independently verified subdistrict containment test.
+The existing level-6 geometry coverage in the pack does not model
+all current subdivisions; do not assert an exact corrected
+subdistrict here. Use the verified *district-level* display fallback
+`Administrative area: Gyalshing district` for both points.
+This is an explicit area label, not a new settlement name, and
+is contingent on containment in state 122 and Gyalshing district
+121 on the preserved Indian boundary layers. Keep both distinct
+IDs, coordinates and locality classifications, and retain their
+original generic names in historical documentation only. Do not
+merge, delete, relocate or rename a point after a nearby settlement.
+The generic labels are not evidence of foreign geography.
+
+Retain the validated first candidate until final QA. Run these
+commands from the existing branch with the same BASE and WORK
+variables:
+
+```sh
+git pull --ff-only
+
+curl -fsS --retry 3 --max-time 120 \
+  --data-urlencode 'data=[out:json][timeout:30];node(id:342098449,342098454);out body;' \
+  https://overpass-api.de/api/interpreter \
+  -o "$WORK/sk-camp-osm.json"
+
+python3 scripts/stage_sikkim_camp_names.py \
+  --release-dir "$BASE" \
+  --candidate-dir "$WORK/sk-candidate-v4" \
+  --boundary-report "$WORK/sikkim-boundary-review.json" \
+  --osm-nodes "$WORK/sk-camp-osm.json" \
+  --output-dir "$WORK/sk-final-v4"
+```
+
+The script refuses a changed OSM node identity or any non-generic
+alternate name tag; in that event inspect the source rather than
+automatically applying the fallback. It also verifies the pinned
+first candidate and original baseline, original full row identities,
+zero geometry count, containment and retained logical table contents
+(including all geometry, indexes, metadata and schema). The final
+pack version remains 4; no second version bump. All 139 regressions
+are rerun against the original and interim candidate with precisely
+allowed district and name changes. The two exact original coordinates
+must resolve to the explicit district fallback at zero distance.
+The full inventory must no longer contain CAMP or CAMP 2; retain
+the distinct mapped label Kupup camp.
+
+Expected final candidate: 134 places; 17 corrected records (15
+district, two display names), 117 unchanged, one foreign record
+removed, 18 geometry/RTree rows. Geographic validator and gzip
+round-trip must pass. The report records exact source nodes, tags,
+Overpass timestamp and file SHA-256, fallback evidence, final
+archive checksum and the full name inventory. No production
+release or config change has been performed. Local execution
+against the actual pinned candidate is still required; only
+syntax and synthetic positive/negative checks have passed here.

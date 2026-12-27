@@ -443,3 +443,42 @@ bytes: 5,406,720. Archive SHA-256:
 This is a targeted name and geographic correction, not a full border
 audit. Temporary local downloads can be removed after verification;
 the committed review ledgers and reproduction scripts are retained.
+
+### India-wide follow-up quality review
+
+The initial audit flags alphabetic non-Latin and mixed-script content
+in the place name, subdistrict, district and state fields. Zero
+findings is not a geographic accuracy certification or a complete
+English naming audit. Thirteen packs with zero initial findings must
+remain in the scope of subsequent data-quality review, without
+unnecessary name changes or version bumps.
+
+After completing the pending reviewed naming corrections, plan a
+read-only geographic and data-quality audit across all 36 India
+packs, including previously corrected packs. Check missing and
+placeholder names, incorrect English labels, duplicate records,
+coordinate and administrative membership consistency, foreign
+records, invalid geometries and reference boundary disagreements.
+Do not treat a reference disagreement or duplicate spelling alone as
+proof of an error. Preserve current data until corrections have
+specific evidence, source provenance and compatible redistribution
+rights. Keep unresolved exceptions in review ledgers.
+
+Subsequently assess settlement coverage against available LGD, PMGSY,
+Survey of India, Overture and other suitable datasets. Keep source
+identity and uncertainty explicit; do not assume that nearest-place
+lookup proves exact identity or that a source provides complete
+coverage. Stage changes, validate retained and corrected coordinates,
+check archive and manifest integrity, and verify the client update
+before publishing affected packs. Work one pack at a time and remove
+temporary downloads only after verification and retaining the
+reproducible review evidence. This is a proposed follow-up plan, not
+a claim that these geographic checks have already passed.
+
+### Uttar Pradesh initial review
+
+Maintainer-reported UP v3 audit: 5,653 places and 11 affected rows.
+Ten returned one exact-name OSM candidate each; one (बड़ा भरवांरा)
+returned none. Inspect the full review report, source identities,
+coordinates, place types and English name evidence before approving
+any mapping. No UP changes have been staged or published.

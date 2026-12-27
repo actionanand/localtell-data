@@ -377,3 +377,45 @@ Diagnostic validity repairs and projected distances/areas are for
 review only; discrepancies do not automatically establish legal border
 errors. Do not publish or remove rows until the audit is inspected.
 No personal local paths are stored.
+
+#### Bihar geographic review decision
+
+The completed reference comparison is preserved verbatim in
+`documentation/reviews/IN-BR-v3-geographic-reviewed.json` with source
+and reference hashes. All eight proposed names lie inside both the
+stored state lookup and the SOI Bihar reference, and outside the
+downloaded Nepal district polygons. The three Nepal administrative
+records have invalid stored rings (geometry IDs 112, 113, 114).
+Diagnostic repair showed their overlap with SOI Bihar approximately
+88.48, 36.65 and 69.40 square kilometres respectively. Their
+representative points are also inside Bihar according to both sources.
+Do not subtract these polygons from Bihar; that would remove valid
+Indian coverage. Remove only these three administrative records and
+their own geometry/RTree entries. Preserve all other boundaries.
+
+Five other representative points disagree with the SOI outline but
+are not covered by the downloaded Nepal district reference:
+Susta (982, 27.3574273, 83.8687706, 228.05 m outside);
+Baijnathpur (1298, 24.8395067, 87.1016371, 106.97 m);
+Barhia Kita (1301, 24.8526553, 87.1081335, 298.91 m);
+Khutnahi (1302, 24.8447493, 87.1045125, 299.58 m);
+Jasmatpur (1306, 24.8568848, 87.1109927, 4.27 m).
+Keep every row unchanged and review separately. The Indian Ministry
+of External Affairs identified alignment differences in the Narsahi–Susta
+region in its 2009 parliamentary answer:
+https://eparlib.sansad.in/bitstream/123456789/577271/1/71903.pdf#page=1
+No new border determination is made.
+
+Run `scripts/stage_bihar_v4.py` with the pinned source release,
+approved-name review ledger, verified geographic report and fresh output
+directory. Expected 2,221 places, eight name changes, three removed
+administrative rows and three removed geometry/RTree entries. Every
+remaining row, schema, geometry, RTree value and other pack manifest
+entry must match the approved name-only candidate. All 20 lookup
+regressions must pass (eight reviewed coordinates, five retained
+exception coordinates, three original foreign admin representative
+coordinates, two inside and two outside controls). The three former
+admin representative coordinates must still resolve inside Bihar.
+The geographic validator and gzip verification must pass before
+considering publication. This targeted cleanup does not resolve all
+border reference discrepancies.

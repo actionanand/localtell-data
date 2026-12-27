@@ -1,0 +1,41 @@
+{
+  "packId": "UP",
+  "sourceVersion": 4,
+  "sourceSha256": "142b56e0a9ca89980d46f28338bb8430bdf32db3c7d0dd823ef82fa94c0cf72f",
+  "sourceManifestSha256": null,
+  "expectedRecords": 5653,
+  "manifestBinding": "Bind to fresh verified UP v4 manifest; archive hash pinned to maintainer-verified publication.",
+  "changes": [
+    {
+      "original": {
+        "id": 820,
+        "name": "बड़ा भरवांरा",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lucknow",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 26.8533758,
+        "longitude": 81.0345102
+      },
+      "romanized": "Bada Bharwara",
+      "source": {
+        "method": "municipal-corroborated-romanization",
+        "osmIdentityRecovered": false,
+        "referenceUrls": [
+          "https://lmc.up.nic.in/pdf/Z4_CHINHATII_PTMS_GDB_DATA_19TH_MAY_2024_PDF.pdf",
+          "https://clinicalestablishments.mohfw.gov.in/sites/default/files/2026-12/up%20data%20pdf_compressed-401-761.pdf#page=88",
+          "https://censusindia.gov.in/nada/index.php/catalog/1250/download/4014/DH_2011_0926_PART_A_DCHB_LUCKNOW.pdf#page=160"
+        ],
+        "notes": "Lucknow Municipal Corporation Zone 4 Chinhat II May 2024 property-layer table has two Bharwara Gaon locality entries about 18.5 and 19.8 m from the existing representative point. The Ministry of Health clinical-establishment register documents Bada Bharwara in Viraj Khand 2, Gomti Nagar; Census records Bharwara, code 143455. These establish locality context and the English spelling, not an exact original OSM object or village boundary. Current OSM search returned no exact match and historical request failed HTTP 406. Append the romanization only; preserve native spelling, existing coordinates and all other fields.",
+        "municipalLocality": "Bharwara Gaon",
+        "municipalNearbyDistancesMetres": [
+          18.5,
+          19.8
+        ],
+        "censusVillageCode": "143455"
+      }
+    }
+  ]
+}

@@ -341,3 +341,39 @@ then verified the freshly downloaded manifest and archive checksum.
 Published pack version: 4. Compressed bytes: 817,640; uncompressed
 bytes: 2,531,328. Archive SHA-256:
 `d0e6f641a0c12a57de37ad7f1544b4873d43cba11a5919c7573d757f5dddd0f3`.
+
+### Bihar follow-up (geographic review required before staging)
+
+BR v3 has 2,224 places and 11 native-only records. Eight settlement
+nodes match exact OSM coordinates, names and types. The maintainer
+approved Sikti, Maheshpatti, Gausurpatti, Balchand, Laukahi, Ladaniya,
+Terhagachh and Darbar. Four approved spellings differ from their OSM
+English tags; both spellings and full row identity are preserved in
+`documentation/reviews/IN-BR-v3-geographic-pending.json`. This is a
+review ledger, not a release mapping.
+
+Three included administrative boundary records (1687 Chitwan, 1688
+Sarlahi, 1689 Sunsari) are Nepal districts per the Election Commission of
+Nepal provincial map:
+https://election.gov.np/ecn/uploads/userfiles/maps/NEPAL_PROVINCEMAP.pdf#page=1
+
+The original OSM builder closes incomplete chains and includes features
+based on representative-point containment. A foreign polygon's existence
+in the stored pack does not establish where the legal border lies. Do
+not clip it out of Bihar blindly, and do not assume every border
+settlement is within India just because its node matches.
+
+Use `scripts/review_bihar_foreign_boundaries.py` with the pinned BR
+archive, review ledger, a Survey of India state boundary reference
+(`SOI_States.geojsonl.7z` from
+https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/states),
+and the ICIMOD Nepal district service, querying provinces 1–3 only:
+https://geoapps.icimod.org/arcgis/rest/services/Nepal/NepalAdmin/MapServer/2
+
+The read-only audit records provenance and checks every representative
+point, compares stored state and SOI geometry, and identifies overlap of
+the three foreign records with Indian and Nepal reference layers.
+Diagnostic validity repairs and projected distances/areas are for
+review only; discrepancies do not automatically establish legal border
+errors. Do not publish or remove rows until the audit is inspected.
+No personal local paths are stored.

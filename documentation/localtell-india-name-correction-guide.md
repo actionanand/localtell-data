@@ -665,3 +665,30 @@ identity and original coordinates before approving a targeted
 mixed-label correction. Do not classify both records as already
 clean merely because they contain Latin script. No data change
 or publication yet.
+
+#### Andhra Pradesh reviewed correction
+
+The full uploaded report shows Padmanabhaswamy Temple Hill (36015)
+matches the exact current OSM point and bilingual name; protect
+it unchanged. Radhakrishna Nagar (36422) has no exact long-string
+match, but a unique current nearby result is OSM node 14056063927
+with the same exact latitude/longitude, neighbourhood type and
+short name Radhakrishna Nagar. The address components and PIN
+are corroborated by address directories linked in the mapping.
+These are locality references, not independently surveyed points.
+
+The maintainer approved the complete clean address:
+Radhakrishna Nagar రాధాకృష్ణ నగర్, Andhra Pradesh Housing Board Colony, Srikakulam, Andhra Pradesh 532001
+Retain the Telugu name and meaningful address components, insert
+punctuation, and remove the duplicated city/state and unrelated
+weather text. Do not relocate or replace the neighbourhood.
+The builder has a narrowly pinned mixed-label exception for
+this row only; other existing Latin/mixed labels remain protected.
+
+Use `config/name-corrections/IN-AP-v3.json`, bound to the verified
+local audit manifest hash. Expected 37,314 places, one changed
+label, 37,313 unchanged, and six lookup regressions (corrected
+point, retained temple hill label, two inside, two outside).
+Preserve all geometry, coordinates, schema and other rows.
+A new pack version is appropriate for the confirmed label defect.
+No AP release issued at this stage.

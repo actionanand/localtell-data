@@ -774,3 +774,24 @@ inside, Patna and Kolkata outside. Also require the geographic
 validator and archive integrity checks. This is a proposed
 candidate only, not a completed local validation or publication.
 Broader naming and geographic review remains pending.
+
+
+#### Jharkhand v4 publication (2026-12-27)
+
+The maintainer's local QA confirmed that both the original
+representative point and the OSM source node are inside the same
+stored settlement polygon for row 6581. Both lookups return
+گوملا (Gumla) using polygon resolution. All six coordinate
+regressions and the geographic validator passed. The candidate
+contains 6,878 places (one changed name, 6,877 unchanged) and
+310 geometry rows. Coordinates, geometry, schema and spatial
+indexes were preserved.
+
+The maintainer published JH v4 to `cell-data-v3`, downloaded
+the new manifest and archive, compared the manifest byte-for-byte
+and verified the published archive SHA-256:
+`84e7d78fb8752d303d73b9c954358c0b9484af2eab3bb88e617305b6f84d06ec`.
+Compressed bytes: 965,305; uncompressed bytes: 3,096,576.
+The original Jharkhand naming finding is addressed; the broader
+geographic and data-quality review remains pending. Temporary
+downloads may now be removed. Proceed with Tripura.

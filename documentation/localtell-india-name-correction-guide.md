@@ -296,3 +296,17 @@ bytes: 5,660,672. Archive SHA-256:
 `f5d778bd939f8e73f9de5dc391bc7c7728216169fb7ec824db30f809e65d634b`.
 Release tag: `cell-data-v3`. This is a targeted correction, not a full
 border audit.
+
+### Assam follow-up
+
+The maintainer's AS v3 audit found 17 affected records out of 2,070
+(15 native-only, two mixed-script). Sixteen returned exact-name OSM
+candidates; one did not. Review candidate coordinates, place types and
+English name evidence before preparing the bound correction mapping.
+
+The maintainer approved the conventional English spelling "Railway Colony"
+for the existing Urdu name "ریلوے کالونی" (Relve Kālonī). Preserve the
+original script and use the display name "ریلوے کالونی (Railway Colony)".
+Record the source row identity and candidate evidence from the fresh audit
+before applying this approval. No database changes or publication at this
+stage.

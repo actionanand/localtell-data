@@ -1137,3 +1137,40 @@ locality identities remain unverified. Their original names,
 coordinates and OSM source evidence remain in the mapping.
 Broader geographic review is still pending. Temporary
 downloads may now be removed. Proceed with Sikkim.
+
+
+### Sikkim geographic follow-up (2026-12-27)
+
+The maintainer's uploaded OSM review has 16 affected records:
+13 settlements (38, 39, 40, 55, 56, 57, 58, 77, 103, 109,
+111, 112, 115) and administrative boundary rows 119 (Mangan,
+level 5), 123 (Shigatse, level 5) and 125 (Chungthang, level 6).
+All carry the district label 日喀则市 གཞིས་ཀ་རྩེ་གྲོང་ཁྱེར།,
+which identifies Shigatse (Xigazê), Tibet, China. Row 123
+also uses it as its place name. Thirteen settlement names
+are already in Latin script and exact OSM-coordinate matches;
+do not rename or transliterate them. The Chungthang settlement
+node is not equivalent to its administrative representative
+coordinate.
+
+The official Mangan district website identifies Chungthang
+as one of its four subdivisions:
+https://mangan.nic.in/subdivision-blocks/
+https://mangan.nic.in/
+Foreign name identification: https://en.wikipedia.org/wiki/Shigatse
+
+The full source evidence is retained in
+`documentation/reviews/IN-SK-v3-geographic-pending.json`.
+Use `scripts/review_sikkim_foreign_boundary.py` with the
+verified original SK v3 archive and SOI state reference to
+inspect stored Mangan, Shigatse and Chungthang geometry
+ownership, overlap, containment, all contaminated records,
+and every representative coordinate. Compare lookup results.
+The proposed district correction is Mangan where supported
+by the stored Indian district/subdivision polygons and
+reference. Investigate row 123 before modifying or removing
+it or its geometry; a foreign name alone is not enough
+to justify subtracting its area from the state. Keep valid
+coordinates and existing correctly named boundaries. No
+source rows or geometry have been changed, no new candidate
+or release has been created. Await local diagnostic results.

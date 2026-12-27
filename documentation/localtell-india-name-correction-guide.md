@@ -1823,3 +1823,50 @@ negative logical table comparisons. Actual archive execution
 is still pending in the maintainer's WSL environment. Do not
 publish before candidate review, release manifest concurrency
 checks and final QA.
+
+
+#### Andaman and Nicobar Islands v4 publication verified (2026-12-27)
+
+The maintainer ran the staged candidate against the pinned AN v3
+archive, with both original evidence reports verified. All 85
+source rows and 28 OSM object matches were checked. Exactly 20
+distinct place rows changed; 65 remained unchanged and none
+were removed. All 754 geometry/RTree rows, representative
+coordinates, schema and unrelated logical table contents were
+preserved. The schema-v3 geographic validator, all 89 coordinate
+regressions (85 stored representatives and four outside controls)
+and gzip round-trip passed. The final candidate reports zero
+known suspect labels and zero missing settlement tehsil fields.
+
+The maintainer's pre-publication checks passed: fresh AN v3
+archive and manifest matched the pinned baseline byte-for-byte,
+candidate checksums and sizes were checked, and other manifest
+entries were unchanged. Only AN.db.gz and manifest.json were
+uploaded to the existing `cell-data-v3` release, in that order.
+Both assets were then downloaded again and matched the validated
+candidate byte-for-byte.
+
+Published AN v4:
+- Release: https://github.com/actionanand/localtell-data/releases/tag/cell-data-v3
+- Archive: https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/AN.db.gz
+- Archive SHA-256:
+  `ad99d077c4b6bf7653ea5b5fdb830e58f73899dbc2e0857d03031b88b6302d66`.
+- Compressed bytes: 561,442; uncompressed bytes: 1,646,592.
+- Manifest SHA-256:
+  `b1474f7cf0654bba1a4a5f967f7ae6cec4e6c89c32185803d374cf8343142346`.
+- GitHub release API independently confirms the archive digest,
+  compressed size and manifest digest. Asset update timestamps
+  were 2026-12-27T15:28:24Z (archive) and 15:28:26Z (manifest).
+- Capital, tehsil and Krishna Nagar display corrections are
+  published, including the explicit district-level fallback
+  for record 70. No arbitrary replacement locality names.
+
+The targeted AN name/hierarchy review is complete. Three
+Swaraj Dweep points (28, 29, 50) have verified tehsil metadata
+but still lack matching stored level-6 polygons. The earlier
+feature-type and alternate-spelling uncertainties remain
+documented; no independent coastline or complete geographic
+coverage verification has been asserted. No application version
+change, master merge or web mirror synchronization has been
+performed in this step. Retain the original baseline and evidence
+until no longer needed for reproduction or rollback.

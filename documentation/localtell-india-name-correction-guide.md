@@ -550,3 +550,25 @@ Only the label of row 820 and pack version may change. Expected
 checks (corrected row, all ten v4 corrected positions, four
 inside/outside controls). Verify locally before publication. No UP
 v5 release has been issued at this stage.
+
+#### Uttar Pradesh v5 publication (2026-12-27)
+
+Maintainer local QA passed: row 820 returns बड़ा भरवांरा (Bada
+Bharwara) at the unchanged point, all ten previous corrected names
+remain intact, and all 15 regression checks passed. There are
+5,653 places, 5,652 unchanged from UP v4, 561 geometry rows, and
+one newly corrected name. Across v4 and v5 all 11 original native-only
+naming findings now have reviewed Latin additions, while the original
+mixed-script audit will continue to flag these bilingual labels by
+design. Geographic validation and gzip integrity passed.
+
+The maintainer published UP v5 to `cell-data-v3`, downloaded the
+new manifest and archive, compared the manifest byte-for-byte and
+verified the published archive SHA-256:
+`c8ca0bda0e233fb031bb6a37063e7711cb676a4770a3141a53d97423eba543b4`.
+Compressed bytes: 3,030,232; uncompressed bytes: 8,863,744.
+No pending original naming exceptions remain. The original OSM
+identity of row 820 is not recovered; municipal and government
+sources corroborate its romanization, not an exact surveyed
+settlement centre. Broader geographic and coverage review remains
+planned. Temporary downloads may now be removed.

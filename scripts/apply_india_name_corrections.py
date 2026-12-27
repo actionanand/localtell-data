@@ -112,17 +112,33 @@ def run(release_dir, mapping_path, output_dir):
                     require(isinstance(latin, str) and latin == latin.strip() and any(c.isalpha() for c in latin) and classify(latin) is None and latin.isprintable(), f"Invalid Latin spelling: {ident}")
                     evidence = change["source"]
                     method = evidence["method"]
-                    require(method in ("osm-tag", "user-reviewed-romanization", "source-supported-romanization"), f"Unapproved source method: {ident}")
-                    require(evidence["osmType"] in ("node", "way", "relation") and type(evidence["osmId"]) is int, f"Missing source object: {ident}")
-                    require(native in evidence["names"].values(), f"Source native name mismatch: {ident}")
+                    # Narrow exception for the previously unresolved UP row: independent
+                    # municipal locality evidence supports the existing label, not a new point.
+                    municipal = method == "municipal-corroborated-romanization"
+                    if municipal:
+                        require((pack, version, ident, native, latin) ==
+                                ("UP", 4, 820, "बड़ा भरवांरा", "Bada Bharwara")
+                                and mapping["sourceSha256"] == "142b56e0a9ca89980d46f28338bb8430bdf32db3c7d0dd823ef82fa94c0cf72f",
+                                "Municipal exception is restricted to the pinned UP v4 row")
+                        require(evidence.get("osmIdentityRecovered") is False
+                                and "osmId" not in evidence and "osmType" not in evidence,
+                                "Do not invent an OSM identity")
+                        require(evidence.get("municipalLocality") == "Bharwara Gaon"
+                                and evidence.get("municipalNearbyDistancesMetres") == [18.5, 19.8]
+                                and evidence.get("censusVillageCode") == "143455",
+                                "Missing reviewed locality corroboration")
+                    else:
+                        require(method in ("osm-tag", "user-reviewed-romanization", "source-supported-romanization"), f"Unapproved source method: {ident}")
+                        require(evidence["osmType"] in ("node", "way", "relation") and type(evidence["osmId"]) is int, f"Missing source object: {ident}")
+                        require(native in evidence["names"].values(), f"Source native name mismatch: {ident}")
                     if method == "osm-tag":
                         require(evidence["names"].get(evidence["nameTag"]) == latin, f"Source tag mismatch: {ident}")
-                    elif method == "source-supported-romanization":
+                    elif method in ("source-supported-romanization", "municipal-corroborated-romanization"):
                         refs = evidence.get("referenceUrls")
                         require(isinstance(refs, list) and bool(refs) and all(isinstance(url, str) and url.startswith("https://") for url in refs), f"Missing romanization references: {ident}")
                         require(isinstance(evidence.get("notes"), str) and bool(evidence["notes"].strip()), f"Missing romanization review notes: {ident}")
                     geometry_count = 0
-                    if evidence["osmType"] != "node":
+                    if not municipal and evidence["osmType"] != "node":
                         rings = [parse_ring(r[0]) for r in before.execute("SELECT geometry FROM place_geometry WHERE place_id=?", (ident,))]
                         geometry_count = len(rings)
                         require(geometry_count and any(contains(ring, expected["latitude"], expected["longitude"]) for ring in rings), f"Stored polygon cannot confirm representative point: {ident}")

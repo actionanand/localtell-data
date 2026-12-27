@@ -482,3 +482,35 @@ Ten returned one exact-name OSM candidate each; one (बड़ा भरवा�
 returned none. Inspect the full review report, source identities,
 coordinates, place types and English name evidence before approving
 any mapping. No UP changes have been staged or published.
+
+#### Uttar Pradesh source review
+
+The uploaded 11-row review confirms ten unique OSM nodes at identical
+representative coordinates, original names and settlement types. Use
+six Latin OSM tags (Gosaiganj from the primary name tag; Govindpuri,
+Iteliya Baza, Chandner, Bhaina and Alamnagar from name:en). Four
+source-supported spellings are Ramsanehi Ghat, Satrikh (Barabanki
+district government), Viram Khand (UP Police), and Mohalla Kalkatta
+(Rampur utility and UP ODOP records). Source URLs and exact source
+identity are retained in `config/name-corrections/IN-UP-v3.json`.
+These sources support spelling, not independent verification of every
+coordinate or a change in administrative classification.
+
+Row 820 (बड़ा भरवांरा, Lucknow, 26.8533758, 81.0345102) has no exact
+current OSM place match within the 500 m search. The Census lists
+Bharwara (village code 143455), and a Government of India clinical
+establishment register uses Bada Bharwara. The name is corroborated
+but the original feature identity is not yet recovered. Preserve
+the exact original record and coordinates in the pending list;
+try a tightly scoped current and historical OSM query before
+approving an additional name correction. Do not infer deletion,
+move the point or silently rename it to a different settlement.
+
+The initial mapping is pinned to the original UP v3 archive
+SHA-256 and binds the fresh local audit manifest hash. Expected
+5,653 places, ten name changes, 5,643 unchanged. Require 15 lookup
+regressions (ten changed points, one retained pending point, two
+inside and two outside controls), the geographic validator, and
+unchanged schema, geometry, RTree and unrelated rows. If the
+pending identity is subsequently resolved, revise counts and tests
+accordingly before publication. No release issued from this review.

@@ -1,0 +1,322 @@
+{
+  "packId": "UP",
+  "sourceVersion": 3,
+  "sourceSha256": "cb174a5df4524705d0344a0a75b79ae2d9881a7d72895a1583b05e1ee769c5c2",
+  "sourceManifestSha256": null,
+  "expectedRecords": 5653,
+  "manifestBinding": "Bind to manifestSha256 from verified local single-pack audit; source UP archive hash is fixed.",
+  "reviewedOsmAt": "2026-12-27T08:50:16.754843+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 190,
+        "name": "राम स्नेही घाट",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Ramsanehighat",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 26.8065318,
+        "longitude": 81.5263347
+      },
+      "romanized": "Ramsanehi Ghat",
+      "source": {
+        "osmType": "node",
+        "osmId": 245753257,
+        "distanceMeters": 0,
+        "nameTag": "name",
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "राम स्नेही घाट"
+        },
+        "referenceUrls": [
+          "https://barabanki.nic.in/about-district/administrative-setup/tehsil/",
+          "https://barabanki.nic.in/about-district/administrative-setup/police/"
+        ],
+        "notes": "District government supplies spelling; exact OSM node confirms original record, not updated administrative classification."
+      }
+    },
+    {
+      "original": {
+        "id": 821,
+        "name": "विराम खंड",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Lucknow",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 26.8670536,
+        "longitude": 81.0298111
+      },
+      "romanized": "Viram Khand",
+      "source": {
+        "osmType": "node",
+        "osmId": 2215389971,
+        "distanceMeters": 0,
+        "nameTag": "name",
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "विराम खंड"
+        },
+        "referenceUrls": [
+          "https://uppolice.gov.in/en/ThanaDetails?d=49&t=1446"
+        ],
+        "notes": "UP Police lists this spelling in Gomti Nagar. Corroborates spelling only; exact OSM point preserved, not independent locality-coordinate validation."
+      }
+    },
+    {
+      "original": {
+        "id": 834,
+        "name": "गोसाईगंज",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mohanlalganj",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 26.7674446,
+        "longitude": 81.109758
+      },
+      "romanized": "Gosaiganj",
+      "source": {
+        "osmType": "node",
+        "osmId": 2242871272,
+        "distanceMeters": 0,
+        "nameTag": "name",
+        "method": "osm-tag",
+        "names": {
+          "name": "Gosaiganj",
+          "name:hi": "गोसाईगंज"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 847,
+        "name": "सतरिक",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Nawabganj",
+        "district": "Barabanki",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 26.8593112,
+        "longitude": 81.1941088
+      },
+      "romanized": "Satrikh",
+      "source": {
+        "osmType": "node",
+        "osmId": 2256165563,
+        "distanceMeters": 0,
+        "nameTag": "name",
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "सतरिक"
+        },
+        "referenceUrls": [
+          "https://barabanki.nic.in/about-district/history/",
+          "https://barabanki.nic.in/about-district/administrative-setup/police/"
+        ],
+        "notes": "District government confirms established spelling; preserve original OSM name and point."
+      }
+    },
+    {
+      "original": {
+        "id": 2295,
+        "name": "गोविन्दपुरी",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Meerut",
+        "district": "Meerut",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 28.8559128,
+        "longitude": 77.7698564
+      },
+      "romanized": "Govindpuri",
+      "source": {
+        "osmType": "node",
+        "osmId": 6173634681,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "गोविन्दपुरी",
+          "name:en": "Govindpuri"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 2547,
+        "name": "इटेलिया बाज़ा",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Sarila",
+        "district": "Hamirpur",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 25.7540196,
+        "longitude": 79.5557785
+      },
+      "romanized": "Iteliya Baza",
+      "source": {
+        "osmType": "node",
+        "osmId": 6279020524,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "इटेलिया बाज़ा",
+          "name:en": "Iteliya Baza",
+          "name:hi": "इटेलिया बाज़ा"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 4596,
+        "name": "محلہ کلکتہ",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Rampur",
+        "district": "Rampur",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 28.8164457,
+        "longitude": 79.0219897
+      },
+      "romanized": "Mohalla Kalkatta",
+      "source": {
+        "osmType": "node",
+        "osmId": 9536057249,
+        "distanceMeters": 0,
+        "nameTag": "name",
+        "method": "source-supported-romanization",
+        "names": {
+          "name": "محلہ کلکتہ",
+          "name:ur": "محلہ کلکتہ"
+        },
+        "referenceUrls": [
+          "https://www.pvvnl.org/uploads/news/1774366768.pdf#page=2",
+          "https://odopup.in/pdf/ODOP-Toolkit-list_050325.pdf?cd=MgA2ADkA#page=1277"
+        ],
+        "notes": "Rampur electricity utility and UP ODOP documents support Kalkatta rather than replacing this locality name with Kolkata."
+      }
+    },
+    {
+      "original": {
+        "id": 4867,
+        "name": "चंद्नेर",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Garhmukteshwar",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 28.6710774,
+        "longitude": 78.0928212
+      },
+      "romanized": "Chandner",
+      "source": {
+        "osmType": "node",
+        "osmId": 11899734113,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "चंद्नेर",
+          "name:en": "Chandner"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 4868,
+        "name": "भैना",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Garhmukteshwar",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 28.6940083,
+        "longitude": 78.0765477
+      },
+      "romanized": "Bhaina",
+      "source": {
+        "osmType": "node",
+        "osmId": 11899734114,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "भैना",
+          "name:en": "Bhaina"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 4869,
+        "name": "आलमनगर",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Garhmukteshwar",
+        "district": "Hapur",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 28.6731917,
+        "longitude": 78.1493608
+      },
+      "romanized": "Alamnagar",
+      "source": {
+        "osmType": "node",
+        "osmId": 11899734168,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "आलमनगर",
+          "name:en": "Alamnagar"
+        }
+      }
+    }
+  ],
+  "retainedPending": [
+    {
+      "record": {
+        "packId": "UP",
+        "id": 820,
+        "name": "बड़ा भरवांरा",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lucknow",
+        "district": "Lucknow",
+        "state": "Uttar Pradesh",
+        "state_code": "IN-UP",
+        "latitude": 26.8533758,
+        "longitude": 81.0345102,
+        "findings": {
+          "name": {
+            "kind": "native-only",
+            "scripts": [
+              "DEVANAGARI"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [],
+      "nearestOtherPlaces": [],
+      "status": "review_no_exact_name",
+      "proposedRomanization": "Bada Bharwara",
+      "referenceUrls": [
+        "https://censusindia.gov.in/nada/index.php/catalog/1250/download/4014/DH_2011_0926_PART_A_DCHB_LUCKNOW.pdf#page=160",
+        "https://clinicalestablishments.mohfw.gov.in/sites/default/files/2026-12/up%20data%20pdf_compressed-401-761.pdf#page=88"
+      ],
+      "reason": "Census lists Bharwara; government clinical establishment address lists Bada Bharwara. Exact original OSM object not recovered. Retain native label and coordinates pending historical match."
+    }
+  ]
+}

@@ -1064,3 +1064,50 @@ boundary diagnostic before staging or releasing. No
 candidate or release produced yet. Preserve all valid
 geometry and metadata. Future broader geographic and name
 quality audits remain pending.
+
+
+#### Ladakh boundary QA and v4 staging (2026-12-27)
+
+Maintainer's read-only report verified all six representative
+coordinates against both the stored Ladakh extent and the
+SOI reference. Source archive SHA-256:
+`0751bf89bd97e103bc58c1e4e78b460697e27fcfed1e36068ce0d2d5a36757c9`.
+SOI reference SHA-256:
+`4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b`.
+The distances below are projected distances to the SOI reference
+boundary, not the Line of Actual Control or a determination of
+sovereignty/effective administration.
+
+| ID | Original label | Latitude | Longitude | District | SOI boundary distance (m) |
+|---|---|---:|---:|---|---:|
+| 251 | تیاقشی | 34.8776044 | 76.8167354 | Nubra | 83943.91 |
+| 1233 | محلہ اسمتھی | 34.5841983 | 77.4804094 | Nubra | 97181.38 |
+| 696 | 琼琼 | 32.8466138 | 79.2879752 | Leh district | 15302.14 |
+| 1228 | 穷琼 | 32.8379675 | 79.2569381 | Leh district | 17697.43 |
+| 1229 | 索巴惹布徒涉场 | 32.8725458 | 79.3114739 | Leh district | 11718.55 |
+| 1230 | 波尔噶巴隆 | 32.8211817 | 79.2658093 | Leh district | 18790.17 |
+
+All six points are in level-4 polygon 1282 (Ladakh). The two
+source-backed English name rows are also in level-5 polygon
+1288 (Nubra). The four unresolved locality rows are in level-5
+polygon 1286 (Leh district). No sub-district polygon or stored
+sub-district name is present for these six records. Use
+`Administrative area: Leh district` as the four explicit
+administrative fallback display labels; do not present that
+as an exact locality name. Preserve original names and OSM
+node evidence in the original mapping and retain all four
+IDs, coordinates and classifications. They remain unresolved
+exact locality identities for future research. No geographic
+reassignment, merge or deletion is supported by this comparison.
+
+Run `scripts/stage_ladakh_final_names.py` against the pinned
+source, bound mapping, existing SOI file and maintainer
+boundary report. The script independently reproduces the
+report, stages the two OSM-backed labels using the normal
+guarded name tool, verifies four administrative fallbacks,
+checks all logical rows and geometry/index contents, runs
+the geographic validator and ten coordinate regressions
+(six affected coordinates, Leh/Kargil inside, Shimla/Dehradun
+outside), and verifies the gzip archive. Expected 1,291 places,
+six changed names and 1,285 unchanged. The script stages only;
+no release was published. Local candidate QA is still required.

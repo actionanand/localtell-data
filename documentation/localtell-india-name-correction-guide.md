@@ -2049,3 +2049,146 @@ python3 scripts/review_india_pack_quality.py \
 
 No correction, version bump or publication is authorized by
 the read-only review. Record a no-change result if appropriate.
+
+
+## Nationwide screening before targeted review (2026-12-27)
+
+The maintainer requested a different workflow: screen **all 36
+currently published Indian packs first**, and investigate only
+actual candidates. This supersedes the earlier sequential
+per-state detailed review queue as the immediate next step.
+Do not require 36 separate manual investigations. The documented
+AN v4 publication and CH v3 no-change disposition remain intact;
+DH-only investigation is deferred until nationwide results.
+Previously changed packs are included because a previous
+script-based audit does not prove there are no other issues.
+
+The release API observed all 36 two-letter India pack archives
+(39,631,212 compressed bytes combined) under `cell-data-v3`,
+with manifest SHA-256
+`b1474f7cf0654bba1a4a5f967f7ae6cec4e6c89c32185803d374cf8343142346`.
+Download the current manifest and every archive together into
+a fresh folder. These observed digests are historical evidence,
+not restrictions on later valid release snapshots. The scanner
+pins the actual downloaded manifest and every corresponding
+archive/size/version rather than trusting repository config
+pack versions.
+
+### Screening scope and triage
+
+`scripts/screen_india_packs.py` is read-only and refuses a
+partial manifest/catalog. It verifies all archive checksums and
+compressed/uncompressed sizes, pack metadata, SQLite integrity,
+geometry ownership, ring coordinates, spatial index extent,
+foreign-key consistency, and every place's four name fields,
+state code, type and hierarchy. It tests stored state, district
+and subdistrict containment using RTree candidates and prepared
+Shapely polygons when available, with client ray-casting on
+polygon edges and invalid rings. If Shapely is absent the code
+uses slower client ray-casting and explicitly reports that
+polygon topology was not checked; use Shapely for full screening.
+
+The outputs distinguish the following:
+- `nameReview`: potential Chinese/foreign display labels, known
+  previously problematic names, exact legacy-name candidates,
+  placeholders, bare feature descriptions, corrupt text,
+  postal-code/address-like tokens, whitespace and long labels.
+- `hierarchyReview`: unexpected state names/codes, inconsistent
+  district/subdistrict fields, points outside the stored state
+  polygon, overlap and hierarchy/name disagreement.
+- `structureReview`: abnormal place types/coordinates,
+  missing admin geometry; geometry/RTree findings and foreign
+  key violations are separately enumerated.
+- `coverageReview`: missing lower hierarchy or missing stored
+  polygons, and offshore/outside admin representative points.
+  These are diagnostic coverage gaps, not automatic rename
+  requests. An approved explicit district fallback is retained
+  unless it conflicts with the stored district.
+- Native-only and mixed-script counts are separate from name
+  defects; a valid Indian native-language or bilingual label
+  must not be flagged merely because it uses a non-Latin
+  script. CJK/foreign-script candidates receive review, not
+  automatic deletion. Same-name groups are also separate;
+  distinct Indian villages may share names and must not be
+  merged. Coincident settlement coordinates are highlighted
+  for targeted inspection.
+
+The summary contains every pack's administrative and hierarchy
+label inventory so whole foreign/outdated districts can be
+recognized even if all their settlements inherit the same
+wrong label. It exposes candidate counts and examples grouped
+by reason; full rows are stored in separate JSONL reports.
+A zero-actionable-flag result is a screening disposition, not
+a certificate of correct naming or complete settlement/territorial
+coverage. Official district/tehsil lists, independent Survey of
+India boundary references and exact source features should be
+consulted only as warranted by actual findings. Topology
+diagnostics are not legal boundary determinations.
+
+Initial review reference register:
+- [National Portal of India state/UT directory](https://www.india.gov.in/directory/contact-directory/state-uts)
+  lists the 36 states and union territories, and
+  [state/UT holiday index](https://www.india.gov.in/calendar/odisha)
+  supports current state labels including Odisha, Uttarakhand
+  and Puducherry.
+- AN legacy names and BR/WB/SK known foreign-label candidates
+  derive from the prior documented investigations above; the
+  foreign-label checks are search triggers, never proof that a
+  settlement falls outside India.
+- [Maharashtra government statistical reference](https://mahades.maharashtra.gov.in/ESM1920/chapter/English/esm2122_e.pdf#page=12),
+  [Osmanabad to Dharashiv notification](https://dharashiv.maharashtra.gov.in/notice/notification-of-change-in-name-of-osmanabad-to-dharashiv-date-26-02-2023/),
+  and [Ahmednagar to Ahilyanagar notification](https://rdd.maharashtra.gov.in/en/document/notification-regarding-changing-the-name-of-ahmednagar-to-ahilyanagar/)
+  support scoped legacy-name search candidates in MH.
+- [Narmadapuram district notification](https://narmadapuram.nic.in/en/notice/regarding-changing-the-name-of-hoshangabad-city-and-district-to-narmadapuram/)
+  supports Hoshangabad as an MP legacy-name candidate.
+- [Prayagraj district administration](https://prayagraj.nic.in/administrative-setup/)
+  and [Ayodhya district](https://ayodhya.nic.in/about-district/)
+  support UP administrative-name checks. Historical division,
+  city and locality names can have different valid statuses;
+  never globally replace Allahabad or Faizabad without
+  confirming the specific feature and hierarchy.
+- The earlier DH merger Act and UT directory references are
+  retained for review only if the nationwide inventory flags
+  an issue.
+
+All reference URLs are source leads for manual corroboration,
+not a comprehensive nationwide gazetteer or automatic
+replacement list.
+
+### Maintainer execution
+
+```sh
+WORK=$(mktemp -d "$HOME/india-pack-screening.XXXXXX")
+BASE="$WORK/published"
+mkdir -p "$BASE"
+
+gh release download cell-data-v3 \
+  --repo actionanand/localtell-data \
+  --pattern manifest.json --pattern '*.db.gz' --dir "$BASE" && \
+python3 scripts/screen_india_packs.py \
+  --release-dir "$BASE" --output-dir "$WORK/screening"
+```
+
+The single summary is `$WORK/screening/india-screening-summary.json`.
+Keep the entire output and baseline locally. Per-pack directories
+contain `summary.json`, `review-candidates.jsonl`,
+`coverage-candidates.jsonl`, `native-only-candidates.jsonl`,
+`geometry-findings.jsonl` and `duplicate-candidates.jsonl`.
+The scanner records failed packs and continues across the other
+archives; if any pack fails, the summary has `complete=false`
+and CLI exit status 1. Do not treat incomplete scan as clean.
+
+Upload only the summary in the first round. Select priority
+records or groups after reading the nationwide inventory and
+request only their existing detailed JSONL reports and, where
+needed, official source/OSM/boundary checks. No automatic
+edits, new versions, release uploads, configuration changes or
+master merge. A pack with no confirmed defect stays at its
+current version. Test coverage: two unittest cases exercise
+the name classification, synthetic full 36-pack workflow, and
+incomplete archive failure (plus local CH inventory checked
+against the new label rules). These tests use the pure-Python
+containment path in the assistant environment; the actual release
+scan and Shapely accelerated branch must run in the maintainer's
+environment. This is screening preparation, not a completed
+all-India audit result.

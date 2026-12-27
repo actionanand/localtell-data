@@ -1486,3 +1486,48 @@ expected; node timestamps, versions and tags are preserved in
 `sourceNodes` along with the downloaded file checksum. The
 direct request has not yet been verified in the maintainer's
 environment.
+
+
+##### Sikkim final candidate QA (2026-12-27)
+
+The maintainer successfully fetched both exact source nodes using
+the official OpenStreetMap v0.6 multi-fetch API (direct GET).
+The source JSON SHA-256 is
+`ece44df04f3ffa258d619060d1feacbdf30b7379347bae0c73e5218c64e550be`.
+Nodes 342098449 and 342098454 are both version 1, last edited
+2009-02-06T16:14:16Z, and each has only the generic name and
+`place=locality` tags. Neither provides an alternative local
+name. The missing Overpass base timestamp is expected for the
+direct API. Both representative points were confirmed within
+the stored Sikkim and Gyalshing district boundaries (IDs 122 and
+121), as well as existing level-6 Gyalshing polygon 127. The
+district-level fallback is intentionally not a precise settlement
+identity or an assertion of updated subdivision boundaries.
+
+Both rows 17 and 18 now return
+`Administrative area: Gyalshing district` at zero distance.
+All 139 coordinate regressions, schema-v3 geographic validation
+and gzip integrity passed. Final candidate: 134 places, 17
+corrected (15 district fields and two fallback names), 117
+unchanged, one foreign administrative record removed, 18
+geometry rows. No remaining known foreign or generic CAMP
+labels. Indian coordinates, geometries and state extent remain
+unchanged. Final SK v4 archive SHA-256:
+`5eead4670f8e1f252d1b4b677acdaf856c0db3f6acc59a8f5f2738b64a82b977`.
+The earlier candidate SHA-256 was
+`98bdba61b078ae212f3cd57a2a5292e2cfb3dcbf04861f020fa5c9ecccc2b500`;
+do not publish that intermediate candidate.
+
+The targeted correction is locally validated. Before release,
+compare the live release manifest and SK v3 asset byte-for-byte
+against the pinned baseline, verify the final archive SHA-256,
+candidate manifest size/hash/version and unchanged other pack
+entries. Publish only the final SK.db.gz and candidate manifest.json
+to cell-data-v3, then download both again to verify. The GitHub
+release asset replacements are not atomic; upload the new archive
+before the new manifest, and retain baseline and final candidate
+until post-release verification succeeds. Record published
+compressed and uncompressed sizes and archive hash after verification.
+No production publication, config update or Web mirror synchronization
+is asserted at this stage. Broader coverage and subdivision geometry
+review remain pending.

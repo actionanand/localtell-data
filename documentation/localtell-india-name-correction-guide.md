@@ -1315,3 +1315,66 @@ been performed. The staging script passed syntax, uploaded-report
 gates and a synthetic SQLite correction/negative test. Complete local
 QA with the actual source archive, inspect inventory, recheck the live
 manifest byte-for-byte, then publish only after that review passes.
+
+
+##### Maintainer candidate QA and retained inventory review (2026-12-27)
+
+The maintainer supplied the successful terminal run and complete
+distinct name inventory. The pinned source and SOI boundary report
+were independently reproduced. SK v4 candidate: 134 places, 18
+geometry/RTree rows, 15 corrected district fields, one removed
+foreign admin record (123) and its geometry/index (7), 119 unchanged
+rows. All 139 coordinate regressions passed, including the 13
+corrected settlement points, the removed record's coordinate and
+Siliguri outside-pack. All retained coordinates, legitimate geometries
+and the state extent were unchanged; schema/integrity, geographic
+validator and deterministic gzip round-trip passed. The suspect label
+scan returned zero. Candidate archive SHA-256:
+`98bdba61b078ae212f3cd57a2a5292e2cfb3dcbf04861f020fa5c9ecccc2b500`.
+The candidate district inventory contains exactly the six official
+districts (Gangtok, Gyalshing, Mangan, Namchi, Pakyong, Soreng), and
+the sole state label is Sikkim. The supplied complete list includes
+no obvious foreign administrative name. This is a targeted correction
+pass, not an independent official attestation of each locality.
+
+Further manual inventory checks (2026-12-27):
+- [Sikkim IPR, Chongri village](https://www.sikkim.gov.in/media/press-release/press-info?id=144571&name=Press+release+from+02-Yangthang+Constituency)
+  explicitly places Chongri in Gyalshing; retain its established spelling.
+- [Himalayan Mountaineering Institute training programme](https://hmidarjeeling.com/general-training-programme/)
+  supports the use of Chowrikhang in Sikkim.
+- [Zemathang locality](https://mapcarta.com/N11694774376) and
+  [Himalayan Club journal](https://himalayanclub.org/hj/67/6/the-land-of-mythical-paradise/)
+  support the Sikkim geographic context and Zemathang spelling; the
+  former is OSM-derived. Do not infer a foreign origin from a shared
+  name or local linguistic origin.
+- [Dafeybhir / Danphebir Pass](https://indiahikes.com/dafeybhir-pass)
+  supports the regional name variant associated with Danfebir;
+  it does not verify the specific stored locality identity.
+- [Kyangsala](https://mapcarta.com/N342098686),
+  [Theagu](https://mapcarta.com/N342098716) and
+  [Phedi neighbourhood context](https://mapcarta.com/N342098490)
+  provide OSM-derived Sikkim context for Kyangsala, Theagu and
+  Malla Deora; not independent official spelling evidence.
+- [G.B. Pant National Institute regional centre](https://gbpihed.gov.in/CSED.php)
+  confirms the Indian institution in Sikkim. Whether the existing
+  locality record for GB Pant Institute is the best settlement label
+  is separate from foreign-name contamination.
+- [Kupup](https://www.sikkim.gov.in/media/press-release/press-info?id=133991&name=Press+Release+from+Sikkim+Livestock+Development+Board)
+  is corroborated as an Indian locality; the OSM-derived
+  [Kupup camp](https://mapcarta.com/N342098676) is a named local feature.
+  This correction does not reclassify it.
+
+The two generic labels CAMP and CAMP 2 warrant additional
+naming-quality review: [Phedi](https://mapcarta.com/N342098490)
+and [Yampung](https://mapcarta.com/N342098510) list these in the
+western Sikkim locality context, but are OSM-derived and do not
+establish a specific official settlement name. They are not
+demonstrated Chinese names. Inspect their actual rows, coordinates,
+types and associated geometries before any replacement or removal.
+Do not guess replacements or delete valid places simply because
+their names are generic. No additional candidate edits performed.
+
+The Shapely transform deprecation warning is non-blocking.
+No release, Web mirror synchronization or config version change
+has yet been verified. Preserve the candidate while resolving the
+generic-label review and rechecking the live manifest.

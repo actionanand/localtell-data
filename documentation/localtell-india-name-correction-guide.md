@@ -514,3 +514,39 @@ inside and two outside controls), the geographic validator, and
 unchanged schema, geometry, RTree and unrelated rows. If the
 pending identity is subsequently resolved, revise counts and tests
 accordingly before publication. No release issued from this review.
+
+#### Uttar Pradesh v4 publication (2026-12-27)
+
+Maintainer local candidate validation and all 15 lookup regressions
+passed: 10 changed, 5,643 unchanged, 5,653 places and 561 geometry
+rows. Row 820 remained unchanged. UP v4 was uploaded to
+`cell-data-v3` and the freshly downloaded manifest and archive
+were verified. Compressed bytes 3,029,968; uncompressed bytes
+8,859,648; archive SHA-256
+`142b56e0a9ca89980d46f28338bb8430bdf32db3c7d0dd823ef82fa94c0cf72f`.
+
+#### Bada Bharwara follow-up — UP v5 candidate
+
+Historical OSM query failed HTTP 406; the empty combined output is
+not a successful historical search. Independent evidence now
+corroborates the locality: Lucknow Municipal Corporation Zone 4
+Chinhat II property-layer document of 19 May 2024 identifies
+Bharwara Gaon entries approximately 18.5 m and 19.8 m from the
+existing point. The Ministry of Health clinical-establishment list
+uses Bada Bharwara in Viraj Khand 2, Gomti Nagar, Lucknow, and
+Census 2011 lists Bharwara (143455). The spelling and locality
+context support appending Bada Bharwara to the existing native
+label. These documents do not recover the original OSM ID, establish
+an exact surveyed settlement centre or verify a village boundary.
+No personal property data or coordinates from the municipal entries
+are copied into the pack.
+
+Prepare `config/name-corrections/IN-UP-v4.json` using the exact
+verified UP v4 archive and a fresh manifest binding. The builder
+has a narrowly pinned municipal-corroborated-romanization exception
+for this one record; other OSM identity requirements remain intact.
+Only the label of row 820 and pack version may change. Expected
+5,653 places, 5,652 unchanged, 561 geometry rows; 15 regression
+checks (corrected row, all ten v4 corrected positions, four
+inside/outside controls). Verify locally before publication. No UP
+v5 release has been issued at this stage.

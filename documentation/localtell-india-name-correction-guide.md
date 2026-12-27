@@ -1629,3 +1629,113 @@ This diagnostic does not compare an independent SOI coastline or
 district reference; obtain those only for supported geographic
 follow-up, and document their provenance. No corrections, completeness
 claims or archive changes at this stage.
+
+#### AN v3 quality report and current-name evidence (2026-12-27)
+
+Maintainer's read-only report verified the pinned archive
+SHA-256 `e6e7bdcf79b8037ff172f5a57ac12f5ce48d5260b927e5d0d516f7fd1cfd38a6`
+and manifest SHA-256
+`f9a48e0b042d0cc871b56b1212facfc8e724e5fe995ad36e8fbedeecf7369f7b`.
+All 85 place records (72 non-administrative and 13 administrative)
+were inventoried. There are 754 geometry rows, no reported
+geometry defects or orphan RTree IDs, no same-normalized-name/type/
+district duplicates, and no coincident settlement coordinates.
+These are internal consistency checks, not independent coastline
+or full settlement coverage validation.
+
+There are 20 flagged records: 17 use the old tehsil name and
+three village records lack a subdistrict. The capital rename and
+tehsil rename have independent Indian government evidence:
+
+| Proposed change | IDs | Evidence |
+| --- | --- | --- |
+| City name Port Blair → Sri Vijaya Puram | 17 | [MHA PIB, 13 Sep 2024](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2054647&lang=2&reg=3) |
+| Tehsil metadata Port Blair Tehsil → Sri Vijaya Puram Tehsil | 1, 4, 13, 15, 17, 18, 19, 21, 22, 26, 62, 63, 69, 70, 71, 82, 85 | [Directorate of Economics and Statistics, Basic Statistics 2024–25, Demography p. 6](https://ecostat.andamannicobar.gov.in/basicstatPDF2024_25/1.Demography.pdf#page=6) |
+| Level-6 administrative boundary name Port Blair Tehsil → Sri Vijaya Puram Tehsil | 82 | Same tehsil statistics, without changing geometry |
+| Missing tehsil → Sri Vijaya Puram Tehsil | 28, 29, 50 | Village directory, official gazette and health institute directory below |
+| Krishna nagar village → Krishna Nagar | 50 | Official gazette and health institute directory below |
+
+The older [South Andaman village directory](https://southandaman.nic.in/villages/)
+places these villages under the former Port Blair tehsil and uses
+spelling variants Govinda Nagar and Vijaya Nagar. The [Andaman
+and Nicobar Extraordinary Gazette, 22 Oct 2019, p. 2](https://andamannicobar.gov.in/admin-pannel/pressupload/1-17-circle%20rates.pdf#page=2)
+explicitly lists Govind Nagar, Vijay Nagar and Krishna Nagar on
+Swaraj Dweep; retain the gazette-supported spelling of rows 28
+and 29. The [Directorate of Health Services institute directory](https://dhs.andamannicobar.gov.in/HealthInstitute)
+uses the updated Sri Vijaya Puram tehsil and places Swaraj Dweep
+and Krishna Nagar in that grouping. The current statistics resolve
+the older tehsil directory's historical name. These proposed
+changes affect 20 distinct records, not 23. For rows 28, 29 and
+50 the report identifies containment by the existing state and
+South Andaman district polygons but no stored level-6 polygon;
+the verified tehsil metadata correction cannot fix that coverage
+gap. Do not invent or extend geometries. Validate current OSM
+identity before the candidate stage.
+
+The all-record inventory includes no explicit Chinese-script or
+apparent Chinese-exonym labels. Preserve documented Indian local,
+historical and Indigenous names irrespective of spelling or
+language, including U-rèk-ka (Malacca) and Kwate-tu-Kwage unless
+identity-specific contradictory evidence emerges. No Havelock,
+Neil or Ross Island name is present in this inventory; do not
+introduce those records solely because their renames are known.
+The official island renames do not justify replacing unrelated
+English-origin names which remain in legitimate local use.
+
+Additional targeted source checks (not automatic edits):
+- 22/63 Taylerabad / Taylorabad and 23/49 Tusonabad / Tusnabad:
+  similar spellings but distinct stored coordinates and place
+  types; verify source identities and official variants before
+  deciding whether to normalize or retain. Do not merge points
+  just because names resemble one another.
+- 45 Tee Top; 48 Jirkatang Camp No. 7; 54 Uttara Jetty; 55
+  Gandhighat Jetty; 58 Shoal Bay 19; 67 Dak Tayal; 68 Trinkat;
+  69 Marine colony; 70 Naval coastal battery: determine whether
+  each is a named locality or a descriptive/non-settlement
+  label. A conditional administrative fallback needs verified
+  containing administrative areas; do not guess a nearby name.
+- 2, 5, 6, 7, 15, 18, 19, 24, 25, 62 and 71: compare
+  official spelling variants or locally established names on a
+  feature-by-feature basis, not by changing all names of
+  non-Indian linguistic origin. OSM is corroboration, not proof
+  of official naming or unique identity.
+
+Run the targeted read-only OSM review using the existing WORK
+folder and the full quality report. The new optional
+`--http-get` avoids using the same POST method that returned 406
+for the Sikkim request; success is not guaranteed. Keep the
+default POST behavior unchanged for other runs. A result at a
+nearby point or bounding-box centre does not by itself establish
+same identity. Do not stage or publish AN v4 until the results
+and any unresolved labels have been reviewed.
+
+```sh
+git pull --ff-only
+python3 - "$WORK/andaman-quality-review.json" "$WORK/andaman-osm-input.jsonl" <<'PY'
+import json
+import sys
+from pathlib import Path
+
+report = json.loads(Path(sys.argv[1]).read_text())
+assert report["packId"] == "AN" and report["sourceVersion"] == 3
+assert report["sourceSha256"] == "e6e7bdcf79b8037ff172f5a57ac12f5ce48d5260b927e5d0d516f7fd1cfd38a6"
+ids = {2, 5, 6, 7, 15, 17, 18, 19, 22, 23, 24, 25, 28, 29,
+       45, 48, 49, 50, 54, 55, 58, 62, 63, 67, 68, 69, 70, 71}
+rows = [x["record"] for x in report["allRecords"] if x["record"]["id"] in ids]
+assert {x["id"] for x in rows} == ids and len(rows) == len(ids)
+with Path(sys.argv[2]).open("w", encoding="utf-8") as out:
+    for row in rows:
+        out.write(json.dumps({"packId": "AN", **row}, ensure_ascii=False) + "\n")
+print(f"Prepared {len(rows)} read-only name checks")
+PY
+python3 scripts/review_india_osm_names.py \
+  --audit "$WORK/andaman-osm-input.jsonl" \
+  --output "$WORK/andaman-osm-name-check.json" \
+  --http-get
+```
+
+Keep the original v3 release files untouched. The 20 confirmed
+record-level proposals are not yet applied; the OSM source
+review and candidate validation remain pending. No new release
+asset, manifest, version, client configuration or geometry has
+been changed.

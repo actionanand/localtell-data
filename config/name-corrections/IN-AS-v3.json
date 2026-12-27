@@ -1,0 +1,440 @@
+{
+  "packId": "AS",
+  "sourceVersion": 3,
+  "sourceSha256": "5d2e7b8c1d945af299a4bdd69b597b3f789f985011cc5a62fafbf19765ebac74",
+  "sourceManifestSha256": null,
+  "expectedRecords": 2070,
+  "manifestBinding": "Bind to manifestSha256 from verified local single-pack audit; source AS archive hash is fixed.",
+  "reviewedOsmAt": "2026-12-27T08:08:18.278937+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 273,
+        "name": "মায়ং",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mayong",
+        "district": "Marigaon",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.2591485,
+        "longitude": 92.0413225
+      },
+      "romanized": "Mayang",
+      "source": {
+        "osmType": "node",
+        "osmId": 3309060542,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "alt_name:en": "Mayong",
+          "name": "মায়ং",
+          "name:as": "মায়ং",
+          "name:en": "Mayang",
+          "name:hi": "मायंग",
+          "name:mr": "मायोंग"
+        },
+        "notes": "Use primary name:en Mayang; alternative English spelling Mayong retained as source evidence."
+      }
+    },
+    {
+      "original": {
+        "id": 427,
+        "name": "বেলতলা",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Dispur",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.1237215,
+        "longitude": 91.7990993
+      },
+      "romanized": "Beltola",
+      "source": {
+        "osmType": "node",
+        "osmId": 6160810152,
+        "distanceMeters": 0,
+        "nameTag": "name:as-Latn",
+        "method": "osm-tag",
+        "names": {
+          "name": "বেলতলা",
+          "name:as-Latn": "Beltola"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 432,
+        "name": "চান্দমাৰী",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Guwahati",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.1841165,
+        "longitude": 91.7740906
+      },
+      "romanized": "Chandmari",
+      "source": {
+        "osmType": "node",
+        "osmId": 6160817648,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "চান্দমাৰী",
+          "name:en": "Chandmari"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 435,
+        "name": "গণেশগুৰি",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Dispur",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.149571,
+        "longitude": 91.7850121
+      },
+      "romanized": "Ganeshguri",
+      "source": {
+        "osmType": "node",
+        "osmId": 6160885941,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "গণেশগুৰি",
+          "name:en": "Ganeshguri"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 436,
+        "name": "ভাঙাগড়",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Dispur",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.165473,
+        "longitude": 91.7695629
+      },
+      "romanized": "Bhangagarh",
+      "source": {
+        "osmType": "node",
+        "osmId": 6160886152,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "ভাঙাগড়",
+          "name:en": "Bhangagarh"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 438,
+        "name": "নাৰেঙ্গী",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Dispur",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.1762413,
+        "longitude": 91.8292896
+      },
+      "romanized": "Narengi",
+      "source": {
+        "osmType": "node",
+        "osmId": 6160896263,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "নাৰেঙ্গী",
+          "name:en": "Narengi"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 451,
+        "name": "পল্টন বজাৰ",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Guwahati",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.1794742,
+        "longitude": 91.7525068
+      },
+      "romanized": "Paltan Bazaar",
+      "source": {
+        "osmType": "node",
+        "osmId": 6163737300,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "পল্টন বজাৰ",
+          "name:en": "Paltan Bazaar"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 456,
+        "name": "খানাপাৰা",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Dispur",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.125094,
+        "longitude": 91.810908
+      },
+      "romanized": "Khanapara",
+      "source": {
+        "osmType": "node",
+        "osmId": 6163776904,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "খানাপাৰা",
+          "name:en": "Khanapara"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 614,
+        "name": "জয়্গুখ্ব গাঁও",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Doom Dooma",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 27.5338566,
+        "longitude": 95.3958428
+      },
+      "romanized": "Joygorkha Village",
+      "source": {
+        "osmType": "node",
+        "osmId": 9171945868,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "জয়্গুখ্ব গাঁও",
+          "name:en": "Joygorkha Village"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 615,
+        "name": "না-মাতাপুং গাঁও",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Doom Dooma",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 27.5260647,
+        "longitude": 95.43643
+      },
+      "romanized": "Na-Matapung Village",
+      "source": {
+        "osmType": "node",
+        "osmId": 9171945885,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "না-মাতাপুং গাঁও",
+          "name:en": "Na-Matapung Village"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 616,
+        "name": "দেন্কা গাঁও",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Doom Dooma",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 27.535826,
+        "longitude": 95.413835
+      },
+      "romanized": "Denka Village",
+      "source": {
+        "osmType": "node",
+        "osmId": 9171959504,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "দেন্কা গাঁও",
+          "name:en": "Denka Village"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 617,
+        "name": "টারজান গাঁও",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Doom Dooma",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 27.543894,
+        "longitude": 95.4038725
+      },
+      "romanized": "Tarajan Village",
+      "source": {
+        "osmType": "node",
+        "osmId": 9171959505,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "টারজান গাঁও",
+          "name:en": "Tarajan Village"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 628,
+        "name": "ریلوے کالونی",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tinsukia",
+        "district": "Tinsukia",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 27.4857886,
+        "longitude": 95.3603177
+      },
+      "romanized": "Railway Colony",
+      "source": {
+        "osmType": "node",
+        "osmId": 9514990177,
+        "distanceMeters": 0,
+        "nameTag": null,
+        "method": "user-reviewed-romanization",
+        "names": {
+          "name": "ریلوے کالونی",
+          "name:ur": "ریلوے کالونی"
+        },
+        "notes": "Maintainer approved conventional English spelling Railway Colony instead of phonetic transliteration Relve Kālonī; exact Urdu OSM node identity confirmed."
+      }
+    },
+    {
+      "original": {
+        "id": 1815,
+        "name": "কোমোৰাগুৰি জুবিন চাৰিআলি",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Marigaon",
+        "district": "Marigaon",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.2919775,
+        "longitude": 92.3368101
+      },
+      "romanized": "Komoraguri Zubeen Chariali",
+      "source": {
+        "osmType": "node",
+        "osmId": 14168579946,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "alt_name": "Komoraguri Chariali",
+          "name": "কোমোৰাগুৰি জুবিন চাৰিআলি",
+          "name:en": "Komoraguri Zubeen Chariali"
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 1818,
+        "name": "উজান বজাৰ",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Guwahati",
+        "district": "Kamrup Metropolitan",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.1919617,
+        "longitude": 91.755303
+      },
+      "romanized": "Uzan Bazaar",
+      "source": {
+        "osmType": "node",
+        "osmId": 14208153161,
+        "distanceMeters": 0,
+        "nameTag": "name:en",
+        "method": "osm-tag",
+        "names": {
+          "name": "উজান বজাৰ",
+          "name:en": "Uzan Bazaar"
+        }
+      }
+    }
+  ],
+  "retainedMixedScript": [
+    {
+      "original": {
+        "id": 513,
+        "name": "Bɑːgichɑː Ali (Garden Street) Area",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Golaghat",
+        "district": "Golaghat",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 26.5094937,
+        "longitude": 93.9766122
+      },
+      "reason": "Existing English text (Garden Street) and original phonetic characters; protected mixed-script name."
+    },
+    {
+      "original": {
+        "id": 1854,
+        "name": "Dakhin Udaipur, Hojai, দখিন উদয়পুর",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hojai",
+        "district": "Hojai",
+        "state": "Assam",
+        "state_code": "IN-AS",
+        "latitude": 25.967481984220672,
+        "longitude": 92.87146183237473
+      },
+      "reason": "Existing Latin name Dakhin Udaipur; no exact current OSM match, therefore preserve complete existing name."
+    }
+  ]
+}

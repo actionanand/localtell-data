@@ -108,14 +108,28 @@ def run(release_dir, mapping_path, output_dir):
                     native, latin = expected["name"], change["romanized"]
                     require(expected["place_type"] in SETTLEMENT_TYPES and expected["admin_level"] is None, f"Administrative name requires separate review: {ident}")
                     require(expected["state_code"] == "IN-" + pack, f"Wrong state code: {ident}")
-                    require((classify(native) or {}).get("kind") == "native-only", f"Existing Latin/mixed name protected: {ident}")
+                    cleanup = change["source"]["method"] == "reviewed-mixed-label-cleanup"
+                    require((classify(native) or {}).get("kind") == ("mixed-script" if cleanup else "native-only"), f"Existing Latin/mixed name protected: {ident}")
                     require(isinstance(latin, str) and latin == latin.strip() and any(c.isalpha() for c in latin) and classify(latin) is None and latin.isprintable(), f"Invalid Latin spelling: {ident}")
                     evidence = change["source"]
                     method = evidence["method"]
                     # Narrow exception for the previously unresolved UP row: independent
                     # municipal locality evidence supports the existing label, not a new point.
                     municipal = method == "municipal-corroborated-romanization"
-                    if municipal:
+                    if cleanup:
+                        require((pack, version, ident, native, latin) == ("AP", 3, 36422, "Radhakrishna Nagar రాధాకృష్ణ నగర్ Andhra Pradesh Housing Board Colony Srikakulam, Andhra Pradesh 532001 Srikakulam, Andhra Pradesh weather", "Radhakrishna Nagar")
+                                and mapping["sourceSha256"] == "3fcf336ebbabab6eda3fea642c190b7624e2282066940616994d623edcb04d64",
+                                "Mixed label exception restricted to pinned AP row")
+                        require(change.get("replacementName") == "Radhakrishna Nagar రాధాకృష్ణ నగర్, Andhra Pradesh Housing Board Colony, Srikakulam, Andhra Pradesh 532001"
+                                and evidence.get("maintainerApproved") is True,
+                                "Unexpected mixed-label replacement")
+                        require(evidence.get("osmType") == "node" and evidence.get("osmId") == 14056063927
+                                and evidence.get("distanceMeters") == 0 and evidence.get("latitude") == expected["latitude"]
+                                and evidence.get("longitude") == expected["longitude"]
+                                and evidence.get("placeType") == expected["place_type"]
+                                and evidence.get("names", {}).get("name") == latin,
+                                "Missing exact-coordinate OSM corroboration")
+                    elif municipal:
                         require((pack, version, ident, native, latin) ==
                                 ("UP", 4, 820, "बड़ा भरवांरा", "Bada Bharwara")
                                 and mapping["sourceSha256"] == "142b56e0a9ca89980d46f28338bb8430bdf32db3c7d0dd823ef82fa94c0cf72f",
@@ -133,7 +147,7 @@ def run(release_dir, mapping_path, output_dir):
                         require(native in evidence["names"].values(), f"Source native name mismatch: {ident}")
                     if method == "osm-tag":
                         require(evidence["names"].get(evidence["nameTag"]) == latin, f"Source tag mismatch: {ident}")
-                    elif method in ("source-supported-romanization", "municipal-corroborated-romanization"):
+                    elif method in ("source-supported-romanization", "municipal-corroborated-romanization", "reviewed-mixed-label-cleanup"):
                         refs = evidence.get("referenceUrls")
                         require(isinstance(refs, list) and bool(refs) and all(isinstance(url, str) and url.startswith("https://") for url in refs), f"Missing romanization references: {ident}")
                         require(isinstance(evidence.get("notes"), str) and bool(evidence["notes"].strip()), f"Missing romanization review notes: {ident}")
@@ -142,7 +156,7 @@ def run(release_dir, mapping_path, output_dir):
                         rings = [parse_ring(r[0]) for r in before.execute("SELECT geometry FROM place_geometry WHERE place_id=?", (ident,))]
                         geometry_count = len(rings)
                         require(geometry_count and any(contains(ring, expected["latitude"], expected["longitude"]) for ring in rings), f"Stored polygon cannot confirm representative point: {ident}")
-                    new = f"{native} ({latin})"
+                    new = change["replacementName"] if cleanup else f"{native} ({latin})"
                     require(after.execute("UPDATE place SET name=? WHERE id=? AND name=?", (new, ident, native)).rowcount == 1, f"Unexpected write count: {ident}")
                     replacements[ident] = new
                     audit.append({"id": ident, "old": native, "new": new, "source": evidence, "storedPolygonCount": geometry_count})

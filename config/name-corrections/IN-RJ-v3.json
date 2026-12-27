@@ -1,0 +1,219 @@
+{
+  "packId": "RJ",
+  "sourceVersion": 3,
+  "sourceSha256": null,
+  "sourceManifestSha256": null,
+  "expectedRecords": 36808,
+  "manifestBinding": "Bind both hashes from locally verified RJ v3 audit; exact row identity and archive checksum verified when staging.",
+  "reviewedOsmAt": "2026-12-27T11:19:36.690726+00:00",
+  "changes": [
+    {
+      "original": {
+        "id": 8778,
+        "name": "चोलूखन",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Didwana Tehsil",
+        "district": "Didwana-Kuchaman",
+        "state": "Rajasthan",
+        "state_code": "IN-RJ",
+        "latitude": 27.3980224,
+        "longitude": 74.6710252
+      },
+      "romanized": "Cholookhan",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 7353828705,
+        "distanceMeters": 0,
+        "latitude": 27.3980224,
+        "longitude": 74.6710252,
+        "nameTag": "name:en",
+        "names": {
+          "name": "चोलूखन",
+          "name:en": "Cholookhan",
+          "name:hi": "चोलूखन"
+        },
+        "placeType": "village",
+        "notes": "Exact original name, coordinate and village classification."
+      }
+    },
+    {
+      "original": {
+        "id": 36133,
+        "name": "श्योराणो की ढाणियां",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Nokha Tehsil",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "state_code": "IN-RJ",
+        "latitude": 27.3232322,
+        "longitude": 73.3728407
+      },
+      "romanized": "Sheorano Ki Dhaniya",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 12599873311,
+        "distanceMeters": 0,
+        "latitude": 27.3232322,
+        "longitude": 73.3728407,
+        "nameTag": "name:en",
+        "names": {
+          "loc_name": "सिराणो की ढाणीयां",
+          "name": "श्योराणो की ढाणियां",
+          "name:en": "Sheorano Ki Dhaniya"
+        },
+        "placeType": "village",
+        "notes": "Exact original name, coordinate and village classification."
+      }
+    },
+    {
+      "original": {
+        "id": 36135,
+        "name": "गोदारों की ढाणीयां",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Nokha Tehsil",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "state_code": "IN-RJ",
+        "latitude": 27.4401258,
+        "longitude": 73.5069332
+      },
+      "romanized": "Godaron Ki Dhaniya",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 12600960564,
+        "distanceMeters": 0,
+        "latitude": 27.4401258,
+        "longitude": 73.5069332,
+        "nameTag": "name:en",
+        "names": {
+          "loc_name": "गोदारों की ढाणीयां",
+          "name": "गोदारों की ढाणीयां",
+          "name:en": "Godaron Ki Dhaniya"
+        },
+        "placeType": "village",
+        "notes": "Use exact-coordinate village node spelling; more distant OSM way 1382360230 uses Godron Ki Dhaniya at 705.3 m representative distance. Do not alter coordinates or add unverified official alias.",
+        "otherExactNameMatch": {
+          "type": "way",
+          "id": 1382360230,
+          "latitude": 27.444442,
+          "longitude": 73.5016962,
+          "distanceMetres": 705.3,
+          "matchingNameKeys": [
+            "name:hi"
+          ],
+          "tags": {
+            "name": "Godron Ki Dhaniya",
+            "name:hi": "गोदारों की ढाणीयां",
+            "place": "village",
+            "population": "3500",
+            "population:date": "2011"
+          }
+        }
+      }
+    },
+    {
+      "original": {
+        "id": 36386,
+        "name": "तेजारण नगर",
+        "place_type": "suburb",
+        "admin_level": null,
+        "sub_district": "Bikaner Tehsil",
+        "district": "Bikaner",
+        "state": "Rajasthan",
+        "state_code": "IN-RJ",
+        "latitude": 27.95218522564129,
+        "longitude": 73.27985637328796
+      },
+      "romanized": "Tejaran Nagar",
+      "source": {
+        "method": "osm-tag",
+        "osmType": "node",
+        "osmId": 12695709367,
+        "distanceMeters": 57.7,
+        "latitude": 27.9526438,
+        "longitude": 73.2801305,
+        "nameTag": "name",
+        "names": {
+          "name": "Tejaran Nagar",
+          "name:hi": "तेजारण नगर"
+        },
+        "placeType": "hamlet",
+        "notes": "Nearby hamlet node supplies Latin spelling for identical Hindi name; suburb way 1361355065 independently carries same Hindi label. Require source node and stored representative in same stored polygon. Preserve suburb type and original coordinates.",
+        "requireSourcePointInStoredPolygon": true,
+        "corroboratingWay": {
+          "type": "way",
+          "id": 1361355065,
+          "latitude": 27.9520709,
+          "longitude": 73.2802881,
+          "distanceMetres": 44.3,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "तेजारण नगर",
+            "place": "suburb"
+          }
+        }
+      }
+    }
+  ],
+  "retainedMixedScript": [
+    {
+      "record": {
+        "packId": "RJ",
+        "id": 36376,
+        "name": "पचकुई - Pachkui",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kathumar Tehsil",
+        "district": "Alwar",
+        "state": "Rajasthan",
+        "state_code": "IN-RJ",
+        "latitude": 27.2266396400031,
+        "longitude": 76.93341007502887,
+        "findings": {
+          "name": {
+            "kind": "mixed-script",
+            "scripts": [
+              "DEVANAGARI"
+            ]
+          }
+        }
+      },
+      "exactNameMatches": [
+        {
+          "type": "way",
+          "id": 1053710730,
+          "latitude": 27.2267154,
+          "longitude": 76.9335212,
+          "distanceMetres": 13.8,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "is_in": "Jhadoo, Bhanokhar, Ronijathan, Kalwari, Ghosrana",
+            "landuse": "residential",
+            "name": "पचकुई - Pachkui",
+            "name:hi": "पचकुई",
+            "note": "settlement spread across 5 Panchayats",
+            "place": "hamlet",
+            "population": "630",
+            "population:date": "2026-04-04",
+            "residential": "rural",
+            "source": "local government school map;satellite imagery",
+            "source:population": "local govt school map;local knowledge"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name",
+      "reason": "Already contains native and Latin name; leave unchanged."
+    }
+  ]
+}

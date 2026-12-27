@@ -842,3 +842,36 @@ Compressed bytes: 247,835; uncompressed bytes: 815,104.
 The original naming finding is addressed. Broader geographic review,
 particularly the limited 165-place coverage, remains pending.
 Temporary downloads may now be removed. Proceed with Rajasthan.
+
+
+### Rajasthan follow-up
+
+RJ v3 local audit found five naming findings among 36,808 places.
+Three native-only village entries match exact-coordinate OSM nodes:
+row 8778 चोलूखन (Cholookhan), node 7353828705;
+row 36133 श्योराणो की ढाणियां (Sheorano Ki Dhaniya), node 12599873311;
+row 36135 गोदारों की ढाणीयां (Godaron Ki Dhaniya), node 12600960564.
+For row 36135 a second matching way 1382360230 has a representative
+point 705.3 m away and spelling Godron Ki Dhaniya. Prefer the
+exact-coordinate node spelling; no independent official-name claim.
+
+Row 36376 पचकुई - Pachkui is already bilingual; retain it unchanged
+(OSM way 1053710730, representative distance 13.8 m).
+Row 36386 तेजारण नगर (Tejaran Nagar) is a stored suburb with a
+same-name OSM suburb way 1361355065 (44.3 m); OSM node 12695709367
+at 57.7 m provides the English spelling but is classified as a
+hamlet. Require that source node and original representative point
+are both within the same stored settlement polygon, using the
+existing polygon gate. If this fails, stop staging for further
+review. Do not change the classification, point or geometry.
+
+Use `config/name-corrections/IN-RJ-v3.json` with source manifest
+and archive hashes bound from the locally verified audit (uploaded
+OSM report does not include archive checksum). Require exact row
+identity, 36,808 total places, four name changes and 36,804 unchanged
+records if the conditional gate passes. Require ten coordinate
+regressions: four corrected labels, retained Pachkui, Tejaran node,
+Jaipur/Jodhpur inside, Ahmedabad/Delhi outside. Geographic validator,
+schema/geometry/index equality and gzip integrity must pass.
+Candidate not yet validated or published; broader coverage review
+remains pending.

@@ -102,6 +102,20 @@ UP_POINTS = [
 ]
 
 
+UP_V4_RETAINED_POINTS = [
+    ("UP v4 190 inside", 26.8065318, 81.5263347),
+    ("UP v4 821 inside", 26.8670536, 81.0298111),
+    ("UP v4 834 inside", 26.7674446, 81.109758),
+    ("UP v4 847 inside", 26.8593112, 81.1941088),
+    ("UP v4 2295 inside", 28.8559128, 77.7698564),
+    ("UP v4 2547 inside", 25.7540196, 79.5557785),
+    ("UP v4 4596 inside", 28.8164457, 79.0219897),
+    ("UP v4 4867 inside", 28.6710774, 78.0928212),
+    ("UP v4 4868 inside", 28.6940083, 78.0765477),
+    ("UP v4 4869 inside", 28.6731917, 78.1493608),
+]
+
+
 def lookup(database, lat, lon):
     return subprocess.check_output([sys.executable, str(Path(__file__).with_name("test_locality_lookup.py")),
                                     str(database), "--lat", str(lat), "--lon", str(lon)], text=True)
@@ -149,7 +163,10 @@ def main():
     elif pack == "AS":
         points.extend(AS_POINTS)
     elif pack == "UP":
-        points.extend(UP_POINTS)
+        if mapping["sourceVersion"] == 4:
+            points.extend(UP_V4_RETAINED_POINTS + UP_POINTS[1:])
+        else:
+            points.extend(UP_POINTS)
     with tempfile.TemporaryDirectory(prefix="india-name-lookup-") as tmp:
         baseline = Path(tmp) / "baseline.db"
         with gzip.open(source, "rb") as inp, baseline.open("wb") as out:
@@ -161,6 +178,9 @@ def main():
             if first.startswith("name: "):
                 for spelling in names.get(first[6:], ()):
                     expected.add("name: " + spelling + old[len(first):])
+            if pack == "UP" and mapping["sourceVersion"] == 4 and label == "820":
+                if not new.startswith("name: बड़ा भरवांरा (Bada Bharwara)\n"):
+                    raise SystemExit(f"FAIL corrected Bada Bharwara lookup:\n{new}")
             outside = "resolution_method: outside_pack" in new
             if new not in expected or ("outside" in label and not outside) or ("inside" in label and outside):
                 raise SystemExit(f"FAIL {label}:\nBEFORE\n{old}\nAFTER\n{new}")

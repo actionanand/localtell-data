@@ -1111,3 +1111,29 @@ the geographic validator and ten coordinate regressions
 outside), and verifies the gzip archive. Expected 1,291 places,
 six changed names and 1,285 unchanged. The script stages only;
 no release was published. Local candidate QA is still required.
+
+
+#### Ladakh v4 publication (2026-12-27)
+
+Maintainer local QA reproduced the six boundary comparisons
+and verified both OSM-supported bilingual display names and
+all four district-level fallback labels. All ten coordinate
+regression tests passed (including Leh and Kargil inside,
+Shimla and Dehradun outside the pack). The final candidate
+contains 1,291 places (six changed names, 1,285 unchanged)
+and 56 geometry rows. Schema, coordinates, geometry and
+spatial indexes were unchanged; geographic validation and
+gzip round-trip passed.
+
+The maintainer published LA v4 to `cell-data-v3`, downloaded
+the manifest and archive, compared the manifest byte-for-byte
+and verified archive SHA-256:
+`d96fd8f3b2ba492fa9082a7c2933f90198e4d6f0206c327ee7f2d7d9514f045f`.
+Compressed bytes: 172,214; uncompressed bytes: 479,232.
+All six original display-name findings are addressed.
+Rows 696, 1228, 1229 and 1230 retain the administrative
+fallback Administrative area: Leh district; their exact
+locality identities remain unverified. Their original names,
+coordinates and OSM source evidence remain in the mapping.
+Broader geographic review is still pending. Temporary
+downloads may now be removed. Proceed with Sikkim.

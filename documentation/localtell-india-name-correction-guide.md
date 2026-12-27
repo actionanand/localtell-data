@@ -823,3 +823,22 @@ and Silchar outside), geographic validation and gzip integrity.
 No candidate validated or published yet. The unusually small
 settlement count warrants separate coverage review; no claim
 of complete geographic coverage.
+
+
+#### Tripura v4 publication (2026-12-27)
+
+Maintainer local QA verified the full Bengali, romanized and translated
+display label at the reviewed coordinate, with zero-distance nearest
+place resolution. All five coordinate regression tests passed.
+The validated candidate contains 165 places (one changed, 164
+unchanged) and 78 geometry rows. Schema, coordinates, geometry and
+spatial indexes remained unchanged.
+
+The maintainer published TR v4 to `cell-data-v3`, downloaded the
+manifest and archive, compared the manifest byte-for-byte and verified
+archive SHA-256:
+`153931fe8f6bdddc68f2a74f84c86e2074b090381faeb473dda9dc160654c431`.
+Compressed bytes: 247,835; uncompressed bytes: 815,104.
+The original naming finding is addressed. Broader geographic review,
+particularly the limited 165-place coverage, remains pending.
+Temporary downloads may now be removed. Proceed with Rajasthan.

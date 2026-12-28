@@ -842,3 +842,149 @@ remain pending on the maintainer's WSL. No source records,
 geometries, manifest entries or released assets are changed.
 Defer all unrelated flags, optional spelling variants, coverage
 gaps, and lower-priority geometry-only issues until warranted.
+
+
+### 28 December 2026 — verified review, four clear correction candidates
+
+The maintainer completed all ten targeted geographic comparisons. The
+submitted read-only report `india-cross-state-district-review.json` has
+SHA-256 `fc391bfaf07210a06032b7521d3f74b9235a8c938cd00182b6c8a455fc9c5b9b`.
+Its source and current manifest, priority report and SOI hashes match
+the pinned sources above. The Shapely deprecation warning did not
+prevent successful execution. The first attempt failed because an
+unset shell variable supplied an empty release directory; no data
+changed. The subsequent run restored the documented workspace variables.
+
+Four packs can now be staged without moving any settlement or changing
+state boundaries. Retain the legitimate administrative entities in their
+proper packs, and never replace strings globally.
+
+| Pack | Decision and source ID | Retained row changes | Removed administrative objects / geometry IDs |
+| --- | --- | ---: | --- |
+| AS | Rename district 1870 and town 12 to Sribhumi; rename circle 2019 to Sribhumi Sadar; correct all affected district/circle fields. Remove bogus district object 1846. | 113 | 1846 / 28 |
+| CG | Remove imported level-5 Kalahandi object 5041; existing Gariaband (5044) and Deobhog Tahsil cover its representative; no settlement assigned or contained. | 0 | 5041 / 43 |
+| GJ | Remove imported level-5 Jhabua object 3773; existing Dahod (3760) and Dahod Taluka cover its point; only the removed object's own district field uses the label. | 0 | 3773 / 350 |
+| OD | Correct 51 retained district assignments from Srikakulam to Gajapati (13316); remove imported level-5 Srikakulam object 13318. | 51 | 13318 / 117 |
+
+Review evidence and decisions:
+- AS: the incorrect level-5 label `peterpanenkoek` is absent
+  from the official state district inventory; its representative
+  is in Nagaon/Kampur, its invalid ring covers 143.298586026 km²
+  entirely within both state references, and it has no named
+  settlement assignments or contained settlement points. Remove
+  only that administrative object, not any settlement or valid
+  Nagaon/Kampur boundary. The state portal district list is
+  https://www.assam.gov.in/districts-page.html ; ASDMA's 2 June 2025
+  flood report identifies Kampur under Nagaon:
+  https://www.asdma.gov.in/pdf/flood_report/2025/Daily_Flood_Report_02.06.2025.pdf#page=17 .
+- AS: the GAD notification of 21 November 2024 and the
+  Governor's 2025 address (linked above) establish the district
+  and town rename. **Updated revenue circle evidence:** despite
+  the older name still appearing on the district contact page,
+  the Assam Revenue & Disaster Management department's official
+  circular index records notification No. LA&A/590169/2 dated
+  5 March 2025, renaming Sribhumi Sadar Circle:
+  https://landrevenue.assam.gov.in/sites/default/files/public_utility/E-BOOK%20OF%20GOVERMENT%20CIRCULARS.pdf#page=24 .
+  The district administration's 2025–26 disaster management
+  plan explicitly uses Sribhumi Sadar Circle:
+  https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/menu/document/sribhumi_2025_26.pdf .
+  The source review shows that the exact old circle label
+  occurs in 14 sub-district fields, all within circle 2019 and
+  district 1870. Rename these to Sribhumi Sadar; this is the
+  specific circle name, not an arbitrary extension of the
+  district rename. Three display names and 113 district fields
+  change; 14 sub-district fields change within the same 113 rows.
+  The distinct hamlet record 1342, also named Karimganj, is in
+  Cachar/Sonai, not the renamed town. Preserve it pending any
+  separate identity evidence. The 2.3866 km² district-area
+  reference discrepancy does not justify changing geometry.
+- CG: official Kalahandi district jurisdiction is Odisha:
+  https://kalahandi.odisha.gov.in/en/about-district/about-us .
+  The official Gariaband tehsil list names Deobhog:
+  https://gariaband.gov.in/en/about-district/administrative-setup/tehsil/ .
+  The imported invalid ring crosses the state border, but there
+  are no associated settlement records and its representative
+  is in Chhattisgarh in both references.
+- GJ: https://jhabua.nic.in/en/about-district/ identifies Jhabua
+  as Madhya Pradesh and Dahod as an adjoining Gujarat district;
+  https://dahod.nic.in/about-district/administrative-setup/tehsil/
+  confirms Dahod Taluka. The imported invalid ring has zero
+  contained settlement representatives; no other row carries
+  Jhabua as its district.
+- OD: https://srikakulam.ap.gov.in/ identifies the Andhra Pradesh
+  district. Gajapati's official tehsil list
+  https://gajapati.odisha.gov.in/en/about-district/administrative-setup/tahasil-list
+  confirms Paralakhemundi and Kashinagar tehsils and Gurandi and
+  Garabandha revenue inspector circles within Paralakhemundi.
+  All 48 affected settlements and three retained level-6
+  objects match Gajapati and their stored local sub-district
+  polygons, and are within Odisha in both state references.
+  Preserve the existing level-6 local subdivisions (do not
+  assert that RI circles are separate tehsils). Only the
+  district value changes. The invalid cross-border object is
+  removed from OD, not from AP.
+
+All additional government sources above were consulted on
+28 December 2026. The supplied report is the geometric and row
+identity evidence; official administrative sources corroborate
+the district/circle names, not arbitrary polygon coordinates.
+
+**Defer MH, RJ and TN until a neighbour-pack and state-gate
+review.** This prevents multiple version bumps for the same pack.
+MH Seoni (34161) overlaps ten settlements already correctly
+labelled Nagpur/Ramtek; an imported Kurai Tahsil polygon also
+contains them. MH village 2084 Chondi Mukheda and object 33834
+are in the stored MH gate but in Karnataka in the SOI reference.
+RJ Shivpuri (36455) has 51 correctable retained Baran/Shahbad
+settlements, but RJ Cheeta Dungra (3916) and Rewari (36428) are
+in the stored RJ gate and Haryana in SOI. TN Puducherry (22395)
+has 25 assignments, including 21 representatives outside SOI
+Tamil Nadu (14 settlements and seven administrative objects);
+TN has 21 noncanonical level-4 objects overall. Four affected
+representatives are in SOI Tamil Nadu. A district-only rename
+would wrongly change genuine neighbouring-state settlements.
+Check the exact points against KA, HR and PY packs and district
+sources, examine all implicated level-4 gates and actual lookup
+results, and resolve boundary disputes or reference mismatches
+before proposing removal or transfer. No MH, RJ or TN data
+changes in this batch.
+
+### Local four-pack v5 staging
+
+Run the new script from `feature/india-pack-screening`:
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+export BASE="$WORK/published"
+export WBBASE="$WORK/wb-published-after-uk-jk"
+
+git pull --ff-only && \
+python3 scripts/stage_india_district_corrections.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WBBASE/manifest.json" \
+  --boundary-report "$WORK/india-cross-state-district-review.json" \
+  --output-dir "$WORK/india-district-v5"
+```
+
+Expected 25,141 → 25,137 retained places across the four packs,
+164 changed and 24,973 unchanged retained places; four removed
+administrative objects (one per pack); 1,864 → 1,860 geometry
+and RTree rows; 164 district, 14 sub-district and three display
+fields changed (overlapping row sets), 177 targeted/control
+coordinate checks. No settlement is deleted. The script pins the
+report and original archive checksums and current post-UK/JK
+manifest; checks exact source row and ring ownership and field
+scopes; compares complete logical tables after only approved
+edits and pack version increment; validates each candidate
+schema, gzip round trip, state gate and lookup winner/display
+regression. State geometry, retained coordinates and retained
+geometry rows remain unchanged. The combined manifest changes
+only AS, CG, GJ and OD from v4 to v5, preserving all other 32
+entries including the previously published UK and JK versions.
+Output is a local bundle with candidate archives, manifest,
+per-pack change and coordinate reports, and publication-review
+JSON. No release upload occurs. Python compilation, supplied
+report plan validation for all four packs, and a small synthetic
+CG source-to-candidate deletion/lookup/gzip test passed. Actual
+WSL staging and release verification remain pending. Review QA
+before any publication.

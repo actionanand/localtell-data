@@ -62,6 +62,7 @@ SUB = ("Sub-District Name (In English)","subdistrictNameEnglish","subdistrictNam
 VILLAGE = ("Village Name (In English)","villageNameEnglish","villageName","village","village_name_eng","villagenameenglish")
 VCODE = ("villageCode","lgdVillageCode","village_lgd_code")
 SCODE = ("subdistrictCode","subdistrict_lgd_code","lgdSubdistrictCode","subdistrict_code")
+CENSUS2011 = ("census_2011_code","Census 2011 Code","Census 2011 Village Code","Census Village Code 2011")
 
 
 def attr(props,keys):
@@ -139,7 +140,7 @@ def load_lgd(path):
             v=attr(p,VILLAGE); s=attr(p,SUB); c=attr(p,VCODE)
             require(v and s and c,"Incomplete Tawang LGD row")
             result.append({"villageName":v,"villageCode":c,"subdistrict":s,"subdistrictCode":attr(p,SCODE),
-                           "circleKey":circle(s),"source":p})
+                           "circleKey":circle(s),"census2011Code":attr(p,CENSUS2011),"source":p})
     require(len(result)>=100,"Incomplete Tawang LGD roster (expected district-wide export)")
     return result
 
@@ -169,9 +170,13 @@ def compare(inv,stored,district,state,refs,lgd):
     project=Transformer.from_crs("EPSG:4326","EPSG:6933",always_xy=True).transform
     def area(g): return round(transform(project,g).area/1e6,8)
     def dist(g,p): return round(transform(project,g).distance(transform(project,p)),4)
-    byname=defaultdict(list)
+    byname=defaultdict(list); bycode=defaultdict(list)
+    historical={x["record"]["id"]:x for x in inv["historicalDisagreements"]}
     for row in lgd:
         byname[norm(row["villageName"])].append(row)
+        code=row.get("census2011Code")
+        if code and re.fullmatch(r"[0-9]{6}",code):
+            bycode[code].append(row)
     result=[]
     for x in inv["tawangSettlementInventory"]:
         r=x["record"]; i=r["id"]; p=Point(r["longitude"],r["latitude"])
@@ -180,12 +185,19 @@ def compare(inv,stored,district,state,refs,lgd):
         if not matches and i in ALIASES: matches=byname[norm(ALIASES[i])]
         hit=[k for k,g in refs.items() if g.covers(p)]
         lgd_keys=sorted({v["circleKey"] for v in matches})
+        history=historical.get(i)
+        code_matches=bycode[history["censusVillageCode"]] if history else []
+        code_keys=sorted({v["circleKey"] for v in code_matches})
         result.append({"record":r,"storedCircleKey":key,"referenceCircleKeys":hit,
                        "lgdExactOrReviewedAlias":matches,"lgdCircleKeys":lgd_keys,
+                       "historicalCensusVillageCode":history["censusVillageCode"] if history else None,
+                       "lgdExactCensus2011CodeMatches":code_matches,"lgdCensusCodeCircleKeys":code_keys,
+                       "storedVsLGDCensusCodeDisagreement":len(code_matches)==1 and code_keys!=[key],
+                       "referenceVsLGDCensusCodeDisagreement":len(code_matches)==1 and len(hit)==1 and hit!=code_keys,
                        "storedVsReferenceDisagreement":len(hit)==1 and hit[0]!=key,
                        "storedVsLGDDisagreement":len(matches)==1 and lgd_keys!=[key],
                        "referenceVsLGDDisagreement":len(matches)==1 and len(hit)==1 and hit!=lgd_keys,
-                       "referenceCircleDistanceMetres":{k:dist(g,p) for k,g in refs.items() if k in {key,*lgd_keys,*hit}}})
+                       "referenceCircleDistanceMetres":{k:dist(g,p) for k,g in refs.items() if k in {key,*lgd_keys,*code_keys,*hit}}})
     comparison=[]
     for k,g in refs.items():
         old=stored[k]
@@ -291,14 +303,17 @@ def main():
              "referenceUnambiguousMatches":sum(len(x["referenceCircleKeys"])==1 for x in comparisons),
              "storedVsReferenceDisagreements":sum(x["storedVsReferenceDisagreement"] for x in comparisons),
              "storedVsLGDDisagreements":sum(x["storedVsLGDDisagreement"] for x in comparisons),
-             "referenceVsLGDDisagreements":sum(x["referenceVsLGDDisagreement"] for x in comparisons)}
+             "referenceVsLGDDisagreements":sum(x["referenceVsLGDDisagreement"] for x in comparisons),
+             "historicalCensusCodeUniqueLGDMatches":sum(len(x["lgdExactCensus2011CodeMatches"])==1 for x in comparisons),
+             "storedVsLGDCensusCodeDisagreements":sum(x["storedVsLGDCensusCodeDisagreement"] for x in comparisons),
+             "referenceVsLGDCensusCodeDisagreements":sum(x["referenceVsLGDCensusCodeDisagreement"] for x in comparisons)}
     value={"packId":"AR","candidateVersion":7,"candidateSha256":ARCHIVE,"candidateManifestSha256":MANIFEST,
            "priorInventorySha256":INVENTORY,"priorQASha256":QA,"checkedUtc":datetime.now(timezone.utc).isoformat(),
            "reviewOnly":True,"databaseModified":False,"releasePublished":False,"summary":summary,
            "sources":{"boundary":boundary,"lgd":roster},"sourceErrors":errors,"circleAreaComparisons":area,
            "referenceCircleOverlaps":cross,"historicalDisagreements":inv["historicalDisagreements"],
            "settlementComparisons":comparisons,
-           "note":"Exact/previously reviewed alias name matches are candidates, not proof of identity. No boundary or label changes authorized."}
+           "note":"Exact/previously reviewed alias name and historical Census-code matches are evidence, not automatic assignments. No boundary or label changes authorized."}
     write(out/"tawang-reconciliation-review.json",value)
     print(json.dumps({"summary":summary,"sourceErrors":errors,"boundary":boundary,"lgd":roster},indent=2,ensure_ascii=False),flush=True)
 

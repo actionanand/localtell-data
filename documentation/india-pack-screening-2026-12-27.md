@@ -2598,3 +2598,56 @@ Review only the resulting flagged pack IDs, if any. Reports
 must distinguish a complete zero-finding pass from missing
 archives. Repeat the gate on the final hierarchy-resolved
 candidate manifest before release upload.
+
+
+#### Nationwide display-script gate: WSL pass (28 December 2026)
+
+The user supplied the completed gate output at
+2026-12-28T04:49:53.256530+00:00. The pinned candidate manifest was
+`353280459e3badf965d9e27b78ab7cb7e6f94c9b57aea085b6add937afd114a9`.
+All 36 manifest-matching archives were scanned; 313,736 records,
+0 affected records, 0 affected manifest names, 0 failed packs,
+no flagged pack IDs, pass=true. Both script unit tests passed.
+No files were modified and no release published by the scanner.
+This is the recorded terminal-summary evidence; full row-level
+report remains in the user's WSL workspace. The gate does not
+certify the origin of every Latin-script name or current hierarchy.
+
+#### Targeted Tawang corroboration via LGD Census identifiers
+
+To avoid relying on village spelling, the comparison now retains
+`census_2011_code` from the LGD roster and reports separate unique
+exact historical Census village-code matches for all seven
+previously identified disagreements. The Census code is a
+cross-reference, not proof of current circle or location. The
+original name/alias comparison remains separate; disagreement
+between geographic coverage, name evidence and code evidence
+is recorded for review, not silently reconciled.
+
+Pinned roster from the May 2026 LGD mirror:
+https://github.com/vanga/india-local-government-directory/tree/d43ab199f27e472f64f88d291a7cf9511aa899ed/data
+
+- Snapshot date 2026-05-25T10:12:47.864334+00:00.
+- Parquet SHA-256:
+  `3e67b5528351a49b50a4c7e2d9e54005b4be4d679c60e2d5d4156dc20bc51e1b`
+- Upstream CSV SHA-256:
+  `28586da9670009423972b063452c2d38907c9769857850f2d2c081c4edbe3547`
+- Source: Local Government Directory, Government of India,
+  https://lgdirectory.gov.in/downloadDirectory.do
+
+`scripts/extract_tawang_lgd_snapshot.py` checks the archive and
+upstream metadata against these pins and extracts Tawang only,
+retaining the Census cross-reference and village status. DuckDB
+is needed just for this Parquet extraction; use an isolated
+virtual environment. The read-only comparison can use the
+BharatMaps-derived LGD subdistrict asset previously documented
+at https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/subdistricts .
+Record release asset metadata and checksums. Only Tawang features
+are examined. Preserve the original v7 geometry candidate for
+the spatial comparison and the validated v7 name candidate for
+any subsequent staging. No unsafe TLS bypass, guessed
+boundaries or bulk changes. Python compilation and synthetic
+LGD CSV Census-code parsing passed locally; actual Parquet
+extraction and Shapely/pyproj geometry comparisons require the
+user's WSL environment. The LGD roster is a dated snapshot and
+cannot establish changes after May 2026.

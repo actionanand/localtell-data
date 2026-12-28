@@ -1874,3 +1874,84 @@ byte-for-byte. The release assets are replaced sequentially, not
 atomically; interruption may require restoring the pinned originals.
 This record is staging evidence only. The release is not yet published
 as of this entry.
+
+
+### 28 December — TN/PY/KL/AP release publication verified
+
+The maintainer's WSL publication output shows all five pinned candidate
+asset checksums and the previous live manifest/source comparisons passed.
+All five uploads (four archives followed by manifest) to the existing
+`cell-data-v3` release succeeded. The subsequent download/byte
+comparison passed for all five assets. The published manifest is now
+`5362340767db470eb725f977629cef12fd9d92b13ebd7f901df46ed829cb9980`.
+Published packs: TN v5, PY v4, KL v5 and AP v5, with the exact archive
+hashes in the preceding candidate QA table. The other 32 pack entries
+are preserved. The candidate directory and its reports remain the
+local evidence archive; the committed candidate QA intentionally
+represents the earlier staging event and is not rewritten as live QA.
+No claim is made that remaining diagnostic boundary slivers are fixed.
+
+## Next narrowed name review — Arunachal Pradesh Census identifiers
+
+Do not run the 36-pack screening again. The original priority evidence
+already identifies 14 AR v5 name candidates, 13 of which contain a six-digit
+Census village code. The current AR entry is unchanged from the pinned
+nationwide archive (SHA-256
+`96d0fff5b85e87483b09909424e513c89e37558a792ee43b5dddedd131f3cee6`).
+Do not reopen the prior Arunachal Pradesh foreign-label correction or
+assume that boundary descriptors, indigenous names or name variants
+are defects.
+
+The following official Government of India ORGI Census 2011 sources were
+consulted on 28 December 2026 via indexed tables:
+- https://censusindia.mha.gov.in/nada/index.php/catalog/40939
+  (Anjaw Primary Census Abstract, CD-block-wise village codes);
+  the censusindia.gov.in mirror also provided indexed records.
+- https://censusindia.gov.in/nada/index.php/catalog/6451/study-description
+  (Anjaw village-level PCA and subdistrict-code cross-check).
+- https://censusindia.gov.in/nada/index.php/catalog/162/download/298/DH_2011_1216_PART_A_DCHB_ANJAW.pdf
+  (Anjaw District Census Handbook, village-location codes; notably PDF
+  pages 87, 134 and 168).
+These sources establish the matching Census identities, not current
+legal boundaries or independent surveyed coordinates. The MHA catalog
+identifies Geningko as 266835, Upper Taflagaon as 266829, and the village
+record for Khupa as distinct from Khupa Township (266672).
+The code/name mappings are specified in
+`scripts/prepare_ar_census_name_review.py`. Keep local romanizations
+Upper Traflagam and Khupa Village if source evidence is consistent; do
+not mandate a spelling variant merely because a 2011 directory differs.
+For ID 2233 (name only 266835), Geningko is a proposed name pending
+source-object identity and any contradictory evidence. ID 245
+("place") is separately reviewed; no guessed nearest-place name.
+
+The script verifies the original and current manifest, exact archive
+and priority-report checksums, metadata, and 14 actual SQLite rows.
+It inventories any existing proposed-name records, exact-coordinate
+records and geometry counts. It prepares 14 OSM evidence queries using
+the existing read-only reviewer; review exact identities and all tags,
+not a nearest-name heuristic. This is a narrow name-only investigation,
+not re-analysis of the AR state boundary or all Indian packs.
+
+```bash
+python3 scripts/prepare_ar_census_name_review.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WORK/india-puducherry-candidate/manifest.json" \
+  --priority-evidence "$WORK/india-priority-evidence.json" \
+  --output-dir "$WORK/ar-census-review"
+
+python3 scripts/review_india_osm_names.py \
+  --audit "$WORK/ar-census-review/ar-osm-input.jsonl" \
+  --output "$WORK/ar-census-review/ar-osm-review.json" \
+  --http-get
+```
+
+The parser and Python syntax were checked against the actual pinned
+priority evidence. The WSL source archive review and OSM request remain
+pending. No additional database modifications or publication yet.
+
+Other name and administrative candidates remain in the existing priority
+report. The legitimate Telugu/Odia local name candidates containing
+"China" require individual geographic/name evidence; do not equate a
+romanized Indian name token with Chinese jurisdiction. Avoid speculative
+renaming of real camps/wards, former district names used as valid localities,
+and unresolved boundaries. Address only corroborated defects.

@@ -1526,3 +1526,48 @@ python3 scripts/stage_india_local_border_corrections.py \
 ```
 
 No published data modified during the overlap review or script preparation.
+
+
+### 28 December — MH/KA/RJ v5 staging passed
+
+The user's WSL run at commit `f6ff75d` completed successfully.
+The candidate is local and has not been published.
+
+| Pack | Source/version | Candidate/version | Places retained | Changed retained rows | Removed places | Geometry rows | Coordinate regressions | Retained representative checks |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| MH | 4 | 5 | 34573 | 0 | 4 | 949 | 20 | 34573 |
+| KA | 4 | 5 | 25631 | 0 | 1 | 601 | 6 | 25631 |
+| RJ | 4 | 5 | 36804 | 51 | 4 | 545 | 61 | 36804 |
+
+Totals: 51 retained place rows corrected, 9 removed places, 87 targeted/control
+coordinate regressions, 97008 retained representative state-gate checks.
+MH mask grid: 284 interior / 292 exterior samples; RJ: 239 interior / 337
+exterior samples (1152 total). All geographic validators, state-gate difference,
+unchanged logical data and gzip round-trip checks passed. Six exact original
+retained rings clipped; no additional geometry scope or source research.
+Nanded and Mukhed's place records remain intact.
+
+Pinned candidate checksums from the user's successful staging output:
+
+| Asset | SHA-256 |
+| --- | --- |
+| MH.db.gz | `358f0f62ea6953a84b06a88fcd0002691c28668e2f30516b6d9a97fd796cd557` |
+| KA.db.gz | `49acd6be2c12e2a974196fdb4bf4c5e9b4b3eff8d5df9bcaa68f08ce423ff798` |
+| RJ.db.gz | `f1cb50fa1a517f12cf6599a9fcd9d242efb3d9ee9b623524c4866d2eca472672` |
+| manifest.json | `41a51c3dd91a30444393c022cc2d1ea29963a82f69a82011d6715ac31d708b54` |
+
+The expected live manifest before publication remains
+`0ff096d4cca51d7993339cb5dd21891ca2efc8a6f3684ecd352f7b205a6f27f1`.
+The local bundle is `$WORK/india-local-border-v5`; the previous verified
+manifest is `$WORK/india-district-v5/manifest.json`. Original MH, KA and RJ
+archives are in `$BASE`. Before publishing: checksum all staged assets,
+verify the live manifest and all three live source archives against these
+baselines, confirm only MH/KA/RJ manifest entries differ, and check the QA
+report's success flags. Upload the three archives before the new manifest;
+re-download all four assets and compare exact bytes. Release asset replacement
+is not atomic: if an upload fails, inspect the live assets before retrying
+or restoring pinned originals. Until publication verification is reported,
+the candidate must not be represented as the live release.
+
+Separate scope still pending: TN/PY/KL neighbour-gate and hierarchy review.
+No broad rescreening of other packs is called for by this staging result.

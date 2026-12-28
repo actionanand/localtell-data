@@ -1,0 +1,678 @@
+{
+  "packId": "AR",
+  "sourceVersion": 5,
+  "sourceSha256": "96d0fff5b85e87483b09909424e513c89e37558a792ee43b5dddedd131f3cee6",
+  "sourceManifestSha256": "b1474f7cf0654bba1a4a5f967f7ae6cec4e6c89c32185803d374cf8343142346",
+  "currentManifestSha256": "5362340767db470eb725f977629cef12fd9d92b13ebd7f901df46ed829cb9980",
+  "priorityEvidenceSha256": "ad3ef8dbe423a7965ee6b24fb3b17f5fed20c7c335e09c5d77ef43afb4a1cc46",
+  "reviewedRecords": 14,
+  "censusCodeRecords": 13,
+  "genericWithoutCodeRecords": 1,
+  "sources": [
+    "https://censusindia.mha.gov.in/nada/index.php/catalog/40939",
+    "https://censusindia.gov.in/nada/index.php/catalog/6451/study-description",
+    "https://censusindia.gov.in/nada/index.php/catalog/162/download/298/DH_2011_1216_PART_A_DCHB_ANJAW.pdf"
+  ],
+  "sourceAccessDate": "2026-12-28",
+  "records": [
+    {
+      "packId": "AR",
+      "record": {
+        "id": 245,
+        "name": "place",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Limeking Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.353351,
+        "longitude": 93.5137121
+      },
+      "flags": {
+        "nameReview": [
+          "generic:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2348,
+          "name": "Upper Subansiri",
+          "level": "5"
+        },
+        {
+          "id": 2455,
+          "name": "Limeking Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": null,
+      "censusName": null,
+      "proposedDisplayName": null,
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 653,
+        "name": "Thamptong 266699",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0678982,
+        "longitude": 96.519264
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266699",
+      "censusName": "Thamptong",
+      "proposedDisplayName": "Thamptong",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 657,
+        "name": "Khuiliang 266751",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Manchal Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0390833,
+        "longitude": 96.6042492
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2520,
+          "name": "Manchal Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266751",
+      "censusName": "Khuiliang",
+      "proposedDisplayName": "Khuiliang",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 678,
+        "name": "Khupa Village 266673",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0771387,
+        "longitude": 96.4736667
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266673",
+      "censusName": "Khupa village(khupaliang)",
+      "proposedDisplayName": "Khupa Village",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 698,
+        "name": "Hoiliang 266714",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0981287,
+        "longitude": 96.4478867
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266714",
+      "censusName": "Hoiliang",
+      "proposedDisplayName": "Hoiliang",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": [
+        {
+          "id": 2227,
+          "name": "Hoiliang",
+          "place_type": "hamlet",
+          "admin_level": null,
+          "sub_district": "Hayuliang Circle",
+          "district": "Anjaw district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.097887739446726,
+          "longitude": 96.44799602115073
+        }
+      ]
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 701,
+        "name": "Chingraliang 266703",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0460551,
+        "longitude": 96.4835718
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266703",
+      "censusName": "Chingraliang",
+      "proposedDisplayName": "Chingraliang",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": [
+        {
+          "id": 2229,
+          "name": "Chingraliang",
+          "place_type": "hamlet",
+          "admin_level": null,
+          "sub_district": "Hayuliang Circle",
+          "district": "Anjaw district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.045988415530957,
+          "longitude": 96.4835920552018
+        }
+      ]
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 705,
+        "name": "Upper Traflagam 266829",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chaglagam Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.3500638,
+        "longitude": 96.6336613
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2527,
+          "name": "Chaglagam Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266829",
+      "censusName": "Upper Taflagaon",
+      "proposedDisplayName": "Upper Traflagam",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 709,
+        "name": "Matiliang 266674",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1076072,
+        "longitude": 96.445203
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266674",
+      "censusName": "Matiliang",
+      "proposedDisplayName": "Matiliang",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 710,
+        "name": "Chirang 266667",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0684239,
+        "longitude": 96.4069505
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266667",
+      "censusName": "Chirang",
+      "proposedDisplayName": "Chirang",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": [
+        {
+          "id": 2234,
+          "name": "Chirang",
+          "place_type": "hamlet",
+          "admin_level": null,
+          "sub_district": "Hayuliang Circle",
+          "district": "Anjaw district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.068235079984785,
+          "longitude": 96.40634885560043
+        }
+      ]
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 718,
+        "name": "Machinla 266715",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.9998989,
+        "longitude": 96.4058205
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266715",
+      "censusName": "Machinla",
+      "proposedDisplayName": "Machinla",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 721,
+        "name": "Chiphugam 266713",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0127703,
+        "longitude": 96.4014324
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266713",
+      "censusName": "Chiphugam",
+      "proposedDisplayName": "Chiphugam",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 730,
+        "name": "Mele 266697",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0533163,
+        "longitude": 96.5470204
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2526,
+          "name": "Hayuliang Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 0,
+      "censusVillageCode": "266697",
+      "censusName": "Mele",
+      "proposedDisplayName": "Mele",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 2216,
+        "name": "Pangung 266741",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Manchal Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.016136710745837,
+        "longitude": 96.63021052151271
+      },
+      "flags": {
+        "nameReview": [
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2520,
+          "name": "Manchal Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 1,
+      "censusVillageCode": "266741",
+      "censusName": "Pangung",
+      "proposedDisplayName": "Pangung",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": [
+        {
+          "id": 676,
+          "name": "Pangung",
+          "place_type": "village",
+          "admin_level": null,
+          "sub_district": "Manchal Circle",
+          "district": "Anjaw district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.0162235,
+          "longitude": 96.6301564
+        }
+      ]
+    },
+    {
+      "packId": "AR",
+      "record": {
+        "id": 2233,
+        "name": "266835",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Chaglagam Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.26216748893563,
+        "longitude": 96.5275074651956
+      },
+      "flags": {
+        "nameReview": [
+          "generic:name",
+          "possible_postal_code:name"
+        ]
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "level": "4"
+        },
+        {
+          "id": 2360,
+          "name": "Anjaw district",
+          "level": "5"
+        },
+        {
+          "id": 2527,
+          "name": "Chaglagam Circle",
+          "level": "6"
+        }
+      ],
+      "geometryCount": 1,
+      "censusVillageCode": "266835",
+      "censusName": "Geningko",
+      "proposedDisplayName": "Geningko",
+      "sameCoordinateRecords": [],
+      "existingDisplayNameRecords": []
+    }
+  ],
+  "reviewOnly": true,
+  "databaseModified": false,
+  "releasePublished": false,
+  "note": "Census 2011 village-code matches support identity, not current boundaries. Preserve existing local spelling variants. Proposed names require final review; no automatic fallback for generic place."
+}

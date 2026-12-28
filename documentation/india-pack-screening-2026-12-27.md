@@ -1955,3 +1955,93 @@ report. The legitimate Telugu/Odia local name candidates containing
 romanized Indian name token with Chinese jurisdiction. Avoid speculative
 renaming of real camps/wards, former district names used as valid localities,
 and unresolved boundaries. Address only corroborated defects.
+
+
+### 28 December — 14 AR name candidates corroborated; names-only v6 staging
+
+The maintainer's WSL source review succeeded at `4d5eb2a`. Both exact
+reports are retained in `documentation/reviews/` and pinned:
+
+- `IN-AR-v5-census-name-review.json`: SHA-256
+  `b7352ba8c0451ca537ecb2aef82e839387f7900f543e10efe3d1dc31189c7c6a`.
+- `IN-AR-v5-osm-name-review.json`: SHA-256
+  `d340a56d1f51795a5aadc2a15fcc1cb50741c4399eb7848f389ab6a9e2c525bc`.
+
+OSM contributors, Overpass GET source https://overpass-api.de/api/interpreter,
+snapshot 2026-12-28T03:59:47Z. The reports show one exact old-label
+match for each of the 14 rows, 12 zero-offset nodes and two ways whose
+bounding-box centers are 8.8 m and 7.2 m from stored representatives.
+The two ways own one stored geometry each. No edit is made to OSM.
+
+| ID | Old display | Proposed display | Census code | OSM source |
+| ---: | --- | --- | --- | --- |
+| 245 | place | Administrative area: Limeking Circle | — | node 4476189887 |
+| 653 | Thamptong 266699 | Thamptong | 266699 | node 8910386476 |
+| 657 | Khuiliang 266751 | Khuiliang | 266751 | node 8910562111 |
+| 678 | Khupa Village 266673 | Khupa Village | 266673 | node 8912362835 |
+| 698 | Hoiliang 266714 | Hoiliang | 266714 | node 8917805847 |
+| 701 | Chingraliang 266703 | Chingraliang | 266703 | node 8918183280 |
+| 705 | Upper Traflagam 266829 | Upper Traflagam | 266829 | node 8919007722 |
+| 709 | Matiliang 266674 | Matiliang | 266674 | node 8921179486 |
+| 710 | Chirang 266667 | Chirang | 266667 | node 8921179488 |
+| 718 | Machinla 266715 | Machinla | 266715 | node 8923715929 |
+| 721 | Chiphugam 266713 | Chiphugam | 266713 | node 8924617551 |
+| 730 | Mele 266697 | Mele | 266697 | node 8925204054 |
+| 2216 | Pangung 266741 | Pangung | 266741 | way 963440412 |
+| 2233 | 266835 | Geningko | 266835 | way 964239518 |
+
+The prior Government of India Census sources support all 13 numbered
+village identities. 12 existing names retain the source local spelling
+minus the numeric suffix, including Upper Traflagam (official Census
+spelling Upper Taflagaon) and Khupa Village (distinct from Khupa
+Township). The OSM note on ID 705 incorrectly says 277829; the suffix
+266829, source name and Census name/identity corroborate one another.
+Do not perpetuate the erroneous note or treat the source as evidence
+of a different village. ID 2233 has only the numeric label 266835
+and the same code in the OSM note, matching Geningko in the Census,
+with corroborating Anjaw/Chaglagam hierarchy. It does not gain a new
+coordinate or revised settlement type.
+
+OSM node 4476189887 for ID 245 has only name "place" and type locality,
+no alternative label and no other nearby place candidates in the
+500 m query. The official Upper Subansiri district administration
+(https://uppersubansiri.nic.in/circles/ and
+https://uppersubansiri.nic.in/administrative-setup/, accessed
+28 December 2026) confirms Limeking Circle as an administrative
+unit. The stored state/district/circle containment is AR 2344, Upper
+Subansiri 2348, Limeking Circle 2455. Use the labelled administrative
+fallback, not an invented settlement or the circle headquarters name.
+
+Four clean-name peer records already exist: Hoiliang 2227,
+Chingraliang 2229, Chirang 2234 and Pangung 676. Preserve both
+representations (points/polygons and place types); no coordinate
+merges, no automatic duplicate removal. OSM also has a Chinese-language
+alias on Pangung, not the name stored here; it is documented only
+in source evidence, not imported into a user-facing name.
+
+The staging script pins both reports, the old archive manifest, latest
+published manifest and AR archive. It verifies full source rows,
+geometry ownership, representative containment for the two ways, and
+stored administrative containment for the 14 affected rows. It updates
+only the 14 name fields and pack version 5 to 6, compares complete
+logical table contents and schema including the RTree, checks lookup
+winner IDs at all available stored representative coordinates, and
+runs 22 independent raw targeted/control lookups. Existing topology
+findings (geometry 9 and 10) remain outside this name-only scope.
+The schema-v3 validator is structural, not a claim that those existing
+topology issues are fixed. No changes to the other 35 pack entries.
+Expected: 2,786 places (2,772 unchanged, 14 changed, zero deleted),
+380 geometries preserved. Only a temporary local candidate is produced.
+
+```bash
+python3 scripts/stage_ar_census_final_names.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WORK/india-puducherry-candidate/manifest.json" \
+  --census-report "$WORK/ar-census-review/ar-census-name-review.json" \
+  --osm-report "$WORK/ar-census-review/ar-osm-review.json" \
+  --output-dir "$WORK/ar-census-final-v6"
+```
+
+Syntax and both actual reviewed evidence parsers passed in the assistant
+environment. The source DB and full lookup QA must still run in WSL.
+Do not publish before the candidate checks pass.

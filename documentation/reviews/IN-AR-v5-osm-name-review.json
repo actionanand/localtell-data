@@ -1,0 +1,592 @@
+{
+  "packId": "AR",
+  "source": "https://overpass-api.de/api/interpreter",
+  "httpMethod": "GET",
+  "retrievedUtc": "2026-12-28T04:01:33.285155+00:00",
+  "osmBaseTimestamps": [
+    "2026-12-28T03:59:47Z",
+    "2026-12-28T03:59:47Z"
+  ],
+  "radiusMetres": 500,
+  "reviewOnly": true,
+  "databaseModified": false,
+  "counts": {
+    "review_exact_name": 14
+  },
+  "records": [
+    {
+      "record": {
+        "id": 245,
+        "name": "place",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Limeking Circle",
+        "district": "Upper Subansiri",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.353351,
+        "longitude": 93.5137121,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 4476189887,
+          "latitude": 28.353351,
+          "longitude": 93.5137121,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "place",
+            "place": "locality"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 653,
+        "name": "Thamptong 266699",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0678982,
+        "longitude": 96.519264,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8910386476,
+          "latitude": 28.0678982,
+          "longitude": 96.519264,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name",
+            "name:en"
+          ],
+          "tags": {
+            "name": "Thamptong 266699",
+            "name:en": "Thamptong 266699",
+            "note": "Census code: 266699",
+            "place": "hamlet",
+            "population": "23"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 657,
+        "name": "Khuiliang 266751",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Manchal Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0390833,
+        "longitude": 96.6042492,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8910562111,
+          "latitude": 28.0390833,
+          "longitude": 96.6042492,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "alt_name": "Khuliang",
+            "name": "Khuiliang 266751",
+            "note": "Census code: 266751",
+            "place": "village",
+            "population": "97"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 678,
+        "name": "Khupa Village 266673",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0771387,
+        "longitude": 96.4736667,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8912362835,
+          "latitude": 28.0771387,
+          "longitude": 96.4736667,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Khupa Village 266673",
+            "note": "Census code: 266673",
+            "place": "village",
+            "population": "330"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [
+        {
+          "type": "node",
+          "id": 4621593784,
+          "latitude": 28.076868,
+          "longitude": 96.4736282,
+          "distanceMetres": 30.3,
+          "matchingNameKeys": [],
+          "tags": {
+            "place": "village"
+          }
+        }
+      ],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 698,
+        "name": "Hoiliang 266714",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0981287,
+        "longitude": 96.4478867,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8917805847,
+          "latitude": 28.0981287,
+          "longitude": 96.4478867,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Hoiliang 266714",
+            "note": "2011 census code: 266714",
+            "place": "hamlet",
+            "population": "122"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [
+        {
+          "type": "way",
+          "id": 964097991,
+          "latitude": 28.097871,
+          "longitude": 96.4479795,
+          "distanceMetres": 30.1,
+          "matchingNameKeys": [],
+          "tags": {
+            "name": "Hoiliang",
+            "place": "hamlet"
+          }
+        }
+      ],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 701,
+        "name": "Chingraliang 266703",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0460551,
+        "longitude": 96.4835718,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8918183280,
+          "latitude": 28.0460551,
+          "longitude": 96.4835718,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Chingraliang 266703",
+            "note": "2011 census code: 266703",
+            "place": "hamlet",
+            "population": "41"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [
+        {
+          "type": "way",
+          "id": 964159937,
+          "latitude": 28.0459597,
+          "longitude": 96.4836919,
+          "distanceMetres": 15.9,
+          "matchingNameKeys": [],
+          "tags": {
+            "name": "Chingraliang",
+            "place": "hamlet"
+          }
+        }
+      ],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 705,
+        "name": "Upper Traflagam 266829",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Chaglagam Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.3500638,
+        "longitude": 96.6336613,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8919007722,
+          "latitude": 28.3500638,
+          "longitude": 96.6336613,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Upper Traflagam 266829",
+            "note": "2011 census code: 277829",
+            "place": "village",
+            "population": "53"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 709,
+        "name": "Matiliang 266674",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.1076072,
+        "longitude": 96.445203,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8921179486,
+          "latitude": 28.1076072,
+          "longitude": 96.445203,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Matiliang 266674",
+            "note": "2011 census code: 266674",
+            "place": "hamlet",
+            "population": "20"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 710,
+        "name": "Chirang 266667",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0684239,
+        "longitude": 96.4069505,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8921179488,
+          "latitude": 28.0684239,
+          "longitude": 96.4069505,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Chirang 266667",
+            "note": "2011 census code: 266667",
+            "place": "hamlet",
+            "population": "109"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [
+        {
+          "type": "way",
+          "id": 964472415,
+          "latitude": 28.0682607,
+          "longitude": 96.4063048,
+          "distanceMetres": 65.9,
+          "matchingNameKeys": [],
+          "tags": {
+            "name": "Chirang",
+            "place": "hamlet"
+          }
+        }
+      ],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 718,
+        "name": "Machinla 266715",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.9998989,
+        "longitude": 96.4058205,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8923715929,
+          "latitude": 27.9998989,
+          "longitude": 96.4058205,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Machinla 266715",
+            "note": "2011 census code: 266715",
+            "place": "village",
+            "population": "102"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 721,
+        "name": "Chiphugam 266713",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0127703,
+        "longitude": 96.4014324,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8924617551,
+          "latitude": 28.0127703,
+          "longitude": 96.4014324,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Chiphugam 266713",
+            "note": "2011 census code: 266713",
+            "place": "hamlet",
+            "population": "23"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 730,
+        "name": "Mele 266697",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Hayuliang Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.0533163,
+        "longitude": 96.5470204,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "node",
+          "id": 8925204054,
+          "latitude": 28.0533163,
+          "longitude": 96.5470204,
+          "distanceMetres": 0.0,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "Mele 266697",
+            "note": "2011 census code: 266697",
+            "place": "hamlet",
+            "population": "19"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 2216,
+        "name": "Pangung 266741",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Manchal Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.016136710745837,
+        "longitude": 96.63021052151271,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "way",
+          "id": 963440412,
+          "latitude": 28.0161413,
+          "longitude": 96.6301206,
+          "distanceMetres": 8.8,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "alt_name": "Pangum",
+            "name": "Pangung 266741",
+            "name:zh": "潘根",
+            "note": "Census code: 266741",
+            "place": "hamlet",
+            "population": "95"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [
+        {
+          "type": "node",
+          "id": 8912287341,
+          "latitude": 28.0162235,
+          "longitude": 96.6301564,
+          "distanceMetres": 11.0,
+          "matchingNameKeys": [],
+          "tags": {
+            "alt_name": "Pangum",
+            "name": "Pangung",
+            "name:zh": "潘根",
+            "note": "Census code: 266741",
+            "place": "village",
+            "population": "95"
+          }
+        },
+        {
+          "type": "node",
+          "id": 8910902041,
+          "latitude": 28.0179854,
+          "longitude": 96.6270109,
+          "distanceMetres": 375.4,
+          "matchingNameKeys": [],
+          "tags": {
+            "name": "Plongri",
+            "note": "Census code: 266738",
+            "place": "village",
+            "population": "32"
+          }
+        }
+      ],
+      "status": "review_exact_name"
+    },
+    {
+      "record": {
+        "id": 2233,
+        "name": "266835",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Chaglagam Circle",
+        "district": "Anjaw district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 28.26216748893563,
+        "longitude": 96.5275074651956,
+        "packId": "AR"
+      },
+      "exactNameMatches": [
+        {
+          "type": "way",
+          "id": 964239518,
+          "latitude": 28.2622028,
+          "longitude": 96.5275691,
+          "distanceMetres": 7.2,
+          "matchingNameKeys": [
+            "name"
+          ],
+          "tags": {
+            "name": "266835",
+            "note": "2011 census code: 266835",
+            "place": "hamlet"
+          }
+        }
+      ],
+      "nearestOtherPlaces": [],
+      "status": "review_exact_name"
+    }
+  ]
+}

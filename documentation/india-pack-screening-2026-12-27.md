@@ -1188,3 +1188,32 @@ level-4 IDs against the supplied reports passed. Actual
 database/geometry execution remains pending on WSL. No release
 changes, settlement deletions, cross-state transfers, or
 boundary modifications have been approved in this step.
+
+
+### Repeated lookup cursor fix (28 December 2026)
+
+The first neighbour comparison completed MH (three objects, 14
+records, two outside-home SOI representatives/state-gate
+disagreements) and KA (one object, two records, no state-gate
+disagreement). The RJ diagnostic sample then stopped in
+`winning_id` with `sqlite3.OperationalError: Error creating function`.
+No final report was written; the input packs are read-only and
+no release assets were changed.
+
+A local SQLite/RTree fixture with two overlapping level-4 rings
+and a nearest-place candidate reproduced the same failure on
+the second lookup. The shared helper was replacing the
+`haversine` SQL function while an earlier SELECT cursor was
+still active: `any()` short-circuited at the first matching
+state ring. Explicitly close state, polygon candidate and
+nearest-place cursors on every path, preserving all original
+queries, polygon ordering, tie-breaking, state gate and
+distance calculation. This is a diagnostic helper fix, not
+an Android app change, pack schema change or release update.
+
+The regression `scripts/test_repeated_geographic_lookup.py`
+passes ten cycles of repeated nearest lookups, overlapping
+settlement polygon priority and outside-pack rejection.
+Python compilation passed. Pull the fix, run that regression,
+and retry the unchanged neighbour-review command above.
+The full geographic review remains pending on WSL.

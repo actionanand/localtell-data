@@ -174,22 +174,25 @@ def verify(before,after,reviewed):
 
 def winning_id(conn,y,x):
     bounds=(y,y,x,x)
-    state=conn.execute("""SELECT g.geometry FROM place_geometry_rtree r
+    # Close the state cursor even when any() stops at the first matching ring.
+    # SQLite cannot replace a registered SQL function while a statement is active.
+    with closing(conn.execute("""SELECT g.geometry FROM place_geometry_rtree r
         JOIN place_geometry g ON g.id=r.id JOIN place p ON p.id=g.place_id
         WHERE r.min_lat<=? AND r.max_lat>=? AND r.min_lng<=? AND r.max_lng>=?
-        AND p.place_type='administrative_boundary' AND p.admin_level='4' ORDER BY r.id""",bounds)
-    if not any(contains(parse_ring(g[0]),y,x) for g in state): return None
-    candidates=conn.execute(f"""SELECT p.id,g.geometry FROM place_geometry_rtree r
+        AND p.place_type='administrative_boundary' AND p.admin_level='4' ORDER BY r.id""",bounds)) as state:
+        if not any(contains(parse_ring(g[0]),y,x) for g in state): return None
+    with closing(conn.execute(f"""SELECT p.id,g.geometry FROM place_geometry_rtree r
         JOIN place_geometry g ON g.id=r.id JOIN place p ON p.id=g.place_id
         WHERE r.min_lat<=? AND r.max_lat>=? AND r.min_lng<=? AND r.max_lng>=?
         AND p.place_type IN ('neighbourhood','suburb','locality','hamlet','village','town','city')
-        ORDER BY {PRIORITY_SQL}, ((r.max_lat-r.min_lat)*(r.max_lng-r.min_lng)), p.id, g.id""",bounds)
-    for i,g in candidates:
-        if contains(parse_ring(g),y,x): return i
+        ORDER BY {PRIORITY_SQL}, ((r.max_lat-r.min_lat)*(r.max_lng-r.min_lng)), p.id, g.id""",bounds)) as candidates:
+        for i,g in candidates:
+            if contains(parse_ring(g),y,x): return i
     conn.create_function("haversine",4,distance_meters)
     marks=",".join("?" for _ in SETTLEMENT_TYPES)
-    r=conn.execute(f"""SELECT id FROM place WHERE latitude IS NOT NULL AND longitude IS NOT NULL
-        AND place_type IN ({marks}) ORDER BY haversine(?, ?, latitude, longitude),id LIMIT 1""",(*SETTLEMENT_TYPES,y,x)).fetchone()
+    with closing(conn.execute(f"""SELECT id FROM place WHERE latitude IS NOT NULL AND longitude IS NOT NULL
+        AND place_type IN ({marks}) ORDER BY haversine(?, ?, latitude, longitude),id LIMIT 1""",(*SETTLEMENT_TYPES,y,x))) as nearest:
+        r=nearest.fetchone()
     return r[0] if r else None
 
 

@@ -17,7 +17,7 @@ import subprocess
 import sys
 import tempfile
 
-from shapely.geometry import LineString, Point, Polygon, mapping
+from shapely.geometry import LineString, Point, Polygon, mapping, shape
 from shapely.ops import polygonize, unary_union
 from shapely.prepared import prep
 
@@ -40,7 +40,16 @@ REMOVE = {"MH": {2084: None, 33834: [61], 34161: [432], 34207: [525]},
           "KA": {25228: [32]}, "RJ": {3916: None, 36428: [130,131], 36455: [163], 36712: [446,447]}}
 DUPLICATES = {"MH": (2084, "KA", 6626, 33834, 5.966),
               "RJ": (3916, "HR", 1736, 36428, 3.726)}
+# Initial owner list is retained only for the diagnostic report. Staging
+# authorizes exact reviewed ring IDs, not all rings belonging to an owner.
 CLIP_OWNERS = {"MH": {34160,34185,34455}, "RJ": {36427,36707,36792}}
+OVERLAP_REPORT = "6c2733a79c572cbaf165a86118ee8960aee5a69f1ccf7ed19e2191937cba5e8e"
+CLIP_RINGS = {"MH": {400:34160,452:34178,709:34376},
+              "RJ": {129:36427,441:36707,527:36792}}
+CLIP_COUNTS = {"MH": {400:5,452:1,709:1}, "RJ": {129:6,441:2,527:2}}
+CLIP_AREA = {"MH": {400:5.941420723,452:0.001791934,709:0.001791934},
+             "RJ": {129:3.724994380,441:3.724994380,527:3.724994380}}
+DELETED_RINGS = {"MH": [61,432,525], "KA": [32], "RJ": [130,131,163,446,447]}
 STATE_IDS = {"MH":34160,"KA":25341,"RJ":36427,"HR":2536}
 
 
@@ -234,7 +243,73 @@ def review_overlaps(p,other):
             "failedPreviewGeometryIds":[r["geometryId"] for r in report if not r["previewPassed"]],
             "canonicalStateRingFound":any(r["owner"]["id"]==STATE_IDS[code] for r in report)}
 
-def apply(p,db,plan,mask):
+
+def reviewed_overlap_plan(path):
+    require(sha256(path)==OVERLAP_REPORT,"Wrong reviewed overlap report")
+    report=read(path)
+    require(report["reviewOnly"] is True and report["databaseModified"] is False and
+            report["releasePublished"] is False and
+            (report["sourceManifestSha256"],report["neighborReportSha256"],report["referenceSha256"])==
+            (CURRENT,REPORT,SOI) and set(report["packs"])==set(CLIP_RINGS),"Wrong overlap provenance")
+    for code,e in report["packs"].items():
+        evidence=e["retainedOverlappingRings"]
+        require(e["packId"]==code and e["sourceSha256"]==PACKS[code][4] and
+                e["maskRepresentativeIds"]==({"MH":[2084,33834],"RJ":[3916,36428,36712]}[code]) and
+                e["removedGeometryIds"]==DELETED_RINGS[code] and e["canonicalStateRingFound"] and
+                not e["failedPreviewGeometryIds"] and
+                e["unapprovedGeometryIds"]==({"MH":[452,709],"RJ":[]}[code]),
+                f"{code}: unexpected overlap report scope")
+        require(len(evidence)==len(CLIP_RINGS[code]) and
+                {v["geometryId"]:v["owner"]["id"] for v in evidence}==CLIP_RINGS[code],
+                f"{code}: unexpected overlapping ring identities")
+        for v in evidence:
+            gid=v["geometryId"]; r=v["owner"]
+            require(r["place_type"]=="administrative_boundary" and r["state_code"]=="IN-"+code and
+                    r["admin_level"] in ("4","5","6") and v["previewPassed"] is True and
+                    v["settlementGeometry"] is False and v["ownerRepresentativeInMask"] is False and
+                    v["remainingAreaKm2"]>0 and v["overlapAreaKm2"]==CLIP_AREA[code][gid] and
+                    v["replacementRingCount"]==CLIP_COUNTS[code][gid] and
+                    v["previewSymmetricDifferenceSqDegrees"]<=EPS and
+                    v["previewMaskOverlapSqDegrees"]<=EPS,
+                    f"{code}: unverified overlap geometry {gid}")
+            if r["admin_level"]!="4":
+                require(v["ownerRepresentativeInsideHomeSOI"] is True and
+                        v["ownerRepresentativeInsideOriginalRing"] is True,
+                        f"{code}: retained lower-level representative not corroborated {gid}")
+    return report["packs"]
+
+
+def verify_clip_scope(p,mask,geoms,indexes,deleted,approved):
+    """Before creating a candidate, prove the exact reviewed geometry scope."""
+    code=p.pack
+    require(sorted(deleted)==DELETED_RINGS[code],f"{code}: removed geometry IDs differ")
+    if mask is None:
+        require(approved is None and code=="KA","Missing local mask")
+        return {}
+    require(approved is not None,f"{code}: missing reviewed overlap evidence")
+    reviewed_mask=shape(approved["mask"])
+    require(reviewed_mask.is_valid and mask.symmetric_difference(reviewed_mask).area<=EPS and
+            abs(area_km2(mask)-approved["localExclusionKm2"])<=1e-6,
+            f"{code}: local mask differs from review")
+    evidence={v["geometryId"]:v for v in approved["retainedOverlappingRings"]}
+    cuts={}
+    for gid,owner,text,raw,overlap in overlapping_retained_rings(p,mask,geoms,indexes,deleted):
+        require(CLIP_RINGS[code].get(gid)==owner,
+                f"{code}: unreviewed overlapping geometry {gid}, owner {owner}")
+        v=evidence[gid]
+        require(p.rows[owner]==v["owner"] and
+                hashlib.sha256(text.encode("utf-8")).hexdigest()==v["sourceRingSha256"] and
+                abs(area_km2(overlap)-v["overlapAreaKm2"])<=1e-6,
+                f"{code}: geometry {gid} differs from reviewed evidence")
+        encoded,expected,_=encode_clip(raw,mask,gid,code)
+        require(len(encoded)==v["replacementRingCount"] and
+                abs(area_km2(expected)-v["remainingAreaKm2"])<=1e-6,
+                f"{code}: geometry {gid} encoding differs from preview")
+        cuts[gid]=(owner,encoded,v["sourceRingValid"],area_km2(overlap))
+    require(set(cuts)==set(CLIP_RINGS[code]),f"{code}: exact overlap set differs")
+    return cuts
+
+def apply(p,db,plan,mask,approved):
     code=p.pack; remove=REMOVE[code]; edits=plan["edits"]; orig=p.rows
     require(all(orig[i]==v["record"] for i,v in plan["reviewed"].items()),"Source row differs")
     if code=="RJ":
@@ -253,6 +328,7 @@ def apply(p,db,plan,mask):
     for i,gids in remove.items():
         if gids is not None:
             require(sorted(g for g in deleted if geoms[g][1]==i)==gids,"Removed admin ownership differs")
+    cuts=verify_clip_scope(p,mask,geoms,indexes,deleted,approved)
     expected_geoms={g:r for g,r in geoms.items() if g not in deleted}
     expected_rows={i:dict(r,**edits.get(i,{})) for i,r in orig.items() if i not in remove}
     clipped={}; replacement={}; nextid=max(geoms)+1
@@ -269,10 +345,7 @@ def apply(p,db,plan,mask):
             for i in sorted(remove):
                 require(c.execute("DELETE FROM place WHERE id=?",(i,)).rowcount==1,"Place removal failed")
             if mask is not None:
-                for gid,owner,text,raw,overlap in overlapping_retained_rings(p,mask,geoms,indexes,deleted):
-                    require(owner in CLIP_OWNERS[code] and orig[owner]["place_type"]=="administrative_boundary",
-                            f"{code}: unreviewed overlapping geometry {gid}, owner {owner}")
-                    encoded,_,_=encode_clip(raw,mask,gid,code)
+                for gid,(owner,encoded,source_valid,removed_area) in cuts.items():
                     c.execute("DELETE FROM place_geometry_rtree WHERE id=?",(gid,))
                     c.execute("DELETE FROM place_geometry WHERE id=?",(gid,))
                     expected_geoms.pop(gid)
@@ -285,9 +358,8 @@ def apply(p,db,plan,mask):
                         c.execute("INSERT INTO place_geometry_rtree VALUES(?,?,?,?,?)",(new_id,ymin,ymax,xmin,xmax))
                         replacement[new_id]=(new_id,owner,text2)
                         newids.append(new_id)
-                    clipped[gid]={"placeId":owner,"newGeometryIds":newids,"sourceRingValid":
-                                  Polygon([(x,y) for y,x in parse_ring(text)]).is_valid,
-                                  "removedAreaKm2":area_km2(overlap)}
+                    clipped[gid]={"placeId":owner,"newGeometryIds":newids,"sourceRingValid":source_valid,
+                                  "removedAreaKm2":removed_area}
                 require(any(v["placeId"]==STATE_IDS[code] for v in clipped.values()),"Canonical state not clipped")
             require(c.execute("UPDATE pack_meta SET value='5' WHERE key='pack_version' AND value='4'").rowcount==1,
                     "Version update failed")
@@ -358,18 +430,25 @@ def verify_geometry(p,other,db,mask,expected):
     return count,samples_inside,samples_outside
 
 
-def stage(p,other,dest,entry,plan):
+def stage(p,other,dest,entry,plan,approved):
     code=p.pack; mask=None; mask_ids=[]
     if code in DUPLICATES:
         mask,mask_ids=make_mask(p,other)
         (dest/f"{code}-local-exclusion.geojson").write_text(json.dumps(mapping(mask))+"\n")
     db=dest/f"{code}.db"
-    expected,deleted,clipped,gc=apply(p,db,plan,mask)
+    expected,deleted,clipped,gc=apply(p,db,plan,mask,approved)
+    require(gc=={"MH":949,"KA":601,"RJ":545}[code],f"{code}: unexpected geometry count after clipping")
     count,inside,outside=verify_geometry(p,other,db,mask,expected)
     subprocess.run([sys.executable,str(Path(__file__).with_name("validate_geographic_pack.py")),str(db),
                     "--expected-pack-id",code,"--expected-state-code","IN-"+code],check=True)
     points=[(str(i),v["record"]["latitude"],v["record"]["longitude"]) for i,v in sorted(plan["reviewed"].items())]
     points += [(v["label"],v["latitude"],v["longitude"]) for v in plan["controls"]]
+    if approved is not None:
+        # Explicit control at every affected retained lower-level owner.
+        for v in approved["retainedOverlappingRings"]:
+            r=v["owner"]
+            if r["admin_level"]!="4":
+                points.append((f"retained admin {r['id']} {r['name']}",r["latitude"],r["longitude"]))
     regressions=[]
     with closing(read_db(db)) as c:
         for label,y,x in points:
@@ -414,7 +493,11 @@ def main():
     mode=p.add_mutually_exclusive_group(required=True)
     mode.add_argument("--output-dir",type=Path,help="stage a candidate")
     mode.add_argument("--overlap-report",type=Path,help="read-only full overlap inventory and encoding preview")
+    p.add_argument("--reviewed-overlaps",type=Path,help="required approved overlap report for staging")
     a=p.parse_args()
+    require((a.output_dir is not None)==(a.reviewed_overlaps is not None),
+            "Staging requires --reviewed-overlaps; inventory mode does not")
+    approved=reviewed_overlap_plan(a.reviewed_overlaps) if a.reviewed_overlaps else {}
     output=a.output_dir or a.overlap_report
     require(not output.exists(),"Choose a fresh output path")
     require(sha256(a.release_dir/"manifest.json")==OLD and sha256(a.current_manifest)==CURRENT
@@ -458,13 +541,13 @@ def main():
         qa={}
         for k,other in (("MH","KA"),("KA",None),("RJ","HR")):
             print(f"Staging {k} local correction...",flush=True)
-            entry,qa[k]=stage(packs[k],packs.get(other),dest,current[k],plan[k])
+            entry,qa[k]=stage(packs[k],packs.get(other),dest,current[k],plan[k],approved.get(k))
             next(x for x in merged["packs"] if x["id"]==k).update(entry)
         require({x["id"] for x,y in zip(merged["packs"],manifest["packs"]) if x!=y}==set(REMOVE),"Manifest scope differs")
         merged["generatedAt"]=datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00","Z")
         (dest/"manifest.json").write_text(json.dumps(merged,indent=2)+"\n")
         report={"sourceManifestSha256":CURRENT,"neighborReportSha256":REPORT,"referenceSha256":SOI,
-                "candidateManifestSha256":sha256(dest/"manifest.json"),"changedPackIds":list(qa),
+                "overlapReportSha256":OVERLAP_REPORT,"candidateManifestSha256":sha256(dest/"manifest.json"),"changedPackIds":list(qa),
                 "unchangedPackCount":33,"packs":qa,"reviewOnly":True,"releasePublished":False,
                 "note":"Conservative local corroborated masks, not a complete surveyed border correction. TN/PY/KL deferred."}
         (dest/"publication-review.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")

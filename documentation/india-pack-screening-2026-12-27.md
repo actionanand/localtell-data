@@ -1459,3 +1459,70 @@ python3 scripts/stage_india_local_border_corrections.py \
 Review this report before authorizing any additional geometry IDs. Do not
 remove Nanded or broaden the local mask. Keep the published packs and latest
 verified manifest unchanged during this review.
+
+
+### 28 December — exact overlap review completed; local v5 candidate authorized for staging
+
+The WSL read-only preflight finished for both MH and RJ using the pinned
+neighbour report and the existing source archives and SOI-derived reference.
+Its complete evidence is preserved in
+[`reviews/IN-MH-RJ-v4-local-border-overlaps.json`](reviews/IN-MH-RJ-v4-local-border-overlaps.json).
+SHA-256: `6c2733a79c572cbaf165a86118ee8960aee5a69f1ccf7ed19e2191937cba5e8e`.
+
+| Pack | Original geometry ID | Retained place ID / name | Intersection (km²) | Replacement rings |
+| --- | ---: | --- | ---: | ---: |
+| MH | 400 | 34160 Maharashtra | 5.941420723 | 5 |
+| MH | 452 | 34178 Nanded | 0.001791934 | 1 |
+| MH | 709 | 34376 Mukhed | 0.001791934 | 1 |
+| RJ | 129 | 36427 Rajasthan | 3.724994380 | 6 |
+| RJ | 441 | 36707 Neemrana Tehsil | 3.724994380 | 2 |
+| RJ | 527 | 36792 Kotputli-Behror | 3.724994380 | 2 |
+
+All six encoding previews passed, all retained owner representatives are
+outside their exclusion mask, and all lower-level retained owners have
+representatives inside the home SOI reference and their original ring.
+No retained settlement geometry intersects either mask. Nanded and Mukhed
+are legitimate Indian administrative objects; preserve their entire place
+rows and all coverage outside the reviewed ~1,792 m² intersection in each
+ring. These two intersections are overlapping administrative layers, not
+separate areas to be summed. The masks remain local corroborated areas, not
+survey-grade boundaries. The large MH state ring 400 is invalid in its source
+representation; its reviewed even-odd polygonization and five-ring encoding
+passed the preview. Other pre-existing geometry issues are not silently fixed.
+
+The stage now requires the exact SHA-pinned `--reviewed-overlaps` input.
+It replaces the previous owner-level permissive authorization with six
+specific geometry IDs and owner IDs, verifies the complete overlapping-ring
+set, source ring hashes, full owner records, mask equivalence, reviewed areas,
+replacement ring counts, and the exact deleted geometry sets before writing a
+candidate database. The four retained lower-level owners are also explicit
+coordinate regression controls. All earlier invariants and release safeguards
+remain in force.
+
+Expected staged counts (not publication results):
+
+| Pack | Before places | After places | Retained place rows edited | Removed places | Before geometry | After geometry |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| MH | 34577 | 34573 | 0 | 4 | 948 | 949 |
+| KA | 25632 | 25631 | 0 | 1 | 602 | 601 |
+| RJ | 36808 | 36804 | 51 | 4 | 543 | 545 |
+
+Geometry row counts reflect deleted foreign/duplicate objects and the
+replacement of polygons with holes by simple rings. Only the approved
+local mask is excluded; no new name/source research was necessary. This
+step reused the pinned archives, neighbour evidence and SOI-derived reference.
+Python syntax and the pinned report parser have been validated locally.
+The full candidate geographic and lookup checks must pass in WSL before
+publication.
+
+```bash
+python3 scripts/stage_india_local_border_corrections.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WORK/india-district-v5/manifest.json" \
+  --neighbor-report "$WORK/india-neighbor-pack-review.json" \
+  --soi-states "$SOI" \
+  --reviewed-overlaps "$WORK/india-local-border-overlaps.json" \
+  --output-dir "$WORK/india-local-border-v5"
+```
+
+No published data modified during the overlap review or script preparation.

@@ -1,0 +1,825 @@
+{
+  "sourceManifestSha256": "0ff096d4cca51d7993339cb5dd21891ca2efc8a6f3684ecd352f7b205a6f27f1",
+  "neighborReportSha256": "45f0d7ef992b1703ae1c05f23a5fb08ad60dd7d9db60a15661fdec900134046a",
+  "referenceSha256": "4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b",
+  "packs": {
+    "MH": {
+      "packId": "MH",
+      "sourceSha256": "cde6cb19f1ffda7b19345208389fdacb7c08fc2e08d03960f2a5617a0af56ebf",
+      "localExclusionKm2": 5.941420723,
+      "mask": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2973352782415,
+              18.476145081147035
+            ],
+            [
+              77.2996231,
+              18.4740515
+            ],
+            [
+              77.29978531205063,
+              18.474114474089344
+            ],
+            [
+              77.3002908,
+              18.4730276
+            ],
+            [
+              77.3002916,
+              18.4720457
+            ],
+            [
+              77.3004336,
+              18.4713887
+            ],
+            [
+              77.2999504,
+              18.4701382
+            ],
+            [
+              77.2999671,
+              18.4685647
+            ],
+            [
+              77.2999381,
+              18.4672937
+            ],
+            [
+              77.2999175,
+              18.4663843
+            ],
+            [
+              77.2995287,
+              18.4648796
+            ],
+            [
+              77.29866,
+              18.4651797
+            ],
+            [
+              77.2961281,
+              18.4634667
+            ],
+            [
+              77.2954167,
+              18.4627162
+            ],
+            [
+              77.2954794,
+              18.4624489
+            ],
+            [
+              77.29558620256873,
+              18.462347220955433
+            ],
+            [
+              77.2955862,
+              18.4623472
+            ],
+            [
+              77.2954561,
+              18.4612921
+            ],
+            [
+              77.295765,
+              18.4610384
+            ],
+            [
+              77.2958048869227,
+              18.461030109822964
+            ],
+            [
+              77.2958049,
+              18.4610301
+            ],
+            [
+              77.2959451,
+              18.4609248
+            ],
+            [
+              77.29555980635601,
+              18.460478923079354
+            ],
+            [
+              77.2955505,
+              18.4604723
+            ],
+            [
+              77.2952376,
+              18.4601019
+            ],
+            [
+              77.2947439,
+              18.4595158
+            ],
+            [
+              77.2942348,
+              18.4588249
+            ],
+            [
+              77.2942347923484,
+              18.458824889529396
+            ],
+            [
+              77.2941225,
+              18.4589793
+            ],
+            [
+              77.29222755619509,
+              18.457294138128844
+            ],
+            [
+              77.292076,
+              18.4571787
+            ],
+            [
+              77.2906363,
+              18.4566939
+            ],
+            [
+              77.288642,
+              18.4553359
+            ],
+            [
+              77.2873761,
+              18.4556109
+            ],
+            [
+              77.2859764,
+              18.4559309
+            ],
+            [
+              77.285455,
+              18.4560188
+            ],
+            [
+              77.2848534,
+              18.4561202
+            ],
+            [
+              77.28476662406244,
+              18.455928503156358
+            ],
+            [
+              77.2847666,
+              18.4559285
+            ],
+            [
+              77.2843309,
+              18.4551909
+            ],
+            [
+              77.2823397,
+              18.4556413
+            ],
+            [
+              77.2820061,
+              18.4551568
+            ],
+            [
+              77.28200605394679,
+              18.45515668635351
+            ],
+            [
+              77.2818945,
+              18.4550247
+            ],
+            [
+              77.2817784,
+              18.4545949
+            ],
+            [
+              77.2807681,
+              18.453775500000003
+            ],
+            [
+              77.28076809999999,
+              18.453775499999995
+            ],
+            [
+              77.2800087,
+              18.4536069
+            ],
+            [
+              77.272433,
+              18.4539207
+            ],
+            [
+              77.271109,
+              18.4540382
+            ],
+            [
+              77.27110884214463,
+              18.454038213944187
+            ],
+            [
+              77.2710935,
+              18.4540471
+            ],
+            [
+              77.270822,
+              18.4541016
+            ],
+            [
+              77.2694079,
+              18.4543858
+            ],
+            [
+              77.26889185194702,
+              18.454462681026023
+            ],
+            [
+              77.27157624984835,
+              18.46208517770703
+            ],
+            [
+              77.2726549,
+              18.4630432
+            ],
+            [
+              77.27267687359455,
+              18.46521045986
+            ],
+            [
+              77.2767053,
+              18.4766494
+            ],
+            [
+              77.2778779159396,
+              18.47633000228945
+            ],
+            [
+              77.2778779159396,
+              18.476330002289448
+            ],
+            [
+              77.2781272,
+              18.4759325
+            ],
+            [
+              77.2788485,
+              18.475738
+            ],
+            [
+              77.2805089,
+              18.4747768
+            ],
+            [
+              77.2826275,
+              18.4749435
+            ],
+            [
+              77.2839662,
+              18.4744662
+            ],
+            [
+              77.28459410361647,
+              18.474500643762738
+            ],
+            [
+              77.2850418,
+              18.4743787
+            ],
+            [
+              77.2871765,
+              18.4740094
+            ],
+            [
+              77.2901659,
+              18.4764679
+            ],
+            [
+              77.2973352782415,
+              18.476145081147035
+            ]
+          ]
+        ]
+      },
+      "maskRepresentativeIds": [
+        2084,
+        33834
+      ],
+      "removedGeometryIds": [
+        61,
+        432,
+        525
+      ],
+      "retainedOverlappingRings": [
+        {
+          "geometryId": 400,
+          "owner": {
+            "id": 34160,
+            "name": "Maharashtra",
+            "place_type": "administrative_boundary",
+            "admin_level": "4",
+            "sub_district": null,
+            "district": "Mumbai Suburban District",
+            "state": "Maharashtra",
+            "state_code": "IN-MH",
+            "latitude": 19.133622373304636,
+            "longitude": 72.78212671216134
+          },
+          "sourceRingSha256": "5ab6cce1559ee035b7dc5e8bcb2474edfd6bf4b132bea972a4451dbd927df086",
+          "sourceRingValid": false,
+          "sourceAreaKm2": 307270.139636291,
+          "overlapAreaKm2": 5.941420723,
+          "overlapFraction": 1.9219376e-05,
+          "remainingAreaKm2": 307264.198215566,
+          "ownerRepresentativeInMask": false,
+          "ownerRepresentativeInsideHomeSOI": false,
+          "ownerRepresentativeInsideOriginalRing": false,
+          "currentlyAllowed": true,
+          "settlementGeometry": false,
+          "previewPassed": true,
+          "replacementRingCount": 5,
+          "previewSymmetricDifferenceSqDegrees": 9.792623825493804e-16,
+          "previewMaskOverlapSqDegrees": 5.34557411543943e-16
+        },
+        {
+          "geometryId": 452,
+          "owner": {
+            "id": 34178,
+            "name": "Nanded",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Umri",
+            "district": "Nanded",
+            "state": "Maharashtra",
+            "state_code": "IN-MH",
+            "latitude": 19.1129234922584,
+            "longitude": 77.61788529139706
+          },
+          "sourceRingSha256": "a57a17d73ce06cebc592a00d4e8ea7a08effb2c4a3234fac69e4bb05d0eabb01",
+          "sourceRingValid": true,
+          "sourceAreaKm2": 10513.958205608,
+          "overlapAreaKm2": 0.001791934,
+          "overlapFraction": 1.69802e-07,
+          "remainingAreaKm2": 10513.956411605,
+          "ownerRepresentativeInMask": false,
+          "ownerRepresentativeInsideHomeSOI": true,
+          "ownerRepresentativeInsideOriginalRing": true,
+          "currentlyAllowed": false,
+          "settlementGeometry": false,
+          "previewPassed": true,
+          "replacementRingCount": 1,
+          "previewSymmetricDifferenceSqDegrees": 3.979074350295845e-16,
+          "previewMaskOverlapSqDegrees": 1.0013223731159586e-17
+        },
+        {
+          "geometryId": 709,
+          "owner": {
+            "id": 34376,
+            "name": "Mukhed",
+            "place_type": "administrative_boundary",
+            "admin_level": "6",
+            "sub_district": "Mukhed",
+            "district": "Nanded",
+            "state": "Maharashtra",
+            "state_code": "IN-MH",
+            "latitude": 18.606175635105103,
+            "longitude": 77.37527117442653
+          },
+          "sourceRingSha256": "be2055ab9341abd5bb38e58bd13f8e0687922112da4370ad1fe90064c1a433b1",
+          "sourceRingValid": true,
+          "sourceAreaKm2": 955.142825376,
+          "overlapAreaKm2": 0.001791934,
+          "overlapFraction": 1.874698e-06,
+          "remainingAreaKm2": 955.141031373,
+          "ownerRepresentativeInMask": false,
+          "ownerRepresentativeInsideHomeSOI": true,
+          "ownerRepresentativeInsideOriginalRing": true,
+          "currentlyAllowed": false,
+          "settlementGeometry": false,
+          "previewPassed": true,
+          "replacementRingCount": 1,
+          "previewSymmetricDifferenceSqDegrees": 3.979074350295845e-16,
+          "previewMaskOverlapSqDegrees": 1.0013223731159586e-17
+        }
+      ],
+      "unapprovedGeometryIds": [
+        452,
+        709
+      ],
+      "failedPreviewGeometryIds": [],
+      "canonicalStateRingFound": true
+    },
+    "RJ": {
+      "packId": "RJ",
+      "sourceSha256": "b2353c2c819de1495a77829c0322789e068ee60d4c15892a8debac0c6cfac9eb",
+      "localExclusionKm2": 3.72499438,
+      "mask": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.43334700718961,
+              28.10943967850437
+            ],
+            [
+              76.4326355,
+              28.1096582
+            ],
+            [
+              76.4321928,
+              28.1097396
+            ],
+            [
+              76.4309512,
+              28.1096589
+            ],
+            [
+              76.4304729,
+              28.1097403
+            ],
+            [
+              76.428494,
+              28.1107473
+            ],
+            [
+              76.4273291,
+              28.1114606
+            ],
+            [
+              76.426617,
+              28.1120067
+            ],
+            [
+              76.42442244253131,
+              28.113285182345887
+            ],
+            [
+              76.4229593,
+              28.1147963
+            ],
+            [
+              76.4235789,
+              28.1162542
+            ],
+            [
+              76.42339245144005,
+              28.11985870165279
+            ],
+            [
+              76.423588,
+              28.1203817
+            ],
+            [
+              76.4237409,
+              28.1208103
+            ],
+            [
+              76.4234664,
+              28.1212661
+            ],
+            [
+              76.4230341,
+              28.1218483
+            ],
+            [
+              76.4226321,
+              28.1222319
+            ],
+            [
+              76.421813,
+              28.1225164
+            ],
+            [
+              76.4220067,
+              28.1232382
+            ],
+            [
+              76.4221901,
+              28.1238021
+            ],
+            [
+              76.4225671,
+              28.1248758
+            ],
+            [
+              76.42285139942445,
+              28.125470375446056
+            ],
+            [
+              76.42362549657284,
+              28.12661860126105
+            ],
+            [
+              76.4237488,
+              28.1267523
+            ],
+            [
+              76.4241764,
+              28.1272484
+            ],
+            [
+              76.4253835,
+              28.1291925
+            ],
+            [
+              76.4256652925792,
+              28.129644250479224
+            ],
+            [
+              76.4267864,
+              28.1313072
+            ],
+            [
+              76.4279891,
+              28.1348063
+            ],
+            [
+              76.42804064999017,
+              28.135139254237718
+            ],
+            [
+              76.4286806,
+              28.137687
+            ],
+            [
+              76.42887798332896,
+              28.138324423044065
+            ],
+            [
+              76.43225258704908,
+              28.137289427472393
+            ],
+            [
+              76.4336017,
+              28.1364126
+            ],
+            [
+              76.4334691,
+              28.1358396
+            ],
+            [
+              76.4330453,
+              28.1332907
+            ],
+            [
+              76.432943,
+              28.1324199
+            ],
+            [
+              76.4329531,
+              28.132235
+            ],
+            [
+              76.4332025,
+              28.1322169
+            ],
+            [
+              76.4332427,
+              28.1314543
+            ],
+            [
+              76.4332626,
+              28.1303444
+            ],
+            [
+              76.4352418,
+              28.1295405
+            ],
+            [
+              76.43550923697141,
+              28.129444714333534
+            ],
+            [
+              76.43557636912092,
+              28.12941002933846
+            ],
+            [
+              76.4356432,
+              28.129348800523903
+            ],
+            [
+              76.4356432,
+              28.1273709
+            ],
+            [
+              76.4370282,
+              28.1253662
+            ],
+            [
+              76.43819868321235,
+              28.124083195265317
+            ],
+            [
+              76.4382107,
+              28.1240663
+            ],
+            [
+              76.43909279916134,
+              28.122985912384745
+            ],
+            [
+              76.43909279916136,
+              28.12298591238473
+            ],
+            [
+              76.4408188,
+              28.119899
+            ],
+            [
+              76.44143747392069,
+              28.11745717639389
+            ],
+            [
+              76.4413667,
+              28.116864
+            ],
+            [
+              76.4411628,
+              28.1164446
+            ],
+            [
+              76.4407401,
+              28.1158492
+            ],
+            [
+              76.4405058,
+              28.1154207
+            ],
+            [
+              76.4402816,
+              28.1150147
+            ],
+            [
+              76.4399858,
+              28.1139817
+            ],
+            [
+              76.43974336941967,
+              28.11315287509258
+            ],
+            [
+              76.43974336941967,
+              28.113152875092574
+            ],
+            [
+              76.4392516,
+              28.1120991
+            ],
+            [
+              76.43933394671087,
+              28.111739744622948
+            ],
+            [
+              76.4391699,
+              28.1111351
+            ],
+            [
+              76.4391443,
+              28.1108509
+            ],
+            [
+              76.4391901,
+              28.1107471
+            ],
+            [
+              76.4394841181109,
+              28.110336423509573
+            ],
+            [
+              76.43735620372088,
+              28.11016990652999
+            ],
+            [
+              76.4358975,
+              28.1101891
+            ],
+            [
+              76.4353784,
+              28.1101172
+            ],
+            [
+              76.43513831318067,
+              28.109821302155
+            ],
+            [
+              76.434404,
+              28.1093655
+            ],
+            [
+              76.43334700718961,
+              28.10943967850437
+            ]
+          ]
+        ]
+      },
+      "maskRepresentativeIds": [
+        3916,
+        36428,
+        36712
+      ],
+      "removedGeometryIds": [
+        130,
+        131,
+        163,
+        446,
+        447
+      ],
+      "retainedOverlappingRings": [
+        {
+          "geometryId": 129,
+          "owner": {
+            "id": 36427,
+            "name": "Rajasthan",
+            "place_type": "administrative_boundary",
+            "admin_level": "4",
+            "sub_district": "Khetri Tehsil",
+            "district": "Jhunjhunu",
+            "state": "Rajasthan",
+            "state_code": "IN-RJ",
+            "latitude": 28.069398236434647,
+            "longitude": 76.02420745226839
+          },
+          "sourceRingSha256": "97edb986a361196d08bdabcefb1b75959443186956bb3cecc3aa606a263de867",
+          "sourceRingValid": true,
+          "sourceAreaKm2": 342204.115462903,
+          "overlapAreaKm2": 3.72499438,
+          "overlapFraction": 1.103076e-05,
+          "remainingAreaKm2": 342200.390468524,
+          "ownerRepresentativeInMask": false,
+          "ownerRepresentativeInsideHomeSOI": true,
+          "ownerRepresentativeInsideOriginalRing": false,
+          "currentlyAllowed": true,
+          "settlementGeometry": false,
+          "previewPassed": true,
+          "replacementRingCount": 6,
+          "previewSymmetricDifferenceSqDegrees": 2.6207441826738165e-15,
+          "previewMaskOverlapSqDegrees": 3.303111920825165e-16
+        },
+        {
+          "geometryId": 441,
+          "owner": {
+            "id": 36707,
+            "name": "Neemrana Tehsil",
+            "place_type": "administrative_boundary",
+            "admin_level": "6",
+            "sub_district": "Neemrana Tehsil",
+            "district": "Kotputli-Behror",
+            "state": "Rajasthan",
+            "state_code": "IN-RJ",
+            "latitude": 28.04597515565435,
+            "longitude": 76.37388918799196
+          },
+          "sourceRingSha256": "e5284ea28bcf219e911402da146e048db6a384db5bcd602b20b6dc152c89d5e1",
+          "sourceRingValid": true,
+          "sourceAreaKm2": 392.298149549,
+          "overlapAreaKm2": 3.72499438,
+          "overlapFraction": 0.009501845755,
+          "remainingAreaKm2": 388.573155169,
+          "ownerRepresentativeInMask": false,
+          "ownerRepresentativeInsideHomeSOI": true,
+          "ownerRepresentativeInsideOriginalRing": true,
+          "currentlyAllowed": true,
+          "settlementGeometry": false,
+          "previewPassed": true,
+          "replacementRingCount": 2,
+          "previewSymmetricDifferenceSqDegrees": 8.323272881705593e-16,
+          "previewMaskOverlapSqDegrees": 3.303111920825165e-16
+        },
+        {
+          "geometryId": 527,
+          "owner": {
+            "id": 36792,
+            "name": "Kotputli-Behror",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Kotpuli Tehsil",
+            "district": "Kotputli-Behror",
+            "state": "Rajasthan",
+            "state_code": "IN-RJ",
+            "latitude": 27.698884322489427,
+            "longitude": 76.24217359787332
+          },
+          "sourceRingSha256": "e3fc303ea3b136d7281f8f1186106197c92d946a5da38afd766566b2429887d3",
+          "sourceRingValid": true,
+          "sourceAreaKm2": 2911.778555251,
+          "overlapAreaKm2": 3.72499438,
+          "overlapFraction": 0.001284179034,
+          "remainingAreaKm2": 2908.053560871,
+          "ownerRepresentativeInMask": false,
+          "ownerRepresentativeInsideHomeSOI": true,
+          "ownerRepresentativeInsideOriginalRing": true,
+          "currentlyAllowed": true,
+          "settlementGeometry": false,
+          "previewPassed": true,
+          "replacementRingCount": 2,
+          "previewSymmetricDifferenceSqDegrees": 8.323272881705593e-16,
+          "previewMaskOverlapSqDegrees": 3.303111920825165e-16
+        }
+      ],
+      "unapprovedGeometryIds": [],
+      "failedPreviewGeometryIds": [],
+      "canonicalStateRingFound": true
+    }
+  },
+  "reviewOnly": true,
+  "databaseModified": false,
+  "releasePublished": false,
+  "note": "Inventory and encoding preview only; no new clip owner authorized."
+}

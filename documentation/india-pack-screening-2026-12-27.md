@@ -1413,3 +1413,49 @@ interaction at Yanam where implicated. No TN, PY, KL or AP
 asset is changed by this batch. Resolve these exact
 geographic defects separately; do not remove genuine Indian
 settlement names or make a global boundary replacement.
+
+
+### 28 December — local-border staging stopped by unreviewed geometry
+
+The first MH/KA/RJ staging run at commit `30554bf` stopped at
+`MH: unreviewed overlapping geometry 452, owner 34178`. This was the
+intended fail-closed guard, not an authorization to clip the extra ring.
+The pinned neighbour report identifies place 34178 as **Nanded**, level 5,
+at the existing Nanded control (19.1383 N, 77.3210 E); Nanded is a legitimate
+retained district, and that control is inside the Maharashtra reference.
+The report did not enumerate every positive-area ring overlap with the
+subsequently constructed local mask. The exact extent of geometry 452's
+overlap and other potentially intersecting retained rings still require
+inspection from the pinned archives. No releases were uploaded.
+
+Added `--overlap-report` mode to
+`scripts/stage_india_local_border_corrections.py`:
+- Uses the same pinned nationwide source, current manifest, neighbour evidence,
+  SOI reference, duplicate identities and local mask construction as staging.
+- Lists **all** retained rings with positive-area intersection in both MH and RJ,
+  including owner row, original ring SHA-256, original/intersection/remaining
+  area, owner representative checks, current allowlist status and whether the
+  owner is administrative or a settlement.
+- Previews the existing hole-free clipping and encoding checks in memory;
+  reports errors for individual rings without granting approval. Both
+  preflight and staging share the exact overlap and encoding functions.
+- The existing clip allowlists, exclusions, representative safeguards,
+  geometry tolerances and publication checks are unchanged.
+- Writes only a read-only JSON evidence report; no candidate SQLite writes,
+  release changes, reference updates, or new source downloads. Temporary
+  decompressed source copies are opened read-only and discarded.
+- Syntax checked locally; full geographic execution requires the user's
+  pinned archives and installed Shapely/pyproj environment.
+
+```bash
+python3 scripts/stage_india_local_border_corrections.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WORK/india-district-v5/manifest.json" \
+  --neighbor-report "$WORK/india-neighbor-pack-review.json" \
+  --soi-states "$SOI" \
+  --overlap-report "$WORK/india-local-border-overlaps.json"
+```
+
+Review this report before authorizing any additional geometry IDs. Do not
+remove Nanded or broaden the local mask. Keep the published packs and latest
+verified manifest unchanged during this review.

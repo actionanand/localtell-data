@@ -1,0 +1,474 @@
+{
+  "sourceManifestSha256": "41a51c3dd91a30444393c022cc2d1ea29963a82f69a82011d6715ac31d708b54",
+  "reviewReportSha256": "00bfa8b777aa396d291d0b2cb5c9b865d040c72e44aa61268dfff8760229522c",
+  "referenceSha256": "4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b",
+  "candidateManifestSha256": "5362340767db470eb725f977629cef12fd9d92b13ebd7f901df46ed829cb9980",
+  "changedPackIds": [
+    "TN",
+    "PY",
+    "KL",
+    "AP"
+  ],
+  "unchangedPackCount": 32,
+  "packs": {
+    "TN": {
+      "entry": {
+        "id": "TN",
+        "name": "Tamil Nadu",
+        "version": 5,
+        "region": "south",
+        "displayOrder": 1,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/TN.db.gz",
+        "sha256": "03cfa550b9bf1e7bb3968ae0fd637ba3c9d732ab2fe5bb07c9496acdb37a2beb",
+        "compressedBytes": 1982118,
+        "uncompressedBytes": 5971968
+      },
+      "sourceVersion": 4,
+      "sourceSha256": "8594dfea84d5fac052fe018f30441fbdd76ad36e3c436e6da96f79dc1c4c9967",
+      "sourceRecords": 22692,
+      "records": 22668,
+      "changedRecords": 1,
+      "removedRecords": 24,
+      "sourceGeometryRows": 990,
+      "geometryRows": 992,
+      "deletedGeometryIds": [
+        74,
+        75,
+        76,
+        77,
+        299,
+        306,
+        307,
+        383,
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        703,
+        704,
+        705,
+        706,
+        707
+      ],
+      "clippedGeometryIds": {
+        "511": {
+          "placeId": 22362,
+          "newGeometryIds": [
+            511,
+            991,
+            992,
+            993,
+            994,
+            995,
+            996,
+            997,
+            998,
+            999,
+            1000,
+            1001,
+            1002,
+            1003
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 58.453562549
+        },
+        "583": {
+          "placeId": 22382,
+          "newGeometryIds": [
+            583,
+            1004,
+            1005
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 0.907278301
+        },
+        "593": {
+          "placeId": 22391,
+          "newGeometryIds": [
+            593,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1011,
+            1012,
+            1013,
+            1014,
+            1015
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 55.462816042
+        },
+        "896": {
+          "placeId": 22598,
+          "newGeometryIds": [
+            896,
+            1016
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 0.907278301
+        },
+        "897": {
+          "placeId": 22599,
+          "newGeometryIds": [
+            897
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 0.000806163
+        },
+        "906": {
+          "placeId": 22608,
+          "newGeometryIds": [
+            906,
+            1017,
+            1018,
+            1019
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 1.138311555
+        },
+        "907": {
+          "placeId": 22609,
+          "newGeometryIds": [
+            907,
+            1020
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 15.865701047
+        },
+        "984": {
+          "placeId": 22686,
+          "newGeometryIds": [
+            984
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 0
+        }
+      },
+      "additionalGeometryEvidence": [],
+      "localExclusionKm2": 58.453562549,
+      "totalRemovedGateKm2": 58.453562549,
+      "maskRepresentativeIds": [
+        958,
+        959,
+        960,
+        1669,
+        1741,
+        7239,
+        9704,
+        17092,
+        17093,
+        17094,
+        17213,
+        17214,
+        17230,
+        21925,
+        21926,
+        21927,
+        22157,
+        22158,
+        22234,
+        22395,
+        22445
+      ],
+      "retainedRepresentativeChecks": 22668,
+      "coordinateRegressions": 198,
+      "maskInteriorSamples": 202,
+      "nearbyExteriorSamples": 298,
+      "removedRemoteGateControls": 0,
+      "coordinateReportSha256": "cf24c3fb415b70797c9a6ad2331b08ce65463acc49e2dd6b02c811d5a454e44b",
+      "stateGateDifferenceVerified": true,
+      "schemaAndOtherRowsUnchanged": true,
+      "geographicValidatorPassed": true,
+      "gzipRoundTripPassed": true
+    },
+    "PY": {
+      "entry": {
+        "id": "PY",
+        "name": "Puducherry",
+        "version": 4,
+        "region": "south",
+        "displayOrder": 6,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/PY.db.gz",
+        "sha256": "2b79f8c43a2cdd23b8e0725dae643ae0f5b531bea4ed3e3462f93b491886823b",
+        "compressedBytes": 41115,
+        "uncompressedBytes": 176128
+      },
+      "sourceVersion": 3,
+      "sourceSha256": "38f0f00a2eefbb26560f18ba48dba53c041863236e9d46b10e57ce2480ce7bd3",
+      "sourceRecords": 112,
+      "records": 111,
+      "changedRecords": 0,
+      "removedRecords": 1,
+      "sourceGeometryRows": 59,
+      "geometryRows": 57,
+      "deletedGeometryIds": [
+        58,
+        59
+      ],
+      "clippedGeometryIds": {},
+      "additionalGeometryEvidence": [],
+      "localExclusionKm2": 0,
+      "totalRemovedGateKm2": 0,
+      "maskRepresentativeIds": [],
+      "retainedRepresentativeChecks": 111,
+      "coordinateRegressions": 140,
+      "maskInteriorSamples": 0,
+      "nearbyExteriorSamples": 0,
+      "removedRemoteGateControls": 0,
+      "coordinateReportSha256": "6ac4f0a81579bac5ee6a6fe35edd1f61e3819e78ced5f11dd5ee7a15b94d9cb0",
+      "stateGateDifferenceVerified": true,
+      "schemaAndOtherRowsUnchanged": true,
+      "geographicValidatorPassed": true,
+      "gzipRoundTripPassed": true
+    },
+    "KL": {
+      "entry": {
+        "id": "KL",
+        "name": "Kerala",
+        "version": 5,
+        "region": "south",
+        "displayOrder": 2,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/KL.db.gz",
+        "sha256": "eb56c6c85e86f3ca03fbfbf59bed9b7d53f78459619115e140f9141c68d58969",
+        "compressedBytes": 748827,
+        "uncompressedBytes": 2195456
+      },
+      "sourceVersion": 4,
+      "sourceSha256": "5a0f00dc7b2de9663286b5ff2ec06da461c2dc77ee1e3c7ac8a38dc3377346ae",
+      "sourceRecords": 9503,
+      "records": 9500,
+      "changedRecords": 0,
+      "removedRecords": 3,
+      "sourceGeometryRows": 387,
+      "geometryRows": 371,
+      "deletedGeometryIds": [
+        23,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        303,
+        304
+      ],
+      "clippedGeometryIds": {
+        "281": {
+          "placeId": 9412,
+          "newGeometryIds": [
+            281,
+            388
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 6.614066106
+        },
+        "293": {
+          "placeId": 9418,
+          "newGeometryIds": [
+            293,
+            389
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 6.614066106
+        },
+        "308": {
+          "placeId": 9428,
+          "newGeometryIds": [
+            308,
+            390
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 6.614066106
+        }
+      },
+      "additionalGeometryEvidence": [
+        {
+          "geometryId": 304,
+          "placeId": 9425,
+          "sourceRingSha256": "1d51d317e5f4ca605ea8d2316e250fac3fee18b6393382f6e1df024e98bfc9e8",
+          "sourceRingValid": true,
+          "bbox": [
+            75.528447,
+            11.6923862,
+            75.5446822,
+            11.7094003
+          ],
+          "counterpartPack": "PY",
+          "counterpartPlaceId": 111,
+          "counterpartGeometryEvidence": [
+            {
+              "geometryId": 57,
+              "placeId": 111,
+              "sourceRingSha256": "1d51d317e5f4ca605ea8d2316e250fac3fee18b6393382f6e1df024e98bfc9e8",
+              "sourceRingValid": true,
+              "bbox": [
+                75.528447,
+                11.6923862,
+                75.5446822,
+                11.7094003
+              ]
+            }
+          ],
+          "sourceAreaKm2": 1.680499733,
+          "outsideCounterpartKm2": 0,
+          "outsideCounterpartSqDegrees": 0,
+          "outsidePYCanonicalKm2": 0.001455579,
+          "reviewedSouthernMaheRing": {
+            "geometryId": 275,
+            "placeId": 9408,
+            "sourceRingSha256": "a2c3adc70f47847017e1beae3d07d531d13b864fd7cdabe2cef860ac586374f3",
+            "sourceRingValid": true,
+            "bbox": [
+              75.528447,
+              11.6923862,
+              75.5446822,
+              11.7094003
+            ]
+          },
+          "southernRingDifferenceKm2": 0.001455579,
+          "retainedKLSettlementIds": []
+        }
+      ],
+      "localExclusionKm2": 6.614066106,
+      "totalRemovedGateKm2": 500.841819272,
+      "maskRepresentativeIds": [
+        9408,
+        9425
+      ],
+      "retainedRepresentativeChecks": 9500,
+      "coordinateRegressions": 176,
+      "maskInteriorSamples": 28,
+      "nearbyExteriorSamples": 72,
+      "removedRemoteGateControls": 110,
+      "coordinateReportSha256": "b08f1c34c16203b7697f8ba03e12edb15d4e2738dfd75499707672d7430d6d70",
+      "stateGateDifferenceVerified": true,
+      "schemaAndOtherRowsUnchanged": true,
+      "geographicValidatorPassed": true,
+      "gzipRoundTripPassed": true
+    },
+    "AP": {
+      "entry": {
+        "id": "AP",
+        "name": "Andhra Pradesh",
+        "version": 5,
+        "region": "south",
+        "displayOrder": 4,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/AP.db.gz",
+        "sha256": "ffe0796971c47374331780aec2519e558b99dab4507d8f68af19d32c76565568",
+        "compressedBytes": 2970158,
+        "uncompressedBytes": 9535488
+      },
+      "sourceVersion": 4,
+      "sourceSha256": "15329dd60b1f90184f466b3c3d78688fa431036aec98fa61cb86653e23f85aa6",
+      "sourceRecords": 37314,
+      "records": 37309,
+      "changedRecords": 0,
+      "removedRecords": 5,
+      "sourceGeometryRows": 817,
+      "geometryRows": 818,
+      "deletedGeometryIds": [
+        110
+      ],
+      "clippedGeometryIds": {
+        "86": {
+          "placeId": 36613,
+          "newGeometryIds": [
+            86,
+            818,
+            819
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 24.022717427
+        },
+        "270": {
+          "placeId": 36778,
+          "newGeometryIds": [
+            270
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 0.009095519
+        },
+        "272": {
+          "placeId": 36779,
+          "newGeometryIds": [
+            272
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 0.000791889
+        },
+        "806": {
+          "placeId": 37304,
+          "newGeometryIds": [
+            806
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 0.009095519
+        },
+        "808": {
+          "placeId": 37305,
+          "newGeometryIds": [
+            808
+          ],
+          "sourceRingValid": true,
+          "removedAreaKm2": 0.000791889
+        }
+      },
+      "additionalGeometryEvidence": [],
+      "localExclusionKm2": 24.022717427,
+      "totalRemovedGateKm2": 24.022717427,
+      "maskRepresentativeIds": [
+        31860,
+        33563,
+        33564,
+        33565,
+        36628
+      ],
+      "retainedRepresentativeChecks": 37309,
+      "coordinateRegressions": 145,
+      "maskInteriorSamples": 20,
+      "nearbyExteriorSamples": 80,
+      "removedRemoteGateControls": 0,
+      "coordinateReportSha256": "aec60427fb3e644fbf9d22cdaa1f440ae72b241b252eb1d8631baee9512789d0",
+      "stateGateDifferenceVerified": true,
+      "schemaAndOtherRowsUnchanged": true,
+      "geographicValidatorPassed": true,
+      "gzipRoundTripPassed": true
+    }
+  },
+  "deferred": {
+    "TN": [
+      17215,
+      1677,
+      15369
+    ],
+    "PY": [
+      59
+    ],
+    "note": "Kalmandapam TN duplicate removed; its PY copy retained. Conflicting state references, unanchored boundary components, Karaikal slivers, and unrelated border descriptors remain unresolved."
+  },
+  "reviewOnly": true,
+  "releasePublished": false
+}

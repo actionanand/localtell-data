@@ -1827,3 +1827,50 @@ the actual pinned report plan parser and simulated acceptance/rejection
 checks for the new guard passed. Actual ring geometry and full geographic
 QA must still be tested against the WSL source archives. Re-run the same
 staging command; publication is not yet authorized.
+
+
+### 28 December — Puducherry-related four-pack staging passed
+
+WSL output supplied after staging at commit `105eced` confirms all four
+preflights and full candidate validations completed. The as-reported
+candidate QA JSON is preserved at `documentation/reviews/IN-TN-PY-KL-AP-puducherry-candidate-qa.json`.
+Source and candidate manifest SHA-256, respectively:
+
+- `41a51c3dd91a30444393c022cc2d1ea29963a82f69a82011d6715ac31d708b54`
+- `5362340767db470eb725f977629cef12fd9d92b13ebd7f901df46ed829cb9980`
+
+| Pack | Version | Places before → after | Geometry before → after | Retained representative checks | Coordinate regressions | Candidate archive SHA-256 |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| TN | 4 → 5 | 22692 → 22668 | 990 → 992 | 22668 | 198 | `03cfa550b9bf1e7bb3968ae0fd637ba3c9d732ab2fe5bb07c9496acdb37a2beb` |
+| PY | 3 → 4 | 112 → 111 | 59 → 57 | 111 | 140 | `2b79f8c43a2cdd23b8e0725dae643ae0f5b531bea4ed3e3462f93b491886823b` |
+| KL | 4 → 5 | 9503 → 9500 | 387 → 371 | 9500 | 176 | `eb56c6c85e86f3ca03fbfbf59bed9b7d53f78459619115e140f9141c68d58969` |
+| AP | 4 → 5 | 37314 → 37309 | 817 → 818 | 37309 | 145 | `ffe0796971c47374331780aec2519e558b99dab4507d8f68af19d32c76565568` |
+
+The additional KL ring 304 (place 9425) has byte-identical geometry to
+retained PY ring 57 (place 111), SHA-256
+`1d51d317e5f4ca605ea8d2316e250fac3fee18b6393382f6e1df024e98bfc9e8`.
+Its area is 1.680499733 km²; zero area lies outside the retained taluk
+counterpart, and no retained KL settlement representative lies within
+it. There is a 0.001455579 km² discrepancy relative to the PY canonical
+gate, explicitly logged as a source/reference geometry difference;
+the PY gate was not modified to resolve it.
+
+All 69,588 retained representatives, 659 coordinate lookup regressions,
+250 mask-interior points, 450 nearby exterior points, and 110 remote
+KL false-gate controls passed. These are separate QA categories, not
+necessarily distinct coordinates. All four geographic validators, exact
+state gate difference checks, schema/unrelated-row checks, and gzip
+round trips passed. The total 33 place removals and one retained
+hierarchy edit match the approved scope. Source archives and the other
+32 manifest pack entries are unchanged. Deferred boundary disagreements
+are not represented as resolved.
+
+Candidate directory: `$WORK/india-puducherry-candidate`. Before
+publication, verify the exact five candidate asset checksums and
+re-download the live manifest and four source archives; all must match
+the pinned pre-staging baseline. Upload the four archives before the
+manifest, then re-download and compare all five published assets
+byte-for-byte. The release assets are replaced sequentially, not
+atomically; interruption may require restoring the pinned originals.
+This record is staging evidence only. The release is not yet published
+as of this entry.

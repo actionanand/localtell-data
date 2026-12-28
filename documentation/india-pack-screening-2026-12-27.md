@@ -2152,3 +2152,144 @@ and keep v6 as the final consolidated target. If already published,
 verify the live manifest and use a new version for any additional
 changes. This review is the same in either case. Do not assume the
 publication happened just because the candidate exists.
+
+### 28 December — AR v6 published; AR v7 false polygons and duplicate staging
+
+The maintainer's WSL output verifies the live `cell-data-v3` AR v6
+asset and manifest against the staged candidate (archive SHA-256
+`1a317c966d682fc221ba5e7877394c2bf0b11fb9144242ed023e12a7ed843426`,
+manifest SHA-256
+`b65b263f4c655a97a458f30630b13f0b57a3640f19f650a90ee73a4014e4a251`).
+The later read-only review completed successfully. The raw supplied
+evidence is archived unchanged in:
+
+- `documentation/reviews/IN-AR-v6-remaining-geometry-review.json`
+  (SHA-256 `aaf7c288dd4d0f1a37e15d7b87102ac35faa848742c5af86cf04bc23ff93465a`).
+- `documentation/reviews/IN-AR-v6-remaining-osm.json`
+  (SHA-256 `c9f2434fd87db25c8b86ffece0df64d71c03d9685fc9323dd2318b7a2bc9e4fa`).
+  Overpass GET; OSM base timestamp 2026-12-28T04:18:05Z;
+  report retrieved 2026-12-28T04:19:33.913800Z.
+
+All six reviewed descriptor ways are explicitly **open** and have
+matching name, administrative boundary and level-6 tags. Their stored
+area rings are artificially closed. Every stored vertex (excluding
+the artificial closing vertex) occurs in order in the corresponding
+complete OSM line, with the same two endpoints. Three source lines have
+additional intermediate vertices, so exact vertex count equality is
+not needed and would reject valid source identity evidence.
+
+| Place ID | Geometry ID | OSM way ID | Source vertices | Stored open vertices |
+| ---: | ---: | ---: | ---: | ---: |
+| 2190 | 9 | 727077467 | 16 | 13 |
+| 2191 | 10 | 727077475 | 9 | 8 |
+| 2192 | 11 | 727077476 | 10 | 10 |
+| 2193 | 12 | 727077480 | 11 | 8 |
+| 2194 | 13 | 727464319 | 3 | 3 |
+| 2195 | 14 | 727464320 | 8 | 8 |
+
+Geometry 9 and 10 are invalid. The other four are structurally valid
+but semantically false areas. None is named as the district or
+subdistrict of any other place. All four valid forced rings have
+zero area outside the union of genuine stored Tawang circles. Remove
+these six descriptor place/geometry/RTree rows only; do not repair
+them into invented polygons. This resolves all seven **stored**
+subdistrict-overlap flags. Preserve all ten genuine circle rows and
+every retained geometry, including the state and district gate.
+
+Old Dongrong, Tirap: IDs 2136 and 2137 are identical in every logical
+place field other than ID. Neither owns geometry. The raw OSM response
+also contains two distinct nodes with identical tags and location
+(13851579829 and 13851609675). Preserve lower ID 2136 and remove
+redundant ID 2137 locally only. Never deduplicate names alone.
+
+#### Newly identified external hierarchy discrepancies — not a polygon fix
+
+The above removes false overlap flags, but a stored-polygon agreement
+does not establish official current jurisdiction. Independent review
+of the official Tawang 2011 village directory and PCA TV (not CD
+block assignments) shows the following historical discrepancies:
+
+| ID | Local name | Stored circle after excluding false rings | 2011 official village name and code | 2011 circle |
+| ---: | --- | --- | --- | --- |
+| 43 | Gispu | Zemithang | Gispu 261415 | Lumla (01557) |
+| 1676 | Muktur | Lumla | Muktur 261443 | Dudunghar (01558) |
+| 1677 | Chelengdung | Lumla | Chellengdung 261428 | Dudunghar (01558) |
+| 1678 | Pamdung | Lumla | Pamdung 261432 | Dudunghar (01558) |
+| 1687 | Tseretse | Kitpi | Surbu/Tseretse 261580 | Lhou (01562) |
+| 1986 | User | Lumla | Yuser 261423 | Dudunghar (01558) |
+| 1987 | Marmey | Lumla | Marmay 261422 | Dudunghar (01558) |
+
+Sources accessed 28 December 2026:
+
+- Office of Registrar General & Census Commissioner, India: Tawang
+  PCA TV, 2011, https://censusindia.gov.in/nada/index.php/catalog/6436
+  (village/subdistrict codes). Circle code mapping:
+  https://censusindia.gov.in/nada/index.php/catalog/42091 .
+- Tawang District Census Handbook Part A:
+  https://censusindia.gov.in/nada/index.php/catalog/182/download/378/DH_2011_1201_PART_A_DCHB_TAWANG.pdf
+  (Dudunghar map and village list PDF pages 97–99; Lumla list page 121;
+  Lhou list page 137). Older Census cross-check only, not a substitute
+  for current surveyed boundaries.
+- Tawang district disaster management plan,
+  https://sdma-arunachal.in/storage/2020/10/DDMP-TAWANG.pdf
+  (printed pp.162–163, village lists under Lumla and Dudunghar) provides
+  corroboration for Gispu, Muktur, Chellengdung, Yuser and Marmey.
+- Arunachal Pradesh Planning Department VVP 2024 list,
+  https://www.arunachalplan.gov.in/wp-content/uploads/2024/06/list-of-identified-villagescovered-under-VVP.pdf
+  (PDF p.7, Pamdung code 261432, combined Zemithang-Dudunghar **block**).
+  This is not evidence of a precise circle boundary.
+- Current district directory https://tawang.nic.in/directory/ confirms
+  distinct circle identities; current village/panchayat lists
+  https://tawang.nic.in/village-panchayats/ group villages and may
+  aggregate circles, so do not treat the latter as a precise circle
+  boundary file.
+
+'User' is a legitimate local place name (Yuser in the 2011 Census),
+not a placeholder. Retain it; spelling variants alone are not corrupt
+names. Current official membership and geometry need reconciliation;
+these seven are a targeted evidence queue and not proof that exact
+present-day boundaries are known. The candidate exports all stored
+Tawang settlement rows and their surviving circle matches to
+`tawang-circle-reference-review.json` for this limited review. Do not
+redraw circle polygons from named village points or blindly relabel
+only the seven records while leaving their polygons inconsistent.
+
+#### Stage AR v7 (local only)
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+python3 scripts/stage_ar_remaining_geometry.py \
+  --candidate-dir "$WORK/ar-census-final-v6" \
+  --review-report "$WORK/ar-remaining-review/ar-remaining-geometry-review.json" \
+  --osm-response "$WORK/ar-remaining-review/ar-remaining-osm.json" \
+  --output-dir "$WORK/ar-final-v7"
+```
+
+The stager pins the v6 manifest/archive and both exact reports.
+It verifies the ordered open source way match, actual full place
+rows, exact stored geometry and ownership, prior 14 names, and the
+duplicate identities. It deletes only the seven reviewed place rows
+and six geometry/RTree rows; increments pack version to 7. It
+compares every retained logical row and geometry and RTree entry.
+The RTree's internal shadow storage may change due to deletion, but
+its logical entries must be identical apart from the six removals.
+It validates geometry topology of every retained ring and reruns
+all settlement containment checks, requiring exactly the seven
+old overlap flags to disappear with no new overlaps or coincident
+settlement groups. It compares lookup winners at all 2,786 original
+representative coordinates, and 19 raw target/control lookups, including
+outside-pack controls. Schema validator and gzip roundtrip must pass.
+Only AR's manifest entry and generation timestamp change.
+
+Expected: 2,779 places (all retained rows identical); 374 geometries
+and 374 RTree entries; 0 invalid polygon rows, 0 stored subdistrict
+overlaps, 0 coincident settlement groups; all fourteen previous name
+corrections retained. No change to the other 35 packs. Separate
+historical hierarchy discrepancy review remains open; this does not
+claim full current official-circle conformance. Do not publish the
+candidate solely on this evidence.
+
+Python syntax and the exact evidence-only verifier (including all
+six ordered source sequences and rejection of mismatched/closed
+sequences) passed locally. Full SQLite/geometry and lookup checks
+must be run in WSL against the pinned source.

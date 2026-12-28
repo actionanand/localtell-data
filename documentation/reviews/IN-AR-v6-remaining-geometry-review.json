@@ -1,0 +1,1219 @@
+{
+  "packId": "AR",
+  "sourceVersion": 6,
+  "sourceSha256": "1a317c966d682fc221ba5e7877394c2bf0b11fb9144242ed023e12a7ed843426",
+  "sourceManifestSha256": "b65b263f4c655a97a458f30630b13f0b57a3640f19f650a90ee73a4014e4a251",
+  "priorityEvidenceSha256": "ad3ef8dbe423a7965ee6b24fb3b17f5fed20c7c335e09c5d77ef43afb4a1cc46",
+  "screeningSummarySha256": "c179d8490d290b015ae3cb2e06571cdc3b5950d7371d400e47a64ccc0076e719",
+  "osmResponseSha256": "c9f2434fd87db25c8b86ffece0df64d71c03d9685fc9323dd2318b7a2bc9e4fa",
+  "osmBaseTimestamp": "2026-12-28T04:18:05Z",
+  "retrievedUtc": "2026-12-28T04:19:33.913800+00:00",
+  "officialReferences": [
+    "https://tawang.nic.in/about-district/",
+    "https://tawang.nic.in/directory/",
+    "https://tawang.nic.in/subdivision-blocks/",
+    "https://tawang.nic.in/tawang-district-map/"
+  ],
+  "osmSource": "https://overpass-api.de/api/interpreter",
+  "invalidPolygonFindings": [
+    {
+      "geometryId": 9,
+      "placeId": 2190,
+      "reason": "Self-intersection[91.9349427366519 27.5736245919446]"
+    },
+    {
+      "geometryId": 10,
+      "placeId": 2191,
+      "reason": "Self-intersection[91.7598297448328 27.5223902716062]"
+    }
+  ],
+  "descriptors": [
+    {
+      "record": {
+        "id": 2190,
+        "name": "Lhou-Kitpi circle boundary",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Lhou Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.604081575305447,
+        "longitude": 91.91938645080273
+      },
+      "geometryId": 9,
+      "storedRing": "27.5589794,91.9411683;27.5710202,91.9367480;27.5731316,91.9354177;27.5825082,91.9263840;27.5858555,91.9236803;27.5895071,91.9212341;27.6045490,91.9155049;27.6104815,91.9139814;27.6191975,91.9134191;27.6284206,91.9079113;27.6363100,91.9073439;27.6430099,91.9046687;27.6474914,91.9035425;27.5589794,91.9411683",
+      "storedRingSha256": "144201708d17b75db6c1f586b2a7c577774ae9145f142dd74f4830026e40725e",
+      "polygonValid": false,
+      "validityReason": "Self-intersection[91.9349427366519 27.5736245919446]",
+      "storedRingVertexCount": 14,
+      "otherHierarchyAssignments": {
+        "district": [],
+        "sub_district": []
+      },
+      "containedSettlementIds": [],
+      "validPolygonAreaSqDegrees": null,
+      "validPolygonOutsideGenuineCirclesSqDegrees": null,
+      "osmExactNameWays": [
+        {
+          "osmId": 727077467,
+          "tags": {
+            "admin_level": "6",
+            "boundary": "administrative",
+            "name": "Lhou-Kitpi circle boundary"
+          },
+          "nodeCount": 16,
+          "completeGeometry": true,
+          "isClosedWay": false,
+          "sourceSequenceMatchesForcedStoredRing": false
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2191,
+        "name": "Lumla-Bongkha Circle Boundary",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Bongkhar Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.51993435,
+        "longitude": 91.75420059999999
+      },
+      "geometryId": 10,
+      "storedRing": "27.5410012,91.8024873;27.5281769,91.7792701;27.5185862,91.7650652;27.5260076,91.7548513;27.5304602,91.7476415;27.5215929,91.7351532;27.5111642,91.7196178;27.4988675,91.7059139;27.5410012,91.8024873",
+      "storedRingSha256": "c06d1e558f87a6c0fa941756c353f87f6564b8e0e88928b5f90c01edebb3a5f2",
+      "polygonValid": false,
+      "validityReason": "Self-intersection[91.7598297448328 27.5223902716062]",
+      "storedRingVertexCount": 9,
+      "otherHierarchyAssignments": {
+        "district": [],
+        "sub_district": []
+      },
+      "containedSettlementIds": [],
+      "validPolygonAreaSqDegrees": null,
+      "validPolygonOutsideGenuineCirclesSqDegrees": null,
+      "osmExactNameWays": [
+        {
+          "osmId": 727077475,
+          "tags": {
+            "admin_level": "6",
+            "boundary": "administrative",
+            "name": "Lumla-Bongkha Circle Boundary",
+            "name:en": "Lumla-Bongkha Circle Boundary"
+          },
+          "nodeCount": 9,
+          "completeGeometry": true,
+          "isClosedWay": false,
+          "sourceSequenceMatchesForcedStoredRing": false
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2192,
+        "name": "Lumla-Zemithang Circle Boundary",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.586298287689107,
+        "longitude": 91.70909589656593
+      },
+      "geometryId": 11,
+      "storedRing": "27.5903818,91.6709947;27.5849427,91.6737413;27.5758895,91.6767883;27.5693845,91.6797494;27.5753950,91.6862297;27.5828506,91.6956281;27.5838016,91.6974735;27.5838396,91.7113351;27.5833832,91.7468690;27.5938430,91.7576837;27.5903818,91.6709947",
+      "storedRingSha256": "5356167640019a27085b48b91c987f906a496c2badee99b851bf4c514b40bdb3",
+      "polygonValid": true,
+      "validityReason": "Valid Geometry",
+      "storedRingVertexCount": 11,
+      "otherHierarchyAssignments": {
+        "district": [],
+        "sub_district": []
+      },
+      "containedSettlementIds": [
+        43
+      ],
+      "validPolygonAreaSqDegrees": 0.0008264895769749183,
+      "validPolygonOutsideGenuineCirclesSqDegrees": 0.0,
+      "osmExactNameWays": [
+        {
+          "osmId": 727077476,
+          "tags": {
+            "admin_level": "6",
+            "boundary": "administrative",
+            "name": "Lumla-Zemithang Circle Boundary",
+            "name:en": "Lumla-Zemithang Circle Boundary"
+          },
+          "nodeCount": 10,
+          "completeGeometry": true,
+          "isClosedWay": false,
+          "sourceSequenceMatchesForcedStoredRing": true
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2193,
+        "name": "Lumla-Dudunghar Circle Boundary",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.547575542972325,
+        "longitude": 91.66120869943619
+      },
+      "geometryId": 12,
+      "storedRing": "27.5903818,91.6709947;27.5869206,91.6673040;27.5596452,91.6401386;27.5530631,91.6425418;27.5309930,91.6522836;27.5107075,91.6654157;27.4971563,91.6720676;27.4929568,91.6737457;27.5903818,91.6709947",
+      "storedRingSha256": "cf60f8ce183f4a3d6b825e835418e14a3b8ad2cfe9230edc0803aa8b5484230f",
+      "polygonValid": true,
+      "validityReason": "Valid Geometry",
+      "storedRingVertexCount": 9,
+      "otherHierarchyAssignments": {
+        "district": [],
+        "sub_district": []
+      },
+      "containedSettlementIds": [
+        1676,
+        1677,
+        1678,
+        1986,
+        1987
+      ],
+      "validPolygonAreaSqDegrees": 0.0015960507988394647,
+      "validPolygonOutsideGenuineCirclesSqDegrees": 0.0,
+      "osmExactNameWays": [
+        {
+          "osmId": 727077480,
+          "tags": {
+            "admin_level": "6",
+            "boundary": "administrative",
+            "name": "Lumla-Dudunghar Circle Boundary",
+            "name:en": "Lumla-Dudunghar Circle Boundary"
+          },
+          "nodeCount": 11,
+          "completeGeometry": true,
+          "isClosedWay": false,
+          "sourceSequenceMatchesForcedStoredRing": false
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2194,
+        "name": "Lhou-Tawang circle boundary",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.648323548229467,
+        "longitude": 91.91939790467616
+      },
+      "geometryId": 13,
+      "storedRing": "27.6498143,91.9383565;27.6476647,91.9162939;27.6474914,91.9035425;27.6498143,91.9383565",
+      "storedRingSha256": "82c0cdd7f1f0b438fd99931d1e8b48112e68cd8fa517b8fe3d7c6893aa2d5479",
+      "polygonValid": true,
+      "validityReason": "Valid Geometry",
+      "storedRingVertexCount": 4,
+      "otherHierarchyAssignments": {
+        "district": [],
+        "sub_district": []
+      },
+      "containedSettlementIds": [],
+      "validPolygonAreaSqDegrees": 1.1793480429992352e-05,
+      "validPolygonOutsideGenuineCirclesSqDegrees": 0.0,
+      "osmExactNameWays": [
+        {
+          "osmId": 727464319,
+          "tags": {
+            "admin_level": "6",
+            "boundary": "administrative",
+            "name": "Lhou-Tawang circle boundary"
+          },
+          "nodeCount": 3,
+          "completeGeometry": true,
+          "isClosedWay": false,
+          "sourceSequenceMatchesForcedStoredRing": true
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2195,
+        "name": "Kitpi-Tawang Circle Boundary",
+        "place_type": "administrative_boundary",
+        "admin_level": "6",
+        "sub_district": "Kitpi Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.623212088777922,
+        "longitude": 91.88581554851149
+      },
+      "geometryId": 14,
+      "storedRing": "27.5644887,91.8941778;27.5833072,91.8942831;27.5931204,91.8920515;27.6075725,91.8808935;27.6127443,91.8724821;27.6218705,91.8682764;27.6406718,91.8601440;27.6474914,91.9035425;27.5644887,91.8941778",
+      "storedRingSha256": "86b4dc547bdc60c491f354bb447381edd5691aa88e7b5859cf9e97d98488ef04",
+      "polygonValid": true,
+      "validityReason": "Valid Geometry",
+      "storedRingVertexCount": 9,
+      "otherHierarchyAssignments": {
+        "district": [],
+        "sub_district": []
+      },
+      "containedSettlementIds": [
+        1687
+      ],
+      "validPolygonAreaSqDegrees": 0.001464122547119933,
+      "validPolygonOutsideGenuineCirclesSqDegrees": 0.0,
+      "osmExactNameWays": [
+        {
+          "osmId": 727464320,
+          "tags": {
+            "admin_level": "6",
+            "boundary": "administrative",
+            "name": "Kitpi-Tawang Circle Boundary",
+            "name:en": "Kitpi-Tawang Circle Boundary"
+          },
+          "nodeCount": 8,
+          "completeGeometry": true,
+          "isClosedWay": false,
+          "sourceSequenceMatchesForcedStoredRing": true
+        }
+      ]
+    }
+  ],
+  "genuineTawangCircleRecords": [
+    {
+      "id": 2370,
+      "name": "Mukto Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Mukto Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.512315999279576,
+      "longitude": 91.90197326549556
+    },
+    {
+      "id": 2371,
+      "name": "Jang ADC",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Jang ADC",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.52018498579922,
+      "longitude": 92.0184323293263
+    },
+    {
+      "id": 2372,
+      "name": "Thingbu Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Thingbu Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.70640008757337,
+      "longitude": 92.17295962959517
+    },
+    {
+      "id": 2373,
+      "name": "Lhou Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Lhou Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.602703320156238,
+      "longitude": 91.94002814516631
+    },
+    {
+      "id": 2374,
+      "name": "Kitpi Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Kitpi Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.600982346493094,
+      "longitude": 91.9010423083418
+    },
+    {
+      "id": 2375,
+      "name": "Tawang Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.630584106242864,
+      "longitude": 91.84709418066868
+    },
+    {
+      "id": 2376,
+      "name": "Bongkhar Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Bongkhar Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.49848534590803,
+      "longitude": 91.77537847281049
+    },
+    {
+      "id": 2377,
+      "name": "Lumla Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Lumla Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.54726185786361,
+      "longitude": 91.7154074549394
+    },
+    {
+      "id": 2378,
+      "name": "Dudunghar Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Dudunghar Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.572245935953333,
+      "longitude": 91.61850048227244
+    },
+    {
+      "id": 2379,
+      "name": "Zemithang Circle",
+      "place_type": "administrative_boundary",
+      "admin_level": "6",
+      "sub_district": "Zemithang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.703712231640097,
+      "longitude": 91.71455600092658
+    }
+  ],
+  "overlappingSettlementRecords": [
+    {
+      "record": {
+        "id": 43,
+        "name": "Gispu",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5798,
+        "longitude": 91.68915
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2192,
+          "name": "Lumla-Zemithang Circle Boundary",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Zemithang Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.586298287689107,
+          "longitude": 91.70909589656593
+        },
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2379,
+          "name": "Zemithang Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Zemithang Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.703712231640097,
+          "longitude": 91.71455600092658
+        }
+      ],
+      "withoutDescriptors": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2379,
+          "name": "Zemithang Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Zemithang Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.703712231640097,
+          "longitude": 91.71455600092658
+        }
+      ],
+      "remainingSubDistrictIds": [
+        2379
+      ],
+      "storedSubDistrictStillCorroborated": true
+    },
+    {
+      "record": {
+        "id": 1676,
+        "name": "Muktur",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5800562,
+        "longitude": 91.6627629
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2193,
+          "name": "Lumla-Dudunghar Circle Boundary",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.547575542972325,
+          "longitude": 91.66120869943619
+        },
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "withoutDescriptors": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "remainingSubDistrictIds": [
+        2377
+      ],
+      "storedSubDistrictStillCorroborated": true
+    },
+    {
+      "record": {
+        "id": 1677,
+        "name": "Chelengdung",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5402668,
+        "longitude": 91.6598059
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2193,
+          "name": "Lumla-Dudunghar Circle Boundary",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.547575542972325,
+          "longitude": 91.66120869943619
+        },
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "withoutDescriptors": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "remainingSubDistrictIds": [
+        2377
+      ],
+      "storedSubDistrictStillCorroborated": true
+    },
+    {
+      "record": {
+        "id": 1678,
+        "name": "Pamdung",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5346077,
+        "longitude": 91.6595459
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2193,
+          "name": "Lumla-Dudunghar Circle Boundary",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.547575542972325,
+          "longitude": 91.66120869943619
+        },
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "withoutDescriptors": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "remainingSubDistrictIds": [
+        2377
+      ],
+      "storedSubDistrictStillCorroborated": true
+    },
+    {
+      "record": {
+        "id": 1687,
+        "name": "Tseretse",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kitpi Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5930753,
+        "longitude": 91.8967033
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2195,
+          "name": "Kitpi-Tawang Circle Boundary",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Kitpi Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.623212088777922,
+          "longitude": 91.88581554851149
+        },
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2374,
+          "name": "Kitpi Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Kitpi Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.600982346493094,
+          "longitude": 91.9010423083418
+        }
+      ],
+      "withoutDescriptors": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2374,
+          "name": "Kitpi Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Kitpi Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.600982346493094,
+          "longitude": 91.9010423083418
+        }
+      ],
+      "remainingSubDistrictIds": [
+        2374
+      ],
+      "storedSubDistrictStillCorroborated": true
+    },
+    {
+      "record": {
+        "id": 1986,
+        "name": "User",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5441215,
+        "longitude": 91.6573264
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2193,
+          "name": "Lumla-Dudunghar Circle Boundary",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.547575542972325,
+          "longitude": 91.66120869943619
+        },
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "withoutDescriptors": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "remainingSubDistrictIds": [
+        2377
+      ],
+      "storedSubDistrictStillCorroborated": true
+    },
+    {
+      "record": {
+        "id": 1987,
+        "name": "Marmey",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5382332,
+        "longitude": 91.6496721
+      },
+      "containingAdministrativePolygons": [
+        {
+          "id": 2193,
+          "name": "Lumla-Dudunghar Circle Boundary",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.547575542972325,
+          "longitude": 91.66120869943619
+        },
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "withoutDescriptors": [
+        {
+          "id": 2344,
+          "name": "Arunachal Pradesh",
+          "place_type": "administrative_boundary",
+          "admin_level": "4",
+          "sub_district": "Bagra Circle",
+          "district": "West Siang",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 28.039572935775592,
+          "longitude": 94.70171624854567
+        },
+        {
+          "id": 2358,
+          "name": "Tawang district",
+          "place_type": "administrative_boundary",
+          "admin_level": "5",
+          "sub_district": "Thingbu Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.659806937052565,
+          "longitude": 91.97551426802146
+        },
+        {
+          "id": 2377,
+          "name": "Lumla Circle",
+          "place_type": "administrative_boundary",
+          "admin_level": "6",
+          "sub_district": "Lumla Circle",
+          "district": "Tawang district",
+          "state": "Arunachal Pradesh",
+          "state_code": "IN-AR",
+          "latitude": 27.54726185786361,
+          "longitude": 91.7154074549394
+        }
+      ],
+      "remainingSubDistrictIds": [
+        2377
+      ],
+      "storedSubDistrictStillCorroborated": true
+    }
+  ],
+  "residualHierarchyIdsWithoutDescriptors": [],
+  "coincidentPair": [
+    {
+      "record": {
+        "id": 2136,
+        "name": "Old Dongrong",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Soha Circle",
+        "district": "Tirap",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.1874686,
+        "longitude": 95.6187865
+      },
+      "geometryIds": [],
+      "geometryEvidence": []
+    },
+    {
+      "record": {
+        "id": 2137,
+        "name": "Old Dongrong",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Soha Circle",
+        "district": "Tirap",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.1874686,
+        "longitude": 95.6187865
+      },
+      "geometryIds": [],
+      "geometryEvidence": []
+    }
+  ],
+  "pairLogicalFieldsIdenticalExceptId": true,
+  "pairOsmSourceObjects": [
+    {
+      "type": "node",
+      "id": 13851579829,
+      "lat": 27.1874686,
+      "lon": 95.6187865,
+      "tags": {
+        "name": "Old Dongrong",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13851609675,
+      "lat": 27.1874686,
+      "lon": 95.6187865,
+      "tags": {
+        "name": "Old Dongrong",
+        "place": "village"
+      }
+    }
+  ],
+  "reviewOnly": true,
+  "databaseModified": false,
+  "releasePublished": false
+}

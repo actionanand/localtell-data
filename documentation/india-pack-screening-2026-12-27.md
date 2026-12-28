@@ -1217,3 +1217,199 @@ settlement polygon priority and outside-pack rejection.
 Python compilation passed. Pull the fix, run that regression,
 and retry the unchanged neighbour-review command above.
 The full geographic review remains pending on WSL.
+
+
+### Neighbour-pack review completed (28 December 2026)
+
+The fixed repeated-lookup regression and all three WSL groups
+completed successfully. The uploaded report
+`india-neighbor-pack-review.json` is pinned by SHA-256
+`45f0d7ef992b1703ae1c05f23a5fb08ad60dd7d9db60a15661fdec900134046a`.
+It refers to the original nationwide archive manifest, current
+post-AS/CG/GJ/OD manifest, prior cross-state evidence, and SOI
+hashes documented above.
+
+| Reviewed source pack | Selected administrative objects | Reviewed representatives | Outside home SOI | State-gate disagreements |
+| --- | ---: | ---: | ---: | ---: |
+| MH | 3 | 14 | 2 | 2 |
+| KA | 1 | 2 | 0 | 0 |
+| RJ | 3 | 55 | 3 | 3 |
+| TN | 25 | 56 | 22 | 22 |
+
+Every reviewed representative exists; two TN administrative
+points depend solely on noncanonical level-4 gates.
+
+**Exact duplicate settlement identities** (same name, type and
+coordinate, not just nearest-place candidates):
+- MH 2084 Chondi Mukheda = KA 6626; KA already has its
+  Bidar/Aurad hierarchy and resolves the exact coordinate.
+  Preserve the Karnataka settlement. The current stored
+  Maharashtra canonical gate incorrectly accepts it; both packs
+  presently claim it. The border descriptor in MH 33834
+  (geometry 61) is duplicated in KA 25228 (geometry 32).
+- RJ 3916 Cheeta Dungra = HR 1736; HR already stores and
+  resolves it under Rewari. The corresponding RJ Rewari
+  district 36428 (geometries 130, 131) and sub-district
+  36712 (446, 447) are imported administrative objects.
+  Remove the duplicate from Rajasthan only after the
+  local gate is corrected. HR remains unchanged.
+- All 15 TN settlement representatives assigned Puducherry
+  have exact PY counterparts:
+
+| TN ID | PY ID | Name |
+| ---: | ---: | --- |
+| 958 | 3 | Sanjeevi Nagar |
+| 959 | 4 | Alankuppam |
+| 960 | 5 | Rayapettai |
+| 1669 | 9 | Annainagar |
+| 1741 | 10 | Madhagadipet |
+| 7239 | 43 | Nettapakkam (village) |
+| 9704 | 46 | Manalipet |
+| 17092 | 50 | Thirubuvanai |
+| 17093 | 51 | Kalitheerthalkuppam |
+| 17094 | 52 | Thirukkanur |
+| 17213 | 57 | Maducarai |
+| 17214 | 58 | Kariamanikkam |
+| 17215 | 59 | Kalmandapam |
+| 17230 | 65 | Mannadipet |
+| 22234 | 99 | Nettapakkam (town) |
+
+Fourteen of these are in SOI Puducherry, while Kalmandapam
+is in SOI Tamil Nadu but is independently listed by the
+Puducherry electoral authority (previously documented).
+All 15 are already covered by the stored PY canonical gate.
+The two distinct Nettapakkam settlement types and coordinates
+must not be merged. Preserve both PY records.
+
+### Local MH / KA / RJ candidate staging (review only)
+
+MH Seoni 34161 (ring 432) and Kurai Tahsil 34207 (ring 525)
+have zero exact district/subdistrict assignments; their ten
+contained settlements all retain Nagpur/Ramtek. The reviewed
+official sources above corroborate the distinction. Remove
+only those two imported objects. The KA duplicate descriptor
+25228 has no assigned district fields; remove it while
+preserving its settlement, state and correct local hierarchy.
+RJ Shivpuri 36455 (geometry 163) has 51 retained settlement
+assignments corrected to Baran (Shahbad Tehsil preserved),
+plus its own row to remove. All 51 match both RJ state
+references and the stored Baran/Shahbad hierarchy.
+
+The remaining two confirmed duplicate villages require a
+local state-gate correction, not a name substitution.
+The report shows MH 33834's 6.891603108 km² footprint is
+covered by the stored MH gate, while 5.96504237 km² is in
+SOI Karnataka. RJ 36428 has 3.799186144 km² of overlap
+with the stored RJ gate; the intersection of that overlap
+and SOI Haryana is about 3.725 km². These reference
+datasets disagree in small adjacent portions. Do not simply
+subtract the entire stored neighbouring district or replace
+a state's boundaries wholesale.
+
+The proposed conservative mask is the selected footprint
+intersected with both stored canonical state gates and the
+SOI neighbour reference, excluding SOI home territory.
+Use only the connected polygon component containing the
+confirmed duplicate point, with upper area limits 5.966 km²
+(MH), 3.726 km² (RJ); all reported outside-home representatives
+must be inside that component, and **no retained representative
+may be inside it**. The exact selected size and ring owners
+must be verified against source geometry at staging. It is a
+locally corroborated exclusion proposal, not a surveyed
+legal boundary. Residual reference disagreements outside
+this component remain beyond this correction's scope.
+
+Stage only MH, KA and RJ v5, preserving the other 33
+manifest entries. Source archive and report hashes are
+pinned. Exact duplicate settlement geometry must already
+exist byte-for-byte in the proper neighbour if the duplicate
+owns a ring; otherwise stop. Only previously identified
+retained home administrative owners may be clipped
+(MH canonical 34160, Latur 34185, Udgir 34455; RJ
+canonical 36427, Kotputli-Behror 36792, Neemrana 36707).
+Any unexpected overlapping geometry, settlement polygon,
+retained point, or fully excluded retained ring aborts
+the candidate. Do not alter HR or the KA state gate.
+KA's reciprocal small overlap in SOI MH and other
+non-reviewed borders are deferred, not asserted fixed.
+
+RJ state ring 128 is flagged invalid in the original screening.
+Rather than applying a generic statewide MakeValid replacement,
+the staging script nodes invalid ring linework, polygonizes
+the faces and retains faces with original app even-odd
+containment (sample representative point of each face).
+Only rings intersecting the approved mask are re-encoded;
+all retained other rings remain byte-for-byte identical.
+Reuse the earlier WB hole-free splitting procedure, index
+each resulting ring, and verify symmetric difference to the
+expected parity-model geometry with the same fixed tolerance.
+Check all retained representative points using that parity
+model and the app's boundary convention, actual raw-ring
+state gates for the excluded point and local interior/exterior
+grid, and actual targeted/control coordinate lookup displays.
+Raw-ring comparisons at all local samples and 83 selected
+record/control lookups must pass. This is a local diagnostic
+equivalence proof with numerical tolerance, not a surveyed
+boundary or an exhaustive all-coordinate lookup test.
+
+Expected place counts: MH 34,577 → 34,573; KA 25,632 → 25,631;
+RJ 36,808 → 36,804. 51 changed retained district rows,
+seven removed invalid/imported administrative objects,
+two duplicate settlement rows removed only from wrong
+packs (same identities retained in KA/HR). Actual clipping
+and geometry/RTree counts depend on the verified ring splits.
+All other retained logical place values and coordinates are
+preserved. One combined v5 candidate manifest is produced
+only if every gate passes.
+
+Run in WSL:
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+export BASE="$WORK/published"
+export SOI="$HOME/sikkim-name-review.IS2c4c/soi-states.geojsonl"
+git pull --ff-only && \
+python3 scripts/stage_india_local_border_corrections.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WORK/india-district-v5/manifest.json" \
+  --neighbor-report "$WORK/india-neighbor-pack-review.json" \
+  --soi-states "$SOI" \
+  --output-dir "$WORK/india-local-border-v5"
+```
+
+Python compilation and exact report-derived identity,
+hierarchy and removal-plan validation passed. Actual Shapely
+geometry and full source SQLite staging remain pending on WSL.
+The output includes per-pack changes, coordinate checks,
+local exclusion GeoJSON and hashes, candidate archives and
+combined manifest. The script fails closed and never changes
+the inputs, live release, or Android app; do not publish
+until the resulting QA is reviewed.
+
+### TN / PY / KL deferred for a separate precise local review
+
+The issue is not limited to the 15 duplicate settlement rows.
+TN's imported Puducherry district object 22395 includes
+341.040451908 km² of target area, with 84.5828 km² of its
+stored TN canonical overlap in SOI Puducherry, and several
+distinct enclaves. PY also accepts some SOI TN points.
+TN's canonical state must therefore be evaluated by local
+component, rather than subtracting the whole PY state
+or replacing all TN boundaries. Preserve legitimate
+Cuddalore/Viluppuram territory; TN 22598 Cuddalore sub-district
+currently has incorrect Puducherry district assignment.
+PY 112 Cuddalore level-6 object shares the TN representative
+coordinate and must also be examined.
+
+Crucially, the KL comparison shows that inherited level-4
+Puducherry object 9408 accepts Puducherry town-region
+representatives far from Kerala, giving an unrelated Kerala
+fallback (Chinnar, Idukki). Earlier priority evidence
+records zero contained KL settlement representatives, but
+the lookup gate still falsely accepts arbitrary coordinates.
+Review KL's other noncanonical state objects including Mahe,
+the PY and KL canonical gates near Mahe, and the PY/AP
+interaction at Yanam where implicated. No TN, PY, KL or AP
+asset is changed by this batch. Resolve these exact
+geographic defects separately; do not remove genuine Indian
+settlement names or make a global boundary replacement.

@@ -1,0 +1,499 @@
+{
+  "source": "https://overpass-api.de/api/interpreter",
+  "sha256": "022ddc0fc65b5a421ccfb77e0cfa4fd5c6d6a7541ec5a66a33b456b73a365917",
+  "osmBaseTimestamp": "2026-12-28T04:38:21Z",
+  "records": [
+    {
+      "record": {
+        "id": 56,
+        "name": "BR1",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Thingbu Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.6416,
+        "longitude": 92.07779
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 342098244,
+          "lat": 27.6416,
+          "lon": 92.07779,
+          "tags": {
+            "name": "BR1",
+            "place": "locality"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 59,
+        "name": "Trailhead",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Thingbu Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.59079,
+        "longitude": 91.9899
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 342098286,
+          "lat": 27.59079,
+          "lon": 91.9899,
+          "tags": {
+            "name": "Trailhead",
+            "place": "locality"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2105,
+        "name": "Redeng",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.785127,
+        "longitude": 91.7097941
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13363738087,
+          "lat": 27.785127,
+          "lon": 91.7097941,
+          "tags": {
+            "name": "Redeng",
+            "name:zh": "惹登",
+            "place": "locality"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2106,
+        "name": "Kangmujuece",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.6995459,
+        "longitude": 91.7636012
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13363738088,
+          "lat": 27.6995459,
+          "lon": 91.7636012,
+          "tags": {
+            "name": "Kangmujuece",
+            "name:zh": "康姆决策",
+            "place": "locality"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2107,
+        "name": "Bulaisen",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.7447203,
+        "longitude": 91.6940265
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13417214332,
+          "lat": 27.7447203,
+          "lon": 91.6940265,
+          "tags": {
+            "name": "Bulaisen",
+            "name:zh": "布莱森",
+            "place": "hamlet"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2108,
+        "name": "Jieluduisong",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.6937312,
+        "longitude": 91.6641214
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13417214333,
+          "lat": 27.6937312,
+          "lon": 91.6641214,
+          "tags": {
+            "name": "Jieluduisong",
+            "name:zh": "节路堆松",
+            "place": "locality"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2109,
+        "name": "Saierdinggong",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.7452605,
+        "longitude": 91.726721
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13417214334,
+          "lat": 27.7452605,
+          "lon": 91.726721,
+          "tags": {
+            "name": "Saierdinggong",
+            "name:zh": "赛尔顶贡",
+            "place": "locality"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2110,
+        "name": "Dangleng",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.686519,
+        "longitude": 91.7004662
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13417214335,
+          "lat": 27.686519,
+          "lon": 91.7004662,
+          "tags": {
+            "name": "Dangleng",
+            "name:zh": "当冷",
+            "place": "locality"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2111,
+        "name": "Duola",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.6806026,
+        "longitude": 91.7051828
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13417214336,
+          "lat": 27.6806026,
+          "lon": 91.7051828,
+          "tags": {
+            "name": "Duola",
+            "name:zh": "多拉",
+            "place": "hamlet"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2112,
+        "name": "Beghar",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5889112,
+        "longitude": 91.8791928
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13449278989,
+          "lat": 27.5889112,
+          "lon": 91.8791928,
+          "tags": {
+            "name": "Beghar",
+            "name:zh": "柏嘎",
+            "place": "hamlet"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2113,
+        "name": "Bangde",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5840299,
+        "longitude": 91.8834414
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13449278990,
+          "lat": 27.5840299,
+          "lon": 91.8834414,
+          "tags": {
+            "name": "Bangde",
+            "name:zh": "邦德",
+            "place": "hamlet"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2114,
+        "name": "Geibi",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.579271,
+        "longitude": 91.8861143
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13449278992,
+          "lat": 27.579271,
+          "lon": 91.8861143,
+          "tags": {
+            "name": "Geibi",
+            "name:zh": "给毕",
+            "place": "hamlet"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2115,
+        "name": "Aodong",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5803197,
+        "longitude": 91.893275
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13449278993,
+          "lat": 27.5803197,
+          "lon": 91.893275,
+          "tags": {
+            "name": "Aodong",
+            "name:zh": "奥东",
+            "place": "hamlet"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2116,
+        "name": "Khrimu",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5731998,
+        "longitude": 91.8905601
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13449278994,
+          "lat": 27.5731998,
+          "lon": 91.8905601,
+          "tags": {
+            "addr:postcode": "790104",
+            "alt_name": "赤木",
+            "name": "Khrimu",
+            "name:zh": "次姆",
+            "place": "hamlet",
+            "postal_code": "790104"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2117,
+        "name": "Sazhe",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5776458,
+        "longitude": 91.7988206
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13449278995,
+          "lat": 27.5776458,
+          "lon": 91.7988206,
+          "tags": {
+            "alt_name": "沙折错",
+            "name": "Sazhe",
+            "name:zh": "萨哲错",
+            "place": "hamlet"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2118,
+        "name": "Yabab",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5495362,
+        "longitude": 91.6993454
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 13449278996,
+          "lat": 27.5495362,
+          "lon": 91.6993454,
+          "tags": {
+            "addr:postcode": "790106",
+            "name": "Yabab",
+            "name:zh": "叶尔巴",
+            "name:zh-Hans": "叶尔巴",
+            "name:zh-Hant": "葉爾巴",
+            "place": "hamlet",
+            "postal_code": "790106"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2164,
+        "name": "Ajidong",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Lhou Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5640002,
+        "longitude": 91.954525
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 14161801594,
+          "lat": 27.5640002,
+          "lon": 91.954525,
+          "tags": {
+            "name": "Ajidong",
+            "name:zh": "阿吉东",
+            "place": "hamlet"
+          }
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": 2165,
+        "name": "Xiongbaze",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Jang ADC",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5673678,
+        "longitude": 91.9761893
+      },
+      "exactCoordinateNodes": [
+        {
+          "type": "node",
+          "id": 14161801595,
+          "lat": 27.5673678,
+          "lon": 91.9761893,
+          "tags": {
+            "name": "Xiongbaze",
+            "name:zh": "兄巴则",
+            "place": "hamlet"
+          }
+        }
+      ]
+    }
+  ]
+}

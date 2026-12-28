@@ -55,11 +55,11 @@ def circle(s):
 
 
 # Match explicit attribute names, not arbitrary property values or spatial proximity.
-STATE = ("stateNameEnglish","stateName","state","stname","st_nm","stnameeng","stnameengl","stname_english","st_name","s_name","stname_en")
-DISTRICT = ("districtNameEnglish","districtName","district","dtname","distname","dt_nm","district_name_eng","dtnameeng","dt_name","d_name","dist_name","districtnameeng")
-SUB = ("subdistrictNameEnglish","subdistrictName","subdistrict","subdistname","subdtname","sdtname","sdt_nm",
+STATE = ("State Name (In English)","stateNameEnglish","stateName","state","stname","st_nm","stnameeng","stnameengl","stname_english","st_name","s_name","stname_en")
+DISTRICT = ("District Name (In English)","districtNameEnglish","districtName","district","dtname","distname","dt_nm","district_name_eng","dtnameeng","dt_name","d_name","dist_name","districtnameeng")
+SUB = ("Sub-District Name (In English)","subdistrictNameEnglish","subdistrictName","subdistrict","subdistname","subdtname","sdtname","sdt_nm",
        "tehsilName","tehsil","talukName","taluk","sub_district_name","subdisname","sub_district","sdname","sd_nm","sdtnameeng","sub_dist","sub_dist_name","subdist","subd_name","subdistrictnameeng","sdt_name","sdtname_en")
-VILLAGE = ("villageNameEnglish","villageName","village","village_name_eng","villagenameenglish")
+VILLAGE = ("Village Name (In English)","villageNameEnglish","villageName","village","village_name_eng","villagenameenglish")
 VCODE = ("villageCode","lgdVillageCode","village_lgd_code")
 SCODE = ("subdistrictCode","subdistrict_lgd_code","lgdSubdistrictCode","subdistrict_code")
 
@@ -226,6 +226,8 @@ def main():
     p.add_argument("--output-dir",type=Path,required=True)
     p.add_argument("--boundary-reference",type=Path,help="Local LGD/BharatMaps GeoJSON or GeoJSONL mirror")
     p.add_argument("--lgd-villages",type=Path,help="Official current Arunachal Pradesh LGD village roster CSV")
+    p.add_argument("--lgd-source",default=LGD,help="Provenance URL of supplied LGD roster or mirror")
+    p.add_argument("--lgd-source-metadata",type=Path,help="Optional metadata of the supplied roster snapshot")
     p.add_argument("--skip-osm",action="store_true")
     a=p.parse_args()
     require(not a.output_dir.exists(),"Choose fresh output dir")
@@ -264,10 +266,16 @@ def main():
     except Exception as exc:
         errors["boundary"]=str(exc)
     print("Reference circles:",sorted(refs),flush=True)
-    lgd=[]; roster={"source":LGD,"ogdCatalog":OGD,"provided":bool(a.lgd_villages)}
+    lgd=[]; roster={"source":a.lgd_source,"officialSource":LGD,"ogdCatalog":OGD,"provided":bool(a.lgd_villages)}
     try:
         if a.lgd_villages:
             roster["inputSha256"]=sha256(a.lgd_villages)
+            if a.lgd_source_metadata:
+                meta=read(a.lgd_source_metadata)
+                roster.update(metadataSha256=sha256(a.lgd_source_metadata),
+                              snapshotGeneratedAt=meta.get("generated_at"),
+                              snapshotSourceURL=meta.get("source_url"),
+                              upstreamSourceCsvSha256=meta.get("source_csv_sha256"))
             lgd=load_lgd(a.lgd_villages)
             write(out/"tawang-lgd-villages.json",lgd)
             roster.update(records=len(lgd),circleCounts=dict(Counter(v["circleKey"] for v in lgd)),

@@ -2419,3 +2419,118 @@ as a blocker rather than using arbitrary replacement polygons.
 Source scope, CSV/GeoJSON/JSONL parser fixtures and Python compile
 passed locally; actual geometry, remote downloads and current
 membership need WSL verification.
+
+
+### Tawang follow-up: source-name evidence and unavailable jurisdiction references (28 December 2026)
+
+The first reconciliation run returned **zero** independent circle
+polygons and zero LGD village rows. This is absent reference coverage,
+not proof of correct hierarchy. The government service failed TLS
+certificate verification (unable to get local issuer certificate);
+the optional LGD CSV did not exist. Never bypass TLS with `curl -k`.
+The seven Census 2011 disagreements remain open: Gispu, Muktur,
+Chelengdung, Pamdung, User, Marmey and Tseretse. Do not infer their
+current circle or redraw a boundary from the historical list.
+
+The OSM query succeeded: all 18 exact stored representative coordinates
+matched distinct source nodes, including exact display name and place type.
+Archive these three unmodified evidence files:
+
+- `documentation/reviews/IN-AR-v7-tawang-name-source-review.json`,
+  SHA-256 `b39348af0e0bb422f2324f82bf6da375c01c7e6934d6e27eb0e31f029bfba1a3`
+- `documentation/reviews/IN-AR-v7-tawang-osm-source-nodes.json`,
+  SHA-256 `022ddc0fc65b5a421ccfb77e0cfa4fd5c6d6a7541ec5a66a33b456b73a365917`,
+  OSM timestamp 2026-12-28T04:38:21Z.
+- `documentation/reviews/IN-AR-v7-tawang-reconciliation-review.json`,
+  SHA-256 `b67082d35ed7c59eb0f7d514c4c8744f1d22a6eec7dee4f1f105ba99b8318c96`.
+
+#### Display-name decisions
+
+Source tags alone do not establish the official settlement name.
+The following 13 Latin-script display names are consistent with
+Chinese-script source transcriptions; no independently corroborated
+Indian settlement spelling at the exact point was established.
+Replace the display name with the explicit, non-settlement administrative
+fallback `Administrative area: Tawang district`, only if the stored
+Tawang district, stored AR state and pinned SOI AR state all cover the
+point. Keep the original point, type, district, circle and ID. Do
+not transliterate the Chinese source or guess an Indian counterpart.
+
+| Record ID | Old display name | Exact OSM node |
+|---|---|---|
+| 2105 | Redeng | 13363738087 |
+| 2106 | Kangmujuece | 13363738088 |
+| 2107 | Bulaisen | 13417214332 |
+| 2108 | Jieluduisong | 13417214333 |
+| 2109 | Saierdinggong | 13417214334 |
+| 2110 | Dangleng | 13417214335 |
+| 2111 | Duola | 13417214336 |
+| 2113 | Bangde | 13449278990 |
+| 2114 | Geibi | 13449278992 |
+| 2115 | Aodong | 13449278993 |
+| 2117 | Sazhe | 13449278995 |
+| 2164 | Ajidong | 14161801594 |
+| 2165 | Xiongbaze | 14161801595 |
+
+IDs 56 (BR1, node 342098244) and 59 (Trailhead, node 342098286)
+are generic locality descriptors; apply the same fallback. The 13
+transcriptions are not proof that a place is foreign or nonexistent.
+Aodong/Audung and Bangde/Bathung are not proven exact-coordinate
+identities; do not use these guesses.
+
+Retain 2112 Beghar (node 13449278989, Census village 261541),
+2116 Khrimu (node 13449278994, Census village 261547) and 2118
+Yabab (node 13449278996), independently listed Indian place names.
+Their OSM Chinese-language tags are not the stored display label.
+The government village list and the Census handbook support these
+names, not exact current circle membership. No OSM source is edited.
+
+References accessed 28 December 2026:
+- Tawang district Villages & Panchayats: https://tawang.nic.in/village-panchayats/
+- Census of India Tawang District Census Handbook catalog:
+  https://censusindia.gov.in/nada/index.php/catalog/6436
+- Census 2011 Tawang village directory (Part A):
+  https://censusindia.gov.in/nada/index.php/catalog/182/download/378/DH_2011_1201_PART_A_DCHB_TAWANG.pdf
+- Overpass: https://overpass-api.de/api/interpreter
+- Previously pinned Survey of India state reference (SHA-256
+  `4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b`).
+
+`scripts/stage_ar_tawang_name_fallbacks.py` pins the v7 geometry
+candidate and all three new evidence files; verifies all 18 identities,
+then changes exactly 15 names. The proposed release remains v7, since
+v6 is the published predecessor. Preserve 2,779 places, 374 geometry
+rows and RTree, all other logical rows, the state boundary and all
+14 earlier v6 name corrections. Retain the seven prior v7 removals.
+Require all representative identity checks, 22 targeted/control
+lookups, schema validator and gzip round trip. A fresh archive and
+manifest are staged only; no release is published. The actual
+coordinate and database validation must run against the WSL assets.
+Local evidence verification and Python compile passed. No claim that
+all AR hierarchy has been resolved.
+
+#### Boundary and LGD fallback references
+
+The BharatMaps-derived LGD subdistrict archive published by
+ramSeraph/datameet is listed at
+https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/subdistricts
+(`LGD_Subdistricts.geojsonl.7z`, CC0 according to the publisher,
+attribute datameet and Government of India / BharatMaps).
+It is a third-party mirror, not a new official survey. The review
+script accepts a local archive extract and records its SHA-256.
+
+For LGD, prefer the official export:
+https://lgdirectory.gov.in/downloadDirectory.do and
+https://data.gov.in/catalog/local-government-directory-lgd .
+If unavailable, a dated mirror of that roster is
+https://github.com/vanga/india-local-government-directory/tree/d43ab199f27e472f64f88d291a7cf9511aa899ed/data
+(`lgd_villages.parquet` and `lgd_villages.metadata.json`).
+Metadata lists 676,743 rows, generated 2026-05-25T10:12:47.864334+00:00,
+upstream official allVillagesofIndia CSV SHA-256
+`28586da9670009423972b063452c2d38907c9769857850f2d2c081c4edbe3547`.
+This May snapshot cannot alone establish December membership. Record
+the date, source URL, checksums, and extract only Tawang.
+The review script now accepts standard official CSV header aliases
+and optional LGD source URL/metadata; tested using a synthetic
+101-row CSV in the official header format. Review original v7
+geometry for hierarchy resolution, not the partially modified
+display-label candidate. No broad nationwide reanalysis is needed.

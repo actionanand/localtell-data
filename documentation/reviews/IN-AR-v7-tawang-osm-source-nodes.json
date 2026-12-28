@@ -1,0 +1,216 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T04:38:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 342098244,
+  "lat": 27.6416000,
+  "lon": 92.0777900,
+  "tags": {
+    "name": "BR1",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 342098286,
+  "lat": 27.5907900,
+  "lon": 91.9899000,
+  "tags": {
+    "name": "Trailhead",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13363738087,
+  "lat": 27.7851270,
+  "lon": 91.7097941,
+  "tags": {
+    "name": "Redeng",
+    "name:zh": "惹登",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13363738088,
+  "lat": 27.6995459,
+  "lon": 91.7636012,
+  "tags": {
+    "name": "Kangmujuece",
+    "name:zh": "康姆决策",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214332,
+  "lat": 27.7447203,
+  "lon": 91.6940265,
+  "tags": {
+    "name": "Bulaisen",
+    "name:zh": "布莱森",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214333,
+  "lat": 27.6937312,
+  "lon": 91.6641214,
+  "tags": {
+    "name": "Jieluduisong",
+    "name:zh": "节路堆松",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214334,
+  "lat": 27.7452605,
+  "lon": 91.7267210,
+  "tags": {
+    "name": "Saierdinggong",
+    "name:zh": "赛尔顶贡",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214335,
+  "lat": 27.6865190,
+  "lon": 91.7004662,
+  "tags": {
+    "name": "Dangleng",
+    "name:zh": "当冷",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 13417214336,
+  "lat": 27.6806026,
+  "lon": 91.7051828,
+  "tags": {
+    "name": "Duola",
+    "name:zh": "多拉",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13449278989,
+  "lat": 27.5889112,
+  "lon": 91.8791928,
+  "tags": {
+    "name": "Beghar",
+    "name:zh": "柏嘎",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13449278990,
+  "lat": 27.5840299,
+  "lon": 91.8834414,
+  "tags": {
+    "name": "Bangde",
+    "name:zh": "邦德",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13449278992,
+  "lat": 27.5792710,
+  "lon": 91.8861143,
+  "tags": {
+    "name": "Geibi",
+    "name:zh": "给毕",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13449278993,
+  "lat": 27.5803197,
+  "lon": 91.8932750,
+  "tags": {
+    "name": "Aodong",
+    "name:zh": "奥东",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13449278994,
+  "lat": 27.5731998,
+  "lon": 91.8905601,
+  "tags": {
+    "addr:postcode": "790104",
+    "alt_name": "赤木",
+    "name": "Khrimu",
+    "name:zh": "次姆",
+    "place": "hamlet",
+    "postal_code": "790104"
+  }
+},
+{
+  "type": "node",
+  "id": 13449278995,
+  "lat": 27.5776458,
+  "lon": 91.7988206,
+  "tags": {
+    "alt_name": "沙折错",
+    "name": "Sazhe",
+    "name:zh": "萨哲错",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 13449278996,
+  "lat": 27.5495362,
+  "lon": 91.6993454,
+  "tags": {
+    "addr:postcode": "790106",
+    "name": "Yabab",
+    "name:zh": "叶尔巴",
+    "name:zh-Hans": "叶尔巴",
+    "name:zh-Hant": "葉爾巴",
+    "place": "hamlet",
+    "postal_code": "790106"
+  }
+},
+{
+  "type": "node",
+  "id": 14161801594,
+  "lat": 27.5640002,
+  "lon": 91.9545250,
+  "tags": {
+    "name": "Ajidong",
+    "name:zh": "阿吉东",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 14161801595,
+  "lat": 27.5673678,
+  "lon": 91.9761893,
+  "tags": {
+    "name": "Xiongbaze",
+    "name:zh": "兄巴则",
+    "place": "hamlet"
+  }
+}
+
+  ]
+}

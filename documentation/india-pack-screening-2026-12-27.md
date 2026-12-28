@@ -2651,3 +2651,76 @@ LGD CSV Census-code parsing passed locally; actual Parquet
 extraction and Shapely/pyproj geometry comparisons require the
 user's WSL environment. The LGD roster is a dated snapshot and
 cannot establish changes after May 2026.
+
+
+### Tawang LGD and spatial evidence (28 December 2026)
+
+WSL extraction passed against the pinned May 2026 Parquet.
+233 district roster rows; CSV SHA-256
+`a7278f5c276e913aba80f60d4369ec6631315c14eb3d19d6c5f1fd9e69d0cbd9`.
+Metadata SHA-256
+`50e7a59cde7aa1eff46c85d05342bd55969f8889dadddfa0dd1652a86bd530aa`.
+BharatMaps-derived LGD subdistrict JSONL SHA-256
+`342fd020fd0fb3a0195c7b04112b84cbc81023e32b60cc39223a7f19abc7d09f`.
+The 04:54:52 UTC review examined 154 stored settlements; 9 normalized
+circle polygons, 50 exact/alias LGD matches, 133 unambiguous reference
+point memberships, 14 stored vs spatial differences, 20 stored vs
+LGD-name differences and 9 spatial vs LGD-name differences.
+All seven historical Census village codes matched uniquely to the
+May 2026 LGD roster, with the same historical circle assignments.
+All seven conflict with the mapped representative locations. No
+source errors. The unrecognized tenth feature is TAWANG HQ, LGD
+subdistrict 1559, Census 01559, OBJECTID 3106. The roster has 74
+Tawang Hq rows. Normalize the explicit alias to Tawang before
+interpreting counts (do not treat this as a rename).
+
+Archived exact source files:
+- IN-AR-v7-tawang-lgd-reconciliation-review.json, SHA-256
+  `e06160824312dddda815f60fd8f3529292e60a82883b20d43723cb80b1efc8fe`
+- IN-AR-v7-tawang-lgd-villages.json, SHA-256
+  `6c185a3d3e9d8cc0fb3588bdf16e5660fac2f28b1eec96dac611b9d233cc0dc7`
+- IN-AR-v7-tawang-lgd-circle-boundaries.geojson, SHA-256
+  `80e935db6236ceeba7aadcb4dd5fdc7b10e5a4f544b2953814daf4f9f2ee3dc1`
+  (nine features before HQ normalization, not a complete district).
+
+#### Ten corroborated village membership corrections
+
+| ID | Name | Old circle | Verified LGD circle | Census code | Evidence |
+|---|---|---|---|---|---|
+| 43 | Gispu | Zemithang | Lumla | 261415 | Census plus unique LGD code |
+| 1676 | Muktur | Lumla | Dudunghar | 261443 | Census plus unique LGD code |
+| 1677 | Chelengdung | Lumla | Dudunghar | 261428 | Census plus unique LGD code; Challengdung |
+| 1678 | Pamdung | Lumla | Dudunghar | 261432 | Census plus unique LGD code |
+| 1687 | Tseretse | Kitpi | Lhou | 261580 | Census plus unique LGD code; Surbu |
+| 1986 | User | Lumla | Dudunghar | 261423 | Census plus unique LGD code; Yuser |
+| 1987 | Marmey | Lumla | Dudunghar | 261422 | Census plus unique LGD code; Mramey |
+| 32 | Bomdir | Tawang | Kitpi | 261528 | Unique LGD name plus reference geometry |
+| 2112 | Beghar | Tawang | Kitpi | 261541 | Unique LGD name plus reference geometry |
+| 2116 | Khrimu | Tawang | Kitpi | 261547 | Unique LGD name plus reference geometry |
+
+For the seven code-backed cases, official village administrative membership
+is distinct from physical representative point containment. The existing
+and independent polygons disagree with the official roster, with
+reference distances to the LGD circle from roughly 41 m to 1.24 km.
+Do not move representative points, redraw an estimated dividing line,
+or replace all circle polygons: the reference itself also extends beyond
+the stored state/district, notably Zemithang (66.67 square km) and Thingbu
+(14.54 square km). These are differences between datasets, not established
+survey errors. A numeric village-code match does not prove exact coordinates.
+For the three unique-name cases require the full ten-circle comparison
+still has exactly one independent covering circle matching LGD.
+
+`scripts/stage_ar_tawang_hierarchy.py` requires the exact original
+report and a normalized rerun with identical reference input checksums,
+233 LGD rows and all ten circles. It verifies all 154 stored Tawang
+source identities against the validated v7 name candidate, and corrects
+only ten `place.sub_district` fields. Names (including 15 new fallbacks),
+representative points, state/district and circle geometries, RTree,
+schema and all other logical rows must be unchanged. Check all 2779
+representative lookup winners plus targeted/control display regressions,
+validator and gzip round-trip. Retain version 7, published predecessor
+v6. The residual reference conflicts are explicitly reported after the
+changes, not labelled resolved. No publication by the staging script.
+Local Python compile, original report evidence assertions and Tawang HQ
+normalization passed; full ten-circle rerun, SQLite validation and
+coordinate checks remain WSL work.

@@ -51,7 +51,7 @@ def circle(s):
     for suffix in ("circle","adc","eac","co","subdistrict","tehsil"):
         if a.endswith(suffix): a=a[:-len(suffix)]
     return {"lungla":"lumla","dudunagar":"dudunghar","dudhnagar":"dudunghar",
-            "bongkha":"bongkhar"}.get(a,a)
+            "bongkha":"bongkhar","tawanghq":"tawang","tawangheadquarters":"tawang"}.get(a,a)
 
 
 # Match explicit attribute names, not arbitrary property values or spatial proximity.

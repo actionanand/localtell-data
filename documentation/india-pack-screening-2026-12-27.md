@@ -2534,3 +2534,67 @@ and optional LGD source URL/metadata; tested using a synthetic
 101-row CSV in the official header format. Review original v7
 geometry for hierarchy resolution, not the partially modified
 display-label candidate. No broad nationwide reanalysis is needed.
+
+
+### India map display-script policy and verified Tawang name candidate (28 December 2026)
+
+The India display policy is to ship verified Indian official/local
+place names, in established Indian-language scripts or verified
+romanisation, without Han ideographs or Bopomofo in the displayed
+map data. A Chinese-script tag is not evidence that the underlying
+place or local name is foreign: retain verified Indian place names
+such as Beghar, Khrimu and Yabab. If the precise settlement name
+cannot be verified, use an explicitly marked administrative fallback
+within corroborated jurisdiction, not a fabricated translation.
+Native Tibetan, Urdu, Indic and other local scripts are not Chinese
+script and are not grounds for deletion. Preserve original source
+tags in documentation/reviews only for traceability; never import
+them as map labels. This is a product display policy, not a
+determination of language, ethnicity or legal status.
+
+The user successfully staged the Tawang changes on WSL:
+- Final unpublished name candidate `AR.db.gz` SHA-256
+  `401c248d380e8a94a6a9589ea8df3a8716d9fff476ce70bf9c9c1719fe7cf376`;
+  candidate manifest SHA-256
+  `353280459e3badf965d9e27b78ab7cb7e6f94c9b57aea085b6add937afd114a9`.
+- 2,779 places and 374 geometry rows, 15 changed names (13
+  unverified transcriptions and two generic descriptors), zero
+  reviewed old labels remaining. All 2,779 representative identity
+  checks and 22 coordinate regressions passed, schema/other rows
+  unchanged, geometry/RTree unchanged, gzip round trip passed.
+- 14 v6 names and seven v7 removals preserved. Actual live version
+  remains v6. Seven historical circle discrepancies remain open;
+  both independent circle and roster coverage were absent.
+  Do not publish until review is complete.
+
+`scripts/check_india_display_scripts.py` is a lightweight read-only
+release gate. It matches all 36 manifest entries by compressed
+size and SHA-256 against archives already cached under the supplied
+workspace. It decompresses to a temporary directory, checks
+uncompressed size and pack metadata, and scans all schema-v3
+place text fields and manifest pack names for Han ideographs
+(including supplementary ranges, compatibility forms, radicals
+and strokes) and Bopomofo. It records exact rows and code points
+only for affected records, and returns nonzero if there are
+findings or any missing/mismatched archive. Other scripts remain
+unmodified. The Han script is shared across languages, so we
+describe this as a script-display constraint, not a language
+classifier. Latin-script transcriptions require separate
+source-backed review as before. Unit tests cover supplementary
+characters, mixed labels, native scripts, checksum resolution
+and hierarchy-field detection. No edits, geometry scan, or
+publication occur. Run on the candidate manifest before publishing:
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+python3 scripts/test_india_display_scripts.py
+python3 scripts/check_india_display_scripts.py \\
+  --manifest "$WORK/ar-tawang-name-final-v7/manifest.json" \\
+  --archive-root "$WORK" \\
+  --output "$WORK/india-display-script-review.json"
+```
+
+Review only the resulting flagged pack IDs, if any. Reports
+must distinguish a complete zero-finding pass from missing
+archives. Repeat the gate on the final hierarchy-resolved
+candidate manifest before release upload.

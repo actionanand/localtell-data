@@ -1043,3 +1043,148 @@ five assets and compare exact bytes with the staged candidate;
 verify the four version-5 manifest entries. These documented
 results are staging evidence, not yet publication evidence.
 MH/RJ/TN remain intentionally unchanged.
+
+
+### Four-pack v5 publication verified (28 December 2026)
+
+The maintainer confirmed all five asset checksum checks, the live
+prepublication comparison, the four archive uploads followed by
+the combined manifest, and byte-for-byte verification after
+re-downloading. All four version-5 manifest entries and SHA-256
+values match the validated candidates above. The new published
+manifest is the checksum-pinned staged bundle manifest:
+`0ff096d4cca51d7993339cb5dd21891ca2efc8a6f3684ecd352f7b205a6f27f1`.
+Keep the old baseline and the v5 bundle. Do not reuse the old
+post-UK/JK manifest for the next publication. AS, CG, GJ and
+OD no longer require work for the reviewed district defects.
+
+### Next focused comparison: MH, RJ and TN with neighbouring packs
+
+The existing boundary review confirms 25 selected representatives
+outside their home SOI reference but inside the stored canonical
+state gate: 2 in MH (one settlement, one administrative object),
+2 in RJ (one settlement, one administrative object), 21 in TN
+(14 settlements and seven administrative objects).
+This is not an instruction to delete the represented places.
+These are Indian cross-state jurisdiction and lookup issues.
+Check neighbouring archive placement and state gate before
+deciding whether to preserve, transfer or remove any row.
+
+Additional official sources consulted 28 December 2026:
+- Karnataka's Chondi Mukhed exclave: Census of India 2011
+  Bidar town/village abstract
+  https://censusindia.mha.gov.in/nada/index.php/catalog/6749/study-description
+  lists Muthkhed (Chondi Mukhed), village code 599974,
+  under the then Aurad sub-district of Bidar. The 2022
+  account https://www.newindianexpress.com/states/karnataka/2022/Nov/07/heart-of-this-border-village-beats-for-kannada-2516038.html
+  places it in the subsequently formed Kamalnagar taluk,
+  surrounded by Maharashtra. A separate Chondi in Mukhed,
+  Nanded must not be confused with this village. The MH
+  point 2084 is 662 m outside the pinned Maharashtra SOI
+  reference and inside Karnataka. Check KA's corresponding
+  boundary descriptor 25228 and exact settlement records.
+  The census verifies jurisdiction, not a precise surveyed ring.
+- Seoni's official tehsil list
+  https://seoni.nic.in/en/tehsil/ confirms Kurai in Madhya Pradesh.
+  Nagpur's official list https://nagpur.gov.in/tahsil/ confirms
+  Ramtek in Maharashtra. MH object 34207 Kurai Tahsil
+  overlaps the same ten correctly labelled Nagpur/Ramtek
+  settlements as MH Seoni object 34161; include its actual
+  scope rather than removing a district while leaving an
+  imported sub-district behind.
+- Haryana's Cheeta Dungra: Census 2011 Rewari primary
+  census abstract https://censusindia.mha.gov.in/nada/index.php/catalog/40766
+  gives village code 062501; Rewari district's official
+  directory https://rewari.gov.in/std-pin-codes/ lists
+  Chita Dungra, PIN 123102. The RJ representative 3916
+  is 369 m outside the pinned Rajasthan SOI reference. Test
+  the actual HR settlement and gate, and the RJ imported
+  Rewari sub-district 36712. Do not assume this is an
+  enclave or infer a surveyed border from these listings.
+- MP Shivpuri district portal
+  https://shivpuri.nic.in/en/about-district/ and Rajasthan
+  Baran district industrial profile
+  https://environment.rajasthan.gov.in/content/dam/industries/CI/pdf/2020-21/IPS_2019-20/IPS%20BARAN_19-20.pdf#page=2
+  corroborate Shahbad under Baran. 51 retained RJ settlements
+  previously assigned Shivpuri already match Baran/Shahbad
+  and both home-state references; defer the simultaneous
+  district change until the other RJ issue is reviewed.
+- Puducherry government revenue-village list, Puducherry
+  Glance 2024, page 57 (PDF page 64):
+  https://statistics.py.gov.in/sites/default/files/puducherry-glance-2024.pdf#page=64 .
+  This list corroborates multiple implicated names,
+  including Alankuppam, Manalipet, Mannadipet,
+  Kalitheerthalkuppam, Madagadipet, Thirubuvanai, Maducarai,
+  Kariamanickam, Nettapakkam, Kaduvanur and Manamedu.
+  District disaster plan
+  https://revenue.py.gov.in/downloads/dm/DDMP%20Vol-I%202024.pdf
+  provides additional firka/revenue-village context.
+  **Do not automatically reassign Kalmandapam (TN 17215)
+  to Viluppuram merely because its point is in SOI TN:**
+  the Puducherry Chief Electoral Officer's 2026 polling
+  station list https://ceopuducherry.py.gov.in/electrol_rolls2026.php?c=22
+  identifies government facilities and localities in
+  Kalmandapam, Nettapakkam, Puducherry. Resolve the exact
+  representative-point identity and local boundary
+  disagreement with further evidence.
+  TN Villianur Taluk object 22445 and 21 noncanonical
+  level-4 objects need attention because the schema-v3
+  lookup accepts any containing level-4 polygon. Include
+  the two related Srivilliputtur constituency level-5
+  descriptors (21921 and 22153). No blanket Salem
+  deduplication or unrelated TN/KL name review.
+
+A focused script `scripts/review_india_neighbor_pack_boundaries.py`
+reuses nine existing archives from the nationwide snapshot
+because their entries are identical in the latest published
+manifest. The only changed entries since the original snapshot
+are UK, JK, AS, CG, GJ and OD. Verify both manifests, all
+selected archive hashes/sizes, metadata, integrity, source
+counts, the previous geographic and priority evidence hashes
+and the SOI reference hash. Groups: MH/KA/MP, RJ/HR/MP,
+TN/PY/KL/AP. All other packs are excluded.
+
+For each selected object, verify the source ID/name/level
+and owned rings, previously recorded containment and field
+assignment sets where available. Capture all affected or
+contained representative rows, actual state gate membership
+and lookup winner, and exact-coordinate, normalized-name and
+nearby settlement candidates in the neighbouring pack.
+Names and proximity are not proof of identity. Review all
+21 TN noncanonical level-4 objects, not just the ones
+mentioning Puducherry. Compare target area to the canonical
+home state, neighbouring canonical/independent reference
+states, and the portion outside the home canonical gate;
+test interior control points and diagnostic representative
+points of relevant overlap/extension areas. The comparison
+of polygon areas uses in-memory repairs; actual lookup
+retains the app's stored ring and RTree convention. Only
+specific related targets and points are analysed, not the
+full neighbour pack inventories or all settlement names.
+KL's own noncanonical objects are shown as context in the
+TN comparison, not automatically removed. Geometry reference
+differences are not a basis to clip all state boundaries.
+
+Run:
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+export BASE="$WORK/published"
+export SOI="$HOME/sikkim-name-review.IS2c4c/soi-states.geojsonl"
+git pull --ff-only && \
+python3 scripts/review_india_neighbor_pack_boundaries.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WORK/india-district-v5/manifest.json" \
+  --boundary-report "$WORK/india-cross-state-district-review.json" \
+  --priority-evidence "$WORK/india-priority-evidence.json" \
+  --soi-states "$SOI" \
+  --output "$WORK/india-neighbor-pack-review.json"
+```
+
+The review is local and read-only. Python compilation and
+checks of the nine source fingerprints, counts, known target
+identities, canonical state inventory and 21 TN noncanonical
+level-4 IDs against the supplied reports passed. Actual
+database/geometry execution remains pending on WSL. No release
+changes, settlement deletions, cross-state transfers, or
+boundary modifications have been approved in this step.

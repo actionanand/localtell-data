@@ -1,0 +1,1778 @@
+[
+  {
+    "record": {
+      "id": 33,
+      "name": "Lhou",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Kitpi Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.574306,
+      "longitude": 91.9287482
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 33,
+        "name": "Lhou",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kitpi Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.574306,
+        "longitude": 91.9287482
+      },
+      "storedCircleKey": "kitpi",
+      "referenceCircleKeys": [
+        "lhou"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "kitpi": 1204.5636,
+        "lhou": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 43,
+      "name": "Gispu",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Lumla Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5798,
+      "longitude": 91.68915
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 43,
+        "name": "Gispu",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Zemithang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5798,
+        "longitude": 91.68915
+      },
+      "storedCircleKey": "zemithang",
+      "referenceCircleKeys": [
+        "zemithang"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Gispu",
+          "villageCode": "261415",
+          "subdistrict": "Lumla Adc",
+          "subdistrictCode": "1557",
+          "circleKey": "lumla",
+          "census2011Code": "261415",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "1557",
+            "subdistrict_name": "Lumla Adc",
+            "village_code": "261415",
+            "village_name": "Gispu",
+            "census_2011_code": "261415",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "lumla"
+      ],
+      "historicalCensusVillageCode": "261415",
+      "lgdExactCensus2011CodeMatches": [
+        {
+          "villageName": "Gispu",
+          "villageCode": "261415",
+          "subdistrict": "Lumla Adc",
+          "subdistrictCode": "1557",
+          "circleKey": "lumla",
+          "census2011Code": "261415",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "1557",
+            "subdistrict_name": "Lumla Adc",
+            "village_code": "261415",
+            "village_name": "Gispu",
+            "census_2011_code": "261415",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCensusCodeCircleKeys": [
+        "lumla"
+      ],
+      "storedVsLGDCensusCodeDisagreement": true,
+      "referenceVsLGDCensusCodeDisagreement": true,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "lumla": 169.1947,
+        "zemithang": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 61,
+      "name": "Sakyur",
+      "place_type": "locality",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.55234,
+      "longitude": 91.80039
+    },
+    "flags": [
+      "LGD_name_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 61,
+        "name": "Sakyur",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.55234,
+        "longitude": 91.80039
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "tawang"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Sakyur",
+          "villageCode": "261402",
+          "subdistrict": "Lumla Adc",
+          "subdistrictCode": "1557",
+          "circleKey": "lumla",
+          "census2011Code": "261402",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "1557",
+            "subdistrict_name": "Lumla Adc",
+            "village_code": "261402",
+            "village_name": "Sakyur",
+            "census_2011_code": "261402",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "lumla"
+      ],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "tawang": 0.0,
+        "lumla": 484.34
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 201,
+      "name": "Nehru Market",
+      "place_type": "neighbourhood",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5928066,
+      "longitude": 91.8740165
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 201,
+        "name": "Nehru Market",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5928066,
+        "longitude": 91.8740165
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "kitpi"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "tawang": 313.2052,
+        "kitpi": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 356,
+      "name": "Chumi Gyatse (N)",
+      "place_type": "locality",
+      "admin_level": null,
+      "sub_district": "Thingbu Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.7762466,
+      "longitude": 91.9828562
+    },
+    "flags": [
+      "nonunique_or_missing_reference_geometry"
+    ],
+    "evidence": {
+      "record": {
+        "id": 356,
+        "name": "Chumi Gyatse (N)",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Thingbu Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.7762466,
+        "longitude": 91.9828562
+      },
+      "storedCircleKey": "thingbu",
+      "referenceCircleKeys": [],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "thingbu": 1035.8858
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 375,
+      "name": "Jangda",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Thingbu Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5942319,
+      "longitude": 91.9742379
+    },
+    "flags": [
+      "LGD_name_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 375,
+        "name": "Jangda",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Thingbu Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5942319,
+        "longitude": 91.9742379
+      },
+      "storedCircleKey": "thingbu",
+      "referenceCircleKeys": [
+        "thingbu"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Jangda",
+          "villageCode": "261584",
+          "subdistrict": "Lhou Circle",
+          "subdistrictCode": "6555",
+          "circleKey": "lhou",
+          "census2011Code": "261584",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6555",
+            "subdistrict_name": "Lhou Circle",
+            "village_code": "261584",
+            "village_name": "Jangda",
+            "census_2011_code": "261584",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "lhou"
+      ],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "thingbu": 0.0,
+        "lhou": 585.7321
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 380,
+      "name": "Old Market",
+      "place_type": "neighbourhood",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.594676,
+      "longitude": 91.8708249
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 380,
+        "name": "Old Market",
+        "place_type": "neighbourhood",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.594676,
+        "longitude": 91.8708249
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "kitpi"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "tawang": 91.6784,
+        "kitpi": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1460,
+      "name": "Yangtse sector",
+      "place_type": "locality",
+      "admin_level": null,
+      "sub_district": "Thingbu Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.769815,
+      "longitude": 92.0240021
+    },
+    "flags": [
+      "nonunique_or_missing_reference_geometry"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1460,
+        "name": "Yangtse sector",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Thingbu Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.769815,
+        "longitude": 92.0240021
+      },
+      "storedCircleKey": "thingbu",
+      "referenceCircleKeys": [],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "thingbu": 349.5903
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1462,
+      "name": "Chumi Gyatse (S)",
+      "place_type": "locality",
+      "admin_level": null,
+      "sub_district": "Thingbu Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.7754227,
+      "longitude": 91.983663
+    },
+    "flags": [
+      "nonunique_or_missing_reference_geometry"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1462,
+        "name": "Chumi Gyatse (S)",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Thingbu Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.7754227,
+        "longitude": 91.983663
+      },
+      "storedCircleKey": "thingbu",
+      "referenceCircleKeys": [],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "thingbu": 915.4193
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1465,
+      "name": "Chakzam",
+      "place_type": "hamlet",
+      "admin_level": null,
+      "sub_district": "Kitpi Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.557929,
+      "longitude": 91.9220578
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1465,
+        "name": "Chakzam",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kitpi Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.557929,
+        "longitude": 91.9220578
+      },
+      "storedCircleKey": "kitpi",
+      "referenceCircleKeys": [
+        "lhou"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "kitpi": 365.1402,
+        "lhou": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1468,
+      "name": "Lap",
+      "place_type": "locality",
+      "admin_level": null,
+      "sub_district": "Thingbu Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.6708482,
+      "longitude": 92.3848178
+    },
+    "flags": [
+      "nonunique_or_missing_reference_geometry"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1468,
+        "name": "Lap",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Thingbu Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.6708482,
+        "longitude": 92.3848178
+      },
+      "storedCircleKey": "thingbu",
+      "referenceCircleKeys": [],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "thingbu": 20.7872
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1676,
+      "name": "Muktur",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Dudunghar Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5800562,
+      "longitude": 91.6627629
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1676,
+        "name": "Muktur",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5800562,
+        "longitude": 91.6627629
+      },
+      "storedCircleKey": "lumla",
+      "referenceCircleKeys": [
+        "lumla"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Muktur",
+          "villageCode": "261443",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261443",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261443",
+            "village_name": "Muktur",
+            "census_2011_code": "261443",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "dudunghar"
+      ],
+      "historicalCensusVillageCode": "261443",
+      "lgdExactCensus2011CodeMatches": [
+        {
+          "villageName": "Muktur",
+          "villageCode": "261443",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261443",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261443",
+            "village_name": "Muktur",
+            "census_2011_code": "261443",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCensusCodeCircleKeys": [
+        "dudunghar"
+      ],
+      "storedVsLGDCensusCodeDisagreement": true,
+      "referenceVsLGDCensusCodeDisagreement": true,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "dudunghar": 156.0497,
+        "lumla": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1677,
+      "name": "Chelengdung",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Dudunghar Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5402668,
+      "longitude": 91.6598059
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1677,
+        "name": "Chelengdung",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5402668,
+        "longitude": 91.6598059
+      },
+      "storedCircleKey": "lumla",
+      "referenceCircleKeys": [
+        "lumla"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": "261428",
+      "lgdExactCensus2011CodeMatches": [
+        {
+          "villageName": "Challengdung",
+          "villageCode": "261428",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261428",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261428",
+            "village_name": "Challengdung",
+            "census_2011_code": "261428",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCensusCodeCircleKeys": [
+        "dudunghar"
+      ],
+      "storedVsLGDCensusCodeDisagreement": true,
+      "referenceVsLGDCensusCodeDisagreement": true,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "dudunghar": 1038.5246,
+        "lumla": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1678,
+      "name": "Pamdung",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Dudunghar Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5346077,
+      "longitude": 91.6595459
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1678,
+        "name": "Pamdung",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5346077,
+        "longitude": 91.6595459
+      },
+      "storedCircleKey": "lumla",
+      "referenceCircleKeys": [
+        "lumla"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Pamdung",
+          "villageCode": "261432",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261432",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261432",
+            "village_name": "Pamdung",
+            "census_2011_code": "261432",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "dudunghar"
+      ],
+      "historicalCensusVillageCode": "261432",
+      "lgdExactCensus2011CodeMatches": [
+        {
+          "villageName": "Pamdung",
+          "villageCode": "261432",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261432",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261432",
+            "village_name": "Pamdung",
+            "census_2011_code": "261432",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCensusCodeCircleKeys": [
+        "dudunghar"
+      ],
+      "storedVsLGDCensusCodeDisagreement": true,
+      "referenceVsLGDCensusCodeDisagreement": true,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "dudunghar": 778.4702,
+        "lumla": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1685,
+      "name": "Jamkhar",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5741023,
+      "longitude": 91.8498361
+    },
+    "flags": [
+      "LGD_name_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1685,
+        "name": "Jamkhar",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5741023,
+        "longitude": 91.8498361
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "tawang"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Jamkhar",
+          "villageCode": "261538",
+          "subdistrict": "Kitpi Circle",
+          "subdistrictCode": "1560",
+          "circleKey": "kitpi",
+          "census2011Code": "261538",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "1560",
+            "subdistrict_name": "Kitpi Circle",
+            "village_code": "261538",
+            "village_name": "Jamkhar",
+            "census_2011_code": "261538",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "kitpi"
+      ],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "tawang": 0.0,
+        "kitpi": 2606.1061
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1686,
+      "name": "Singsore Ani Gompa",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.6056785,
+      "longitude": 91.869212
+    },
+    "flags": [
+      "reference_polygon_disagrees",
+      "LGD_name_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1686,
+        "name": "Singsore Ani Gompa",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.6056785,
+        "longitude": 91.869212
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "kitpi"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Singsore Ani Gompa",
+          "villageCode": "261571",
+          "subdistrict": "Lhou Circle",
+          "subdistrictCode": "6555",
+          "circleKey": "lhou",
+          "census2011Code": "261571",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6555",
+            "subdistrict_name": "Lhou Circle",
+            "village_code": "261571",
+            "village_name": "Singsore Ani Gompa",
+            "census_2011_code": "261571",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "lhou"
+      ],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "tawang": 329.1553,
+        "kitpi": 0.0,
+        "lhou": 3304.8756
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1687,
+      "name": "Tseretse",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Lhou Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5930753,
+      "longitude": 91.8967033
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1687,
+        "name": "Tseretse",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kitpi Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5930753,
+        "longitude": 91.8967033
+      },
+      "storedCircleKey": "kitpi",
+      "referenceCircleKeys": [
+        "kitpi"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": "261580",
+      "lgdExactCensus2011CodeMatches": [
+        {
+          "villageName": "Surbu",
+          "villageCode": "261580",
+          "subdistrict": "Lhou Circle",
+          "subdistrictCode": "6555",
+          "circleKey": "lhou",
+          "census2011Code": "261580",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6555",
+            "subdistrict_name": "Lhou Circle",
+            "village_code": "261580",
+            "village_name": "Surbu",
+            "census_2011_code": "261580",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCensusCodeCircleKeys": [
+        "lhou"
+      ],
+      "storedVsLGDCensusCodeDisagreement": true,
+      "referenceVsLGDCensusCodeDisagreement": true,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "kitpi": 0.0,
+        "lhou": 1237.2912
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1689,
+      "name": "Bomja",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Jang ADC",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5628997,
+      "longitude": 91.9964314
+    },
+    "flags": [
+      "LGD_name_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1689,
+        "name": "Bomja",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Jang ADC",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5628997,
+        "longitude": 91.9964314
+      },
+      "storedCircleKey": "jang",
+      "referenceCircleKeys": [
+        "jang"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Bomja",
+          "villageCode": "261605",
+          "subdistrict": "Bongkhar Circle",
+          "subdistrictCode": "6557",
+          "circleKey": "bongkhar",
+          "census2011Code": "261605",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6557",
+            "subdistrict_name": "Bongkhar Circle",
+            "village_code": "261605",
+            "village_name": "Bomja",
+            "census_2011_code": "261605",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "bongkhar"
+      ],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "bongkhar": 17032.9291,
+        "jang": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1986,
+      "name": "User",
+      "place_type": "hamlet",
+      "admin_level": null,
+      "sub_district": "Dudunghar Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5441215,
+      "longitude": 91.6573264
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1986,
+        "name": "User",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5441215,
+        "longitude": 91.6573264
+      },
+      "storedCircleKey": "lumla",
+      "referenceCircleKeys": [
+        "lumla"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Yuser",
+          "villageCode": "261423",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261423",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261423",
+            "village_name": "Yuser",
+            "census_2011_code": "261423",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "dudunghar"
+      ],
+      "historicalCensusVillageCode": "261423",
+      "lgdExactCensus2011CodeMatches": [
+        {
+          "villageName": "Yuser",
+          "villageCode": "261423",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261423",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261423",
+            "village_name": "Yuser",
+            "census_2011_code": "261423",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCensusCodeCircleKeys": [
+        "dudunghar"
+      ],
+      "storedVsLGDCensusCodeDisagreement": true,
+      "referenceVsLGDCensusCodeDisagreement": true,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "dudunghar": 963.0664,
+        "lumla": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 1987,
+      "name": "Marmey",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Dudunghar Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5382332,
+      "longitude": 91.6496721
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 1987,
+        "name": "Marmey",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5382332,
+        "longitude": 91.6496721
+      },
+      "storedCircleKey": "lumla",
+      "referenceCircleKeys": [
+        "lumla"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": "261422",
+      "lgdExactCensus2011CodeMatches": [
+        {
+          "villageName": "Mramey",
+          "villageCode": "261422",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261422",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261422",
+            "village_name": "Mramey",
+            "census_2011_code": "261422",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCensusCodeCircleKeys": [
+        "dudunghar"
+      ],
+      "storedVsLGDCensusCodeDisagreement": true,
+      "referenceVsLGDCensusCodeDisagreement": true,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "dudunghar": 40.7666,
+        "lumla": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 2019,
+      "name": "Administrative area: Kitpi Circle",
+      "place_type": "locality",
+      "admin_level": null,
+      "sub_district": "Kitpi Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5565304,
+      "longitude": 91.9232695
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 2019,
+        "name": "Administrative area: Kitpi Circle",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Kitpi Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5565304,
+        "longitude": 91.9232695
+      },
+      "storedCircleKey": "kitpi",
+      "referenceCircleKeys": [
+        "lhou"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "kitpi": 473.4645,
+        "lhou": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 2069,
+      "name": "Sanghar",
+      "place_type": "hamlet",
+      "admin_level": null,
+      "sub_district": "Lumla Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5320099,
+      "longitude": 91.6739901
+    },
+    "flags": [
+      "LGD_name_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 2069,
+        "name": "Sanghar",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Lumla Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5320099,
+        "longitude": 91.6739901
+      },
+      "storedCircleKey": "lumla",
+      "referenceCircleKeys": [
+        "lumla"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Sanghar",
+          "villageCode": "261434",
+          "subdistrict": "Dudunghar Circle",
+          "subdistrictCode": "6550",
+          "circleKey": "dudunghar",
+          "census2011Code": "261434",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "6550",
+            "subdistrict_name": "Dudunghar Circle",
+            "village_code": "261434",
+            "village_name": "Sanghar",
+            "census_2011_code": "261434",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "dudunghar"
+      ],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "dudunghar": 1899.8502,
+        "lumla": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 2074,
+      "name": "Administrative area: Tawang Circle",
+      "place_type": "locality",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.6946957,
+      "longitude": 91.924606
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 2074,
+        "name": "Administrative area: Tawang Circle",
+        "place_type": "locality",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.6946957,
+        "longitude": 91.924606
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "lhou"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "tawang": 8515.3243,
+        "lhou": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 2113,
+      "name": "Administrative area: Tawang district",
+      "place_type": "hamlet",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5840299,
+      "longitude": 91.8834414
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 2113,
+        "name": "Bangde",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5840299,
+        "longitude": 91.8834414
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "kitpi"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "tawang": 699.4617,
+        "kitpi": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 2114,
+      "name": "Administrative area: Tawang district",
+      "place_type": "hamlet",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.579271,
+      "longitude": 91.8861143
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 2114,
+        "name": "Geibi",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.579271,
+        "longitude": 91.8861143
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "kitpi"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "tawang": 573.2952,
+        "kitpi": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 2115,
+      "name": "Administrative area: Tawang district",
+      "place_type": "hamlet",
+      "admin_level": null,
+      "sub_district": "Tawang Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5803197,
+      "longitude": 91.893275
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 2115,
+        "name": "Aodong",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Tawang Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5803197,
+        "longitude": 91.893275
+      },
+      "storedCircleKey": "tawang",
+      "referenceCircleKeys": [
+        "kitpi"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "tawang": 1192.5692,
+        "kitpi": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 2162,
+      "name": "Tsewkhar",
+      "place_type": "village",
+      "admin_level": null,
+      "sub_district": "Kitpi Circle",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5723837,
+      "longitude": 91.9352289
+    },
+    "flags": [
+      "reference_polygon_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 2162,
+        "name": "Tsewkhar",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Kitpi Circle",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5723837,
+        "longitude": 91.9352289
+      },
+      "storedCircleKey": "kitpi",
+      "referenceCircleKeys": [
+        "lhou"
+      ],
+      "lgdExactOrReviewedAlias": [],
+      "lgdCircleKeys": [],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": true,
+      "storedVsLGDDisagreement": false,
+      "referenceVsLGDDisagreement": false,
+      "referenceCircleDistanceMetres": {
+        "kitpi": 1754.9128,
+        "lhou": 0.0
+      }
+    }
+  },
+  {
+    "record": {
+      "id": 2163,
+      "name": "Mirba",
+      "place_type": "hamlet",
+      "admin_level": null,
+      "sub_district": "Jang ADC",
+      "district": "Tawang district",
+      "state": "Arunachal Pradesh",
+      "state_code": "IN-AR",
+      "latitude": 27.5628166,
+      "longitude": 91.9670658
+    },
+    "flags": [
+      "LGD_name_disagrees"
+    ],
+    "evidence": {
+      "record": {
+        "id": 2163,
+        "name": "Mirba",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Jang ADC",
+        "district": "Tawang district",
+        "state": "Arunachal Pradesh",
+        "state_code": "IN-AR",
+        "latitude": 27.5628166,
+        "longitude": 91.9670658
+      },
+      "storedCircleKey": "jang",
+      "referenceCircleKeys": [
+        "jang"
+      ],
+      "lgdExactOrReviewedAlias": [
+        {
+          "villageName": "Mirba",
+          "villageCode": "261591",
+          "subdistrict": "Mukto Circle",
+          "subdistrictCode": "1563",
+          "circleKey": "mukto",
+          "census2011Code": "261591",
+          "source": {
+            "state_code": "12",
+            "state_name": "Arunachal Pradesh",
+            "district_code": "238",
+            "district_name": "Tawang",
+            "subdistrict_code": "1563",
+            "subdistrict_name": "Mukto Circle",
+            "village_code": "261591",
+            "village_name": "Mirba",
+            "census_2011_code": "261591",
+            "village_status": "Inhabitant"
+          }
+        }
+      ],
+      "lgdCircleKeys": [
+        "mukto"
+      ],
+      "historicalCensusVillageCode": null,
+      "lgdExactCensus2011CodeMatches": [],
+      "lgdCensusCodeCircleKeys": [],
+      "storedVsLGDCensusCodeDisagreement": false,
+      "referenceVsLGDCensusCodeDisagreement": false,
+      "storedVsReferenceDisagreement": false,
+      "storedVsLGDDisagreement": true,
+      "referenceVsLGDDisagreement": true,
+      "referenceCircleDistanceMetres": {
+        "mukto": 1881.1785,
+        "jang": 0.0
+      }
+    }
+  }
+]

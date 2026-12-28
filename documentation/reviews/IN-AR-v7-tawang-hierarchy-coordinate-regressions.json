@@ -1,0 +1,176 @@
+[
+  {
+    "label": "AR:32",
+    "winnerId": 32,
+    "before": "name: Bomdir\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Bomdir\nplace_type: hamlet\nsub_district: Kitpi Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:43",
+    "winnerId": 43,
+    "before": "name: Gispu\nplace_type: village\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Gispu\nplace_type: village\nsub_district: Lumla Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:56",
+    "winnerId": 56,
+    "before": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Thingbu Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Thingbu Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:59",
+    "winnerId": 59,
+    "before": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Thingbu Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Thingbu Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:1676",
+    "winnerId": 1676,
+    "before": "name: Muktur\nplace_type: village\nsub_district: Lumla Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Muktur\nplace_type: village\nsub_district: Dudunghar Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:1677",
+    "winnerId": 1677,
+    "before": "name: Chelengdung\nplace_type: village\nsub_district: Lumla Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Chelengdung\nplace_type: village\nsub_district: Dudunghar Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:1678",
+    "winnerId": 1678,
+    "before": "name: Pamdung\nplace_type: village\nsub_district: Lumla Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Pamdung\nplace_type: village\nsub_district: Dudunghar Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:1687",
+    "winnerId": 1687,
+    "before": "name: Tseretse\nplace_type: village\nsub_district: Kitpi Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Tseretse\nplace_type: village\nsub_district: Lhou Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:1986",
+    "winnerId": 1986,
+    "before": "name: User\nplace_type: hamlet\nsub_district: Lumla Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: User\nplace_type: hamlet\nsub_district: Dudunghar Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:1987",
+    "winnerId": 1987,
+    "before": "name: Marmey\nplace_type: village\nsub_district: Lumla Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Marmey\nplace_type: village\nsub_district: Dudunghar Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2105",
+    "winnerId": 2105,
+    "before": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2106",
+    "winnerId": 2106,
+    "before": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2107",
+    "winnerId": 2107,
+    "before": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2108",
+    "winnerId": 2108,
+    "before": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2109",
+    "winnerId": 2109,
+    "before": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2110",
+    "winnerId": 2110,
+    "before": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: locality\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2111",
+    "winnerId": 2111,
+    "before": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Zemithang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2112",
+    "winnerId": 2112,
+    "before": "name: Beghar\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Beghar\nplace_type: hamlet\nsub_district: Kitpi Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2113",
+    "winnerId": 2113,
+    "before": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2114",
+    "winnerId": 2114,
+    "before": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2115",
+    "winnerId": 2115,
+    "before": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2116",
+    "winnerId": 2116,
+    "before": "name: Khrimu\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Khrimu\nplace_type: hamlet\nsub_district: Kitpi Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2117",
+    "winnerId": 2117,
+    "before": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2164",
+    "winnerId": 2164,
+    "before": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Lhou Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Lhou Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "AR:2165",
+    "winnerId": 2165,
+    "before": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Jang ADC\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Administrative area: Tawang district\nplace_type: hamlet\nsub_district: Jang ADC\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "Tawang",
+    "winnerId": 25,
+    "before": "name: Tawang\nplace_type: city\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0",
+    "after": "name: Tawang\nplace_type: city\nsub_district: Tawang Circle\ndistrict: Tawang district\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 0"
+  },
+  {
+    "label": "Itanagar",
+    "winnerId": 1783,
+    "before": "name: Doni Colony\nplace_type: village\nsub_district: Itanagar EAC\ndistrict: Papum Pare\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 759",
+    "after": "name: Doni Colony\nplace_type: village\nsub_district: Itanagar EAC\ndistrict: Papum Pare\nstate: Arunachal Pradesh\nstate_code: IN-AR\nresolution_method: nearest_place_fallback\ndistance_metres: 759"
+  },
+  {
+    "label": "Guwahati outside",
+    "winnerId": null,
+    "before": "resolution_method: outside_pack",
+    "after": "resolution_method: outside_pack"
+  },
+  {
+    "label": "Kolkata outside",
+    "winnerId": null,
+    "before": "resolution_method: outside_pack",
+    "after": "resolution_method: outside_pack"
+  }
+]

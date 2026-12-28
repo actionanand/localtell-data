@@ -2724,3 +2724,126 @@ changes, not labelled resolved. No publication by the staging script.
 Local Python compile, original report evidence assertions and Tawang HQ
 normalization passed; full ten-circle rerun, SQLite validation and
 coordinate checks remain WSL work.
+
+
+### Tawang ten-circle reconciliation: WSL validation and final evidence decision (2026-12-28)
+
+The WSL rerun recognized all ten circles, including TAWANG HQ, and 233 LGD
+villages. Of 154 selected settlements, 150 had unambiguous spatial reference
+matches and 50 exact/alias roster matches. The ten initial membership changes
+passed schema-v3, all 2779 representative identity checks, 29 targeted/control
+coordinate regressions and gzip round trip. No points or polygons changed.
+The v7 hierarchy candidate is not published; the official roster is evidence
+of administrative membership, not survey-grade point location.
+
+Pinned WSL results (exact files, archived under documentation/reviews):
+
+| File (prefix IN-AR-v7-tawang-) | SHA-256 |
+|---|---|
+| complete-review.json | fd76000102f6c63408ab244f9638e2e38f61392a322a635fcb80805f0f3833d5 |
+| hierarchy-candidate-qa.json | 9493caba8918b22e8e3ed284a9f9a60a548c799076be63e1ee3365200ae886f0 |
+| hierarchy-changes.json | fd80eb7da9759782e4c8c4c630929b3a443f8cb158ac9684737b55ae5819d090 |
+| hierarchy-coordinate-regressions.json | 32b52c73ba88bd2139c62cb8b57e4a1e0fe1544168c3e855ece21c614c76f24f |
+| hierarchy-remaining-reference-disagreements.json | 3e1210a0367f06b2fc41e65cd8af595a22a65a9336031045df8237c15a25178f |
+
+Hierarchy candidate archive SHA-256:
+`1e0599de8b2d1ca4eb108f64532e41e08f3cd2d455bb1b8a1d3f987312977a06`.
+Candidate manifest SHA-256:
+`6e4405b632147c30fa4c4898575cc0ef2aa08d5ab6ef7a580170f2b7c52f74ee`.
+The live predecessor remains v6
+(`1a317c966d682fc221ba5e7877394c2bf0b11fb9144242ed023e12a7ed843426`).
+Retain v7 for all unpublished candidate iterations.
+
+#### Remaining 28 records: evidence-backed dispositions
+
+The original 28 are not 28 demonstrated errors. Two additional cases can
+be reconciled with both official and spatial evidence; seven more village
+membership fields can be corroborated by the historical Census and the
+unique LGD roster names; five unnamed points lack evidence for a circle.
+One independently corroborated spelling is also corrected.
+
+| ID | Place | Existing circle | Planned membership |
+|---|---|---|---|
+| 33 | Lhou | Kitpi | Lhou (gazetted headquarters + polygon) |
+| 61 | Sakyur | Tawang | Lumla (261402) |
+| 375 | Jangda | Thingbu | Lhou (261584) |
+| 1685 | Jamkhar | Tawang | Kitpi (261538, Jamkhar/Shemghar) |
+| 1686 | Singsore Ani Gompa | Tawang | Lhou (261571) |
+| 1689 | Bomja | Jang ADC | Bongkhar (261605) |
+| 2069 | Sanghar | Lumla | Dudunghar (261434) |
+| 2162 | Tsewkhar | Kitpi | Lhou (261562, Tsewkhar/DHPD Colony + polygon) |
+| 2163 | Mirba | Jang ADC | Mukto (261591) |
+
+The seven named roster matches have unique village codes and the cited
+administrative records agree on membership, but the polygons disagree.
+For Bomja especially (about 17 km from the named reference circle),
+the roster and Ministry of Panchayati Raj SVAMITVA record support the
+membership field, not an independently established identity of the
+representative point. Do not move that point or present the apparent
+coordinate conflict as resolved. The gazette identifies Lhou as an
+administrative headquarters; Tsewkhar/DHPD Colony is a documented alias.
+For ID 1986, change the stored label User to Yuser (Census 261423, LGD
+and district sources), retaining its already corrected Dudunghar membership.
+
+For IDs 2019, 2074, 2113, 2114 and 2115, retain their coordinates and
+verified Tawang district; set the display name to
+`Administrative area: Tawang district` and `sub_district=NULL`.
+Neither a boundary match alone nor an unsupported transliteration can
+establish which village these unnamed points represent. The nullable
+field explicitly represents uncertainty, not a newly named locality.
+This also removes two older circle-level fallback labels. Client UI
+handling of the nullable field is not separately tested here.
+
+Remaining disposition records (26):
+- 14 village membership/spatial conflicts: the seven prior code-backed
+  rows (43, 1676, 1677, 1678, 1687, 1986, 1987) plus the seven additional
+  named roster rows (61, 375, 1685, 1686, 1689, 2069, 2163).
+- Three spatial-only differences without sufficient roster/identity
+  corroboration (201 Nehru Market, 380 Old Market, 1465 Chakzam).
+  Keep the existing assignments pending stronger evidence.
+- Four independent-reference coverage gaps (356 Chumi Gyatse (N),
+  1460 Yangtse sector, 1462 Chumi Gyatse (S), 1468 Lap). Do not remove
+  Indian places merely because the second reference lacks coverage.
+- Five uncertain circle fields withheld as described above.
+
+Thus 21 actual geographic/reference limitations remain; five uncertain
+fields are withheld and two records are corroborated against both
+references. This is a targeted evidence review, not a comprehensive
+resurvey. The differing reference geometries and representative point
+identities do not justify redrawing the jurisdiction. Preserve the
+previous six open-way polygon removals, duplicate removal, state
+boundary, all remaining coordinates, and previous name corrections.
+No claims that every geographic discrepancy is fixed.
+
+References consulted (in addition to the archived LGD snapshot and
+independent circle geometry provenance above):
+- Census of India, Tawang district 2011 village directory/PCA:
+  https://censusindia.gov.in/nada/index.php/catalog/6436/study-description
+- District Census Handbook, Tawang, village and town directory:
+  https://censusindia.gov.in/nada/index.php/catalog/182/download/378/DH_2011_1201_PART_A_DCHB_TAWANG.pdf
+- State gazette, Lhou circle headquarters (page 22):
+  https://printing.arunachal.gov.in/uploads/pdf/6a2126d8371ce_1780557528.pdf#page=22
+- District directory: https://tawang.nic.in/directory/
+- District village/panchayat directory: https://tawang.nic.in/village-panchayats/
+- SVAMITVA village record, Tawang/Bongkhar, Bomja Census 261605:
+  https://svamitva.nic.in/svamitva_audit/manageORIDataTransferhome.html?districtCode=238&stateCode=12&tehsilCode=6557&type=3
+
+`scripts/stage_ar_tawang_final_review.py` pins the complete review,
+remaining report and the original 233-row LGD extract (SHA-256
+`6c185a3d3e9d8cc0fb3588bdf16e5660fac2f28b1eec96dac611b9d233cc0dc7`,
+from ar-tawang-reference-review, not the normalized v2 extract), and pins
+the hierarchy candidate and its QA. It verifies all 154 reviewed identities,
+then changes 15 distinct records (14 subdistrict values, three labels;
+two records change both), including nine additional corroborated circle
+memberships, five withheld circle fields and one verified spelling.
+Check all 2779 representative winners, 40 targeted/control lookups,
+schema and all other logical rows, geometry/RTree, validator and gzip.
+Retain 2779 records and 374 geometry rows and 35 unchanged pack entries.
+Produce explicit reference-disposition.json and final QA. Local Python
+compile and the actual attached evidence assertion test passed (154
+records, 28 residuals, 15 plans). Binary staging and coordinate regression
+tests still require the user's WSL candidate archive; do not claim passed
+until those checks run. Repeat the all-36-pack Han/Bopomofo display scan
+against the exact final v7 manifest. No automatic upload and no publication
+until results are reviewed and the remaining geographic limitations
+accepted.

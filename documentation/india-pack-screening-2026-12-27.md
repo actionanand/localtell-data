@@ -988,3 +988,58 @@ report plan validation for all four packs, and a small synthetic
 CG source-to-candidate deletion/lookup/gzip test passed. Actual
 WSL staging and release verification remain pending. Review QA
 before any publication.
+
+
+### Four-pack v5 staging verified (28 December 2026)
+
+The maintainer's WSL execution at commit `40f2cb8` completed all
+four packs successfully. All schema-v3 geographic validation,
+logical-table comparisons, source checks, gzip round trips, and
+177 lookup regressions passed. The local bundle is
+`$WORK/india-district-v5`, with `prepublicationChecksPassed=true`,
+`reviewOnly=true`, `releasePublished=false`.
+
+| Pack | Source → candidate places | Changed retained rows | Removed administrative rows | Geometry rows before → after | Regressions |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| AS | 2070 → 2069 | 113 | 1 | 259 → 258 | 117 |
+| CG | 5210 → 5209 | 0 | 1 | 219 → 218 | 3 |
+| GJ | 4063 → 4062 | 0 | 1 | 739 → 738 | 3 |
+| OD | 13798 → 13797 | 51 | 1 | 647 → 646 | 54 |
+| Total | 25141 → 25137 | 164 | 4 | 1864 → 1860 | 177 |
+
+All 24,973 unchanged retained rows, all settlement coordinates and
+geometries, state boundaries, schemas and unrelated logical data
+are preserved. Four exact administrative objects and their owned
+geometry/RTree rows were removed. The manifest preserves the
+other 32 entries including UK and JK at v4.
+
+| Validated candidate asset | SHA-256 | Compressed bytes |
+| --- | --- | ---: |
+| AS.db.gz | `9eb29ccd9f86111fdc99fa8a208cd8781cf0b59ccde0e0128998cf9fbd7be94a` | 815721 |
+| CG.db.gz | `a2de2f696b0894d7de729dd729c5e9f64ff192dca4ec29698e7699fe39279de3` | 1087596 |
+| GJ.db.gz | `7698c13368da7415d328744722f5e8a027c88c74d96a0d854d1d6d232ee71863` | 1571319 |
+| OD.db.gz | `0d7b6db8561b2c908fb9bcc2ba16d22f605b9142413fbe3854ccfa43003daa18` | 1886376 |
+| manifest.json | `0ff096d4cca51d7993339cb5dd21891ca2efc8a6f3684ecd352f7b205a6f27f1` | — |
+
+Coordinate-report SHA-256 values:
+AS `78df37a9341c969b13f6a7b03f6d6adc7d320ab93b010c5fa9c33df2450b650a`;
+CG `0a1e784406b6cb754369e6884a1d9e666ff659782221574b19ea81092a5f2284`;
+GJ `5898030d63e70181f58b22584d97b9d4c4e8e55250b89d484cdb80b713c8aa09`;
+OD `0dac332e3b71ba92fc30f4378513a32e9030088b6db5bca4715a4b257fb73130`.
+
+Immediately before publishing, validate all five staged asset
+checksums and download the currently published manifest and four
+original archives from `cell-data-v3`. Compare the live manifest
+byte-for-byte to `$WBBASE/manifest.json` (post-UK/JK hash
+`946fde1df293655d96596ad60965f9bbad8726fde2699b583e8ef982920bd910`),
+and compare the four live archives to `$BASE` (each pack entry
+was unchanged by the UK/JK update). Abort on any difference.
+Only after these checks and authorization, replace the four
+archives and upload the combined manifest last. GitHub release
+asset replacement is not atomic: stop on any error, retain
+the old archives and post-UK/JK manifest for recovery, and
+do not blindly resume an incomplete upload. Re-download all
+five assets and compare exact bytes with the staged candidate;
+verify the four version-5 manifest entries. These documented
+results are staging evidence, not yet publication evidence.
+MH/RJ/TN remain intentionally unchanged.

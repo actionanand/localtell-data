@@ -1663,3 +1663,126 @@ Review the JSON evidence before any further changes. The proof of a
 settlement's correct jurisdiction and preservation of genuine coverage take
 priority over indiscriminate removal of suspect labels. The report is not a
 publication plan.
+
+
+### 28 December — Puducherry targeted review completed; conservative correction plan
+
+The WSL review at `e73bd09` completed successfully. Pinned evidence:
+`$WORK/india-puducherry-neighbor-review.json`, SHA-256
+`00bfa8b777aa396d291d0b2cb5c9b865d040c72e44aa61268dfff8760229522c`.
+The source manifest remains the published
+`41a51c3dd91a30444393c022cc2d1ea29963a82f69a82011d6715ac31d708b54`;
+the original archives and pinned SOI reference are reused. The diagnostic
+windows covered all PY source/reference geometry and 112 place records.
+
+| Region | Canonical overlap (km²) | Host-side diagnostic consensus (km²) | Approved record-anchored local mask (km²) |
+| --- | ---: | ---: | ---: |
+| Puducherry / TN | 100.586190807 | 84.582772018 | 58.453562549 (5 components) |
+| Karaikal / TN | 0.007015336 | 0.003253861 | 0 (unanchored) |
+| Mahe / KL | 7.439822416 | 6.614066106 | 6.614066106 (1 component) |
+| Yanam / AP | 27.920475475 | 24.022717427 | 24.022717427 (1 component) |
+
+The masks are only intersections of stored host and PY canonical polygons,
+PY state reference and outside the host state reference, restricted to
+connected polygons containing proven wrong-pack representatives. They are
+not full surveyed jurisdiction boundaries. Do not clip the unanchored
+components, the reverse PY candidate, or the entire state from the reference.
+The source/official evidence explicitly disagrees with the SOI-derived
+point assignment of Kalmandapam; retain PY 59 and remove the proven
+wrong-pack TN copy 17215, but do not expand the geometric mask on that
+basis. It can still be accepted by TN's canonical gate until the disputed
+boundary is separately resolved. Also retain unique TN records 1677
+(Martuvam Healing Forest) and 15369 (Kothamangalam): only the SOI-derived
+reference says PY, the stored PY state gate excludes the points and there
+is no exact PY duplicate. Do not delete or transfer those settlements.
+
+The official sources accessed on 28 December:
+- https://yanam.gov.in/about-district/ — Yanam's UT jurisdiction.
+- https://yanam.gov.in/village-panchayats/ — wards including Savithri Nagar
+  and Guiriampeta (local spelling variant of the stored Gerempeta).
+- https://yanam.gov.in/tehsil/ — distinguishes revenue villages from wards;
+  do not relabel the four stored settlement types as official revenue villages.
+- https://mahe.gov.in/ and https://mahe.gov.in/department-of-revenue-and-disaster-management/
+  — Mahe belongs to PY, administered as Mahe sub-taluk.
+- https://cuddalore.nic.in/revenue/ — Cuddalore taluk in Cuddalore district,
+  Tamil Nadu.
+- https://ceopuducherry.py.gov.in/admin/serviceelectors/AC_22.pdf#page=4
+  and previously documented Nettapakkam electoral polling-station list
+  — corroborate Kalmandapam in PY. Retain the exact stored settlement
+  name; no reconstruction of a village boundary from an electoral address.
+
+Exact correction scope:
+- TN: remove 15 duplicate settlements (IDs 958, 959, 960, 1669, 1741,
+  7239, 9704, 17092, 17093, 17094, 17213, 17214, 17215, 17230, 22234);
+  each exact PY counterpart survives. The Nettapakkam town polygon 383
+  is byte-identical to PY geometry 4. Remove the seven redundant imported
+  noncanonical PY-related state/descriptor objects 21925, 21926, 21927,
+  21928, 22150, 22157, 22158, and the imported district 22395 and taluk
+  22445. All seven level-4 objects have no measured extension beyond the
+  canonical gate. Retain TN Cuddalore taluk 22598, fix its district from
+  Puducherry to Cuddalore (actual TN level-5 owner 22382). This covers all
+  25 TN rows assigned district Puducherry. No broad name rewriting.
+- PY: remove only imported Cuddalore taluk 112 and rings 58, 59;
+  no settlement uses that subdistrict. Its area/coordinates corroborate the
+  retained TN Cuddalore object. Keep all 100 PY settlement rows and all
+  canonical state geometry. No reverse-mask clipping; residual false
+  gate overlap remains explicitly unaddressed.
+- KL: remove imported level-4 Mahe 9170 and Puducherry 9408 and level-6
+  Mahe Taluk 9425 (rings 23, 261–276, 303). The 9408 object contains
+  no KL settlement representative and is responsible for roughly
+  494.227753 km² of gate extension beyond canonical KL, including remote
+  PY, Karaikal and Yanam. Its removal is not a claim that every part of
+  its footprint is outside legal Kerala: 0.078450661 km² of its extension
+  intersects the KL state reference. This uncertain sliver is not
+  independently corroborated canonical KL coverage and is deferred,
+  rather than silently transferred or invented. All retained KL
+  representative gate outcomes must be unchanged.
+- AP: remove exact duplicates 31860 Yanam, 33563 Savithri Nagar, 33564
+  Gerempeta, 33565 Sariyallippa (PY 66, 92, 93, 94 respectively) and
+  imported Yanam Taluk 36628 (geometry 110). All four settlement points
+  are inside both PY gate and PY reference; none owns unique geometry.
+  The official material confirms regional jurisdiction and two ward
+  spellings, but did not independently verify the exact stored spelling
+  Sariyallippa. Its exact source counterpart and location corroborate
+  the pack assignment, not a name-spelling correction.
+- Do not touch unrelated TN/KL border/constituency descriptors in this
+  batch. The review found genuine reference slivers outside canonical
+  boundaries; indiscriminate deletion of all such gate objects could
+  remove valid coverage. They remain a separate decision if needed.
+
+Expected place changes before staging:
+
+| Pack | Version | Source places | Candidate places | Edited retained rows | Removed |
+| --- | --- | ---: | ---: | ---: | ---: |
+| TN | 4 → 5 | 22692 | 22668 | 1 | 24 |
+| PY | 3 → 4 | 112 | 111 | 0 | 1 |
+| KL | 4 → 5 | 9503 | 9500 | 0 | 3 |
+| AP | 4 → 5 | 37314 | 37309 | 0 | 5 |
+
+Total 19 duplicate settlements + 14 imported/redundant administrative
+objects removed; 1 hierarchy field corrected. The new
+`scripts/stage_india_puducherry_corrections.py` checks the exact reviewed
+report SHA, source archives, original rows, deleted geometry IDs and hashes,
+duplicate geometry identity, and the anchored mask scope. For all four
+packs, preview retained-ring encodings before writing any candidate DB.
+Any unexpected overlap, failed encoding, unique settlement geometry, or
+retained representative in an exclusion mask blocks staging. After encoding,
+compare full logical rows, RTree, metadata/schema, actual state-gate unions
+and retained representative outcomes, independent raw lookup controls and
+local grid samples; verify all anchored points are excluded from wrong
+host gates and KL remote controls previously accepted solely by object
+9408 no longer resolve there. Only the four pack entries may change.
+The output is local and never publishes. Other 32 pack entries unchanged.
+
+Python syntax and report plan parser tested against the supplied evidence.
+Full geographic topology/encoding and lookup tests are pending WSL execution.
+Do not claim publication or full boundary resolution until the QA completes.
+
+```bash
+python3 scripts/stage_india_puducherry_corrections.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WORK/india-local-border-v5/manifest.json" \
+  --review-report "$WORK/india-puducherry-neighbor-review.json" \
+  --soi-states "$SOI" \
+  --output-dir "$WORK/india-puducherry-candidate"
+```

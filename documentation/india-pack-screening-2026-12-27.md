@@ -2075,3 +2075,80 @@ archive with `$BASE/AR.db.gz`; verify both candidate SHA-256 values.
 Replace AR.db.gz first, manifest.json last, then re-download and
 compare both published assets. Sequential uploads are not atomic.
 This is staged candidate evidence only, not published verification.
+
+
+### 28 December — remaining AR geometry/hierarchy issues explicitly reopened
+
+The maintainer requests completion of remaining confirmed AR problems
+rather than leaving them outside the name-only v6 scope. The original
+nationwide screening identifies exactly two invalid polygon findings,
+seven overlapping subdistrict-polygon settlement flags, and one
+coincident-coordinate settlement pair. The 14 reviewed name flags
+were already corrected in the v6 candidate; they do not need re-review.
+The 182 same-name/type/district groups are not automatically defects.
+
+| Place ID | Geometry ID | Imported descriptor | Screening validity |
+| ---: | ---: | --- | --- |
+| 2190 | 9 | Lhou-Kitpi circle boundary | invalid |
+| 2191 | 10 | Lumla-Bongkha Circle Boundary | invalid |
+| 2192 | 11 | Lumla-Zemithang Circle Boundary | valid |
+| 2193 | 12 | Lumla-Dudunghar Circle Boundary | valid |
+| 2194 | 13 | Lhou-Tawang circle boundary | valid |
+| 2195 | 14 | Kitpi-Tawang Circle Boundary | valid |
+
+These are suspicious *descriptor objects* in the level-6 area
+inventory, not confirmed standalone administrative circles. The
+previous priority review found no hierarchy fields explicitly assigned
+to any of their descriptor names, and identified seven affected
+settlement representatives: Gispu ID 43; IDs 1676, 1677, 1678,
+1986, 1987 and 1687. A closing segment applied to an open OSM boundary
+way may have created false area coverage; source way closure and
+vertex identity must be checked, not assumed. Even a structurally
+valid polygon may be a false area if created from an open boundary
+line. The official Tawang circle inventory contains the actual
+individual administrative units, not combined descriptor names:
+
+- https://tawang.nic.in/about-district/
+- https://tawang.nic.in/directory/
+- https://tawang.nic.in/subdivision-blocks/
+- https://tawang.nic.in/tawang-district-map/
+
+Accessed 28 December 2026; names include Tawang, Kitpi, Lhou,
+Jang, Mukto, Thingbu, Bongkhar, Dudunghar, Lungla/Lumla and
+Zemithang. The official lists establish administrative identities,
+not digital boundary coordinates. Preserve the stored genuine
+circle polygons and state/district gate; do not substitute guessed
+boundaries or indiscriminately repair invalid rings.
+
+The coincident pair is Old Dongrong, IDs 2136 and 2137, same name,
+type, hierarchy and coordinate. Exact logical-row equality and
+geometry ownership must be checked. If identical and neither owns
+unique coverage, retain a stable representative and remove only the
+redundant copy; otherwise defer rather than lose geometry.
+
+The read-only script `scripts/review_ar_remaining_geometry.py`
+reuses the exact **AR v6 local candidate** and old screening/priority
+evidence. It rechecks the two invalid rings and all seven overlap
+flags, reports actual remaining circle membership with the six
+descriptors excluded only hypothetically, inventories genuine circles,
+and compares source way sequences to stored ring sequences. A single
+tight, exact-name Overpass GET fetch also checks the coincident pair.
+Reports contain source ring hashes, raw OSM response, geometry owners,
+all affected settlement records and residual hierarchy disagreements.
+No pack is modified or published. Python syntax, actual scope parser,
+and synthetic open-line sequence tests passed; WSL source geometry
+and live OSM verification are pending.
+
+```bash
+python3 scripts/review_ar_remaining_geometry.py \
+  --candidate-dir "$WORK/ar-census-final-v6" \
+  --priority-evidence "$WORK/india-priority-evidence.json" \
+  --screening-summary "$WORK/screening/india-screening-summary.json" \
+  --output-dir "$WORK/ar-remaining-review"
+```
+
+If AR v6 is not yet published, hold that publication pending resolution
+and keep v6 as the final consolidated target. If already published,
+verify the live manifest and use a new version for any additional
+changes. This review is the same in either case. Do not assume the
+publication happened just because the candidate exists.

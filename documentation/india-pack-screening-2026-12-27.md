@@ -2045,3 +2045,33 @@ python3 scripts/stage_ar_census_final_names.py \
 Syntax and both actual reviewed evidence parsers passed in the assistant
 environment. The source DB and full lookup QA must still run in WSL.
 Do not publish before the candidate checks pass.
+
+
+### 28 December — AR v6 name-only staging passed
+
+The maintainer's WSL output at commit `3345bbc` confirms the
+source-report, SQLite, row-identity and lookup checks completed.
+The as-reported candidate QA is preserved in `documentation/reviews/IN-AR-v6-census-candidate-qa.json`.
+Candidate directory: `$WORK/ar-census-final-v6`.
+
+- Source manifest: `5362340767db470eb725f977629cef12fd9d92b13ebd7f901df46ed829cb9980`.
+- Candidate manifest: `b65b263f4c655a97a458f30630b13f0b57a3640f19f650a90ee73a4014e4a251`.
+- Candidate AR archive: `1a317c966d682fc221ba5e7877394c2bf0b11fb9144242ed023e12a7ed843426` (407,461 bytes).
+- 2,786 places, 14 name-only changes, 2,772 unchanged, zero removed.
+- All 380 geometry rows and RTree entries, schema and unrelated
+  logical contents preserved. All 35 other pack entries unchanged.
+- 2,786 representative lookup identity checks and 22 independent
+  targeted/control coordinate regressions passed.
+- All 14 reviewed old labels no longer present; 13 Census code
+  corrections and one labelled administrative fallback. All four
+  same-name peers retained.
+- Structural geographic validator and gzip round trip passed.
+  Existing invalid-polygon findings and unresolved hierarchy or
+  boundary issues are outside this names-only change.
+
+Before publication, compare the live manifest byte-for-byte with
+`$WORK/india-puducherry-candidate/manifest.json` and the live AR
+archive with `$BASE/AR.db.gz`; verify both candidate SHA-256 values.
+Replace AR.db.gz first, manifest.json last, then re-download and
+compare both published assets. Sequential uploads are not atomic.
+This is staged candidate evidence only, not published verification.

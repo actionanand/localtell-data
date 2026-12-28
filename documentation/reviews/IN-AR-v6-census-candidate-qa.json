@@ -1,0 +1,61 @@
+{
+  "packId": "AR",
+  "sourceVersion": 5,
+  "candidateVersion": 6,
+  "sourceSha256": "96d0fff5b85e87483b09909424e513c89e37558a792ee43b5dddedd131f3cee6",
+  "sourceManifestSha256": "5362340767db470eb725f977629cef12fd9d92b13ebd7f901df46ed829cb9980",
+  "originalArchiveManifestSha256": "b1474f7cf0654bba1a4a5f967f7ae6cec4e6c89c32185803d374cf8343142346",
+  "censusReportSha256": "b7352ba8c0451ca537ecb2aef82e839387f7900f543e10efe3d1dc31189c7c6a",
+  "osmReportSha256": "d340a56d1f51795a5aadc2a15fcc1cb50741c4399eb7848f389ab6a9e2c525bc",
+  "osmBaseTimestamps": [
+    "2026-12-28T03:59:47Z",
+    "2026-12-28T03:59:47Z"
+  ],
+  "references": [
+    "https://censusindia.mha.gov.in/nada/index.php/catalog/40939",
+    "https://censusindia.gov.in/nada/index.php/catalog/6451/study-description",
+    "https://censusindia.gov.in/nada/index.php/catalog/162/download/298/DH_2011_1216_PART_A_DCHB_ANJAW.pdf",
+    "https://uppersubansiri.nic.in/circles/"
+  ],
+  "candidateManifestSha256": "b65b263f4c655a97a458f30630b13f0b57a3640f19f650a90ee73a4014e4a251",
+  "candidateSha256": "1a317c966d682fc221ba5e7877394c2bf0b11fb9144242ed023e12a7ed843426",
+  "entry": {
+    "id": "AR",
+    "name": "Arunachal Pradesh",
+    "version": 6,
+    "region": "northeast",
+    "displayOrder": 2,
+    "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/AR.db.gz",
+    "sha256": "1a317c966d682fc221ba5e7877394c2bf0b11fb9144242ed023e12a7ed843426",
+    "compressedBytes": 407461,
+    "uncompressedBytes": 1290240
+  },
+  "records": 2786,
+  "changedRecords": 14,
+  "unchangedRecords": 2772,
+  "removedRecords": 0,
+  "geometryRows": 380,
+  "censusCodeChanges": 13,
+  "administrativeFallbackIds": [
+    245
+  ],
+  "retainedSameNamePeerIds": [
+    676,
+    2227,
+    2229,
+    2234
+  ],
+  "remainingReviewedOldLabels": 0,
+  "representativeIdentityChecks": 2786,
+  "coordinateRegressions": 22,
+  "coordinateReportSha256": "c3c469e07eeae304c7f4e65217a84420965008c2f10a5798bf9303a689b760c2",
+  "changesReportSha256": "8b9e3588705406b2ca75196294f73ca9f308a8d93f234d9e7df1a8a3b44e497c",
+  "geometryAndRTreeUnchanged": true,
+  "schemaAndOtherRowsUnchanged": true,
+  "geographicValidatorPassed": true,
+  "gzipRoundTripPassed": true,
+  "unchangedPackCount": 35,
+  "reviewOnly": true,
+  "releasePublished": false,
+  "note": "Name-only changes. Existing topology issues, duplicated settlement representations, other hierarchy and boundary issues not addressed. No actual new settlement name for ID 245."
+}

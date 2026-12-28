@@ -1786,3 +1786,44 @@ python3 scripts/stage_india_puducherry_corrections.py \
   --soi-states "$SOI" \
   --output-dir "$WORK/india-puducherry-candidate"
 ```
+
+
+### 28 December — Mahe Taluk complete-ring preflight guard
+
+The first staging attempt at `31fcbd9` passed the TN and PY ring
+preflights. It stopped before writing any candidate DB because the
+complete KL deletion inventory contained an additional ring, 304.
+The original KL Mahe Taluk review was a positive-area host-mask overlap
+inventory, not a full ownership inventory: it reported ring 303, and did
+not list 304. Keep the previous logged evidence and masks unchanged.
+
+The reviewed KL place 9425 and retained PY place 111 are both level-6
+Mahe Taluk administrative boundaries, have identical representative
+coordinates, and match the PY state reference. The source archive
+SHA-256 pins both actual databases. The corrected staging preflight
+allows ring 304 only if all of these checks pass:
+
+- KL 9425 owns exactly rings 303 and 304; the two place rows match the
+  previous report, the counterpart remains in the PY pack, and the
+  previously documented hierarchy-assignment restriction still holds.
+- KL ring 275 (a separately reviewed southern Mahe component of the
+  imported Puducherry gate) still matches its recorded geometry hash
+  and bounding box.
+- Ring 304 has a nonempty valid modeled polygon and its entire area is
+  covered by the retained PY 111 geometry, within the existing numerical
+  polygon tolerance. At least one PY counterpart ring must intersect it.
+  No retained KL settlement representative may be contained in it.
+- Print and record the actual ring hash, bounding box, PY counterpart
+  ring IDs and hashes, uncovered area, PY canonical coverage comparison
+  and comparison to ring 275. The evidence is included as
+  `additionalGeometryEvidence` in the candidate QA. Do not infer the
+  actual ring shape or its PY coverage from the error message alone.
+
+The additional ring does not change the 33 proposed place removals,
+the one hierarchy field correction, or any approved state mask. All
+other geometry and lookup safety guards remain unchanged. If the
+additional proof fails, no candidate DB is written. Syntax validation,
+the actual pinned report plan parser and simulated acceptance/rejection
+checks for the new guard passed. Actual ring geometry and full geographic
+QA must still be tested against the WSL source archives. Re-run the same
+staging command; publication is not yet authorized.

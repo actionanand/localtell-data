@@ -45,7 +45,7 @@ ANCHORS={"TN":(set(DUPLICATES)-{17215})|{21925,21926,21927,22157,22158,22395,224
 MASK_AREA={"TN":58.453562549,"KL":6.614066106,"AP":24.022717427}
 COMPONENTS={"TN":5,"KL":1,"AP":1}
 DELETED={"TN":{74,75,76,77,299,306,307,383,*range(621,636),*range(703,708)},
-         "PY":{58,59},"KL":{23,*range(261,277),303},"AP":{110}}
+         "PY":{58,59},"KL":{23,*range(261,277),303,304},"AP":{110}}
 DEFERRED={
     "TN":[17215,1677,15369],
     "PY":[59],
@@ -103,6 +103,54 @@ def geometry_digest(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+def extra_mahe_ring(m,py,rp,target):
+    """Prove the non-overlapping KL ring belongs to a retained PY taluk.
+
+    The previous report inventoried KL9425 only where its rings overlap the
+    diagnostic host mask. Do not treat that inventory as the full ownership
+    list. This single missing ring must independently pass source/counterpart
+    checks using the already checksum-pinned archives.
+    """
+    gid,owner,dest=304,9425,111
+    require(m.p.pack=="KL" and py.p.pack=="PY" and
+            m.p.owned[owner]==[303,gid] and m.geoms[gid][1]==owner,
+            "Unexpected additional Mahe Taluk geometry ownership")
+    a,b=m.p.rows[owner],py.p.rows[dest]
+    require(a==rp["KL"][owner]["record"] and b==rp["PY"][dest]["record"] and
+            a["name"]==b["name"]=="Mahe Taluk" and
+            a["place_type"]==b["place_type"]=="administrative_boundary" and
+            a["admin_level"]==b["admin_level"]=="6" and
+            (a["latitude"],a["longitude"])==(b["latitude"],b["longitude"]) and
+            rp["KL"][owner]["referenceMatches"]==rp["PY"][dest]["referenceMatches"]==["PY"] and
+            dest not in REMOVE["PY"],"Mahe Taluk counterpart differs")
+    # Ring 275 is a previously reviewed southern Mahe component of the
+    # imported Puducherry gate. Record its relationship, without assuming
+    # the separately encoded taluk polygon is byte-identical.
+    reference=next(v for v in target["KL"][9408]["geometryEvidence"] if v["geometryId"]==275)
+    require(m.ring(275)==reference,"Reviewed southern Mahe ring differs")
+    raw=m.poly(gid)
+    counterpart=py.union({dest})
+    require(not raw.is_empty and raw.is_valid and raw.area>EPS and
+            not counterpart.is_empty and counterpart.is_valid,
+            "Invalid additional Mahe Taluk polygon or counterpart")
+    candidates=[g for g in py.p.owned[dest] if raw.intersection(py.poly(g)).area>0]
+    uncovered=raw.difference(counterpart)
+    retained=[i for i in point_ids(m.p,raw) if i not in REMOVE["KL"] and i not in m.p.admin]
+    evidence=dict(m.ring(gid),counterpartPack="PY",counterpartPlaceId=dest,
+                  counterpartGeometryEvidence=[py.ring(g) for g in candidates],
+                  sourceAreaKm2=area_km2(raw),
+                  outsideCounterpartKm2=area_km2(uncovered),
+                  outsideCounterpartSqDegrees=uncovered.area,
+                  outsidePYCanonicalKm2=area_km2(raw.difference(py.canonical)),
+                  reviewedSouthernMaheRing=reference,
+                  southernRingDifferenceKm2=area_km2(raw.symmetric_difference(m.poly(275))),
+                  retainedKLSettlementIds=retained)
+    print("Additional Mahe Taluk ring: "+json.dumps(evidence,ensure_ascii=False),flush=True)
+    require(candidates and uncovered.area<=EPS and not retained,
+            "Additional Mahe Taluk ring not fully corroborated; no candidate written")
+    return evidence
+
+
 def plan_pack(m,py,rp,dup,target,regions):
     p=m.p; k=p.pack; removed=REMOVE[k]; edited=EDITS[k]
     require(all(p.rows.get(i)==v["record"] for i,v in rp[k].items()),f"{k}: reviewed row changed")
@@ -138,6 +186,13 @@ def plan_pack(m,py,rp,dup,target,regions):
             # AP Yanam Taluk and KL Mahe Taluk were inventoried in host overlaps.
             evidence=regions[REGION_FOR[k]]["diagnosticHostExclusion"]["affectedRings"]
             confirmed.update({g["geometryId"]:g for g in evidence if g["placeId"]==i})
+    additional=[]
+    if k=="KL":
+        require(delete-set(confirmed)=={304} and set(confirmed)<=delete,
+                "Unexpected missing KL geometry evidence")
+        evidence=extra_mahe_ring(m,py,rp,target)
+        confirmed[304]=evidence
+        additional.append(evidence)
     require(set(confirmed)==delete,"Incomplete deleted geometry evidence")
     for g,v in confirmed.items():
         require(m.geoms[g][1]==v["placeId"] and geometry_digest(m.geoms[g][2])==v["sourceRingSha256"],
@@ -171,7 +226,8 @@ def plan_pack(m,py,rp,dup,target,regions):
                 errors.append({"geometryId":gid,"owner":p.rows[owner]["name"],"error":f"{type(exc).__name__}: {exc}"})
         if not errors:
             require(any(v[0] in p.home_ids for v in cuts.values()),f"{k}: canonical boundary not clipped")
-    return {"delete":delete,"cuts":cuts,"mask":mask,"maskIds":mask_ids,"errors":errors}
+    return {"delete":delete,"cuts":cuts,"mask":mask,"maskIds":mask_ids,"errors":errors,
+            "additionalGeometryEvidence":additional}
 
 
 def apply(m,db,plan):
@@ -365,6 +421,7 @@ def main():
                    "sourceRecords":len(p.rows),"records":len(expected),"changedRecords":len(EDITS[k]),
                    "removedRecords":len(REMOVE[k]),"sourceGeometryRows":PACKS[k][3],"geometryRows":gc,
                    "deletedGeometryIds":sorted(plan["delete"]),"clippedGeometryIds":clipped,
+                   "additionalGeometryEvidence":plan["additionalGeometryEvidence"],
                    "localExclusionKm2":0 if plan["mask"] is None else area_km2(plan["mask"]),
                    "totalRemovedGateKm2":loss,"maskRepresentativeIds":plan["maskIds"],
                    "retainedRepresentativeChecks":count,"coordinateRegressions":len(regressions),

@@ -2293,3 +2293,129 @@ Python syntax and the exact evidence-only verifier (including all
 six ordered source sequences and rejection of mismatched/closed
 sequences) passed locally. Full SQLite/geometry and lookup checks
 must be run in WSL against the pinned source.
+
+### 28 December — AR v7 topology candidate validated; Tawang reconciliation
+
+Maintainer WSL QA on commit `9cd7b70` passed. The local v7 candidate
+has 2,779 places, 374 geometries and RTree entries; six false
+administrative areas and one exact duplicate removed. All retained
+logical rows, original state boundary, schema and 14 prior name
+corrections preserved. Zero invalid retained polygons, zero stored
+settlement overlap flags and zero coincident settlement groups.
+2,562 settlement containment checks, 2,786 original representative
+winner checks and 19 coordinate regressions passed, together with
+schema validation and gzip roundtrip. These results are not proof
+of Indian official circle membership.
+
+- Candidate AR archive: `6322c5e367ca50f98e1ddb980e59a0c166e0159fba607ae992863654a561e413`.
+- Candidate manifest: `3864554fe3279b6511475b2d317271e1e1627e538d1791d1e561b4b8edf7507f`.
+- Raw maintainer QA: `documentation/reviews/IN-AR-v7-geometry-candidate-qa.json`
+  SHA-256 `0cd32f93167c6edbc9c27d354a80dc036b7dd86a013aa8dfa2e8fc1e83312661`.
+- Raw 154-settlement inventory:
+  `documentation/reviews/IN-AR-v7-tawang-circle-reference-review.json`
+  SHA-256 `c51dafaa6047097371227a198c041cb67a4205f4af6339170b064310005b041e`.
+- AR v6 remains published; v7 is not authorized for release during this
+  targeted reconciliation.
+
+#### Reference investigation
+
+Sources consulted 28 December 2026:
+
+1. Survey of India Vector Data Catalog 2025, p. 22:
+   https://surveyofindia.gov.in/UserFiles/files/Vector%20Data%20Catalog%202025%281%29.pdf
+   lists Arunachal Pradesh district boundaries and village points,
+   but subdistrict and village polygons as NA. Its state boundary
+   remains the earlier pinned reference; do not infer circle
+   coordinates from the state outline.
+2. National Water Data Portal:
+   https://nwdp.nwic.gov.in/dataset/sub-district-boundary
+   offers national subdistrict data (updated May 2025), but Tawang
+   coverage has not been established. No need to download the
+   entire dataset just to test Tawang if a regional service succeeds.
+3. BharatMaps/NIC government layer:
+   https://mapservice.gov.in/gismapservice/rest/services/BharatMapService/Admin_Boundary_Village/MapServer/2 .
+   Query only the stored Tawang district envelope with explicit
+   WGS84 output. If direct service fails or has no usable Tawang
+   features, the documented LGD-derived mirror provides
+   `LGD_Subdistricts.geojsonl.7z`:
+   https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/subdistricts .
+   Mirror credits original LGD/BharatMaps, datameet; CC0 as stated
+   by publisher. Compare it as a diagnostic reference, not as a
+   guarantee of current official survey geometry. Capture exact
+   bytes/hash, source circle properties and matching/unmatched
+   records. Do not modify state or district geometry.
+4. Current official Local Government Directory (Ministry of
+   Panchayati Raj): https://lgdirectory.gov.in/downloadDirectory.do
+   and its OGD catalog
+   https://data.gov.in/catalog/local-government-directory-lgd .
+   Select Village directory for Arunachal Pradesh; a CSV export
+   with state, district, subdistrict, village name and LGD code
+   is preferred (not Panchayat or CD block data). No CAPTCHA
+   bypass. Compare the district roster with exact name and four
+   previously reviewed Census aliases; shared or fuzzy names
+   are not identity proof. Capture source CSV hash and only
+   relevant Tawang records.
+5. State GIS agency APSAC:
+   https://www.srsac.arunachal.gov.in/admin/geospatial.html lists
+   circle polygon and settlement point layers. Access may
+   require a data request; not acquired. The official district
+   directory, census and disaster plan cited above remain useful
+   membership/name evidence, not substitute polygon geometry.
+
+The v7 inventory also contains two generic/abbreviated candidates
+(56 BR1, 59 Trailhead), plus rows 2105–2118, 2164–2165 with
+romanized names that warrant source verification. They are
+**candidates**, not a finding that every such name is foreign:
+for example Yabab is in the current district village list
+(https://tawang.nic.in/village-panchayats/). We must not remove
+an Indian local name because it is unfamiliar. Query only those
+18 exact representative coordinates via OSM to inspect original
+tags, including any genuinely Indian/local counterpart. If a
+foreign-only source label is established and no verified Indian
+settlement name exists, consider the previously documented
+administrative fallback after jurisdiction verification rather
+than inventing a village name. The selection is limited to the
+already-needed Tawang review, not a new nationwide name scan.
+
+#### Read-only comparison
+
+`scripts/review_ar_tawang_reconciliation.py` pins all four
+v7 assets/reports, verifies complete stored Tawang identities,
+and compares retained circle polygons with independent
+BharatMaps-derived geometry, including area differences,
+reference overlaps and extent outside the preserved state and
+district. Each stored settlement receives an independent
+point-in-polygon result and (if supplied) LGD exact/previously
+reviewed alias membership. Mismatches are explicit even when
+government references disagree. Geometry or source errors are
+reported, not silently treated as success. No row, boundary,
+archive, manifest, release or OSM source is edited.
+
+Download the current official LGD Arunachal village CSV to
+`/mnt/c/AR_Files/ar-lgd-villages.csv` if the portal allows
+export. It is optional for the immediate geometry diagnostic,
+but without current membership the hierarchy review remains open.
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+LGD=/mnt/c/AR_Files/ar-lgd-villages.csv
+args=()
+[[ -s "$LGD" ]] && args+=(--lgd-villages "$LGD")
+python3 scripts/review_ar_tawang_reconciliation.py \
+  --candidate-dir "$WORK/ar-final-v7" \
+  --output-dir "$WORK/ar-tawang-reconciliation" \
+  "${args[@]}"
+```
+
+If the government boundary service is unavailable, use the above
+mirror only as a fallback. The same command accepts
+`--boundary-reference /path/to/LGD_Subdistricts.geojsonl` and
+`--skip-osm` to avoid refetching source tags already captured.
+Use a fresh output directory each run. Return
+`tawang-reconciliation-review.json` and
+`tawang-name-source-review.json` if created, plus the filtered
+reference GeoJSON if present. Report partial or absent coverage
+as a blocker rather than using arbitrary replacement polygons.
+Source scope, CSV/GeoJSON/JSONL parser fixtures and Python compile
+passed locally; actual geometry, remote downloads and current
+membership need WSL verification.

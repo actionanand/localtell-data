@@ -1571,3 +1571,95 @@ the candidate must not be represented as the live release.
 
 Separate scope still pending: TN/PY/KL neighbour-gate and hierarchy review.
 No broad rescreening of other packs is called for by this staging result.
+
+
+### 28 December — MH/KA/RJ v5 release verified
+
+The user uploaded all three candidate archives and the manifest to the existing
+`cell-data-v3` release, after comparing the live assets to their pinned
+baseline. A fresh download compared byte-for-byte with the staged bundle.
+The terminal output confirmed all three published entries are version 5 and
+all archive SHA-256 values match the preceding staging table. The new verified
+live manifest is
+`41a51c3dd91a30444393c022cc2d1ea29963a82f69a82011d6715ac31d708b54`
+(`$WORK/india-local-border-v5/manifest.json`). Keep the original nationwide
+archives in `$BASE` for subsequent unchanged-pack checks. No republishing
+of these three packs is required.
+
+### 28 December — targeted Puducherry-neighbour review (TN/PY/KL/AP)
+
+Remaining known southern evidence includes 15 exact TN-to-PY settlement
+identities (including Kalmandapam, whose point does not agree with the
+SOI-derived state reference), TN imported Puducherry/Villianur administrative
+objects, PY Cuddalore level 6, and KL noncanonical Mahe/Puducherry gates.
+The prior neighbour review demonstrated that the KL Puducherry gate accepts
+points near Puducherry and Karaikal far from canonical Kerala, giving unrelated
+nearest-settlement fallbacks. The imported or noncanonical descriptor flags
+do not by themselves authorize deleting a record or geometry. A gate which
+provides unique legitimate coverage must not be removed without checking it.
+
+New read-only script: `scripts/review_india_puducherry_neighbors.py`.
+
+- Uses the original nationwide archives for only TN, PY, KL and AP, checking
+  each against the current verified manifest (these four entries were not
+  changed by the nine-pack publication sequence since the nationwide scan).
+- Pins the previously reviewed neighbour report
+  `45f0d7ef992b1703ae1c05f23a5fb08ad60dd7d9db60a15661fdec900134046a`,
+  priority report
+  `ad3ef8dbe423a7965ee6b24fb3b17f5fed20c7c335e09c5d77ef43afb4a1cc46`,
+  and state reference
+  `4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b`.
+- Revalidates the 56 previously reviewed TN record identities and the 15
+  exact settlement candidates; checks for other exact PY settlement matches
+  in the surrounding packs and compares their owned settlement ring hashes.
+  Nearby names alone are not considered duplicate proof.
+- Reviews the 25 previously flagged TN administrative objects; uses the
+  retained TN Cuddalore object as a hierarchy comparison; checks PY Cuddalore
+  and the 22 already-flagged KL noncanonical level-4 objects. KA is used only
+  as a reference for the KL/Karnataka descriptor inventory; its archives are
+  not reanalysed. AP is a Yanam comparison, not a statewide review.
+- Uses broad disjoint diagnostic windows for Puducherry, Karaikal, Mahe and
+  Yanam; separately reports any PY stored/reference coverage or
+  representatives outside the windows. Windows are not legal boundaries.
+- Compares actual source even-odd state-gate geometry, canonical state
+  geometry and the existing SOI-derived reference. Both directions of
+  candidate canonical overlap are diagnostic only. Lists representative IDs,
+  exact intersecting ring IDs, ring SHA-256 and original/intersection/remaining
+  areas, with errors for any unmodelled geometry. Reports both genuinely
+  unique coverage and remote noncanonical-gate acceptance. All affected
+  administrative and settlement identities are kept distinguishable.
+- Runs actual raw lookup checks only for selected affected/representative rows
+  and probed controls across the four packs. All PY rows are small enough
+  (112) to retain as controls. The 22 already-flagged KL descriptors are
+  included so potential unique gate coverage is not lost. No new nationwide
+  scan, clipping, hierarchy edits, transfers, or publication.
+
+Existing source provenance: archived LocalTell OSM-derived packs; the pinned
+SOI-derived state reference from
+https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/states
+(diagnostic, not a replacement surveyed boundary); official Puducherry
+village/electoral and disaster-management material already reviewed in the
+previous section, including
+https://statistics.py.gov.in/sites/default/files/puducherry-glance-2024.pdf,
+https://revenue.py.gov.in/downloads/dm/DDMP%20Vol-I%202024.pdf and
+https://ceopuducherry.py.gov.in/electrol_rolls2026.php?c=22.
+No new external dataset is downloaded in this step. Do not assign Kalmandapam
+to TN merely on the state reference; the official PY listing and exact
+duplicate evidence warrant explicit review of the conflict.
+
+```bash
+python3 scripts/review_india_puducherry_neighbors.py \
+  --release-dir "$BASE" \
+  --current-manifest "$WORK/india-local-border-v5/manifest.json" \
+  --neighbor-report "$WORK/india-neighbor-pack-review.json" \
+  --priority-evidence "$WORK/india-priority-evidence.json" \
+  --soi-states "$SOI" \
+  --output "$WORK/india-puducherry-neighbor-review.json"
+```
+
+Local syntax check and prior report scope/duplicate identity parser passed;
+full geographic execution requires WSL and the user's source archives.
+Review the JSON evidence before any further changes. The proof of a
+settlement's correct jurisdiction and preservation of genuine coverage take
+priority over indiscriminate removal of suspect labels. The report is not a
+publication plan.

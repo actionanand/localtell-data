@@ -3186,3 +3186,78 @@ re-download/compare all eleven assets. Multi-asset GitHub release
 replacement is not atomic; stop on any failure and preserve the
 predecessor and candidate for recovery. Do not claim a completed
 nationwide geometry audit.
+
+### Publication confirmed — 2026-12-29
+
+The user's WSL publication transcript confirms the previous manifest
+and ten live archives matched the pinned predecessor; all candidate
+checksums, gzip tests, per-batch QA and nationwide display-script
+gate passed, and only the ten intended manifest pack entries changed.
+Uploaded AP, GJ, HP, KA, KL, ML, MN, PB, TN, WB, followed by the
+manifest, to the existing `cell-data-v3` release. All eleven assets
+were re-downloaded and compared byte-for-byte with the staged files.
+Published manifest SHA-256:
+`95216df87b46797c7077c2d34149d834e9c886a1ec2ac1eb43937d8b8edae9ab`.
+The local WSL predecessor backup is
+`$WORK/admin-open-before.FahZsO`; verified publication copies are
+`$WORK/admin-open-after.wcJpBj`. Publication finished with
+`PASS: All ten published Indian packs verified`. This is the new
+published baseline, not a complete nationwide topology correction.
+
+### Prevent the source-closure defect in new builds
+
+Generator fix commit `38ad04c`, tests commit `7acb95f`.
+`scripts/build_geographic_pack.py` previously filtered missing
+vertices out of ways and forced open ways and disconnected relation
+chains into closed rings. The resulting artificial closing segments
+could create fictitious administrative areas and alter hierarchy
+assignment. Independently valid closed ways remain eligible; named
+open/incomplete standalone ways are not emitted as area features.
+Complete open member ways are still retained for relation assembly.
+Actual OSM node IDs are used to verify standalone closure and to
+join relation members, rather than merely matching coordinates.
+The relation assembler joins reversed member ways and accepts
+multiple complete outer rings; it rejects missing members,
+duplicate references, unmatched endpoints, ambiguous open-member
+junctions, invalid/missing vertex locations and unsupported nested
+outer relations. A failed outer assembly rejects the entire
+relation, instead of publishing partial coverage. A target state
+without an eligible level-4 boundary still fails the existing
+state filter. Feature preparation/interior point derivation and
+database geometry writing require already closed rings. Legacy
+closure and simplification functions remain available for exact
+historical source-ring replay; the generator calls simplification
+only after verifying closure. Collection reports rejected standalone
+way areas and rejected relation assemblies (the second return value
+retains the existing interface, but now counts rejected relation
+assemblies instead of the former approximate skipped-rings metric).
+
+This is a prospective generator safeguard, not a new pack release.
+Locally tested eight new source-closure cases plus eight existing
+geographic-pack tests (16 passed); the three historical source
+matching tests and four administrative deletion tests also passed.
+Synthetic collector fixtures and schema-v3 SQLite output tested;
+no actual country/state PBF rebuild or native pyosmium integration
+run in the assistant environment because pyosmium is not installed.
+The strict assembly may reject legitimately complex relations
+with ambiguous shared endpoints or unsupported nested outer
+members; those require explicit topology support, not forced
+closure. Closed but self-intersecting rings, inner-ring/hole
+representation, administrative role/level correctness, improper
+names and official boundary completeness still require separate
+review. The already published 36 packs are unchanged by this code
+fix; no rebuild or publication is implied.
+
+WSL regression check (no database release changes):
+```bash
+git pull --ff-only && \
+python3 tests/test_geographic_pack.py && \
+python3 scripts/test_india_admin_source_review.py && \
+python3 scripts/test_india_admin_open_ways.py
+```
+
+Next: targeted residual topology/role review against the exact
+published manifest, including the 33 remaining invalid rings in
+GJ/KL/PB/TN, the nine unresolved source-role candidates and the
+unrelated AP hierarchy discrepancy. Inventory any remaining invalid
+rings in other packs before selecting evidence-backed fixes.

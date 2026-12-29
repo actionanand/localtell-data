@@ -5,7 +5,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from stage_tamil_nadu_habitations import ADDITIONS, contains, distance, lookup, offset
+from stage_tamil_nadu_habitations import ADDITIONS, contains, correct_osaravilai, distance, lookup, offset
 
 
 class HabitationLookupTest(unittest.TestCase):
@@ -44,6 +44,24 @@ class HabitationLookupTest(unittest.TestCase):
         self.db.execute("INSERT INTO place_geometry VALUES (2,2,'7.99,76.99;7.99,77.01;8.01,77.01;8.01,76.99;7.99,76.99')")
         self.db.execute("INSERT INTO place_geometry_rtree VALUES (2,7.99,8.01,76.99,77.01)")
         self.assertEqual(lookup(self.db,self.new),(2,"polygon"))
+
+    def test_osaravilai_local_spelling_only(self):
+        self.db.execute("CREATE TABLE localized_place_name (place_id INTEGER,field TEXT,name TEXT,source_kind TEXT,PRIMARY KEY(place_id,field))")
+        self.db.executemany("INSERT INTO localized_place_name VALUES (?,?,?,?)",[
+            (21037,"name","ஓசறவிளை","verified_name"),
+            (21037,"district","கன்னியாகுமரி","verified_name"),
+            (123,"name","ஓசறவிளை","verified_name"),
+        ])
+        rows={21037:dict(name="Osaravilai",place_type="village",admin_level=None,sub_district="Agastheeswaram",
+                         district="Kanniyakumari",state="Tamil Nadu",state_code="IN-TN",
+                         latitude=8.0999349,longitude=77.4510371)}
+        self.assertEqual(correct_osaravilai(self.db,rows),(21037,"name","ஒசரவிளை","reviewed_transliteration"))
+        self.assertEqual(self.db.execute("SELECT * FROM localized_place_name ORDER BY place_id,field").fetchall(),[
+            (123,"name","ஓசறவிளை","verified_name"),
+            (21037,"district","கன்னியாகுமரி","verified_name"),
+            (21037,"name","ஒசரவிளை","reviewed_transliteration")])
+        with self.assertRaises(ValueError):
+            correct_osaravilai(self.db,rows)
 
     def test_point_and_names(self):
         self.assertEqual([r[2] for r in ADDITIONS],["சுவாமிவிளை","நைனாபுதூர்"])

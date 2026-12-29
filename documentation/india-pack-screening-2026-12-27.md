@@ -2900,3 +2900,121 @@ redownload/compare both. This replacement is not atomic; if an upload
 fails, stop, inspect the live release and restore consistency before
 continuing. Do not report release success without the post-upload
 verification.
+
+
+### Arunachal Pradesh v7 publication verified (29 December 2026)
+
+The maintainer's WSL publication output confirms all five final candidate
+checksum checks passed, gzip and nationwide display-script gate passed,
+the live v6 predecessor archive and manifest matched their pinned hashes,
+and all other 35 pack entries were unchanged. Both assets were replaced
+in `cell-data-v3` and downloaded again; the redownloaded archive and
+manifest compared byte-for-byte with the final candidate. AR v7 published
+archive SHA-256:
+`e56b67271c65e7db0d8b8274d5265f56705980d685f88758c10b9c3148dcd1b6`.
+Published manifest SHA-256:
+`be947bfb642e56ee4f4d893d14a928a564703828c7d00bcec36f3432a6c72e72`.
+Publication verified in the supplied console output. No further AR
+geometry or hierarchy changes are proposed from the already reviewed
+Tawang reference conflicts.
+
+## Remaining targeted administrative source-way review (29 December 2026)
+
+Keep the pinned original nationwide evidence, not a blanket rerun of
+every candidate or manual analysis of all 36 packs. Of the original
+169 administrative candidates, select 67 records in five reason
+categories: boundary descriptors, non-district features, non-revenue
+features, duplicate district objects and variant/duplicate district
+objects. The original grouping (counts, not confirmed errors):
+
+| Pack | Previous candidates |
+| --- | ---: |
+| AP | 6 |
+| AR | 6 |
+| GJ | 3 |
+| HP | 12 |
+| KA | 2 |
+| KL | 15 |
+| LA | 6 |
+| MH | 1 |
+| ML | 3 |
+| MN | 3 |
+| OD | 1 |
+| PB | 1 |
+| TN | 5 |
+| UP | 1 |
+| WB | 2 |
+
+Eight of these have already been removed in reviewed publications:
+AR 2190–2195, KA 25228, MH 33834. Check their absence rather than
+requesting source data or reconsidering those decisions. Only thirteen
+packs potentially require new source-way requests. The valid canonical
+district records among duplicate groups are comparison controls,
+not deletion candidates. Several removed/clipped rows may also no longer
+exist or have the same rings; check current archive identity.
+
+Code inspection of `scripts/build_geographic_pack.py` reveals the
+underlying risk: the collector retains standalone administrative
+ways without requiring closed geometry; `prepare_feature` uses
+`close_ring`, which appends the first vertex even to an open line.
+The relation assembler can also close a disconnected chain. This explains
+why a stored polygon may be mathematically valid yet not represent an
+area. Generator changes and validation of incomplete relation rings
+should be tested separately before rebuilding any existing packs.
+
+New read-only script `scripts/review_india_admin_source_ways.py`:
+- Pin the latest published manifest and original priority evidence hashes.
+  Resolve cached archives by exact size and SHA-256, including updated
+  packs; do not download all archives again.
+- Visit only the 67 specific original administrative record IDs, checking
+  current identity and geometry ownership. Record absent objects and
+  reject source identity drift.
+- Inspect every owned ring, validity, checksum, bounding box, settlement
+  containment and stored hierarchy assignments. Use current SQLite RTree
+  and the same containment convention as lookup for impacted points.
+- Retrieve current exact-name OSM ways and relation tags using geographically
+  bounded GET queries to https://overpass-api.de/api/interpreter .
+  Save exact query and raw response with checksum and source timestamp.
+- Compare the stored ring to the complete source sequence in either
+  direction, using the builder's exact closure, 7-decimal formatting
+  and default 0.00015-degree simplification. A name or nearby geometry
+  is not sufficient; ambiguous matches and incomplete responses do not
+  establish source identity. A matching open source way is a correction
+  candidate, not permission to delete. Relation tags alone cannot verify
+  complete relation geometry, and current OSM is not necessarily the
+  historical source snapshot.
+- Report all impacted settlement rows, their stored hierarchy/containment,
+  and remaining administrative polygons when the exact open-source
+  candidates are ignored in analysis only.
+- Report each unavailable OSM source; do not interpret missing results
+  or partial requests as absence. No database writes or release changes.
+
+The source-matching test module verifies exact full/simplified open-way
+matching, closed/ambiguous/incomplete negative controls, and a synthetic
+read-only containment/impact fixture. Three local tests and compilation
+passed. Actual current archives and source responses still require the
+maintainer's WSL run.
+
+Run after the published AR v7 verification:
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+
+git pull --ff-only && \
+python3 scripts/test_india_admin_source_review.py && \
+python3 scripts/review_india_admin_source_ways.py \
+  --manifest "$WORK/ar-reviewed-final-v7/manifest.json" \
+  --archive-root "$WORK" \
+  --priority-evidence "$WORK/india-priority-evidence.json" \
+  --output-dir "$WORK/india-admin-source-review"
+
+cp "$WORK/india-admin-source-review/india-admin-source-review.json" \
+  /mnt/c/AR_Files/
+```
+
+Review this combined report first. Retain all raw source files in the
+review directory; archive exact evidence used for subsequent changes.
+Other remaining name, hierarchy, duplicate coordinates, noncanonical
+admin layers and invalid rings outside this scope require separate
+triage. Do not equate the all-36 display-script pass with a full
+nationwide geometry pass. No other pack version is changed.

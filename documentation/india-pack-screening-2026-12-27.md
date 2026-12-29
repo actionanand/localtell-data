@@ -3261,3 +3261,102 @@ published manifest, including the 33 remaining invalid rings in
 GJ/KL/PB/TN, the nine unresolved source-role candidates and the
 unrelated AP hierarchy discrepancy. Inventory any remaining invalid
 rings in other packs before selecting evidence-backed fixes.
+
+### Refreshed nationwide screening — 2026-12-29
+
+The user's WSL run after generator commit `2772c49` passed all
+23 regression tests and used Shapely 2.2.0. Downloaded the exact
+published release manifest SHA-256
+`95216df87b46797c7077c2d34149d834e9c886a1ec2ac1eb43937d8b8edae9ab`.
+Read-only screening completed 36/36 packs, 313691 records and
+13355 geometry rows, zero failed packs.
+The submitted residual summary SHA-256 is
+`7daa52106101b70bc0b10771134034081e86cecb389ba57661fb1add183b08c3`;
+the submitted evidence tar.gz SHA-256 is
+`26271727672c3d0c3cb137de3a626e5281b7eacc7ed7b1d5757d5b02c9af6c5b`.
+The summary inside the archive equals the separate uploaded summary
+byte-for-byte; all targeted JSONL and geometry finding counts were
+checked against the summary. Original screening versus latest:
+1150 -> 771 targeted rows, 286 -> 201 name-review rows,
+891 -> 570 hierarchy-review rows, 119 -> 75 geometry findings,
+56 -> 55 coincident settlement groups. These are candidates, not
+confirmed errors; the 3628 coverage-review rows are unchanged.
+
+All 75 current geometry findings are invalid polygon flags:
+BR 3, CG 1, GA 3, GJ 7, HR 2, KL 12, LA 6, LD 2, MH 5,
+MP 9, PB 3, PY 3, RJ 5, TN 11, TS 3. Of 55 coincident settlement
+groups, 47 have identical place fields except the database row ID;
+polygon and RTree identity has not yet been established. Repeated
+names alone and different places at the same coordinates are not
+grounds for deletion. Further name review includes 52 formatting
+flags (51 whitespace, 1 control character), 49 generic name flags,
+9 postal/address strings, 1 long name (may overlap another finding),
+67 legacy-name field flags, 26 possible-foreign-label flags for
+romanized names containing the token China (AP 21, TS 4, OD 1)
+and one WB previously foreign-name candidate. The token in an
+Indian settlement name is not evidence of foreign provenance;
+independent local/official name evidence is required. Hierarchy
+findings include 148 unexpected admin-level flags, 133 settlement
+with admin-level flags, 145 overlapping subdistrict and 137
+overlapping district polygon flags, 40 subdistrict and 4 district
+polygon disagreements. Flags can overlap on a row. Recognize legal
+local administrative roles, legitimate linguistic spellings and
+historical names; do not blanket-delete or null these fields.
+
+#### Targeted residual geometry/role/duplicate evidence
+
+`scripts/review_india_residual_geometry.py` (commit `6a761d1`)
+pins the manifest, exact summary and selected JSONL SHA-256 hashes
+from the uploaded evidence. Only 22 database packs require opening:
+15 invalid-ring packs, 10 coincident-group packs and four prior
+role candidate packs (overlapping sets). The review covers 75
+invalid rings, nine residual administrative-role objects (six
+already among invalid ring owners), hence 78 distinct source-review
+owners, and 55 coincident groups. Check current archive and
+SQLite metadata/ownership/RTree identities and re-evaluate
+selected ring validity. Record Shapely validity explanation,
+representative containment using client ray casting, all owned
+ring identities and non-writing make-valid previews including
+polygon parts, holes, nonpolygonal remnants, seven-decimal exterior
+quantization validity. These previews are not evidence of the
+correct legal boundary. Check equivalent place fields, geometry
+bytes and RTree bounds as multisets for each coincident group;
+record the lowest ID only as a possible retention choice. No
+duplicate deletion is authorized yet.
+
+Collect current exact-name OSM ways and relation tags/centers
+with the existing reviewed Overpass query/fetch and historical
+ring-matching logic (source response SHA-256 and base timestamp
+retained). No source match or partial query is not proof of
+absence. State-level owners, geometries with other components,
+closed source polygons, incomplete source responses, different
+coincident settlements and other roles still need separate
+evidence. No database changes, no publication. Make-valid previews
+do not implement the schema's missing hole support or guarantee
+settlement assignment preservation. Retain all raw source
+responses for subsequent review and staging verification.
+
+The actual attached scope verification and four synthetic non-topology
+tests passed locally; the fifth Shapely 2.x test was skipped locally
+because the assistant environment lacks Shapely. The user's WSL
+environment has the required version; run the five tests there
+before the actual review. The source queries and database inspection
+have not yet been run against the user's current archives.
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+RUN="$WORK/residual-review.mRYiYp"
+git pull --ff-only && \
+python3 scripts/test_india_residual_geometry_review.py && \
+python3 scripts/review_india_residual_geometry.py \
+  --release-dir "$RUN/published" \
+  --screening-dir "$RUN/screening" \
+  --output-dir "$RUN/geometry-role-duplicate-review"
+```
+
+Share the resulting `india-residual-geometry-review.json`.
+Keep all source response/query files and source archives locally.
+Review source errors individually; do not treat partial source
+evidence as a successful correction. Next continue evidence-backed
+geometry and duplicate decisions, then the remaining name and
+hierarchy candidates. Do not republish otherwise unchanged packs.

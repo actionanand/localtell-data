@@ -1,0 +1,969 @@
+{
+  "nameReview": [
+    {
+      "packId": "AP",
+      "record": {
+        "id": 6942,
+        "name": "Katti Vandlapalle ef8g8j",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Sambepalle",
+        "district": "Annamayya",
+        "state": "Andhra Pradesh",
+        "state_code": "IN-AP",
+        "latitude": 13.9872171,
+        "longitude": 78.7973487
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 5426230688,
+        "latitude": 13.9872171,
+        "longitude": 78.7973487,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "Katti Vandlapalle  ef8g8j",
+          "place": "hamlet"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/5426230688/history.json",
+        "sha256": "d62bc0eacb287a7efe91128d6931c842e66b5b6f8ffdef9e4206d8c584b36642",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2018-02-21T09:22:01Z",
+            "visible": true,
+            "changeset": 56543109,
+            "latitude": 13.9872171,
+            "longitude": 78.7973487,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "Kattravadlapalle",
+              "place": "village"
+            },
+            "memberCount": 0
+          },
+          {
+            "version": 2,
+            "timestamp": "2026-05-31T06:25:55Z",
+            "visible": true,
+            "changeset": 183427960,
+            "latitude": 13.9872171,
+            "longitude": 78.7973487,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "Kattravadlapalle",
+              "place": "hamlet"
+            },
+            "memberCount": 0
+          },
+          {
+            "version": 3,
+            "timestamp": "2026-07-30T01:52:51Z",
+            "visible": true,
+            "changeset": 186619830,
+            "latitude": 13.9872171,
+            "longitude": 78.7973487,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "Katti Vandlapalle  ef8g8j",
+              "place": "hamlet"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 3,
+        "samePointHistoricalNames": [
+          "Katti Vandlapalle  ef8g8j",
+          "Kattravadlapalle"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation",
+      "proposedLabelForReview": "Katti Vandlapalle",
+      "opaqueSuffix": "ef8g8j",
+      "addressCodeFormatReference": "https://developer.mappls.com/mappls-apps/mappls-app/",
+      "note": "Six-character format alone does not establish this code or authorize suffix removal."
+    },
+    {
+      "packId": "AP",
+      "record": {
+        "id": 21734,
+        "name": "32",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Gudlavalleru",
+        "district": "Krishna",
+        "state": "Andhra Pradesh",
+        "state_code": "IN-AP",
+        "latitude": 16.3815789,
+        "longitude": 81.0799996
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 5630888317,
+        "latitude": 16.3815789,
+        "longitude": 81.0799996,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "32",
+          "place": "hamlet"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/5630888317/history.json",
+        "sha256": "95f8cc01921e9a9c3f75998c19fe4eef6b8fc05ccd73fce8016d5a97ce011806",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2018-05-20T17:22:28Z",
+            "visible": true,
+            "changeset": 59128616,
+            "latitude": 16.3815789,
+            "longitude": 81.0799996,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "Koderuvarlpalem",
+              "place": "hamlet"
+            },
+            "memberCount": 0
+          },
+          {
+            "version": 2,
+            "timestamp": "2019-08-03T02:46:23Z",
+            "visible": true,
+            "changeset": 72960480,
+            "latitude": 16.3815789,
+            "longitude": 81.0799996,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "32",
+              "place": "hamlet"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 2,
+        "samePointHistoricalNames": [
+          "32",
+          "Koderuvarlpalem"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation"
+    },
+    {
+      "packId": "AP",
+      "record": {
+        "id": 35793,
+        "name": "Yatavatala Agraharam bxjrnl",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Chitvel",
+        "district": "Tirupati",
+        "state": "Andhra Pradesh",
+        "state_code": "IN-AP",
+        "latitude": 14.1619956,
+        "longitude": 79.3375651
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 13534278637,
+        "latitude": 14.1619956,
+        "longitude": 79.3375651,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "Yatavatala Agraharam  bxjrnl",
+          "place": "hamlet"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/13534278637/history.json",
+        "sha256": "d67d7c81b565ae5e5563f5352766352c7f5c23468034096337ea1c3d857bb32f",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2026-02-08T14:06:50Z",
+            "visible": true,
+            "changeset": 178267370,
+            "latitude": 14.1619956,
+            "longitude": 79.3375651,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "Yatavatala Agraharam  bxjrnl",
+              "place": "hamlet"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 1,
+        "samePointHistoricalNames": [
+          "Yatavatala Agraharam  bxjrnl"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation",
+      "proposedLabelForReview": "Yatavatala Agraharam",
+      "opaqueSuffix": "bxjrnl",
+      "addressCodeFormatReference": "https://developer.mappls.com/mappls-apps/mappls-app/",
+      "note": "Six-character format alone does not establish this code or authorize suffix removal."
+    },
+    {
+      "packId": "AP",
+      "record": {
+        "id": 35883,
+        "name": "Yerrappa Garipalle 8tkh00",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "T Sundupalle",
+        "district": "YSR Kadapa",
+        "state": "Andhra Pradesh",
+        "state_code": "IN-AP",
+        "latitude": 14.046664,
+        "longitude": 78.8945322
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 13556290269,
+        "latitude": 14.046664,
+        "longitude": 78.8945322,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "Yerrappa Garipalle  8tkh00",
+          "place": "hamlet"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/13556290269/history.json",
+        "sha256": "2d0b0aa3b6849b8ae064e0fa150303b6779c9612670723d64c140d6f113c6ccf",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2026-02-13T16:53:39Z",
+            "visible": true,
+            "changeset": 178513700,
+            "latitude": 14.046664,
+            "longitude": 78.8945322,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "Yerrappa Garipalle  8tkh00",
+              "place": "hamlet"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 1,
+        "samePointHistoricalNames": [
+          "Yerrappa Garipalle  8tkh00"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation",
+      "proposedLabelForReview": "Yerrappa Garipalle",
+      "opaqueSuffix": "8tkh00",
+      "addressCodeFormatReference": "https://developer.mappls.com/mappls-apps/mappls-app/",
+      "note": "Six-character format alone does not establish this code or authorize suffix removal."
+    },
+    {
+      "packId": "AP",
+      "record": {
+        "id": 35984,
+        "name": "Cherukumallu 8ke1a3",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Gudem Kotha Veedhi",
+        "district": "Alluri Sitharama Raju",
+        "state": "Andhra Pradesh",
+        "state_code": "IN-AP",
+        "latitude": 17.898512,
+        "longitude": 82.0117801
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 13577068545,
+        "latitude": 17.898512,
+        "longitude": 82.0117801,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "Cherukumallu  8ke1a3",
+          "place": "hamlet"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/13577068545/history.json",
+        "sha256": "eb57c74e689657a42a2c31f8d11fc55bf4b7b9273d2c7c19582f5d748f664b12",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2026-02-18T15:36:04Z",
+            "visible": true,
+            "changeset": 178731292,
+            "latitude": 17.898512,
+            "longitude": 82.0117801,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "Cherukumallu  8ke1a3",
+              "place": "hamlet"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 1,
+        "samePointHistoricalNames": [
+          "Cherukumallu  8ke1a3"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation",
+      "proposedLabelForReview": "Cherukumallu",
+      "opaqueSuffix": "8ke1a3",
+      "addressCodeFormatReference": "https://developer.mappls.com/mappls-apps/mappls-app/",
+      "note": "Six-character format alone does not establish this code or authorize suffix removal."
+    },
+    {
+      "packId": "GJ",
+      "record": {
+        "id": 3748,
+        "name": "15882",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Okhamandal Taluka",
+        "district": "Devbhumi Dwaraka",
+        "state": "Gujarat",
+        "state_code": "IN-GJ",
+        "latitude": 22.250579282050154,
+        "longitude": 68.95905457575792
+      },
+      "reviewedSource": {
+        "type": "relation",
+        "id": 23133394,
+        "latitude": 22.251226,
+        "longitude": 68.9590572,
+        "distanceMetres": 71.9,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "15882",
+          "place": "town",
+          "type": "multipolygon"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/relation/23133394/history.json",
+        "sha256": "9a14cace2b4709b617124cde84662c39bb5dc384c0ebcade1448d86a8b502fb5",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2026-12-19T13:38:18Z",
+            "visible": true,
+            "changeset": 193503796,
+            "latitude": null,
+            "longitude": null,
+            "sameStoredPoint": false,
+            "tags": {
+              "name": "15882",
+              "place": "town",
+              "type": "multipolygon"
+            },
+            "memberCount": 2
+          },
+          {
+            "version": 2,
+            "timestamp": "2026-12-23T00:06:59Z",
+            "visible": true,
+            "changeset": 193665071,
+            "latitude": null,
+            "longitude": null,
+            "sameStoredPoint": false,
+            "tags": {
+              "name": "15882",
+              "place": "town",
+              "type": "multipolygon"
+            },
+            "memberCount": 3
+          }
+        ],
+        "latestVersion": 2,
+        "samePointHistoricalNames": []
+      },
+      "disposition": "retain_pending_identity_confirmation"
+    },
+    {
+      "packId": "KL",
+      "record": {
+        "id": 1051,
+        "name": "54",
+        "place_type": "village",
+        "admin_level": null,
+        "sub_district": "Mananthavady",
+        "district": "Wayanad",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 11.8287055,
+        "longitude": 76.0421877
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 2640101975,
+        "latitude": 11.8287055,
+        "longitude": 76.0421877,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "54",
+          "place": "village"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2640101975/history.json",
+        "sha256": "cea363f0a68ab03654ff2a65b41cfb9aa2dce3b5483acb759efc8b94e750a2a2",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2014-01-27T20:18:24Z",
+            "visible": true,
+            "changeset": 20235889,
+            "latitude": 11.8287055,
+            "longitude": 76.0421877,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "54",
+              "place": "village"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 1,
+        "samePointHistoricalNames": [
+          "54"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation",
+      "regionalReferenceOnly": "https://mvd.kerala.gov.in/sites/default/files/News_attachments/Agenda%20of%20RTA%20Wayanad%20dtd12_07_2023.pdf#page=13"
+    },
+    {
+      "packId": "KL",
+      "record": {
+        "id": 1195,
+        "name": "11",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 11.3925836,
+        "longitude": 75.8245763
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 2854008107,
+        "latitude": 11.3925836,
+        "longitude": 75.8245763,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "11",
+          "place": "hamlet",
+          "survey:date": "2014-05-11"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2854008107/history.json",
+        "sha256": "a9d1a8ea90b17fa425e39e46ea4ae948ffd07b1d0ebb2e90f1913a06499738ac",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2014-05-12T21:38:14Z",
+            "visible": true,
+            "changeset": 22301362,
+            "latitude": 11.3925836,
+            "longitude": 75.8245763,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "11",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 1,
+        "samePointHistoricalNames": [
+          "11"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation"
+    },
+    {
+      "packId": "KL",
+      "record": {
+        "id": 1196,
+        "name": "11/2",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 11.395774,
+        "longitude": 75.8258337
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 2854008108,
+        "latitude": 11.395774,
+        "longitude": 75.8258337,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name",
+          "name:ml"
+        ],
+        "tags": {
+          "name": "11/2",
+          "name:ml": "11/2",
+          "place": "hamlet",
+          "survey:date": "2014-05-11"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2854008108/history.json",
+        "sha256": "a72741b8181cd72daf73eaeb9163af1cfb32ba92fb0fd72bd97d3ae911b2b990",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2014-05-12T21:38:14Z",
+            "visible": true,
+            "changeset": 22301362,
+            "latitude": 11.395774,
+            "longitude": 75.8258337,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "11/2",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          },
+          {
+            "version": 2,
+            "timestamp": "2018-06-11T16:48:19Z",
+            "visible": true,
+            "changeset": 59748316,
+            "latitude": 11.395774,
+            "longitude": 75.8258337,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "11/2",
+              "name:ml": "11/2",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 2,
+        "samePointHistoricalNames": [
+          "11/2"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation"
+    },
+    {
+      "packId": "KL",
+      "record": {
+        "id": 1198,
+        "name": "7/4",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 11.3460086,
+        "longitude": 75.8090154
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 2854008110,
+        "latitude": 11.3460086,
+        "longitude": 75.8090154,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name",
+          "name:ml"
+        ],
+        "tags": {
+          "name": "7/4",
+          "name:ml": "7/4",
+          "place": "hamlet",
+          "survey:date": "2014-05-11"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2854008110/history.json",
+        "sha256": "80085de59c20826c682628b9b7238e649e219f262904df4b25f7d5481bc20db8",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2014-05-12T21:38:14Z",
+            "visible": true,
+            "changeset": 22301362,
+            "latitude": 11.3460086,
+            "longitude": 75.8090154,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "7/4",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          },
+          {
+            "version": 2,
+            "timestamp": "2018-06-11T16:48:19Z",
+            "visible": true,
+            "changeset": 59748316,
+            "latitude": 11.3460086,
+            "longitude": 75.8090154,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "7/4",
+              "name:ml": "7/4",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 2,
+        "samePointHistoricalNames": [
+          "7/4"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation"
+    },
+    {
+      "packId": "KL",
+      "record": {
+        "id": 1199,
+        "name": "7/6",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 11.3476603,
+        "longitude": 75.8091413
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 2854008111,
+        "latitude": 11.3476603,
+        "longitude": 75.8091413,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name",
+          "name:ml"
+        ],
+        "tags": {
+          "name": "7/6",
+          "name:ml": "7/6",
+          "place": "hamlet",
+          "survey:date": "2014-05-11"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2854008111/history.json",
+        "sha256": "6c6d99ceac13f2be2c04b6c2c7d3ab99475aa668ac084c5fdd355c96f53bca3e",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2014-05-12T21:38:14Z",
+            "visible": true,
+            "changeset": 22301362,
+            "latitude": 11.3476603,
+            "longitude": 75.8091413,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "7/6",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          },
+          {
+            "version": 2,
+            "timestamp": "2018-06-11T16:48:19Z",
+            "visible": true,
+            "changeset": 59748316,
+            "latitude": 11.3476603,
+            "longitude": 75.8091413,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "7/6",
+              "name:ml": "7/6",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 2,
+        "samePointHistoricalNames": [
+          "7/6"
+        ]
+      },
+      "disposition": "retain_corroborated_local_numeric_name",
+      "independentSources": [
+        "https://www.celsgd.kerala.gov.in/celsgd/pdf/go20200318_25886.pdf#page=22",
+        "https://prd.kerala.gov.in/en/node/342255"
+      ]
+    },
+    {
+      "packId": "KL",
+      "record": {
+        "id": 1200,
+        "name": "8",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 11.3521965,
+        "longitude": 75.8088987
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 2854008112,
+        "latitude": 11.3521965,
+        "longitude": 75.8088987,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "8",
+          "place": "hamlet",
+          "survey:date": "2014-05-11"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2854008112/history.json",
+        "sha256": "6af4d2b211d3a10ebd035c23f5dddb8eccbecb994888bb4b00db6391e6c1a0a8",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2014-05-12T21:38:14Z",
+            "visible": true,
+            "changeset": 22301362,
+            "latitude": 11.3521965,
+            "longitude": 75.8088987,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "8",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 1,
+        "samePointHistoricalNames": [
+          "8"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation"
+    },
+    {
+      "packId": "KL",
+      "record": {
+        "id": 1201,
+        "name": "8/2",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 11.3566544,
+        "longitude": 75.8075772
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 2854008113,
+        "latitude": 11.3566544,
+        "longitude": 75.8075772,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name",
+          "name:ml"
+        ],
+        "tags": {
+          "name": "8/2",
+          "name:ml": "8/2",
+          "place": "hamlet",
+          "survey:date": "2014-05-11"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2854008113/history.json",
+        "sha256": "fa0ae046881e16050b725a873a6f42a148a4ee882ef78945ece807abdb9083fa",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2014-05-12T21:38:14Z",
+            "visible": true,
+            "changeset": 22301362,
+            "latitude": 11.3566544,
+            "longitude": 75.8075772,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "8/2",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          },
+          {
+            "version": 2,
+            "timestamp": "2018-06-11T16:48:19Z",
+            "visible": true,
+            "changeset": 59748316,
+            "latitude": 11.3566544,
+            "longitude": 75.8075772,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "8/2",
+              "name:ml": "8/2",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 2,
+        "samePointHistoricalNames": [
+          "8/2"
+        ]
+      },
+      "disposition": "retain_corroborated_local_numeric_name",
+      "independentSources": [
+        "https://akshaya.kerala.gov.in/centers/2456/akshaya-centre-chelannur82-kozhikode?page=2"
+      ]
+    },
+    {
+      "packId": "KL",
+      "record": {
+        "id": 1202,
+        "name": "9/1",
+        "place_type": "hamlet",
+        "admin_level": null,
+        "sub_district": "Kozhikode",
+        "district": "Kozhikode",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 11.369414,
+        "longitude": 75.8143084
+      },
+      "reviewedSource": {
+        "type": "node",
+        "id": 2854008114,
+        "latitude": 11.369414,
+        "longitude": 75.8143084,
+        "distanceMetres": 0.0,
+        "matchingNameKeys": [
+          "name"
+        ],
+        "tags": {
+          "name": "9/1",
+          "place": "hamlet",
+          "survey:date": "2014-05-11"
+        }
+      },
+      "history": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/2854008114/history.json",
+        "sha256": "1649414c24307cf0a2ccb0feb8d98574e2f856a5f6b0e870765d199e377f57b3",
+        "sourceNameSeenInHistory": true,
+        "versions": [
+          {
+            "version": 1,
+            "timestamp": "2014-05-12T21:38:14Z",
+            "visible": true,
+            "changeset": 22301362,
+            "latitude": 11.369414,
+            "longitude": 75.8143084,
+            "sameStoredPoint": true,
+            "tags": {
+              "name": "9/1",
+              "place": "hamlet",
+              "survey:date": "2014-05-11"
+            },
+            "memberCount": 0
+          }
+        ],
+        "latestVersion": 1,
+        "samePointHistoricalNames": [
+          "9/1"
+        ]
+      },
+      "disposition": "retain_pending_identity_confirmation"
+    }
+  ],
+  "summary": {
+    "flaggedRows": 579,
+    "uncertainNameRows": 14,
+    "corroboratedNumericNames": 2,
+    "historicBhimRows": 22,
+    "historicalRosterRows": 220,
+    "sourceHistoryErrors": 0,
+    "sourceHistoriesSkipped": false,
+    "priorDispositionCounts": {
+      "name:retain_local_Indian_name_not_country_reference": 26,
+      "spatialHierarchy:membership_corrected_boundary_unchanged": 20,
+      "spatialHierarchy:both_fields_agree_reference_overlap_preserved": 95,
+      "spatialHierarchy:both_reference_fields_differ": 22,
+      "name:unresolved_name_identity_preserved": 11,
+      "spatialHierarchy:subdistrict_agrees_district_reference_differs": 58,
+      "spatialHierarchy:district_agrees_subdistrict_reference_differs": 55,
+      "adminMetadata:role_flag_not_automatic_error_requires_owner_review": 281,
+      "coverage:representative_coverage_requires_review": 6,
+      "name:retain_local_named_camp": 10,
+      "spatialHierarchy:no_unique_reference_preserved": 1,
+      "name:retain_source_alias_pending_official_identity_review": 2,
+      "name:retain_local_same_name_not_foreign_identity": 1
+    }
+  },
+  "databaseModified": false,
+  "authorizedRemovals": 0
+}

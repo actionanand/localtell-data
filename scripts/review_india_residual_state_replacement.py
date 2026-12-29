@@ -21,7 +21,15 @@ from state_tools import sha256
 from test_locality_lookup import parse_ring,contains
 
 
-def preview_state(p, items, neighbors, refs, prior):
+def encode_preview_ring(points, roundtrip_precision=False):
+    if not roundtrip_precision:
+        return format_geometry(points)
+    # Serialize the actual binary64 coordinates without seven-decimal rounding.
+    # This is only a numerical preview, not additional survey accuracy.
+    return ";".join(f"{float(y)!r},{float(x)!r}" for y,x in points)
+
+
+def preview_state(p, items, neighbors, refs, prior, roundtrip_precision=False):
     from shapely.geometry import Polygon, Point
     from shapely.ops import unary_union
     from shapely.prepared import prep
@@ -45,7 +53,7 @@ def preview_state(p, items, neighbors, refs, prior):
     for i,g in enumerate(parts):
         if g.interiors:
             failures.append({"part":i,"areaKm2":area_km2(g),"reason":"hole not supported in schema-v3"}); continue
-        raw=format_geometry([(y,x) for x,y in g.exterior.coords])
+        raw=encode_preview_ring([(y,x) for x,y in g.exterior.coords],roundtrip_precision)
         try:
             r=parse_ring(raw); q=Polygon([(x,y) for y,x in r])
             require(q.is_valid and not q.is_empty and q.area>0,"rounded ring invalid")
@@ -135,6 +143,7 @@ def main():
     a=argparse.ArgumentParser(description=__doc__)
     for n in ("release-dir","source-review-dir","safety-review-dir","relation-details","soi-states","output-dir"):
         a.add_argument("--"+n,type=Path,required=True)
+    a.add_argument("--roundtrip-precision",action="store_true",help="Preview full binary64 serialization, without DB writes")
     args=a.parse_args(); require(not args.output_dir.exists(),"Choose fresh output directory")
     from review_bihar_foreign_boundaries import feature_list
     from review_india_cross_state_districts import reference_for
@@ -154,7 +163,7 @@ def main():
             items=[t for t in groups[k] if category(t)=="state_gate"]
             verify_items(packs[k],reports[k],items,args.source_review_dir)
             result[k]=preview_state(packs[k],items,{j:packs[j] for j in NEIGHBORS[k]},
-                                    {j:refs[j] for j in NEIGHBORS[k]},safety["stateGateReviews"][k])
+                                    {j:refs[j] for j in NEIGHBORS[k]},safety["stateGateReviews"][k],args.roundtrip_precision)
             print(k,json.dumps({x:result[k][x] for x in ("homeReferenceSupportKm2","confirmedNeighborOnlyKm2",
                       "uncertainCoverageKm2","quantizedRingCount","previewLostHomeSOIKm2",
                       "previewAddedAreaKm2","previewLossOutsideConfirmedNeighborKm2")}),flush=True)
@@ -170,6 +179,7 @@ def main():
     write(args.output_dir/"india-residual-state-replacement-review.json",
           {"manifestSha256":MANIFEST,"detailsSha256":DETAILS,"soiSha256":SOI,"statePreview":result,
            "gurugramDistrictReview":gurgaon,"reviewOnly":True,"databaseModified":False,
-           "releasePublished":False,"authorizedRemovalCount":0})
+           "releasePublished":False,"authorizedRemovalCount":0,
+           "coordinatePrecision":"binary64-roundtrip" if args.roundtrip_precision else "generator-seven-decimal"})
 
 if __name__=="__main__":main()

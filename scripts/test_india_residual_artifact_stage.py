@@ -3,7 +3,7 @@
 import copy
 import unittest
 
-from stage_india_verified_residual_admin_artifacts import approved, REMOVE
+from stage_india_verified_residual_admin_artifacts import approved, REMOVE, CONTROLS
 from review_india_residual_relation_and_gate_details import relation_rings
 
 
@@ -20,6 +20,10 @@ def fixture():
 
 
 class Stage(unittest.TestCase):
+    def test_every_target_pack_has_interior_control(self):
+        self.assertEqual(set(CONTROLS),set(REMOVE))
+        self.assertEqual(CONTROLS["MH"],(19.0760,72.8777))
+        self.assertEqual(CONTROLS["KL"],(8.5241,76.9366))
     def test_approved_exact_lower_level(self):
         r,s=fixture()
         self.assertEqual(set(approved(r,s,"KL")[1]),set(REMOVE["KL"]))

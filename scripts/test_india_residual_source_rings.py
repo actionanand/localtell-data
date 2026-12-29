@@ -5,6 +5,7 @@ import unittest
 from stage_india_residual_source_rings import approved_evidence, apply_replacements, actual_owner_hits
 from stage_uttarakhand_final_names import rows,table
 from review_india_residual_special_cases import non_geometric_members
+from review_india_residual_full_relations import owner_geometry_evidence, ring_diagnostics
 try:import shapely
 except ImportError:shapely=None
 
@@ -19,6 +20,14 @@ def evidence():
     return t,s
 
 class EvidenceTests(unittest.TestCase):
+    def test_report_owner_geometry_evidence_alias(self):
+        rings=[{"geometryId":12,"screenedInvalid":True}]
+        self.assertEqual(owner_geometry_evidence({"geometryEvidence":rings}),rings)
+        self.assertEqual(owner_geometry_evidence({"storedRingEvidence":rings}),rings)
+        self.assertEqual(owner_geometry_evidence({"geometryEvidence":rings,"storedRingEvidence":rings}),rings)
+        with self.assertRaises(ValueError):owner_geometry_evidence({"geometryEvidence":rings,"storedRingEvidence":[{}]})
+        with self.assertRaises(ValueError):owner_geometry_evidence({})
+
     def test_confirmed(self):
         t,s=evidence();approved_evidence(t,s,(12,"relation",100,0))
     def test_holes_membership_and_wrong_role_held(self):
@@ -61,6 +70,21 @@ class DatabaseTests(unittest.TestCase):
             (12,2,'0,0;1,1;0,1;1,0;0,0'),(13,3,'0,0;0,1;1,1;1,0;0,0');
         INSERT INTO place_geometry_rtree VALUES (10,0,2,0,2),(12,0,1,0,1),(13,0,1,0,1);
         """);self.a.backup(self.b)
+    def test_full_report_owner_passes_actual_ring_diagnostics(self):
+        from types import SimpleNamespace
+        from shapely.geometry import Polygon
+        from review_india_admin_source_ways import ring_fingerprint
+        before=[(0,0),(1,1),(0,1),(1,0),(0,0)]
+        source=[(0,0),(0,1),(1,1),(1,0),(0,0)]
+        pack=SimpleNamespace(rings={12:(2,before)})
+        evidence=[{"geometryId":12,"screenedInvalid":True,"geometrySha256":
+                   ring_fingerprint("0,0;1,1;0,1;1,0;0,0")}]
+        region=Polygon([(x,y) for y,x in source])
+        raw=ring_diagnostics(pack,{"geometryEvidence":evidence},[source],region)
+        normalized=ring_diagnostics(pack,{"storedRingEvidence":evidence},[source],region)
+        self.assertEqual(raw,normalized)
+        self.assertEqual(normalized["invalidStoredRingComparison"][0]["geometryId"],12)
+
     def test_only_target_geometry_changes(self):
         apply_replacements(self.a,self.b,{12:(2,'0,0;0,1;1,1;1,0;0,0')},5,6)
         self.assertEqual(rows(self.a),rows(self.b))

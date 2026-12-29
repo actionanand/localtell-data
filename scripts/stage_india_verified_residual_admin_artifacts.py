@@ -15,7 +15,7 @@ from check_india_name_lookup import lookup
 from review_india_admin_source_ways import read, write
 from review_india_residual_removal_safety import (MANIFEST, REPORT, Pack, verify_items,
     other_review, category)
-from stage_india_admin_open_ways import apply_deletions, geometry_inventory, CONTROLS
+from stage_india_admin_open_ways import apply_deletions, geometry_inventory
 from stage_uttarakhand_final_names import winning_id, table
 from state_tools import sha256, gzip_deterministic, gzip_matches
 
@@ -25,6 +25,8 @@ REMOVE = {"KL": {9361:(214,1338782420)},
                  34016:(243,980672957),34155:(382,1534912041)}}
 ASSIGNED = {"KL": {}, "MH": {34155:[464,1511,1512,33166]}}
 INVALID = {"KL":12,"MH":5}
+# Explicit controls for this batch; Mumbai was used in the earlier MH checks.
+CONTROLS = {"KL": (8.5241, 76.9366), "MH": (19.0760, 72.8777)}
 
 
 def approved(report, safety, code):
@@ -113,6 +115,7 @@ def main():
     for n in ("release-dir","source-review-dir","safety-report","output-dir"): a.add_argument("--"+n,type=Path,required=True)
     args=a.parse_args()
     require(not args.output_dir.exists(),"Choose a fresh output directory")
+    require(set(CONTROLS)==set(REMOVE),"Missing batch control coordinate")
     manifest=args.release_dir/"manifest.json"; rp=args.source_review_dir/"india-residual-geometry-review.json"
     require(sha256(manifest)==MANIFEST and sha256(rp)==REPORT and sha256(args.safety_report)==SAFETY,"Wrong pinned inputs")
     report=read(rp); safety=read(args.safety_report)

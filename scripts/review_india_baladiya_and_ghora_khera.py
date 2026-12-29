@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only follow-up on the blocked Baladiya repair and Ghora Khera variants."""
 import argparse
-from contextlib import ExitStack, closing
+from contextlib import ExitStack, closing, nullcontext
 import json
 from pathlib import Path
 import sqlite3
@@ -76,7 +76,7 @@ def sample_geometry(g):
     return result
 
 
-def review_baladiya(p):
+def review_baladiya(p, staged=None):
     from shapely.geometry import Polygon
     r=p.rows[BAL];require(r["name"]=="બળધિયા (Baladiya)" and set(p.raw[BAL])=={RING},"Wrong Baladiya identity")
     ring=p.rings[RING][1];old=parity_area(ring);oldkey=priority_key(p.conn,RING)
@@ -86,18 +86,25 @@ def review_baladiya(p):
     try:raws,numeric=parts(ring)
     except Exception as e:
         return dict(report,repairPreviewError=str(e),authorizedReplacement=False)
-    with closing(sqlite3.connect(":memory:")) as after:
-        p.conn.backup(after)
+    with (closing(sqlite3.connect(":memory:")) if staged is None else nullcontext(staged)) as after:
         next_id=max(p.rings)+1;ids=[];shapes={}
-        with after:
-            after.execute("DELETE FROM place_geometry_rtree WHERE id=?",(RING,))
-            for n,raw in enumerate(raws):
-                gid=RING if n==0 else next_id+n-1
-                if n==0:after.execute("UPDATE place_geometry SET geometry=? WHERE id=?",(raw,gid))
-                else:after.execute("INSERT INTO place_geometry VALUES (?,?,?)",(gid,BAL,raw))
-                coords=parse_ring(raw)
-                after.execute("INSERT INTO place_geometry_rtree VALUES (?,?,?,?,?)",(gid,*bbox(coords)))
-                ids.append(gid);shapes[gid]=Polygon([(x,y) for y,x in coords])
+        if staged is None:
+            p.conn.backup(after)
+            with after:
+                after.execute("DELETE FROM place_geometry_rtree WHERE id=?",(RING,))
+                for n,raw in enumerate(raws):
+                    gid=RING if n==0 else next_id+n-1
+                    if n==0:after.execute("UPDATE place_geometry SET geometry=? WHERE id=?",(raw,gid))
+                    else:after.execute("INSERT INTO place_geometry VALUES (?,?,?)",(gid,BAL,raw))
+                    after.execute("INSERT INTO place_geometry_rtree VALUES (?,?,?,?,?)",(gid,*bbox(parse_ring(raw))))
+        for n,raw in enumerate(raws):
+            gid=RING if n==0 else next_id+n-1
+            require(after.execute("SELECT place_id,geometry FROM place_geometry WHERE id=?",(gid,)).fetchone()==(BAL,raw),
+                    "Actual candidate differs from preview part")
+            coords=parse_ring(raw)
+            ids.append(gid);shapes[gid]=Polygon([(x,y) for y,x in coords])
+        require({g for g, in after.execute("SELECT id FROM place_geometry WHERE place_id=?",(BAL,))}==set(ids),
+                "Unexpected Baladiya geometry inventory")
         lo,hi,west,east=bbox(ring)
         # Full area plus all old/new bounding boxes, using actual RTree keys.
         points={(lo+(hi-lo)*iy/30,west+(east-west)*ix/30) for iy in range(31) for ix in range(31)}

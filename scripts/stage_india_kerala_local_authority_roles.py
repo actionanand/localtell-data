@@ -31,6 +31,11 @@ DECISIONS="b98b3a54b305b81fa14efa4c01f2b716e066edb59fd18cd5095a0456e1c61126"
 NAMES="5d84396a2fabb90c6787edf10cb9127dfd381bb13e5bb56ecab566c613fd404a"
 PRIORITY="ad3ef8dbe423a7965ee6b24fb3b17f5fed20c7c335e09c5d77ef43afb4a1cc46"
 REFERENCE="7a126ac5aed6c6fe8e95030a0f65d23c97f9642c0b5a22e8aa7753cb3f8ab89f"
+ARTIFACT_QA="686330f4ae12450473b08ab1a4cc0a27c48cff7c256a60a811625f3b0c42a773"
+PRIOR_REMOVED_ID=9361
+PRIOR_REMOVED_RING=214
+PRIOR_REMOVED_WAY=1338782420
+PRIOR_REMOVED_NAME="Ward 12, Kokkur West, Alamkode Grama Panchayath, Malappuram District"
 SOURCES=[
     "https://alamkodepanchayat.lsgkerala.gov.in/en/node/19",
     "https://alamkodepanchayat.lsgkerala.gov.in/en/page/elected-representatives",
@@ -127,14 +132,54 @@ def fraction_inside(a,b):
     return float(a.intersection(b).area/a.area) if a.area>0 else 0.0
 
 
-def evaluate(p,items):
+def verify_prior_artifact(qa):
+    """Verify the historical, already-staged deletion; do not authorize new removals."""
+    require(qa["sourceManifestSha256"]==PREDECESSOR and
+            qa["candidateManifestSha256"]=="f803108367dcdfc3e15a8f459d692bbd9b6ce64cd83d3c3d7f72d4b56ab395fc" and
+            qa["reviewOnly"] and not qa["releasePublished"],"Wrong historical artifact QA")
+    q=qa["packs"]["KL"]
+    require(q["removedAdministrativePlaceIds"]==[PRIOR_REMOVED_ID] and
+            q["removedGeometryIds"]==[PRIOR_REMOVED_RING] and
+            q["invalidRingsBefore"]==12 and q["invalidRingsAfter"]==11 and
+            not q["retainedAssignedSettlementIds"] and q["coordinateRegressions"]==3 and
+            all(q[k] is True for k in (
+                "allSettlementRowsAndGeometriesUnchanged","stateGateUnchanged",
+                "otherLogicalRowsAndRTreeUnchanged","geographicValidatorPassed","gzipRoundTripPassed")),
+            "Historical KL artifact safety evidence differs")
+
+
+def reconcile_scope(p,items,artifact_qa):
+    verify_prior_artifact(artifact_qa)
+    require(set(items)==REVIEW_IDS,"Wrong historical owner inventory")
+    missing=set(items)-p.rows.keys()
+    require(missing=={PRIOR_REMOVED_ID},f"Unexpected missing historical KL owners: {sorted(missing)}")
+    a=items[PRIOR_REMOVED_ID];r=a["record"]
+    require(r["name"]==PRIOR_REMOVED_NAME and parent_and_ward(PRIOR_REMOVED_ID,r)==(9364,12,"10") and
+            len(a["geometryEvidence"])==1 and a["geometryEvidence"][0]["geometryId"]==PRIOR_REMOVED_RING and
+            a["geometryEvidence"][0]["polygonValid"] is False and not a["affectedHierarchyRows"] and
+            not a["containedSettlementIds"] and not a["affectedSettlementIds"],
+            "Prior artifact identity differs")
+    require(not p.raw.get(PRIOR_REMOVED_ID) and PRIOR_REMOVED_RING not in p.rings and
+            PRIOR_REMOVED_RING not in p.rtree and
+            all(owner!=PRIOR_REMOVED_ID for owner,_ in p.rings.values()),
+            "Previously removed KL artifact has residual geometry")
+    return {i:a for i,a in items.items() if i!=PRIOR_REMOVED_ID}, {
+        "record":r,"geometryIds":[PRIOR_REMOVED_RING],"parentId":9364,"wardNumber":12,
+        "proposedLevel":None,"historicalOsmWayId":PRIOR_REMOVED_WAY,
+        "priorArtifactReviewSha256":ARTIFACT_QA,"affectedSettlementIds":[],
+        "disposition":"previously_removed_verified_open_way_artifact","changes":{},
+        "note":"Earlier staged removal only; no ward deletion or restoration in this step."}
+
+
+def evaluate(p,items,artifact_qa):
     from shapely.geometry import Point
-    plan={};decisions=[]
+    items,prior_decision=reconcile_scope(p,items,artifact_qa)
+    plan={};decisions=[prior_decision]
     # Require existing authoritative district/taluk owners (not the civic objects).
     district={i for i in p.admin if p.rows[i]["admin_level"]=="5" and p.rows[i]["name"]=="Malappuram"}
     taluk={i for i in p.admin if p.rows[i]["admin_level"]=="6" and p.rows[i]["name"]=="Ponnani"}
     require(district and taluk and not (district|taluk)&REVIEW_IDS,"Missing canonical local revenue owners")
-    areas={i:p.area({i}) for i in REVIEW_IDS}
+    areas={i:p.area({i}) for i in items}
     required={"5":district,"6":taluk}
     good_areas={l:p.area(ids) for l,ids in required.items()}
     for i,a in sorted(items.items()):
@@ -229,14 +274,14 @@ def stage(p,plan,decisions,root,dest):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    for k in ("release-dir","prior-candidate-dir","source-review","reference-review","priority-evidence","output-dir"):
+    for k in ("release-dir","prior-candidate-dir","source-review","reference-review","priority-evidence","artifact-review","output-dir"):
         ap.add_argument("--"+k,type=Path,required=True)
     a=ap.parse_args();c=a.prior_candidate_dir
     require(not a.output_dir.exists(),"Choose fresh output directory")
     inputs=[a.release_dir/"manifest.json",c/"manifest.json",c/"targeted-dispositions.json",
             c/"remaining-source-name-decisions.json",c/"remaining-name-review.json",
-            a.source_review,a.reference_review,a.priority_evidence]
-    require(tuple(map(sha256,inputs))==(PREDECESSOR,MANIFEST,DISPOSITIONS,DECISIONS,NAMES,REPORT,REFERENCE,PRIORITY),
+            a.source_review,a.reference_review,a.priority_evidence,a.artifact_review]
+    require(tuple(map(sha256,inputs))==(PREDECESSOR,MANIFEST,DISPOSITIONS,DECISIONS,NAMES,REPORT,REFERENCE,PRIORITY,ARTIFACT_QA),
             "Wrong pinned input")
     m=read(inputs[1]); base={e["id"]:e for e in read(inputs[0])["packs"]}
     entries={e["id"]:e for e in m["packs"]}; prev=read(c/"publication-review.json")
@@ -252,7 +297,7 @@ def main():
         for k,e in entries.items():verify_archive((c if k in updated else a.release_dir)/f"{k}.db.gz",e)
         with ExitStack() as stack:
             p=Pack(stack,root,c,entries["KL"])
-            plan,decisions=evaluate(p,items)
+            plan,decisions=evaluate(p,items,read(a.artifact_review))
             if plan:
                 entry,reg=stage(p,plan,decisions,root,out)
             else:
@@ -267,6 +312,7 @@ def main():
         report["keralaRoleDecisions"]=decisions
         report["referenceSources"]=SOURCES
         report["sourceManifestSha256"]=MANIFEST
+        report["priorArtifactReviewSha256"]=ARTIFACT_QA
         report["authorizedRemovals"]=0
         write(out/"hierarchy-role-review.json",report)
         write(out/"coordinate-regressions.json",reg)
@@ -275,8 +321,10 @@ def main():
             "changedPackIds":sorted(updated),"unchangedPackCount":36-len(updated),
             "followupChangedPackIds":["KL"] if plan else [],"followupChangedRecords":len(plan),
             "gramPanchayatRolesCorrected":len(set(plan)&set(PARENTS)),
-            "wardRolesCorrected":len(set(plan)&WARD_IDS),"localRoleCasesPreserved":43-len(plan),
-            "reviewedLocalAuthorityOwners":43,"remainingHistoricBhimRows":22,
+            "wardRolesCorrected":len(set(plan)&WARD_IDS),"localRoleCasesPreserved":len(decisions)-1-len(plan),
+            "historicalLocalAuthorityOwners":len(decisions),"reviewedLocalAuthorityOwners":len(decisions)-1,
+            "previouslyRemovedLocalAuthorityOwnerIds":[PRIOR_REMOVED_ID],
+            "priorArtifactReviewSha256":ARTIFACT_QA,"remainingHistoricBhimRows":22,
             "priorRoleFlagCount":len(report["roleRecords"]),"priorSpatialFlagCount":len(report["spatialRecords"]),
             "overlapGroupCount":len(report["overlapGroups"]),"records":count,"geometryRows":geom,
             "coordinateRegressions":len(reg),"hierarchyRoleReviewSha256":sha256(out/"hierarchy-role-review.json"),

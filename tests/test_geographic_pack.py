@@ -4,6 +4,7 @@ import sqlite3
 import sys
 import tempfile
 import unittest
+from types import SimpleNamespace
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 import build_geographic_pack as pack
@@ -113,6 +114,133 @@ class GeographicPackTests(unittest.TestCase):
         self.assertIn("foreign level-4", foreign_result.stderr)
         self.assertNotEqual(0, type_result.returncode)
         self.assertIn("unsupported place types", type_result.stderr)
+
+
+class SourceClosureTests(unittest.TestCase):
+    """Exercise collection, assembly and SQLite output without a real PBF."""
+
+    @staticmethod
+    def node(ref, point):
+        location = SimpleNamespace(valid=lambda: point is not None,
+                                   lat=point[0] if point else None,
+                                   lon=point[1] if point else None)
+        return SimpleNamespace(ref=ref, location=location, id=ref,
+                               tags={"name": "Village node", "place": "village"})
+
+    def way(self, collector, ident, refs, points, name=None, level="5", tags=None):
+        nodes = [self.node(ref, point) for ref, point in zip(refs, points)]
+        tags = tags if tags is not None else (
+            {"boundary": "administrative", "admin_level": level, "name": name} if name else {})
+        collector.way(SimpleNamespace(id=ident, nodes=nodes, tags=tags))
+
+    @staticmethod
+    def relation(collector, ident, refs, level="5", iso=None, extra=()):
+        members = [SimpleNamespace(type="w", ref=ref, role="outer") for ref in refs]
+        tags = {"name": "Genuine relation", "type": "boundary",
+                "boundary": "administrative", "admin_level": level}
+        if iso:
+            tags["ISO3166-2"] = iso
+        collector.relation(SimpleNamespace(id=ident, members=members + list(extra), tags=tags))
+
+    def test_source_ring_never_forces_closure_or_skips_invalid_vertices(self):
+        self.assertIsNone(pack.source_ring(DISTRICT[:-1]))
+        self.assertIsNone(pack.interior_point(DISTRICT[:-1]))
+        self.assertIsNone(pack.source_ring([DISTRICT[0], None] + DISTRICT[1:]))
+        self.assertIsNone(pack.source_ring([(0, 0), (0, 1), (0, 0), (0, 0)]))
+        self.assertEqual(DISTRICT, pack.source_ring(DISTRICT))
+        # Historical exact source review must still reproduce old forced rings.
+        self.assertEqual(DISTRICT, pack.close_ring(DISTRICT[:-1]))
+        self.assertEqual(pack.simplify_ring(DISTRICT, 0.00015),
+                         pack.simplify_ring(DISTRICT[:-1], 0.00015))
+        self.assertEqual([], feature("Open boundary", "administrative_boundary", "5",
+                                     ring=DISTRICT[:-1])["rings"])
+
+    def test_open_way_is_not_a_place_area_but_is_available_to_relation(self):
+        c = pack.OSMCollector()
+        self.way(c, 1, [10, 11, 12, 13], DISTRICT[:-1], "Open district boundary")
+        self.assertEqual([], c.way_features)
+        self.assertEqual(1, c.skipped_way_areas)
+        self.assertEqual(DISTRICT[:-1], c.ways[1])
+        self.assertEqual((10, 13), c.way_endpoints[1])
+        self.relation(c, 100, [1])
+        self.assertEqual([], c.relation_features)
+        self.assertEqual(1, c.skipped_relation_rings)
+        self.way(c, 2, [13, 10], [DISTRICT[3], DISTRICT[0]])
+        self.relation(c, 101, [1, 2])
+        self.assertEqual([DISTRICT], c.relation_features[0]["rings"])
+        self.assertEqual(1, c.skipped_relation_rings)
+
+    def test_closed_way_and_settlement_node_retained(self):
+        c = pack.OSMCollector()
+        self.way(c, 1, [10, 11, 12, 13, 10], DISTRICT, "Closed district")
+        self.way(c, 2, [20, 21, 22, 23, 20], TALUK,
+                 tags={"name": "Village area", "place": "village"})
+        c.node(self.node(50, (8.2, 77.2)))
+        self.assertEqual(["Closed district", "Village area"], [f["name"] for f in c.way_features])
+        self.assertEqual([(8.2, 77.2)], [f["point"] for f in c.places])
+        self.assertEqual(0, c.skipped_way_areas)
+
+    def test_coincident_coordinates_do_not_close_distinct_source_nodes(self):
+        c = pack.OSMCollector()
+        self.way(c, 1, [10, 11, 12, 13, 14], DISTRICT, "Distinct endpoint IDs")
+        self.assertEqual([], c.way_features)
+        self.relation(c, 101, [1])
+        self.assertEqual([], c.relation_features)
+        self.assertEqual(1, c.skipped_relation_rings)
+
+    def test_missing_location_cannot_bridge_a_gap_or_form_a_partial_relation(self):
+        c = pack.OSMCollector()
+        self.way(c, 1, [10, 11, 12, 13, 10],
+                 [DISTRICT[0], None] + DISTRICT[2:], "Incomplete closed way")
+        self.assertNotIn(1, c.ways)
+        self.assertEqual([], c.way_features)
+        self.way(c, 2, [20, 21, 22, 23, 20], DISTRICT, "Valid closed member")
+        self.relation(c, 101, [2, 1], level="4", iso="IN-TN")
+        self.assertEqual([], c.relation_features)
+        self.assertEqual(1, c.skipped_relation_rings)
+        with self.assertRaisesRegex(ValueError, "state boundary"):
+            pack.find_state(c.relation_features, "IN-TN")
+
+    def test_reverse_and_multiple_complete_rings(self):
+        c = pack.OSMCollector()
+        self.way(c, 1, [10, 11, 12], DISTRICT[:3])
+        self.way(c, 2, [10, 13, 12], [DISTRICT[0], DISTRICT[3], DISTRICT[2]])
+        second = [(10, 77), (10, 78), (11, 78), (11, 77), (10, 77)]
+        self.way(c, 3, [20, 21, 22, 23, 20], second)
+        self.relation(c, 101, [1, 3, 2])
+        self.assertEqual([DISTRICT, second], c.relation_features[0]["rings"])
+        self.assertEqual(0, c.skipped_relation_rings)
+
+    def test_duplicate_ambiguous_and_nested_outer_members_are_rejected(self):
+        ways = {1: DISTRICT[:3], 2: [DISTRICT[2], DISTRICT[3], DISTRICT[0]],
+                3: [DISTRICT[0], DISTRICT[2]]}
+        self.assertEqual([], pack.assemble_rings([1, 1, 2], ways))
+        self.assertEqual([], pack.assemble_rings([1, 2, 3], ways))
+        self.assertEqual([], pack.assemble_rings([1, 2, 99], ways))
+        c = pack.OSMCollector()
+        self.way(c, 1, [10, 11, 12, 13, 10], DISTRICT)
+        self.relation(c, 101, [1], extra=(SimpleNamespace(type="r", ref=500, role="outer"),))
+        self.assertEqual([], c.relation_features)
+        self.assertEqual(1, c.skipped_relation_rings)
+
+    def test_false_district_cannot_override_real_hierarchy_in_generated_database(self):
+        c = pack.OSMCollector()
+        self.way(c, 1, [10, 11, 12, 13, 10], STATE, tags={
+            "name": "Tamil Nadu", "boundary": "administrative", "admin_level": "4",
+            "ISO3166-2": "IN-TN"})
+        self.way(c, 2, [20, 21, 22, 23, 20], DISTRICT, "Genuine district")
+        self.way(c, 3, [30, 31, 32, 33], TALUK[:-1], "False district")
+        c.node(self.node(50, (8.2, 77.2)))
+        features = c.way_features + c.places
+        with tempfile.TemporaryDirectory() as directory:
+            database = os.path.join(directory, "TN.db")
+            pack.build_pack_from_features(features, database, "TN", "Tamil Nadu", "IN-TN", 3)
+            with sqlite3.connect(database) as db:
+                self.assertEqual([("Village node", "Genuine district")],
+                                 db.execute("SELECT name, district FROM place WHERE place_type='village'").fetchall())
+                self.assertEqual(0, db.execute("SELECT COUNT(*) FROM place WHERE name='False district'").fetchone()[0])
+                self.assertEqual(2, db.execute("SELECT COUNT(*) FROM place_geometry").fetchone()[0])
+                self.assertEqual(2, db.execute("SELECT COUNT(*) FROM place_geometry_rtree").fetchone()[0])
 
 
 if __name__ == "__main__":

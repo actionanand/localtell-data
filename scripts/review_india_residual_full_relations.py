@@ -68,6 +68,17 @@ def relation_source(data, ident):
     return rel,whole,outer_rings,inner_rings
 
 
+def owner_geometry_evidence(t):
+    """Read the raw screening owner or its normalized full-relation report form."""
+    raw=t.get("geometryEvidence")
+    stored=t.get("storedRingEvidence")
+    require(raw is not None or stored is not None,"Missing owner geometry evidence")
+    require(raw is None or stored is None or raw==stored,"Conflicting owner geometry evidence")
+    evidence=raw if raw is not None else stored
+    require(isinstance(evidence,list) and bool(evidence),"Empty owner geometry evidence")
+    return evidence
+
+
 def ring_diagnostics(p,t,source_rings,source):
     from shapely.geometry import Polygon
     from shapely.ops import unary_union
@@ -81,7 +92,7 @@ def ring_diagnostics(p,t,source_rings,source):
         if simp is None or not simp.is_valid:invalid_simplified+=1
         shapes.append((g,ring_fingerprint(raw),ring_fingerprint(format_geometry(s)) if s else None))
     results=[]
-    for e in t["geometryEvidence"]:
+    for e in owner_geometry_evidence(t):
         if not e["screenedInvalid"]:continue
         gid=e["geometryId"];orig=parity_area(p.rings[gid][1])
         overlaps=[]

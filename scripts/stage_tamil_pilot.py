@@ -311,7 +311,7 @@ def write_transliteration_review(path, code, rows, expected, sources):
                                  rows[i]["sub_district"], kind, sources[i, field]))
 
 
-def validate_sidecar(path, entry, expected, base_ids):
+def validate_sidecar(path, entry, expected, base_ids, *, name_validator=tamil_name):
     with closing(readonly(path)) as conn:
         require([tuple(r) for r in conn.execute("PRAGMA integrity_check")] == [("ok",)], "Sidecar integrity failed")
         objects = {(r["type"], r["name"]) for r in conn.execute(
@@ -329,7 +329,7 @@ def validate_sidecar(path, entry, expected, base_ids):
         require(dict(conn.execute("SELECT key,value FROM pack_meta")) == meta_for(entry), "Sidecar metadata mismatch")
         actual = [tuple(r) for r in conn.execute("SELECT place_id,field,name,source_kind FROM localized_place_name ORDER BY place_id,field")]
         require(actual == expected and bool(actual), "Sidecar differs from reviewed name inventory")
-        require(all(i in base_ids and f in FIELDS and tamil_name(n) == n and s in ("verified_name", "reviewed_transliteration", "generated_transliteration")
+        require(all(i in base_ids and f in FIELDS and name_validator(n) == n and s in ("verified_name", "reviewed_transliteration", "generated_transliteration")
                     for i, f, n, s in actual), "Invalid sidecar identity or text")
 
 

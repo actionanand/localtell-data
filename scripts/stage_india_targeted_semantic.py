@@ -212,7 +212,17 @@ def dispositions(report,groups):
             elif "legacy_name_candidate:sub_district" in n or "legacy_name_candidate:name" in n:status["name"]="retain_source_alias_pending_official_identity_review"
             else:status["name"]="unresolved_name_identity_preserved"
         if any("polygon" in f for f in h):
-            status["spatialHierarchy"]="membership_corrected_boundary_unchanged" if (k,i) in HIERARCHY else "reviewed_reference_conflict_or_overlap_preserved"
+            refs=q.get("referenceSubdistricts",[])
+            if (k,i) in HIERARCHY:
+                status["spatialHierarchy"]="membership_corrected_boundary_unchanged"
+            elif len(refs)!=1:
+                status["spatialHierarchy"]="no_unique_reference_preserved"
+            else:
+                d=district_key(refs[0]["district"])==district_key(r["district"])
+                sub=admin_key(refs[0]["subdistrict"])==admin_key(r["sub_district"])
+                status["spatialHierarchy"]=("both_fields_agree_reference_overlap_preserved" if d and sub else
+                   "district_agrees_subdistrict_reference_differs" if d else
+                   "subdistrict_agrees_district_reference_differs" if sub else "both_reference_fields_differ")
         if {"unexpected_admin_level","settlement_has_admin_level"}.intersection(h):
             status["adminMetadata"]="role_flag_not_automatic_error_requires_owner_review"
         if flags.get("coverageReview"):status["coverage"]="representative_coverage_requires_review"

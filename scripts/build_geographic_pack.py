@@ -25,12 +25,25 @@ def valid_point(point):
 
 
 def close_ring(points):
+    """Legacy forced closure, retained for reproducing historical audit evidence.
+
+    Never use this helper to decide whether an OSM way is an area.
+    """
     points = [point for point in points if valid_point(point)]
     if len(points) < 3:
         return None
     if points[0] != points[-1]:
         points.append(points[0])
     return points if len(set(points[:-1])) >= 3 else None
+
+
+def source_ring(points):
+    """Accept only a complete, already closed coordinate sequence."""
+    if len(points) < 4 or any(not valid_point(point) for point in points):
+        return None
+    if points[0] != points[-1] or len(set(points[:-1])) < 3:
+        return None
+    return list(points)
 
 
 def bbox(ring):
@@ -70,7 +83,7 @@ def polygon_centroid(ring):
 
 def interior_point(ring):
     """Return a deterministic strictly interior point; never an unchecked average."""
-    ring = close_ring(ring)
+    ring = source_ring(ring)
     if not ring:
         return None
     min_lat, max_lat, min_lon, max_lon = bbox(ring)
@@ -112,6 +125,11 @@ def simplify_open(points, tolerance):
 
 
 def simplify_ring(ring, tolerance):
+    """Legacy-compatible simplification; callers must prove source closure.
+
+    The source-review scripts deliberately replay the old forced closure
+    to match historical stored geometry.
+    """
     original = close_ring(ring)
     if not original:
         return None
@@ -120,29 +138,71 @@ def simplify_ring(ring, tolerance):
 
 
 def prepare_feature(feature):
-    feature["rings"] = [ring for raw in feature.get("rings", []) if (ring := close_ring(raw))]
+    feature["rings"] = [ring for raw in feature.get("rings", []) if (ring := source_ring(raw))]
     feature["bounds"] = [bbox(ring) for ring in feature["rings"]]
     if not feature.get("point") and feature["rings"]:
         feature["point"] = interior_point(feature["rings"][0])
     return feature
 
 
-def assemble_rings(way_refs, ways):
-    chains = [list(ways[ref]) for ref in way_refs if ref in ways and len(ways[ref]) >= 2]
-    rings = []
-    while chains:
-        chain = chains.pop(0)
-        while chain[0] != chain[-1]:
-            for index, candidate in enumerate(chains):
-                if chain[-1] == candidate[0]: chain.extend(candidate[1:])
-                elif chain[-1] == candidate[-1]: chain.extend(reversed(candidate[:-1]))
-                elif chain[0] == candidate[-1]: chain = candidate[:-1] + chain
-                elif chain[0] == candidate[0]: chain = list(reversed(candidate[1:])) + chain
-                else: continue
-                chains.pop(index); break
-            else: break
-        if ring := close_ring(chain):
-            rings.append(ring)
+def assemble_rings(way_refs, ways, way_endpoints=None):
+    """Assemble complete outer rings; reject missing or ambiguous chains.
+
+    OSM collection supplies endpoint node IDs, preventing coincident but
+    distinct OSM nodes from being treated as connected. Coordinate-only
+    callers are supported for already extracted geometry/tests.
+    A missing outer member invalidates the whole relation, not just one
+    component: publishing partial state coverage is unsafe.
+    """
+    refs = list(way_refs)
+    if not refs or len(set(refs)) != len(refs):
+        return []
+    edges, adjacent = {}, {}
+    for ref in refs:
+        points = ways.get(ref)
+        if not points or len(points) < 2 or any(not valid_point(point) for point in points):
+            return []
+        if way_endpoints is None:
+            start, end = points[0], points[-1]
+        elif ref not in way_endpoints:
+            return []
+        else:
+            start, end = way_endpoints[ref]
+        edges[ref] = (points, start, end)
+        if start != end:
+            adjacent.setdefault(start, []).append(ref)
+            adjacent.setdefault(end, []).append(ref)
+
+    # A simple ring's open members form a cycle. Refuse ambiguous junctions
+    # instead of choosing a path that might fabricate a polygon.
+    if any(len(members) != 2 for members in adjacent.values()):
+        return []
+
+    rings, used = [], set()
+    for ref in refs:
+        if ref in used:
+            continue
+        points, start, end = edges[ref]
+        chain = list(points)
+        used.add(ref)
+        while end != start:
+            remaining = [r for r in adjacent.get(end, []) if r not in used]
+            if len(remaining) != 1:
+                return []
+            next_ref = remaining[0]
+            nxt, first, last = edges[next_ref]
+            if first == end:
+                end = last
+            else:
+                nxt, end = list(reversed(nxt)), first
+            if chain[-1] != nxt[0]:
+                return []
+            chain.extend(nxt[1:])
+            used.add(next_ref)
+        ring = source_ring(chain)
+        if ring is None:
+            return []
+        rings.append(ring)
     return rings
 
 
@@ -153,7 +213,9 @@ class OSMCollector(_OSMBase):
     def __init__(self):
         super().__init__()
         self.places, self.ways, self.way_features, self.relation_features = [], {}, [], []
-        self.skipped_relation_rings = 0
+        self.way_endpoints = {}
+        self.skipped_relation_rings = 0  # rejected relation assemblies (legacy attribute name)
+        self.skipped_way_areas = 0
         self.needed_way_refs = None
 
     @staticmethod
@@ -172,20 +234,45 @@ class OSMCollector(_OSMBase):
                 self.places.append(prepare_feature(feature))
 
     def way(self, way):
-        points = [(node.location.lat, node.location.lon) for node in way.nodes if node.location.valid()]
-        if self.needed_way_refs is None or way.id in self.needed_way_refs:
-            self.ways[way.id] = points
-        if feature := self.feature_tags(way.tags):
-            feature.update({"source": f"way/{way.id}", "point": None, "rings": [points]})
-            self.way_features.append(prepare_feature(feature))
+        # Never filter missing locations out of a sequence: that would
+        # invent segments across gaps. Use source node identity for closure.
+        refs, points = [], []
+        for node in way.nodes:
+            if not node.location.valid():
+                break
+            point = (node.location.lat, node.location.lon)
+            if not valid_point(point):
+                break
+            refs.append(node.ref)
+            points.append(point)
+        else:
+            if len(points) >= 2 and (self.needed_way_refs is None or way.id in self.needed_way_refs):
+                self.ways[way.id] = points
+                self.way_endpoints[way.id] = (refs[0], refs[-1])
+            if feature := self.feature_tags(way.tags):
+                ring = source_ring(points) if refs and refs[0] == refs[-1] else None
+                if ring is not None:
+                    feature.update({"source": f"way/{way.id}", "point": None, "rings": [ring]})
+                    self.way_features.append(prepare_feature(feature))
+                else:
+                    self.skipped_way_areas += 1
+            return
+        if self.feature_tags(way.tags):
+            self.skipped_way_areas += 1
 
     def relation(self, relation):
         feature = self.feature_tags(relation.tags)
         if not feature or relation.tags.get("type") not in {"multipolygon", "boundary"}:
             return
         refs = [member.ref for member in relation.members if member.type == "w" and member.role != "inner"]
-        rings = assemble_rings(refs, self.ways)
-        self.skipped_relation_rings += max(0, len(refs) - len(rings))
+        # Nested outer relations are not expanded by this schema-v3 builder.
+        # Do not silently publish only the directly available outer ways.
+        nested_outer = any(member.type == "r" and member.role in {"", "outer"}
+                           for member in relation.members)
+        rings = [] if nested_outer else assemble_rings(refs, self.ways, self.way_endpoints)
+        if not rings:
+            self.skipped_relation_rings += 1
+            return
         feature.update({"source": f"relation/{relation.id}", "point": None, "rings": rings})
         self.relation_features.append(prepare_feature(feature))
 
@@ -253,6 +340,7 @@ CREATE VIRTUAL TABLE place_geometry_rtree USING rtree(id, min_lat, max_lat, min_
         point = feature.get("point"); fields = hierarchy(point, admins)
         cursor.execute("INSERT INTO place VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", (place_id, feature["name"], feature["place_type"], feature.get("admin_level"), fields["sub_district"], fields["district"], fields["state"], fields["state_code"], point[0] if point else None, point[1] if point else None))
         for ring in feature["rings"]:
+            if not (ring := source_ring(ring)): continue
             if not (ring := simplify_ring(ring, tolerance)): continue
             min_lat, max_lat, min_lng, max_lng = bbox(ring)
             cursor.execute("INSERT INTO place_geometry VALUES (?, ?, ?)", (geometry_id, place_id, format_geometry(ring)))
@@ -272,6 +360,7 @@ def collect_features(pbf, progress=None):
     with progress.phase("Main feature/geometry collection pass"):
         collector.apply_file(pbf, locations=True)
     progress.line(f"[{progress.label}] Collected places={len(collector.places)}, ways={len(collector.way_features)}, relations={len(collector.relation_features)}")
+    progress.line(f"[{progress.label}] Rejected standalone way areas={collector.skipped_way_areas}, rejected relation assemblies={collector.skipped_relation_rings}")
     return collector.places + collector.way_features + collector.relation_features, collector.skipped_relation_rings
 
 
@@ -300,7 +389,7 @@ def main():
         count = build_pack_from_features(features, args.output, args.pack_id, args.pack_name, args.state_code, args.pack_version, args.simplify_tolerance, reporter) if args.state_code else (create_database(args.output, args.pack_id, args.pack_name, args.pack_version, features, args.simplify_tolerance) or len(features))
     except (RuntimeError, ValueError) as error:
         parser.error(str(error))
-    print(f"Built {args.output}: {count} places in {time.monotonic()-start:.1f}s; tolerance={args.simplify_tolerance}; skipped relation rings={skipped}")
+    print(f"Built {args.output}: {count} places in {time.monotonic()-start:.1f}s; tolerance={args.simplify_tolerance}; rejected relation assemblies={skipped}")
 
 if __name__ == "__main__":
     main()

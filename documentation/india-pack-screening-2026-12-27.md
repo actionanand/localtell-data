@@ -2847,3 +2847,56 @@ until those checks run. Repeat the all-36-pack Han/Bopomofo display scan
 against the exact final v7 manifest. No automatic upload and no publication
 until results are reviewed and the remaining geographic limitations
 accepted.
+
+
+### Final v7 staging and nationwide display gate passed (2026-12-29)
+
+User's WSL run of `stage_ar_tawang_final_review.py` after commit
+`990cb1d` passed all required checks: 2779 places, 374 geometry rows,
+15 final changed records, 2764 unchanged, zero additional deletions,
+nine additional circle membership corrections (19 across the two
+hierarchy passes), five district-only fallbacks, three display label
+changes including one verified spelling, 2779 representative identity
+checks and 40 targeted/control coordinate regressions. Geometry, RTree,
+schema and all other logical rows are unchanged at this final stage;
+the geographic validator and gzip round trip passed.
+
+Final candidate `ar-reviewed-final-v7`:
+- AR.db.gz SHA-256: `e56b67271c65e7db0d8b8274d5265f56705980d685f88758c10b9c3148dcd1b6`
+- manifest.json SHA-256: `be947bfb642e56ee4f4d893d14a928a564703828c7d00bcec36f3432a6c72e72`
+- compressed bytes: 406670; uncompressed bytes: 1290240
+- changes.json SHA-256: `acc271b0054a083c5b64fca41c9eb782f989fc9b02be1788144a413d5b7cd6ba`
+- reference-disposition.json SHA-256: `15be4daf5a05a15aab2b72327613cb500bc47211f726818435ea897de1f63cf1`
+- coordinate-regressions.json SHA-256: `cc29cb63d4502f53b592bda9f614cc6f5c06db99dfe2d26c0defa6d6de41dca8`
+
+The exact final manifest was then scanned at
+2026-12-29T02:14:55.568493+00:00: 36/36 packs, 313736 place rows,
+zero failures, zero flagged records and zero flagged manifest names,
+`pass=true`. This verifies Han/Bopomofo absence from the scanned
+display text, not language or every transliterated name's origin.
+The prior reference limitations remain explicitly categorized:
+14 roster membership versus spatial conflicts, three uncorroborated
+spatial disagreements, four coverage gaps and five withheld circle
+assignments. No coordinate changes or further inferred boundaries.
+
+Android client source review (actionanand/local-tell, master, 2026-12-29):
+`app/src/main/java/com/actionanand/localtell/app/model/LocalityMatch.kt`
+declares `subDistrict: String?`; `data/OfflineLocalityResolver.kt`
+reads SQLite subdistrict via `getString(...).takeIf { !it.isNullOrBlank() }`;
+`MainActivity.kt` builds the hierarchy with `listOfNotNull`.
+`data/LocalityCache.kt` stores nullable fields and reads missing values
+as null; `saved/SavedPlace.kt` permits null subdistrict fields. Source
+review supports the five intentionally null circle values without
+a client code change. No on-device Android regression test was run.
+
+These values are transcribed from the supplied WSL console report;
+the final raw reports remain in the user's staging directory.
+Publication remains pending, with live predecessor v6 pinned as above.
+Before replacing the two release assets, verify the exact predecessor
+manifest/archive and final candidate checksums; check that only AR's
+manifest entry changes, and require the successful 36-pack scan matching
+the candidate hash. Upload AR.db.gz then manifest.json last and
+redownload/compare both. This replacement is not atomic; if an upload
+fails, stop, inspect the live release and restore consistency before
+continuing. Do not report release success without the post-upload
+verification.

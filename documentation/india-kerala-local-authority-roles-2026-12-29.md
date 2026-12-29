@@ -17,6 +17,29 @@ and 41 ward representations (40 numbered wards, with a second stored
 representation of Ward 10). The two panchayat IDs are 9364 and 9379;
 the ward candidates are the other IDs in 9356–9398.
 
+### Reconcile the historical inventory before evaluating roles
+
+The original priority inventory predates the verified residual-admin
+artifact stage. ID 9361 (Ward 12, Kokkur West, Alamkode Grama
+Panchayath, Malappuram District), geometry ID 214, matched the open
+OSM way 1338782420. The earlier staged artifact correction removed this
+false standalone polygon/administrative object after confirming zero
+contained/assigned settlements, no same-name relation, no hierarchy
+coverage loss, and unchanged settlement rows, state gate and lookup
+regressions. It did not remove an actual ward's settlements.
+
+The role stage now requires the exact earlier publication-review.json
+via `--artifact-review` (SHA-256
+`686330f4ae12450473b08ab1a4cc0a27c48cff7c256a60a811625f3b0c42a773`).
+It verifies this historical deletion and the absence of both the owner
+and its geometry/RTree entry in the pinned current candidate. The actual
+scope is therefore 42 retained owners (2 panchayats and 40 stored ward
+representations), plus one separately documented historical disposition.
+All retained owners still require the original exact row/geometry checks.
+An unexpected missing ID, a reappearing removed ID, remaining geometry
+or mismatching safety proof stops staging. No new removal or restoration
+is authorized. This fixes the earlier KeyError for ID 9361.
+
 Primary government references:
 
 - https://alamkodepanchayat.lsgkerala.gov.in/en/node/19
@@ -97,7 +120,9 @@ or documented mirror
 https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/villages.
 Neither village-boundary source was retrieved or compared in this stage.
 
-Tests: scope validation, polygon-overlap fraction, synthetic SQLite
+Tests: scope validation, historical removal reconciliation and
+fail-closed missing/reappearing owner and geometry guards,
+polygon-overlap fraction, synthetic SQLite
 role-only stage and actual lookup regressions. The production
 geometry coverage checks require Shapely in the user's existing WSL
 environment. No publication action is performed.

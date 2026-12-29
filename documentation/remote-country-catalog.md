@@ -6,6 +6,8 @@ The Android remote-catalog migration needs one client update. After that, releas
 
 The runtime client reads catalog/countries.json on master. A valid catalog uses schemaVersion 1, a countries array, and entries containing countryCode, countryName, packType, layout, manifestUrl, enabled. India must remain enabled with state_ut and regions. Other countries use flat. URLs must be explicit tagged manifests under this repository; IDs must be unique. Never point to the repository-wide latest release. India, Sri Lanka and Nepal are currently enabled. For future countries, keep their entries disabled until the data is public and verified.
 
+The optional [localized place-name API](localized-names-api.md) adds language-manifest discovery without changing any base release. Older clients ignore the additional catalog property. Initially India advertises an empty language manifest.
+
 For each future country:
 1. Publish and independently verify the release and manifest, including pack hashes.
 2. Add/enable a country entry.

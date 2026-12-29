@@ -7,6 +7,7 @@
       "packType": "state_ut",
       "layout": "regions",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/manifest.json",
+      "localizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/IN.json",
       "enabled": true
     },
     {

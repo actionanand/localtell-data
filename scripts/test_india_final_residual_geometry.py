@@ -2,7 +2,7 @@
 """Scope, preservation and explicit hierarchy correction tests."""
 import sqlite3
 import unittest
-from stage_india_final_residual_geometry import REMOVE,REPAIR,ASSIGN,apply,EXPECTED
+from stage_india_final_residual_geometry import REMOVE,REPAIR,ASSIGN,apply,EXPECTED,same_display_switch
 from stage_uttarakhand_final_names import rows,table
 
 class FinalStageTests(unittest.TestCase):
@@ -28,6 +28,18 @@ class FinalStageTests(unittest.TestCase):
         self.assertEqual(len(REPAIR),2)
         self.assertEqual(len(ASSIGN),5)
         self.assertIsNone(ASSIGN[20120][2])
+
+    def test_only_exact_baladiya_display_equivalent_switch(self):
+        a={"id":3604,"name":"બળધિયા (Baladiya)","place_type":"village","admin_level":None,
+           "state":"Gujarat","state_code":"IN-GJ","district":"Kutch","sub_district":"Bhuj Taluka",
+           "latitude":23.09342467181447,"longitude":69.60901411277106}
+        b=dict(a,id=3605,latitude=23.09173015,longitude=69.60275705897138)
+        self.assertTrue(same_display_switch(a,b))
+        self.assertFalse(same_display_switch(b,a))
+        self.assertFalse(same_display_switch(a,dict(b,id=3606)))
+        for k,v in (("name","Other"),("sub_district","Other"),("district","Other"),("place_type","town"),("state_code","IN-RJ")):
+            self.assertFalse(same_display_switch(a,dict(b,**{k:v})))
+        self.assertFalse(same_display_switch(a,None))
 
     def test_cg_only_wrong_admin_deleted(self):
         a,b=self.fixture("CG",[

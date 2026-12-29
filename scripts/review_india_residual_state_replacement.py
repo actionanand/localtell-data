@@ -29,7 +29,7 @@ def encode_preview_ring(points, roundtrip_precision=False):
     return ";".join(f"{float(y)!r},{float(x)!r}" for y,x in points)
 
 
-def preview_state(p, items, neighbors, refs, prior, roundtrip_precision=False):
+def preview_state(p, items, neighbors, refs, prior, roundtrip_precision=False, ring_sink=None):
     from shapely.geometry import Polygon, Point
     from shapely.ops import unary_union
     from shapely.prepared import prep
@@ -60,6 +60,7 @@ def preview_state(p, items, neighbors, refs, prior, roundtrip_precision=False):
             rounded.append(q); rings.append(raw)
         except ValueError as e:
             failures.append({"part":i,"areaKm2":area_km2(g),"reason":str(e)})
+    if ring_sink is not None: ring_sink.extend(rings)
     patch=unary_union(rounded)
     combined=retained.union(patch)
     before=p.area(p.state_ids)

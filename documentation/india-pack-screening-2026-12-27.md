@@ -3132,3 +3132,57 @@ python3 scripts/check_india_display_scripts.py \
 The generator's forced-closure issue is a separate prevention task;
 do not rebuild existing packs or change unrelated relations solely
 to apply this small confirmed correction.
+
+### Actual ten-pack staging results — 2026-12-29
+
+The user's WSL run at staging commit `2876c5b` passed all four
+unit tests and verified the pinned source report, ten source
+archives and raw OSM responses. All ten geographic validators and
+gzip round trips passed. Source manifest SHA-256:
+`be947bfb642e56ee4f4d893d14a928a564703828c7d00bcec36f3432a6c72e72`.
+Candidate manifest SHA-256:
+`95216df87b46797c7077c2d34149d834e9c886a1ec2ac1eb43937d8b8edae9ab`.
+
+| Pack | Candidate version | Places | Geometry rows | Remaining invalid rings | Candidate archive SHA-256 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| AP | 6 | 37304 | 813 | 0 | `76ed85acf1de4c5e2e4a43f56e54eb8d9a540a34f992d441fec1428a90dcdc8c` |
+| GJ | 6 | 4060 | 736 | 7 | `d696814e162bfbe2743e16d6f4ff0e26066b88c8e5f27578530f0be74c0fcab1` |
+| HP | 5 | 14586 | 219 | 0 | `1496248a79850d46d0ad39c974eabb8ba05fc81b31f1f70707494ab91bb381d5` |
+| KA | 6 | 25630 | 600 | 0 | `69d3745dfb93d559f3e1fea7c51cf0b36b0844cbe6ae639d1fdd772d7eddcef9` |
+| KL | 6 | 9487 | 358 | 12 | `e5ebf0330b9b8a2e37ba3a4ac610cf5677c1f4b379d2ce5127f42805433b65fe` |
+| ML | 4 | 424 | 63 | 0 | `99d6e3cc682b341f79c23632ba9426d799e3aebc700e6447e9c0160ae8639380` |
+| MN | 4 | 1611 | 68 | 0 | `996020692475d44db4585619d21aa7635c4e9385a0194eb24ead2d868e8716a2` |
+| PB | 5 | 8058 | 381 | 3 | `8bc9bd5f6e618ec70b34a7829b46d8dd1b2f08e7f775c114985144923660b21c` |
+| TN | 6 | 22664 | 988 | 11 | `a49c5193f408af1b8dcb7cd24fbbc4252b3b5ed5b7a0fc28f278b14320520efe` |
+| WB | 5 | 5264 | 792 | 0 | `33fa8167c423d5ddc3cac520c5b604019a659115f5c55a547d01f78616bdd913` |
+
+Actual aggregate: 45 administrative places and 45 geometry rows
+removed, including 28 invalid rings; 2990 affected settlement checks,
+61 changed containment rows, 47 district and 11 subdistrict overlap
+findings resolved, 131 coordinate regressions passed. All settlement
+rows/geometries and state boundary gates preserved, all retained logical
+rows/RTree unchanged, 26 pack entries unchanged. One existing AP
+hierarchy exception remains. Of the ten changed packs, 33 invalid rings
+remain across GJ (7), KL (12), PB (3) and TN (11); these counts are
+not a nationwide invalid-ring inventory. The nine residual source-role
+candidates and other pending nationwide findings described above remain
+outside this correction. No automatic deletion of invalid polygons
+without source/role evidence.
+
+The nationwide display-script gate at 2026-12-29 03:26:04 UTC passed
+for the exact candidate manifest: 36/36 packs, 313691 place rows,
+zero affected records, zero affected manifest names, zero failed packs.
+This gate is restricted to Han/Bopomofo; it does not establish name
+origin or the absence of all spelling/hierarchy/topology issues.
+
+Results above are transcribed from the user's successful WSL run:
+`$WORK/india-admin-open-way-candidate/publication-review.json` and
+`india-display-script-review.json`. Candidate only, not published
+as of this record. Before publication, compare the live manifest and
+all ten live archives against the pinned predecessor, verify all
+candidate checksums and manifest scope, keep a complete backup of
+replaced assets, upload the ten archives then the manifest, and
+re-download/compare all eleven assets. Multi-asset GitHub release
+replacement is not atomic; stop on any failure and preserve the
+predecessor and candidate for recovery. Do not claim a completed
+nationwide geometry audit.

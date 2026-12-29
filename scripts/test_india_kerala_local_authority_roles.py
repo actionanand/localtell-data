@@ -10,11 +10,63 @@ try:
 except ImportError:
     box=None
 from stage_india_kerala_local_authority_roles import (
-    PARENTS, WARD_IDS, parent_and_ward, fraction_inside, verify_logical, stage)
+    PARENTS, WARD_IDS, REVIEW_IDS, PRIOR_REMOVED_ID, PRIOR_REMOVED_RING,
+    PRIOR_REMOVED_NAME, PRIOR_REMOVED_WAY, PREDECESSOR,
+    parent_and_ward, fraction_inside, verify_logical, stage, reconcile_scope)
 from stage_uttarakhand_final_names import rows
 from state_tools import sha256,gzip_deterministic
 
 class RoleTests(unittest.TestCase):
+    def prior_artifact_fixture(self):
+        items={i:{"record":{"id":i}} for i in REVIEW_IDS}
+        items[PRIOR_REMOVED_ID]={"record":{"id":PRIOR_REMOVED_ID,
+            "name":PRIOR_REMOVED_NAME,"admin_level":"6"},
+            "geometryEvidence":[{"geometryId":PRIOR_REMOVED_RING,"polygonValid":False}],
+            "affectedHierarchyRows":0,"containedSettlementIds":[],"affectedSettlementIds":[]}
+        p=SimpleNamespace(rows={i:a["record"] for i,a in items.items() if i!=PRIOR_REMOVED_ID},
+                          raw={},rings={},rtree={})
+        qa={"sourceManifestSha256":PREDECESSOR,
+            "candidateManifestSha256":"f803108367dcdfc3e15a8f459d692bbd9b6ce64cd83d3c3d7f72d4b56ab395fc",
+            "reviewOnly":True,"releasePublished":False,"packs":{"KL":{
+                "removedAdministrativePlaceIds":[PRIOR_REMOVED_ID],"removedGeometryIds":[PRIOR_REMOVED_RING],
+                "invalidRingsBefore":12,"invalidRingsAfter":11,"retainedAssignedSettlementIds":[],
+                "coordinateRegressions":3,"allSettlementRowsAndGeometriesUnchanged":True,
+                "stateGateUnchanged":True,"otherLogicalRowsAndRTreeUnchanged":True,
+                "geographicValidatorPassed":True,"gzipRoundTripPassed":True}}}
+        return p,items,qa
+
+    def test_verified_historical_removal_is_not_a_new_deletion(self):
+        p,items,qa=self.prior_artifact_fixture()
+        current,decision=reconcile_scope(p,items,qa)
+        self.assertEqual(set(current),REVIEW_IDS-{PRIOR_REMOVED_ID})
+        self.assertEqual(len(current),42)
+        self.assertEqual(decision["historicalOsmWayId"],PRIOR_REMOVED_WAY)
+        self.assertEqual(decision["changes"],{})
+        self.assertEqual(decision["disposition"],"previously_removed_verified_open_way_artifact")
+        self.assertEqual(len(items),43)
+
+    def test_unexpected_missing_owner_or_reappearance_stops(self):
+        p,items,qa=self.prior_artifact_fixture()
+        p.rows.pop(9362)
+        with self.assertRaises(ValueError):reconcile_scope(p,items,qa)
+        p,items,qa=self.prior_artifact_fixture()
+        p.rows[PRIOR_REMOVED_ID]=items[PRIOR_REMOVED_ID]["record"]
+        with self.assertRaises(ValueError):reconcile_scope(p,items,qa)
+
+    def test_residual_geometry_or_changed_evidence_stops(self):
+        p,items,qa=self.prior_artifact_fixture()
+        p.rings[PRIOR_REMOVED_RING]=(9362,[])
+        with self.assertRaises(ValueError):reconcile_scope(p,items,qa)
+        p,items,qa=self.prior_artifact_fixture()
+        p.rtree[PRIOR_REMOVED_RING]=[]
+        with self.assertRaises(ValueError):reconcile_scope(p,items,qa)
+        p,items,qa=self.prior_artifact_fixture()
+        qa["packs"]["KL"]["stateGateUnchanged"]=False
+        with self.assertRaises(ValueError):reconcile_scope(p,items,qa)
+        p,items,qa=self.prior_artifact_fixture()
+        items[PRIOR_REMOVED_ID]["geometryEvidence"][0]["polygonValid"]=True
+        with self.assertRaises(ValueError):reconcile_scope(p,items,qa)
+
     def test_role_scope(self):
         self.assertEqual(len(WARD_IDS),41)
         self.assertEqual(parent_and_ward(9364,{"name":PARENTS[9364][0],"admin_level":"5"}),(9364,None,"8"))

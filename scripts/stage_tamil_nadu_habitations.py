@@ -22,6 +22,10 @@ ADDITIONS = (
     (22693, "Swamyvilai", "சுவாமிவிளை", "Kalkulam", 8.1823899, 77.3551527, 18054),
     (22694, "Nainaputhoor", "நைனாபுதூர்", "Agastheeswaram", 8.1033789, 77.4444009, 21037),
 )
+# Exact, locally confirmed Tamil spelling override of the earlier OSM label.
+OSARAVILAI_ID = 21037
+OSARAVILAI_OLD = "ஓசறவிளை"
+OSARAVILAI_NEW = "ஒசரவிளை"
 TYPES = ("neighbourhood", "suburb", "locality", "hamlet", "village", "town", "city")
 TYPE_SQL = ",".join("'%s'" % t for t in TYPES)
 FIELDS = pilot.FIELDS
@@ -169,6 +173,22 @@ def spatial_checks(old, new):
     return results
 
 
+def correct_osaravilai(conn, rows):
+    """Change one exact name field, leaving all base fields and other names intact."""
+    row = rows[OSARAVILAI_ID]
+    require((row["name"],row["place_type"],row["admin_level"],row["sub_district"],row["district"],
+             row["state"],row["state_code"],row["latitude"],row["longitude"]) ==
+            ("Osaravilai","village",None,"Agastheeswaram","Kanniyakumari",
+             "Tamil Nadu","IN-TN",8.0999349,77.4510371), "Osaravilai base identity differs")
+    require(pilot.tamil_name(OSARAVILAI_NEW)==OSARAVILAI_NEW,"Invalid corrected Tamil spelling")
+    cursor=conn.execute("""UPDATE localized_place_name
+        SET name=?,source_kind='reviewed_transliteration'
+        WHERE place_id=? AND field='name' AND name=? AND source_kind='verified_name'""",
+        (OSARAVILAI_NEW,OSARAVILAI_ID,OSARAVILAI_OLD))
+    require(cursor.rowcount==1,"Prior Osaravilai Tamil label differs")
+    return (OSARAVILAI_ID,"name",OSARAVILAI_NEW,"reviewed_transliteration")
+
+
 def stage(base_dir, prior, output):
     base, bases=pilot.verified_manifest(base_dir)
     require(bases["TN"]["version"]==7 and bases["TN"]["sha256"]==TN_SHA,"TN source identity mismatch")
@@ -235,9 +255,10 @@ def stage(base_dir, prior, output):
                     additions.append((i,"name",ta,"reviewed_transliteration"))
                     additions.extend((i,f,n,k) for f,n,k in parents)
                 new.executemany("INSERT INTO localized_place_name VALUES (?,?,?,?)",additions)
+                corrected=correct_osaravilai(new,rows)
                 new.executemany("UPDATE pack_meta SET value=? WHERE key=?",[(v,k) for k,v in pilot.meta_for(entry).items()])
-            expected=sorted(before+additions)
-            require(inventory(new)==expected,"Old Tamil fields changed")
+            expected=sorted([corrected if r[:2]==corrected[:2] else r for r in before]+additions)
+            require(inventory(new)==expected,"Unexpected old Tamil field change")
         pilot.validate_sidecar(new_side,entry,expected,rows)
         required={(i,f) for i,r in rows.items() for f in FIELDS if isinstance(r[f],str) and r[f].strip()}
         require({(i,f) for i,f,_,_ in expected}==required,"Tamil field coverage differs")
@@ -259,6 +280,8 @@ def stage(base_dir, prior, output):
             writer=csv.writer(f,delimiter="\t",lineterminator="\n")
             for i,name,ta,taluk,*_ in ADDITIONS:
                 writer.writerow(("TN",i,"name",name,ta,"Kanniyakumari",taluk,"reviewed_transliteration","user_confirmed_local_spelling"))
+            writer.writerow(("TN",OSARAVILAI_ID,"name","Osaravilai",OSARAVILAI_NEW,"Kanniyakumari",
+                             "Agastheeswaram","reviewed_transliteration","user_confirmed_local_spelling"))
         # Keep the QA contract useful for subsequent review without changing documentation.
         r=original_report["packs"]["TN"]
         r.update(baseRecords=len(rows),sidecarRows=len(expected),settlements=r["settlements"]+2,
@@ -269,18 +292,22 @@ def stage(base_dir, prior, output):
         for f in FIELDS:
             r["fieldCoverage"][f]=dict(translated=sum(1 for _,field,_,_ in expected if field==f),
                                       populatedBase=sum(1 for _,field in required if field==f),missing=0)
-        r["sources"]["user_confirmed_local_spelling"]=2
+        r["sources"]["user_confirmed_local_spelling"]=3
+        r["sources"]["osm_node"]-=1
         r["sources"]["official_state"]+=2;r["sources"]["official_district"]+=2;r["sources"]["official_taluk"]+=2
         original_report.update(
             previousBaseManifestSha256=pilot.MANIFEST_SHA,baseManifestSha256=pilot.sha256(dest/"manifest.json"),
             previousNamesManifestSha256=pilot.sha256(prior/"IN.json"),candidateManifestSha256=pilot.sha256(dest/"IN.json"),
             previousBaseEntry=old_entry,newBaseEntry=new_entry,addedRecords=2,removedRecords=0,
             existingRecordsUnchanged=22653,allGeometryRTreeAndSchemaUnchanged=True,spatialChecks=spatial,
+            correctedExistingTamilNames=[dict(placeId=OSARAVILAI_ID,field="name",old=OSARAVILAI_OLD,
+                                              new=OSARAVILAI_NEW,source="user_confirmed_local_spelling")],
             reviewOnly=True,published=False)
         pilot.write_json(dest/"review.json",original_report)
         dest.rename(output)
     print("PASS: TN v8 staged; 22655 places, 1023 unchanged geometries, 90331 Tamil fields")
     print("PASS: both new names and nearby existing villages resolved, other old records preserved")
+    print("PASS: Osaravilai Tamil spelling corrected to",OSARAVILAI_NEW)
     print("Review directory:",output)
 
 

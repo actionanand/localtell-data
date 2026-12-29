@@ -41,5 +41,20 @@ class DiagnosticsTests(unittest.TestCase):
         self.assertGreater(result["lookupWinnerChangeCount"],0)
         self.assertFalse(result["authorizedReplacement"])
         self.assertEqual(conn.execute("SELECT * FROM place_geometry ORDER BY id").fetchall(),entries)
+        # Re-run the same diagnostic against an actual supplied DB, not
+        # only a simulated preview. The source remains unchanged.
+        from stage_india_residual_numeric_topology import parts
+        staged=sqlite3.connect(":memory:");self.addCleanup(staged.close);conn.backup(staged)
+        raws,_=parts(rings[121][1])
+        with staged:
+            staged.execute("DELETE FROM place_geometry_rtree WHERE id=121")
+            for i,raw_part in enumerate(raws):
+                gid=121 if i==0 else 122+i
+                if i==0:staged.execute("UPDATE place_geometry SET geometry=? WHERE id=121",(raw_part,))
+                else:staged.execute("INSERT INTO place_geometry VALUES (?,?,?)",(gid,3605,raw_part))
+                staged.execute("INSERT INTO place_geometry_rtree VALUES (?,?,?,?,?)",(gid,*bbox(parse_ring(raw_part))))
+        self.assertEqual(review_baladiya(p,staged=staged),result)
+        self.assertEqual(conn.execute("SELECT * FROM place_geometry ORDER BY id").fetchall(),entries)
+
 
 if __name__=="__main__":unittest.main()

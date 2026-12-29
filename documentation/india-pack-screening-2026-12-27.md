@@ -3018,3 +3018,117 @@ Other remaining name, hierarchy, duplicate coordinates, noncanonical
 admin layers and invalid rings outside this scope require separate
 triage. Do not equate the all-36 display-script pass with a full
 nationwide geometry pass. No other pack version is changed.
+
+
+### 29 December 2026 — exact source-way review completed
+
+The supplied combined report `india-admin-source-review.json` has
+SHA-256 `edaa14f8a9cc07223f78e4812c5f2d9281b2d66e7e12f706f6381814f57ac3d4`.
+The current published AR v7 manifest was pinned, all 15 scoped packs
+reviewed, 67 previous candidates checked, eight earlier removals
+confirmed absent, and 45 owners uniquely matched to complete open OSM
+ways. No OSM request failed. The report and its raw per-pack OSM
+responses are retained in the maintainer's WSL review directory.
+The compact reviewed extract archived in
+`documentation/reviews/IN-admin-open-way-source-decisions.json`
+(SHA-256 `c606763f91c8b90fbf3bdde40ad5516b66091a0ede8aaf9f73199071e0cd0329`)
+records target identities, ring checksums, matching source IDs,
+retained comparison objects, source response checksums/timestamps,
+all 61 changed containment IDs, and the AP exception; it is not a
+replacement for the full pinned report/raw source files.
+
+The correction is to remove independently stored false polygon
+representations only, not to discard genuine district boundary
+relations or their source OSM ways. OSM source identities are evidence
+of the original feature type, not a legal boundary determination.
+All 45 have exactly one owned ring matched to a complete open source
+way with corresponding administrative level. Twenty-eight of the
+rings are mathematically invalid; the other seventeen are also false
+area representations despite polygon validity.
+
+| Pack | Version change | Removed objects | Invalid rings removed | Assignment/containment evidence rows | Actual containing-label changes |
+| --- | --- | ---: | ---: | ---: | ---: |
+| AP | 5 -> 6 | 5 | 3 | 655 | 6 |
+| GJ | 5 -> 6 | 2 | 2 | 1 | 1 |
+| HP | 4 -> 5 | 12 | 10 | 16 | 16 |
+| KA | 5 -> 6 | 1 | 0 | 11 | 11 |
+| KL | 5 -> 6 | 13 | 6 | 760 | 1 |
+| ML | 3 -> 4 | 2 | 1 | 9 | 0 |
+| MN | 3 -> 4 | 3 | 3 | 6 | 6 |
+| PB | 4 -> 5 | 1 | 0 | 11 | 11 |
+| TN | 5 -> 6 | 4 | 2 | 1521 | 9 |
+| WB | 4 -> 5 | 2 | 1 | 0 | 0 |
+| Total | 10 changed packs | 45 | 28 | 2990 | 61 |
+
+All 2990 reviewed affected rows retain their previously corroborated
+state/district/subdistrict containment after ignoring the false area
+owners. 47 normalized district overlap findings and 11 subdistrict
+overlap findings are resolved; three other TN rows lose only duplicate
+same-name district objects (case-normalized identical labels). The
+single pre-existing AP East Peddivaripalem record 18701 has stored
+subdistrict Yeddana Pudi, while both before and after contain Parchur.
+This discrepancy was not caused by the proposed removals and is left
+for separate official membership/source-point reconciliation.
+Keep all settlement rows, coordinates, settlement geometries, state
+gates, complete district geometries and all other logical data.
+
+Five canonical district comparison objects are expressly retained:
+AP 37300 Bapatla, GJ 3778 Devbhumi Dwaraka, KL 9413 Kollam, ML 372
+East Garo Hills, TN 22378 Salem. No evidence justifies removing them.
+Nine other retained candidate objects need separate evidence:
+- LA 1251, 1252, 1253, 1254, 1280, 1281: six invalid boundary
+  descriptors for which the current exact-name source lookup cannot
+  establish a stored-ring match (one current Drass-Kargil open way is
+  present but not an exact geometry match).
+- KL 9364 Alamkode Grama Panchayath, Malappuram District: exact
+  closed way 1338782423 tagged level 5; administrative role requires
+  independent corroboration, not the open-way rule.
+- OD 13491 Bhusan Steel Limited: a level-6 relation carrying LGD
+  subdistrict code 2995; unusual name alone does not justify deletion.
+- UP 5135 Security Men Path Way: exact closed way 288480127 tagged
+  level 5 with a source fixme for possible mistagging. Verify role
+  independently before applying any correction.
+
+#### Stage one ten-pack deletion-only bundle
+
+`scripts/stage_india_admin_open_ways.py` uses explicit place/geometry/
+OSM IDs and validates the pinned complete review and all ten source
+archives. Re-read the exact raw OSM responses by checksum, re-run
+source-ring identity and current containment checks before writes,
+then stage atomic local output in a temporary directory. Remove only
+those 45 single-owned rings, associated RTree entries and administrative
+place rows; increase only the ten pack versions. Validate all retained
+logical tables and RTree rows, unchanged all settlement and state-gate
+lookup inputs, exact invalid-ring reduction (other invalid rings are
+preserved for later investigation), and all 2990 post-deletion
+containment rows. Assert zero losses of existing named membership or
+level coverage. Check each removed object, 61 actually affected
+settlements, five canonical district controls, and two coordinate
+controls per pack (131 coordinate regressions expected). Run geographic
+validator and gzip round trip on each DB. One combined manifest changes
+only the ten intended entries; 26 remain unchanged. No auto upload.
+Python compilation, the actual attached report plan/aggregate checks,
+and four synthetic staging tests passed; real DB and raw source
+verification remain pending in WSL. No nationwide topology pass is
+claimed. Expected total place rows after these 45 administrative-only
+removals: 313691; require the nationwide display gate to pass before
+publication.
+
+```bash
+export WORK="$HOME/india-pack-screening.bmWFK9"
+git pull --ff-only && \
+python3 scripts/test_india_admin_open_ways.py && \
+python3 scripts/stage_india_admin_open_ways.py \
+  --manifest "$WORK/ar-reviewed-final-v7/manifest.json" \
+  --archive-root "$WORK" \
+  --review-dir "$WORK/india-admin-source-review" \
+  --output-dir "$WORK/india-admin-open-way-candidate" && \
+python3 scripts/check_india_display_scripts.py \
+  --manifest "$WORK/india-admin-open-way-candidate/manifest.json" \
+  --archive-root "$WORK" \
+  --output "$WORK/india-admin-open-way-candidate/india-display-script-review.json"
+```
+
+The generator's forced-closure issue is a separate prevention task;
+do not rebuild existing packs or change unrelated relations solely
+to apply this small confirmed correction.

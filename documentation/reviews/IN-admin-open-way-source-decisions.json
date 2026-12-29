@@ -1,0 +1,5750 @@
+{
+  "manifestSha256": "be947bfb642e56ee4f4d893d14a928a564703828c7d00bcec36f3432a6c72e72",
+  "priorityEvidenceSha256": "ad3ef8dbe423a7965ee6b24fb3b17f5fed20c7c335e09c5d77ef43afb4a1cc46",
+  "checkedUtc": "2026-12-29T03:18:11.521631+00:00",
+  "source": "https://overpass-api.de/api/interpreter",
+  "generatorSimplificationTolerance": 0.00015,
+  "packCount": 15,
+  "previousCandidateCount": 67,
+  "absentCandidateCount": 8,
+  "fullyMatchedOpenSourceOwnerCount": 45,
+  "affectedSettlementCount": 2990,
+  "sourceErrors": [],
+  "reviewOnly": true,
+  "databaseModified": false,
+  "releasePublished": false,
+  "note": "Compact reviewed extract; full report and raw source responses are retained locally. Exact source report checksum pinned. Not release evidence by itself.",
+  "sourceReportSha256": "edaa14f8a9cc07223f78e4812c5f2d9281b2d66e7e12f706f6381814f57ac3d4",
+  "packs": [
+    {
+      "packId": "AP",
+      "sourceVersion": 5,
+      "sourceSha256": "ffe0796971c47374331780aec2519e558b99dab4507d8f68af19d32c76565568",
+      "previousCandidateCount": 6,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 5,
+      "affectedSettlementCount": 655,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-28T20:36:08Z",
+      "osmResponseSha256": "28f04b5d74948712570019d152c69b0c73647fca3e75faf1f895de895e5156f0",
+      "candidates": [
+        {
+          "placeId": 36564,
+          "name": "Bapatla",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            37
+          ],
+          "record": {
+            "id": 36564,
+            "name": "Bapatla",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Vinukonda",
+            "district": "Palnadu",
+            "state": "Andhra Pradesh",
+            "state_code": "IN-AP",
+            "latitude": 15.955477873787846,
+            "longitude": 79.89641153484597
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 37,
+              "geometrySha256": "c1c1fb10ae630881d1669afb7e952f8afcaa98cede2f7a1c7fdc102baebdb9fc",
+              "vertexCount": 17,
+              "bbox": [
+                15.9355449,
+                79.8755713,
+                15.9837035,
+                79.9121083
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 649,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "37": [
+                {
+                  "osmId": 735042823,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Bapatla"
+                  },
+                  "nodeCount": 16,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              735042823,
+              1302738325,
+              1302738326,
+              1302738327,
+              1302738328
+            ],
+            "exactNameRelationIds": [
+              10156095,
+              13998258
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 36602,
+          "name": "Bapatla",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            75
+          ],
+          "record": {
+            "id": 36602,
+            "name": "Bapatla",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Narasaraopet",
+            "district": "Palnadu",
+            "state": "Andhra Pradesh",
+            "state_code": "IN-AP",
+            "latitude": 16.13532623711457,
+            "longitude": 80.01127830393466
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 75,
+              "geometrySha256": "22770b588048c2c3bece6a67f7ccdc7835f08041b1bc87dfc41c99696850db65",
+              "vertexCount": 44,
+              "bbox": [
+                16.114812,
+                79.9530137,
+                16.1641777,
+                80.0519657
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 2
+            }
+          ],
+          "assignedSettlementCount": 649,
+          "containedSettlementCount": 2,
+          "sourceEvidence": {
+            "ringMatches": {
+              "75": [
+                {
+                  "osmId": 1302738325,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Bapatla"
+                  },
+                  "nodeCount": 79,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              735042823,
+              1302738325,
+              1302738326,
+              1302738327,
+              1302738328
+            ],
+            "exactNameRelationIds": [
+              10156095,
+              13998258
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 36603,
+          "name": "Bapatla",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            76
+          ],
+          "record": {
+            "id": 36603,
+            "name": "Bapatla",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Rompicherla",
+            "district": "Palnadu",
+            "state": "Andhra Pradesh",
+            "state_code": "IN-AP",
+            "latitude": 16.150738452853833,
+            "longitude": 79.92629790607663
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 76,
+              "geometrySha256": "65b161c556a3da7c9b8d652b7e43628b89cf13520ec58e02453fed988703fd7b",
+              "vertexCount": 27,
+              "bbox": [
+                16.1322718,
+                79.8789026,
+                16.1643014,
+                79.9534643
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 2
+            }
+          ],
+          "assignedSettlementCount": 649,
+          "containedSettlementCount": 2,
+          "sourceEvidence": {
+            "ringMatches": {
+              "76": [
+                {
+                  "osmId": 1302738326,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Bapatla"
+                  },
+                  "nodeCount": 47,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              735042823,
+              1302738325,
+              1302738326,
+              1302738327,
+              1302738328
+            ],
+            "exactNameRelationIds": [
+              10156095,
+              13998258
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 36604,
+          "name": "Bapatla",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            77
+          ],
+          "record": {
+            "id": 36604,
+            "name": "Bapatla",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Savalyapuram",
+            "district": "Palnadu",
+            "state": "Andhra Pradesh",
+            "state_code": "IN-AP",
+            "latitude": 16.050576372325285,
+            "longitude": 79.89353256561198
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 77,
+              "geometrySha256": "629f6ccb19073f0359ccbac6ba0e94c28066893e73a694e2ed0a1db033c6e4b5",
+              "vertexCount": 48,
+              "bbox": [
+                16.0215242,
+                79.8658848,
+                16.1550948,
+                79.9204731
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 2
+            }
+          ],
+          "assignedSettlementCount": 649,
+          "containedSettlementCount": 2,
+          "sourceEvidence": {
+            "ringMatches": {
+              "77": [
+                {
+                  "osmId": 1302738327,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Bapatla"
+                  },
+                  "nodeCount": 91,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              735042823,
+              1302738325,
+              1302738326,
+              1302738327,
+              1302738328
+            ],
+            "exactNameRelationIds": [
+              10156095,
+              13998258
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 36605,
+          "name": "Bapatla",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            78
+          ],
+          "record": {
+            "id": 36605,
+            "name": "Bapatla",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Santhamaguluru",
+            "district": "Prakasam",
+            "state": "Andhra Pradesh",
+            "state_code": "IN-AP",
+            "latitude": 16.00312468891315,
+            "longitude": 79.87627018621394
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 78,
+              "geometrySha256": "2de2b6be9da462ab2114cef665470fef2a04ec9e36cf026b446a29164d415c16",
+              "vertexCount": 22,
+              "bbox": [
+                15.9837035,
+                79.8630416,
+                16.0215242,
+                79.9025366
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 649,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "78": [
+                {
+                  "osmId": 1302738328,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Bapatla"
+                  },
+                  "nodeCount": 43,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              735042823,
+              1302738325,
+              1302738326,
+              1302738327,
+              1302738328
+            ],
+            "exactNameRelationIds": [
+              10156095,
+              13998258
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 37300,
+          "name": "Bapatla",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            801
+          ],
+          "record": {
+            "id": 37300,
+            "name": "Bapatla",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Bapatla",
+            "district": "Bapatla",
+            "state": "Andhra Pradesh",
+            "state_code": "IN-AP",
+            "latitude": 15.952083946452246,
+            "longitude": 80.5025647063741
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 801,
+              "geometrySha256": "45f734197ea536a78124f311dda7e2c385c5a3874222c3f98a935ca964c39cc2",
+              "vertexCount": 1064,
+              "bbox": [
+                15.6115676,
+                80.0017665,
+                16.2567334,
+                80.9032452
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 649
+            }
+          ],
+          "assignedSettlementCount": 649,
+          "containedSettlementCount": 649,
+          "sourceEvidence": {
+            "ringMatches": {
+              "801": []
+            },
+            "exactNameWayIds": [
+              735042823,
+              1302738325,
+              1302738326,
+              1302738327,
+              1302738328
+            ],
+            "exactNameRelationIds": [
+              10156095,
+              13998258
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": [
+        {
+          "id": 1530,
+          "name": "Karumanchi",
+          "oldLevel5Ids": [
+            36604,
+            37309
+          ],
+          "newLevel5Ids": [
+            37309
+          ],
+          "oldLevel6Ids": [
+            36954
+          ],
+          "newLevel6Ids": [
+            36954
+          ]
+        },
+        {
+          "id": 7875,
+          "name": "Pamidimarri",
+          "oldLevel5Ids": [
+            36602,
+            37309
+          ],
+          "newLevel5Ids": [
+            37309
+          ],
+          "oldLevel6Ids": [
+            36938
+          ],
+          "newLevel6Ids": [
+            36938
+          ]
+        },
+        {
+          "id": 7876,
+          "name": "Kondakavuru",
+          "oldLevel5Ids": [
+            36602,
+            37309
+          ],
+          "newLevel5Ids": [
+            37309
+          ],
+          "oldLevel6Ids": [
+            36938
+          ],
+          "newLevel6Ids": [
+            36938
+          ]
+        },
+        {
+          "id": 7886,
+          "name": "Viravattam",
+          "oldLevel5Ids": [
+            36603,
+            37309
+          ],
+          "newLevel5Ids": [
+            37309
+          ],
+          "oldLevel6Ids": [
+            36944
+          ],
+          "newLevel6Ids": [
+            36944
+          ]
+        },
+        {
+          "id": 7888,
+          "name": "Annavarappadu",
+          "oldLevel5Ids": [
+            36603,
+            37309
+          ],
+          "newLevel5Ids": [
+            37309
+          ],
+          "oldLevel6Ids": [
+            36944
+          ],
+          "newLevel6Ids": [
+            36944
+          ]
+        },
+        {
+          "id": 22641,
+          "name": "Vayyakallu",
+          "oldLevel5Ids": [
+            36604,
+            37309
+          ],
+          "newLevel5Ids": [
+            37309
+          ],
+          "oldLevel6Ids": [
+            36954
+          ],
+          "newLevel6Ids": [
+            36954
+          ]
+        }
+      ],
+      "existingUnchangedDisagreement": [
+        {
+          "record": {
+            "id": 18701,
+            "name": "East Peddivaripalem",
+            "place_type": "village",
+            "admin_level": null,
+            "sub_district": "Yeddana Pudi",
+            "district": "Bapatla",
+            "state": "Andhra Pradesh",
+            "state_code": "IN-AP",
+            "latitude": 15.9727341,
+            "longitude": 80.2442353
+          },
+          "storedContainingAdministrativePolygons": [
+            {
+              "id": 36613,
+              "name": "Andhra Pradesh",
+              "level": "4"
+            },
+            {
+              "id": 36868,
+              "name": "Parchur",
+              "level": "6"
+            },
+            {
+              "id": 37300,
+              "name": "Bapatla",
+              "level": "5"
+            }
+          ],
+          "withoutExactOpenWayCandidates": [
+            {
+              "id": 36613,
+              "name": "Andhra Pradesh",
+              "level": "4"
+            },
+            {
+              "id": 36868,
+              "name": "Parchur",
+              "level": "6"
+            },
+            {
+              "id": 37300,
+              "name": "Bapatla",
+              "level": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packId": "AR",
+      "sourceVersion": 7,
+      "sourceSha256": "e56b67271c65e7db0d8b8274d5265f56705980d685f88758c10b9c3148dcd1b6",
+      "previousCandidateCount": 6,
+      "absentCandidateCount": 6,
+      "fullyMatchedOpenSourceOwnerCount": 0,
+      "affectedSettlementCount": 0,
+      "sourceError": null,
+      "osmBaseTimestamp": null,
+      "osmResponseSha256": null,
+      "candidates": [
+        {
+          "placeId": 2190,
+          "name": "Lhou-Kitpi circle boundary",
+          "reason": "boundary_descriptor",
+          "status": "absent_from_current_pack",
+          "priorGeometryIds": [
+            9
+          ]
+        },
+        {
+          "placeId": 2191,
+          "name": "Lumla-Bongkha Circle Boundary",
+          "reason": "boundary_descriptor",
+          "status": "absent_from_current_pack",
+          "priorGeometryIds": [
+            10
+          ]
+        },
+        {
+          "placeId": 2192,
+          "name": "Lumla-Zemithang Circle Boundary",
+          "reason": "boundary_descriptor",
+          "status": "absent_from_current_pack",
+          "priorGeometryIds": [
+            11
+          ]
+        },
+        {
+          "placeId": 2193,
+          "name": "Lumla-Dudunghar Circle Boundary",
+          "reason": "boundary_descriptor",
+          "status": "absent_from_current_pack",
+          "priorGeometryIds": [
+            12
+          ]
+        },
+        {
+          "placeId": 2194,
+          "name": "Lhou-Tawang circle boundary",
+          "reason": "boundary_descriptor",
+          "status": "absent_from_current_pack",
+          "priorGeometryIds": [
+            13
+          ]
+        },
+        {
+          "placeId": 2195,
+          "name": "Kitpi-Tawang Circle Boundary",
+          "reason": "boundary_descriptor",
+          "status": "absent_from_current_pack",
+          "priorGeometryIds": [
+            14
+          ]
+        }
+      ],
+      "actualChangedContainmentRecords": []
+    },
+    {
+      "packId": "GJ",
+      "sourceVersion": 5,
+      "sourceSha256": "7698c13368da7415d328744722f5e8a027c88c74d96a0d854d1d6d232ee71863",
+      "previousCandidateCount": 3,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 2,
+      "affectedSettlementCount": 1,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-29T03:16:20Z",
+      "osmResponseSha256": "89afb0b7d265f72f116ae5fe5589ca0ed4e1d30585181ee1a3ce2e3ead497401",
+      "candidates": [
+        {
+          "placeId": 3716,
+          "name": "Devbhumi Dwarka",
+          "reason": "duplicate_or_variant_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            232
+          ],
+          "record": {
+            "id": 3716,
+            "name": "Devbhumi Dwarka",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Lalpur Taluka",
+            "district": "Jamnagar",
+            "state": "Gujarat",
+            "state_code": "IN-GJ",
+            "latitude": 22.09070627594435,
+            "longitude": 69.82675365768573
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 232,
+              "geometrySha256": "264aaf4e27285319072c3010e9d21066072fb57ae8e2d97940c39c7c23d8453c",
+              "vertexCount": 95,
+              "bbox": [
+                22.0614413,
+                69.8055077,
+                22.1209552,
+                69.8592103
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "232": [
+                {
+                  "osmId": 1235827679,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Devbhumi Dwarka"
+                  },
+                  "nodeCount": 219,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              1235827679,
+              1235827681
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 3717,
+          "name": "Devbhumi Dwarka",
+          "reason": "duplicate_or_variant_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            233
+          ],
+          "record": {
+            "id": 3717,
+            "name": "Devbhumi Dwarka",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Lalpur Taluka",
+            "district": "Jamnagar",
+            "state": "Gujarat",
+            "state_code": "IN-GJ",
+            "latitude": 22.30594859724181,
+            "longitude": 69.76348934608859
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 233,
+              "geometrySha256": "62689f65202d530ee8c27be956bb76ff074df9b36f7a1468e95c390cf2d0339c",
+              "vertexCount": 169,
+              "bbox": [
+                22.1206859,
+                69.7253528,
+                22.4224096,
+                69.8227657
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 1
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 1,
+          "sourceEvidence": {
+            "ringMatches": {
+              "233": [
+                {
+                  "osmId": 1235827681,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Devbhumi Dwarka"
+                  },
+                  "nodeCount": 529,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              1235827679,
+              1235827681
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 3778,
+          "name": "Devbhumi Dwaraka",
+          "reason": "duplicate_or_variant_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            359,
+            360,
+            361,
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392
+          ],
+          "record": {
+            "id": 3778,
+            "name": "Devbhumi Dwaraka",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Khambhalia Taluka",
+            "district": "Devbhumi Dwaraka",
+            "state": "Gujarat",
+            "state_code": "IN-GJ",
+            "latitude": 22.120648719591937,
+            "longitude": 69.45470848939105
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 359,
+              "geometrySha256": "e1203349f9e57483d130e3c1cc699974715aa8eee454ee47660b687a14e9c8a7",
+              "vertexCount": 2343,
+              "bbox": [
+                21.7938152,
+                68.9362881,
+                22.4799885,
+                69.9360187
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 187
+            },
+            {
+              "geometryId": 360,
+              "geometrySha256": "e8d438929fdf3aa24129c4524626170aff1920e11585bb9d8de9b33f43034923",
+              "vertexCount": 47,
+              "bbox": [
+                22.4126341,
+                69.5087331,
+                22.4258014,
+                69.5342141
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 361,
+              "geometrySha256": "411e3e978b397dc77e595d55444125cfa89839100b66f400f034055d3c3748f0",
+              "vertexCount": 10,
+              "bbox": [
+                22.4854792,
+                69.0847242,
+                22.4898732,
+                69.0883237
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 362,
+              "geometrySha256": "585f6a34ec18ec4a279cd8dd6e654fd0d522ab49c48f560dcb9be5c9c64ee363",
+              "vertexCount": 157,
+              "bbox": [
+                22.4211128,
+                69.0839866,
+                22.4774766,
+                69.1503605
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 4
+            },
+            {
+              "geometryId": 363,
+              "geometrySha256": "a50e0680be503112da2ff4e93aa7bf58434daf1fbb3dcd0a7f1fdbc8ad64d73f",
+              "vertexCount": 9,
+              "bbox": [
+                22.3739655,
+                69.1819597,
+                22.3762325,
+                69.1832042
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 364,
+              "geometrySha256": "943105608d81dae074519af045c1d8ad5d868960d018dad3e17c51b343710d00",
+              "vertexCount": 10,
+              "bbox": [
+                22.3640217,
+                69.1829815,
+                22.3678192,
+                69.18524
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 365,
+              "geometrySha256": "36613d471c901f4811611ef4b3ecdb4a62cbd1302f9c5f43f818699758650cf3",
+              "vertexCount": 20,
+              "bbox": [
+                22.3679656,
+                69.190768,
+                22.3741664,
+                69.1960573
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 366,
+              "geometrySha256": "5f4dfc1917420426552cd7e4f97f777aa4486d966e9d02ccf88a94a9ef6d3edd",
+              "vertexCount": 9,
+              "bbox": [
+                22.3845535,
+                69.1994061,
+                22.3874887,
+                69.202095
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 367,
+              "geometrySha256": "5b8d9a1ddba31d065cfcfedda20ac02840df58f14fdd32a7034455bee16a49b1",
+              "vertexCount": 6,
+              "bbox": [
+                22.3894504,
+                69.2032778,
+                22.389903,
+                69.2044386
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 368,
+              "geometrySha256": "56402d5638a05675849d84afda9f40975a6f3352a480d5cd7f67332dbe978a09",
+              "vertexCount": 4,
+              "bbox": [
+                22.3895396,
+                69.2049522,
+                22.3897715,
+                69.2054685
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 369,
+              "geometrySha256": "158ab52d1c751e70115e950cfff16116ab0d89fe2593bfa1484fcade72c12202",
+              "vertexCount": 5,
+              "bbox": [
+                22.3920506,
+                69.2051259,
+                22.3927326,
+                69.2056801
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 370,
+              "geometrySha256": "6a8e64135da34af13a06f46f3d04e32fc3a76785ebad63fdf921880aaa507720",
+              "vertexCount": 6,
+              "bbox": [
+                22.3954295,
+                69.2052392,
+                22.3969869,
+                69.206129
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 371,
+              "geometrySha256": "551db811a2c701b817c35f3abec2f20cdb46d9bb51591ad23df30020cb887059",
+              "vertexCount": 5,
+              "bbox": [
+                22.4021388,
+                69.2034683,
+                22.4025355,
+                69.2053646
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 372,
+              "geometrySha256": "ed19822ecaf105fa7c8cae8e5b471212b8b8371977c5b2bb2291f4a62472cb82",
+              "vertexCount": 11,
+              "bbox": [
+                22.4030321,
+                69.2058239,
+                22.4031505,
+                69.2059178
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 373,
+              "geometrySha256": "11c564015934b021da7c87bda056eb4ed05081d621ae471d633004c852b650b3",
+              "vertexCount": 13,
+              "bbox": [
+                22.4020669,
+                69.2065421,
+                22.4035336,
+                69.2083968
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 374,
+              "geometrySha256": "288a5e2724477bd8e47e8fb0161b239326820511546397c6d4a741cb97ff81aa",
+              "vertexCount": 12,
+              "bbox": [
+                22.4025169,
+                69.2065045,
+                22.402636,
+                69.2066406
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 375,
+              "geometrySha256": "e32c4140733e3238b2dd962f56d3efff78a97643ced610216a064e26e3084cbc",
+              "vertexCount": 5,
+              "bbox": [
+                22.4012708,
+                69.2081219,
+                22.4015734,
+                69.2086583
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 376,
+              "geometrySha256": "a255487635539e12f81c0e4f532059b4d7e7f688dae4b42a041d74444250cb11",
+              "vertexCount": 15,
+              "bbox": [
+                22.3999516,
+                69.2093034,
+                22.4002578,
+                69.2095032
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 377,
+              "geometrySha256": "3420f182aa81bdd00c2e91796ab8f33016180b90d1ae894f76f70556bdc71906",
+              "vertexCount": 7,
+              "bbox": [
+                22.3825967,
+                69.2128345,
+                22.3846353,
+                69.2150353
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 378,
+              "geometrySha256": "2321ca7c87d1d052a58d45cb78e68254400bf06fdbe6ddc814fee6711999b96e",
+              "vertexCount": 6,
+              "bbox": [
+                22.382318,
+                69.2166647,
+                22.3830059,
+                69.2171167
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 379,
+              "geometrySha256": "b9b8aae3827148345b778bff6bc713ad279f613ecec0acf94e93807076730aaf",
+              "vertexCount": 10,
+              "bbox": [
+                22.4154769,
+                69.2780498,
+                22.4175919,
+                69.280563
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 380,
+              "geometrySha256": "462701ffe5e26b68e6c1cade31b77e5d003c2469413bd1dfecfc3c42d9b306d1",
+              "vertexCount": 5,
+              "bbox": [
+                22.4185896,
+                69.2766312,
+                22.4193109,
+                69.2779317
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 381,
+              "geometrySha256": "5154dfeaf6c3ef3d3cefae2ff75e4c308c30fd5e2d34d89831f5d92158fabe11",
+              "vertexCount": 40,
+              "bbox": [
+                22.373085,
+                69.3229687,
+                22.3874899,
+                69.3398344
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 1
+            },
+            {
+              "geometryId": 382,
+              "geometrySha256": "1eb71b5b48f6488a92871295e65eec88faebddd7cc19bd98d782277fa6fcd387",
+              "vertexCount": 5,
+              "bbox": [
+                22.3362352,
+                69.3274802,
+                22.3372896,
+                69.3284431
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 383,
+              "geometrySha256": "145356d5c472bc0869791bb998cbb0ca41a5f35b0ff32671a56f928474424a7e",
+              "vertexCount": 6,
+              "bbox": [
+                22.3037947,
+                69.3100803,
+                22.3055994,
+                69.3118986
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 384,
+              "geometrySha256": "2c4d8386f33ce082e8bd86eca7036c570791b80da96f1e48b29d8c5dadd2fc12",
+              "vertexCount": 4,
+              "bbox": [
+                22.3021476,
+                69.3249118,
+                22.3026745,
+                69.3253157
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 385,
+              "geometrySha256": "1c962f8b184af2a63132e40f46194b3c98ec45f804208aca79aa1aceb992d350",
+              "vertexCount": 32,
+              "bbox": [
+                22.4513514,
+                69.2927831,
+                22.4737118,
+                69.32755
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 386,
+              "geometrySha256": "da6b6f57166f720bb03dce00224f4cecec22589596acb9fab10a0774f4aeaad6",
+              "vertexCount": 49,
+              "bbox": [
+                22.50465,
+                69.3156409,
+                22.5269919,
+                69.3635049
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 387,
+              "geometrySha256": "90e680bd83b0fc9ca8f62958922f585b6cbcc81a8ac6d6084a64807ddeabed12",
+              "vertexCount": 13,
+              "bbox": [
+                22.5247274,
+                69.4020671,
+                22.5326159,
+                69.406026
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 388,
+              "geometrySha256": "45828ea357ca40b9de6ac48b0a7b5f4c0c8371a53078101e9656b9c5a4127d46",
+              "vertexCount": 21,
+              "bbox": [
+                22.35115,
+                69.440192,
+                22.3578725,
+                69.4583881
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 389,
+              "geometrySha256": "73993c06abc14baff7b8c916cbda027da82859c8123f6bb926826997685dbad3",
+              "vertexCount": 22,
+              "bbox": [
+                22.3883827,
+                69.4807255,
+                22.3979007,
+                69.4887473
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 390,
+              "geometrySha256": "321e270bf06f39cb5856be7fec6cca06bf826f882ed1368b1add37a79a5110a1",
+              "vertexCount": 89,
+              "bbox": [
+                22.4068379,
+                69.5886254,
+                22.4596852,
+                69.6565282
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 391,
+              "geometrySha256": "8718adabd2218021e1372c3cf605ec9b2432c80db5532e02f9ba1141541958ba",
+              "vertexCount": 49,
+              "bbox": [
+                22.3399591,
+                69.5600961,
+                22.3556176,
+                69.5815216
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            },
+            {
+              "geometryId": 392,
+              "geometrySha256": "c103692026a5bc131c28d6e4c78eef44f718869dedd04ee86f7a5133ac3789cf",
+              "vertexCount": 7,
+              "bbox": [
+                22.3473867,
+                69.1751052,
+                22.3483877,
+                69.1765147
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 192,
+          "containedSettlementCount": 192,
+          "sourceEvidence": {
+            "ringMatches": {
+              "359": [],
+              "360": [],
+              "361": [],
+              "362": [],
+              "363": [],
+              "364": [],
+              "365": [],
+              "366": [],
+              "367": [],
+              "368": [],
+              "369": [],
+              "370": [],
+              "371": [],
+              "372": [],
+              "373": [],
+              "374": [],
+              "375": [],
+              "376": [],
+              "377": [],
+              "378": [],
+              "379": [],
+              "380": [],
+              "381": [],
+              "382": [],
+              "383": [],
+              "384": [],
+              "385": [],
+              "386": [],
+              "387": [],
+              "388": [],
+              "389": [],
+              "390": [],
+              "391": [],
+              "392": []
+            },
+            "exactNameWayIds": [],
+            "exactNameRelationIds": [
+              8259845
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": [
+        {
+          "id": 2987,
+          "name": "Mithoi",
+          "oldLevel5Ids": [
+            3717,
+            3790
+          ],
+          "newLevel5Ids": [
+            3790
+          ],
+          "oldLevel6Ids": [
+            3869
+          ],
+          "newLevel6Ids": [
+            3869
+          ]
+        }
+      ]
+    },
+    {
+      "packId": "HP",
+      "sourceVersion": 4,
+      "sourceSha256": "2ef28beed691288678438fc3a4d6d5c24f8dac5b27f24db9dedb626fc3168b3c",
+      "previousCandidateCount": 12,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 12,
+      "affectedSettlementCount": 16,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-28T20:36:08Z",
+      "osmResponseSha256": "f5edd7730c031ed422f3535955da8b847e7184d1d397e51dfa73a0d73bdbd610",
+      "candidates": [
+        {
+          "placeId": 14424,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            56
+          ],
+          "record": {
+            "id": 14424,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Dharamshala",
+            "district": "Kangra",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.3247325878999,
+            "longitude": 76.35687910903131
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 56,
+              "geometrySha256": "e19748dfc30bd4e554363d7d0fbd764f3e0980ca7fd9b76447b966ebb8eba1fe",
+              "vertexCount": 7,
+              "bbox": [
+                32.3214471,
+                76.3535902,
+                32.3271196,
+                76.35991
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "56": [
+                {
+                  "osmId": 718975591,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 8,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14452,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            84
+          ],
+          "record": {
+            "id": 14452,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Nurpur",
+            "district": "Kangra",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.38972473604746,
+            "longitude": 75.96900937620075
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 84,
+              "geometrySha256": "faccbfa38391984cb7bcad1c6151be7dd55564fa3ed1176715c6dc4bc2e096b1",
+              "vertexCount": 24,
+              "bbox": [
+                32.3809472,
+                75.9368593,
+                32.3977738,
+                75.9883009
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "84": [
+                {
+                  "osmId": 1237729717,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 46,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14453,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            85
+          ],
+          "record": {
+            "id": 14453,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Nurpur",
+            "district": "Kangra",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.34320369015897,
+            "longitude": 76.00935603193298
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 85,
+              "geometrySha256": "80a8c93ea336c61f0863df6534fffce1c610a028c1eeb8c1e84699b7a769acd0",
+              "vertexCount": 73,
+              "bbox": [
+                32.2696599,
+                75.9883009,
+                32.3811997,
+                76.0316093
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "85": [
+                {
+                  "osmId": 1237729718,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 211,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14454,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            86
+          ],
+          "record": {
+            "id": 14454,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Jawali",
+            "district": "Kangra",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.254354925012414,
+            "longitude": 76.09287976855803
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 86,
+              "geometrySha256": "016b58caf77b1e5d68ca4233e21c8c415b794f8bade1f5b5d34e902d49e5e6a3",
+              "vertexCount": 62,
+              "bbox": [
+                32.2296605,
+                76.0307134,
+                32.2705475,
+                76.1275545
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 4
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 4,
+          "sourceEvidence": {
+            "ringMatches": {
+              "86": [
+                {
+                  "osmId": 1237729719,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 198,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14455,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            87
+          ],
+          "record": {
+            "id": 14455,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Sihunta",
+            "district": "Chamba",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.2223045,
+            "longitude": 76.17534989584233
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 87,
+              "geometrySha256": "ffafe1dbaa636089c5da942f4437318e880e15fb65e1ce96b1c1b12b094329cc",
+              "vertexCount": 156,
+              "bbox": [
+                32.2224218,
+                76.1275545,
+                32.394177,
+                76.2216494
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 11
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 11,
+          "sourceEvidence": {
+            "ringMatches": {
+              "87": [
+                {
+                  "osmId": 1237729720,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 512,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14456,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            88
+          ],
+          "record": {
+            "id": 14456,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Shahpur",
+            "district": "Kangra",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.39162598771496,
+            "longitude": 76.24282036912452
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 88,
+              "geometrySha256": "f279c2e39c27d5b79942d4978edced8ce8c93be56f5bca092d2039e7d829b531",
+              "vertexCount": 31,
+              "bbox": [
+                32.3736853,
+                76.2216494,
+                32.3957991,
+                76.2711454
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "88": [
+                {
+                  "osmId": 1237729721,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 95,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14457,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            89
+          ],
+          "record": {
+            "id": 14457,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Chamba",
+            "district": "Chamba",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.34395286406377,
+            "longitude": 76.31220695331498
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 89,
+              "geometrySha256": "b045b3b77c211345e62fe380b19b42b743c0627333fca0dd11b59d4e37045405",
+              "vertexCount": 53,
+              "bbox": [
+                32.32345,
+                76.2711454,
+                32.3764875,
+                76.3535902
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "89": [
+                {
+                  "osmId": 1237729722,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 157,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14458,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            90
+          ],
+          "record": {
+            "id": 14458,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Holi",
+            "district": "Chamba",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.291770476402256,
+            "longitude": 76.39445815828333
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 90,
+              "geometrySha256": "e31a88d5fccdbbc7d5caee323029db810f802e216222b30a99c59dec730173dc",
+              "vertexCount": 59,
+              "bbox": [
+                32.2473912,
+                76.35991,
+                32.3214471,
+                76.4629378
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "90": [
+                {
+                  "osmId": 1237729723,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 170,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14459,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            91
+          ],
+          "record": {
+            "id": 14459,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Palampur",
+            "district": "Kangra",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.2234995136623,
+            "longitude": 76.55099377384116
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 91,
+              "geometrySha256": "7e279393192eae9caaae38392025e9bf1e6dd32ae874b78eb370eca21e6b009a",
+              "vertexCount": 84,
+              "bbox": [
+                32.1842657,
+                76.4629378,
+                32.2507449,
+                76.6521657
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "91": [
+                {
+                  "osmId": 1237729724,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 222,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14460,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            92
+          ],
+          "record": {
+            "id": 14460,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Baijnath",
+            "district": "Kangra",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.18768145,
+            "longitude": 76.69341165
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 92,
+              "geometrySha256": "e7ecc39e897c41b3fbf20aa93b8bef32b890ddcfce1b8ab366e0f113f11993db",
+              "vertexCount": 37,
+              "bbox": [
+                32.175534,
+                76.6521657,
+                32.1998504,
+                76.7346576
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "92": [
+                {
+                  "osmId": 1237729725,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 86,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14461,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            93
+          ],
+          "record": {
+            "id": 14461,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Holi",
+            "district": "Chamba",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.27130374701437,
+            "longitude": 76.75740600157157
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 93,
+              "geometrySha256": "6df21b0f94b41e5da97c2a88f16089e8c15e2918308efc442ea5c5c70e981cd5",
+              "vertexCount": 96,
+              "bbox": [
+                32.1860531,
+                76.7346576,
+                32.3580324,
+                76.7849891
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 1
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 1,
+          "sourceEvidence": {
+            "ringMatches": {
+              "93": [
+                {
+                  "osmId": 1237729726,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 286,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 14462,
+          "name": "Chamba-Kangra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            94
+          ],
+          "record": {
+            "id": 14462,
+            "name": "Chamba-Kangra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Brahmaur",
+            "district": "Chamba",
+            "state": "Himachal Pradesh",
+            "state_code": "IN-HP",
+            "latitude": 32.358084399999996,
+            "longitude": 76.75162038624731
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 94,
+              "geometrySha256": "16f93bbb1c1e5ac8276baaee217fd027fa76a9aad5bbdbaf4ccddb475688e437",
+              "vertexCount": 59,
+              "bbox": [
+                32.3580324,
+                76.75145,
+                32.4633686,
+                76.8663064
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "94": [
+                {
+                  "osmId": 1237729727,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Chamba-Kangra"
+                  },
+                  "nodeCount": 142,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              718975591,
+              1237729717,
+              1237729718,
+              1237729719,
+              1237729720,
+              1237729721,
+              1237729722,
+              1237729723,
+              1237729724,
+              1237729725,
+              1237729726,
+              1237729727
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": [
+        {
+          "id": 289,
+          "name": "Lower Thulel",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 290,
+          "name": "Baddramman",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 291,
+          "name": "Thulel",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 292,
+          "name": "Bhagiyan",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 297,
+          "name": "Balana",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 298,
+          "name": "Dramman",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 1253,
+          "name": "Khanar",
+          "oldLevel5Ids": [
+            14461,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14502
+          ],
+          "newLevel6Ids": [
+            14502
+          ]
+        },
+        {
+          "id": 2887,
+          "name": "Pukhru",
+          "oldLevel5Ids": [
+            14455,
+            14472
+          ],
+          "newLevel5Ids": [
+            14472
+          ],
+          "oldLevel6Ids": [
+            14498
+          ],
+          "newLevel6Ids": [
+            14498
+          ]
+        },
+        {
+          "id": 2928,
+          "name": "Dhar",
+          "oldLevel5Ids": [
+            14454,
+            14472
+          ],
+          "newLevel5Ids": [
+            14472
+          ],
+          "oldLevel6Ids": [
+            14499
+          ],
+          "newLevel6Ids": [
+            14499
+          ]
+        },
+        {
+          "id": 3003,
+          "name": "Basa Bhwar",
+          "oldLevel5Ids": [
+            14454,
+            14472
+          ],
+          "newLevel5Ids": [
+            14472
+          ],
+          "oldLevel6Ids": [
+            14499
+          ],
+          "newLevel6Ids": [
+            14499
+          ]
+        },
+        {
+          "id": 3004,
+          "name": "Mangal",
+          "oldLevel5Ids": [
+            14454,
+            14472
+          ],
+          "newLevel5Ids": [
+            14472
+          ],
+          "oldLevel6Ids": [
+            14499
+          ],
+          "newLevel6Ids": [
+            14499
+          ]
+        },
+        {
+          "id": 3007,
+          "name": "Ghat",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 3017,
+          "name": "Theru",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 3018,
+          "name": "Gola Khas",
+          "oldLevel5Ids": [
+            14455,
+            14471
+          ],
+          "newLevel5Ids": [
+            14471
+          ],
+          "oldLevel6Ids": [
+            14505
+          ],
+          "newLevel6Ids": [
+            14505
+          ]
+        },
+        {
+          "id": 3026,
+          "name": "Dhar",
+          "oldLevel5Ids": [
+            14454,
+            14472
+          ],
+          "newLevel5Ids": [
+            14472
+          ],
+          "oldLevel6Ids": [
+            14499
+          ],
+          "newLevel6Ids": [
+            14499
+          ]
+        },
+        {
+          "id": 14001,
+          "name": "Khabru Got",
+          "oldLevel5Ids": [
+            14455,
+            14472
+          ],
+          "newLevel5Ids": [
+            14472
+          ],
+          "oldLevel6Ids": [
+            14498
+          ],
+          "newLevel6Ids": [
+            14498
+          ]
+        }
+      ]
+    },
+    {
+      "packId": "KA",
+      "sourceVersion": 5,
+      "sourceSha256": "49acd6be2c12e2a974196fdb4bf4c5e9b4b3eff8d5df9bcaa68f08ce423ff798",
+      "previousCandidateCount": 2,
+      "absentCandidateCount": 1,
+      "fullyMatchedOpenSourceOwnerCount": 1,
+      "affectedSettlementCount": 11,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-29T03:16:20Z",
+      "osmResponseSha256": "0134af7d14b2d9fd85fbb035bee64b59d4a54115fa10b7d68d4c953a9013b837",
+      "candidates": [
+        {
+          "placeId": 25228,
+          "name": "Karnataka - Maharashtra border",
+          "reason": "boundary_descriptor",
+          "status": "absent_from_current_pack",
+          "priorGeometryIds": [
+            32
+          ]
+        },
+        {
+          "placeId": 25229,
+          "name": "Bavineni Road",
+          "reason": "non_revenue_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            33
+          ],
+          "record": {
+            "id": 25229,
+            "name": "Bavineni Road",
+            "place_type": "administrative_boundary",
+            "admin_level": "6",
+            "sub_district": "Raybag taluk",
+            "district": "Belagavi",
+            "state": "Karnataka",
+            "state_code": "IN-KA",
+            "latitude": 16.471791448568062,
+            "longitude": 74.74141829440771
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 33,
+              "geometrySha256": "9f6f6014f20412756b1e4650d82826926f54c143428b4ac063892f462ded4794",
+              "vertexCount": 49,
+              "bbox": [
+                16.327314,
+                74.6740809,
+                16.5812374,
+                74.8041514
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 11
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 11,
+          "sourceEvidence": {
+            "ringMatches": {
+              "33": [
+                {
+                  "osmId": 284308014,
+                  "tags": {
+                    "admin_level": "6",
+                    "boundary": "administrative",
+                    "name": "Bavineni Road"
+                  },
+                  "nodeCount": 53,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              284308014,
+              723003516
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": [
+        {
+          "id": 380,
+          "name": "Rayabag",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 1515,
+          "name": "Jalalapura",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 2837,
+          "name": "Nandikurali",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 4251,
+          "name": "Diggewadi",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 6465,
+          "name": "Devanakatti",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 12486,
+          "name": "Bavachi",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 12488,
+          "name": "Hubbaravadi",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 12489,
+          "name": "Jodatti",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 12490,
+          "name": "Kempatti",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 12491,
+          "name": "Maradi",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        },
+        {
+          "id": 12496,
+          "name": "Mavinahonda",
+          "oldLevel5Ids": [
+            25355
+          ],
+          "newLevel5Ids": [
+            25355
+          ],
+          "oldLevel6Ids": [
+            25229,
+            25400
+          ],
+          "newLevel6Ids": [
+            25400
+          ]
+        }
+      ]
+    },
+    {
+      "packId": "KL",
+      "sourceVersion": 5,
+      "sourceSha256": "eb56c6c85e86f3ca03fbfbf59bed9b7d53f78459619115e140f9141c68d58969",
+      "previousCandidateCount": 15,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 13,
+      "affectedSettlementCount": 760,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-28T20:36:08Z",
+      "osmResponseSha256": "b456c16afe02e0ac423ca69a4a47320a326e9dc3b808f183d98873d2ca6a87d7",
+      "candidates": [
+        {
+          "placeId": 9161,
+          "name": "kumbalangi palam",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            14
+          ],
+          "record": {
+            "id": 9161,
+            "name": "kumbalangi palam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Cherthala",
+            "district": "Alappuzha",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 9.7864227,
+            "longitude": 76.2800200932622
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 14,
+              "geometrySha256": "2ad4d28a900077b898c75195d1f701ca835fe57f5f6e58fe6eade6df64aa2791",
+              "vertexCount": 11,
+              "bbox": [
+                9.7849583,
+                76.2794604,
+                9.8148204,
+                76.2901997
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "14": [
+                {
+                  "osmId": 281937936,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "kumbalangi palam"
+                  },
+                  "nodeCount": 11,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              281937936,
+              827910127,
+              832918671,
+              833951818,
+              833962051,
+              833970596,
+              833974134
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9187,
+          "name": "Kollam",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            40
+          ],
+          "record": {
+            "id": 9187,
+            "name": "Kollam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Varkala",
+            "district": "Thiruvananthapuram",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 8.804887000438596,
+            "longitude": 76.77253138719881
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 40,
+              "geometrySha256": "d945416d25bb71ce7c97246d07f87750693b5016ac72141cd152cb8e33f52e03",
+              "vertexCount": 17,
+              "bbox": [
+                8.7915246,
+                76.7591035,
+                8.8145531,
+                76.7917943
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 759,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "40": [
+                {
+                  "osmId": 732409186,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Kollam"
+                  },
+                  "nodeCount": 18,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              732409186,
+              835273076,
+              835273082,
+              835773572,
+              835773574,
+              835773578,
+              848548677,
+              848548678
+            ],
+            "exactNameRelationIds": [
+              2018154,
+              10124866,
+              11322518
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9214,
+          "name": "kumbalangi palam",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            67
+          ],
+          "record": {
+            "id": 9214,
+            "name": "kumbalangi palam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Cherthala",
+            "district": "Alappuzha",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 9.8906718879283,
+            "longitude": 76.29742986518721
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 67,
+              "geometrySha256": "8a9cb44d2a3861c345f54d5ae9b0ce8e4eae6dba72b53aab29e031c88a5412b7",
+              "vertexCount": 5,
+              "bbox": [
+                9.8902872,
+                76.292839,
+                9.8910134,
+                76.3017225
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "67": [
+                {
+                  "osmId": 827910127,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "kumbalangi palam"
+                  },
+                  "nodeCount": 4,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              281937936,
+              827910127,
+              832918671,
+              833951818,
+              833962051,
+              833970596,
+              833974134
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9215,
+          "name": "kumbalangi palam",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            68
+          ],
+          "record": {
+            "id": 9215,
+            "name": "kumbalangi palam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Cherthala",
+            "district": "Alappuzha",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 9.874052174569353,
+            "longitude": 76.29465455844993
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 68,
+              "geometrySha256": "8ed01b2a6c1f2593077ff9b7001dba5c35ad99480d26395998a7576975dd53c4",
+              "vertexCount": 5,
+              "bbox": [
+                9.8509029,
+                76.292839,
+                9.890562,
+                76.2979338
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "68": [
+                {
+                  "osmId": 832918671,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "kumbalangi palam"
+                  },
+                  "nodeCount": 4,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              281937936,
+              827910127,
+              832918671,
+              833951818,
+              833962051,
+              833970596,
+              833974134
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9217,
+          "name": "kumbalangi palam",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            70
+          ],
+          "record": {
+            "id": 9217,
+            "name": "kumbalangi palam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Cherthala",
+            "district": "Alappuzha",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 9.849508176386808,
+            "longitude": 76.28976494763423
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 70,
+              "geometrySha256": "c537e24dc73ec09caab786bac09716a89b2740a608c0b2c20a179ec51d66d862",
+              "vertexCount": 4,
+              "bbox": [
+                9.8475216,
+                76.2852598,
+                9.8509029,
+                76.2979338
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "70": [
+                {
+                  "osmId": 833951818,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "kumbalangi palam"
+                  },
+                  "nodeCount": 4,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              281937936,
+              827910127,
+              832918671,
+              833951818,
+              833962051,
+              833970596,
+              833974134
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9218,
+          "name": "kumbalangi palam",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            71
+          ],
+          "record": {
+            "id": 9218,
+            "name": "kumbalangi palam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Cherthala",
+            "district": "Alappuzha",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 9.828310643811538,
+            "longitude": 76.28444898967669
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 71,
+              "geometrySha256": "edc8e51608264b7d6804e7c18ff630644ef8fc41c59ad25abdcd2a39ea624b87",
+              "vertexCount": 9,
+              "bbox": [
+                9.8148204,
+                76.2807289,
+                9.8475216,
+                76.2879486
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "71": [
+                {
+                  "osmId": 833962051,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "kumbalangi palam"
+                  },
+                  "nodeCount": 8,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              281937936,
+              827910127,
+              832918671,
+              833951818,
+              833962051,
+              833970596,
+              833974134
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9219,
+          "name": "kumbalangi palam",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            72
+          ],
+          "record": {
+            "id": 9219,
+            "name": "kumbalangi palam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Kochi",
+            "district": "Ernakulam",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 9.77540317388492,
+            "longitude": 76.28084128938701
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 72,
+              "geometrySha256": "65886d98d24c9ff95e4a8f8e3f3712b3355d883ee7aae6d0a5d5442eb75be89b",
+              "vertexCount": 4,
+              "bbox": [
+                9.7736863,
+                76.2795181,
+                9.7773975,
+                76.2818098
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 1
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 1,
+          "sourceEvidence": {
+            "ringMatches": {
+              "72": [
+                {
+                  "osmId": 833970596,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "kumbalangi palam"
+                  },
+                  "nodeCount": 3,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              281937936,
+              827910127,
+              832918671,
+              833951818,
+              833962051,
+              833970596,
+              833974134
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9220,
+          "name": "Kollam",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            73
+          ],
+          "record": {
+            "id": 9220,
+            "name": "Kollam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Kollam",
+            "district": "Kollam",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 8.7915427,
+            "longitude": 76.70552405000001
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 73,
+              "geometrySha256": "12b0b55dfbe9c289b4bcae9c1e2254444ffce3454958e16416bc4d954b9b94c3",
+              "vertexCount": 12,
+              "bbox": [
+                8.7796859,
+                76.6897423,
+                8.8033995,
+                76.7213058
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 759,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "73": [
+                {
+                  "osmId": 835273076,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Kollam"
+                  },
+                  "nodeCount": 21,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              732409186,
+              835273076,
+              835273082,
+              835773572,
+              835773574,
+              835773578,
+              848548677,
+              848548678
+            ],
+            "exactNameRelationIds": [
+              2018154,
+              10124866,
+              11322518
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9221,
+          "name": "Kollam",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            74
+          ],
+          "record": {
+            "id": 9221,
+            "name": "Kollam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Varkala",
+            "district": "Thiruvananthapuram",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 8.786204244220606,
+            "longitude": 76.67366130595961
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 74,
+              "geometrySha256": "9b7cf5b7a2747a8005e7e6eb903f199433554d9f289e6ab9ced8b6a0e7add75f",
+              "vertexCount": 6,
+              "bbox": [
+                8.7814963,
+                76.6704297,
+                8.7887997,
+                76.6771378
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 759,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "74": [
+                {
+                  "osmId": 835273082,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Kollam"
+                  },
+                  "nodeCount": 6,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              732409186,
+              835273076,
+              835273082,
+              835773572,
+              835773574,
+              835773578,
+              848548677,
+              848548678
+            ],
+            "exactNameRelationIds": [
+              2018154,
+              10124866,
+              11322518
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9223,
+          "name": "Kollam",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            76
+          ],
+          "record": {
+            "id": 9223,
+            "name": "Kollam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Kollam",
+            "district": "Kollam",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 8.782121843308035,
+            "longitude": 76.68270925579999
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 76,
+              "geometrySha256": "f317efca030256c09ccd5b077941a06b6057a8ed7594ab42a822004fdbffc197",
+              "vertexCount": 11,
+              "bbox": [
+                8.7783345,
+                76.6771378,
+                8.7887997,
+                76.6897423
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 759,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "76": [
+                {
+                  "osmId": 835773572,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Kollam"
+                  },
+                  "nodeCount": 19,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              732409186,
+              835273076,
+              835273082,
+              835773572,
+              835773574,
+              835773578,
+              848548677,
+              848548678
+            ],
+            "exactNameRelationIds": [
+              2018154,
+              10124866,
+              11322518
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9224,
+          "name": "Kollam",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            77
+          ],
+          "record": {
+            "id": 9224,
+            "name": "Kollam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Varkala",
+            "district": "Thiruvananthapuram",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 8.793471499999999,
+            "longitude": 76.7574962720211
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 77,
+              "geometrySha256": "da545fdb359134ae0865977c0e4335762b114c88c8fd84e9c7b4d5ddddb8bba8",
+              "vertexCount": 11,
+              "bbox": [
+                8.7926405,
+                76.7213058,
+                8.8033995,
+                76.7591035
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 759,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "77": [
+                {
+                  "osmId": 835773574,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Kollam"
+                  },
+                  "nodeCount": 12,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              732409186,
+              835273076,
+              835273082,
+              835773572,
+              835773574,
+              835773578,
+              848548677,
+              848548678
+            ],
+            "exactNameRelationIds": [
+              2018154,
+              10124866,
+              11322518
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9225,
+          "name": "Kollam",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            78
+          ],
+          "record": {
+            "id": 9225,
+            "name": "Kollam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Varkala",
+            "district": "Thiruvananthapuram",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 8.845156452796488,
+            "longitude": 76.77947330928208
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 78,
+              "geometrySha256": "ca29ebe0f7b36846140027bc335023ae21dde8f9019c5977ec5b92ee9eb67746",
+              "vertexCount": 8,
+              "bbox": [
+                8.8390683,
+                76.7756332,
+                8.8608603,
+                76.7822409
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 759,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "78": [
+                {
+                  "osmId": 835773578,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Kollam"
+                  },
+                  "nodeCount": 8,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              732409186,
+              835273076,
+              835273082,
+              835773572,
+              835773574,
+              835773578,
+              848548677,
+              848548678
+            ],
+            "exactNameRelationIds": [
+              2018154,
+              10124866,
+              11322518
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9231,
+          "name": "Kollam",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            84
+          ],
+          "record": {
+            "id": 9231,
+            "name": "Kollam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Kollam",
+            "district": "Kollam",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 8.826646149999998,
+            "longitude": 76.7882313
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 84,
+              "geometrySha256": "d3ff17fb6ee2d89c2bd7395a03bbf347694529e845b570f046db9b8a93bb2b40",
+              "vertexCount": 13,
+              "bbox": [
+                8.8145531,
+                76.7830991,
+                8.8387392,
+                76.7933635
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 759,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "84": [
+                {
+                  "osmId": 848548678,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Kollam"
+                  },
+                  "nodeCount": 13,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              732409186,
+              835273076,
+              835273082,
+              835773572,
+              835773574,
+              835773578,
+              848548677,
+              848548678
+            ],
+            "exactNameRelationIds": [
+              2018154,
+              10124866,
+              11322518
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 9364,
+          "name": "Alamkode Grama Panchayath, Malappuram District",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            217
+          ],
+          "record": {
+            "id": 9364,
+            "name": "Alamkode Grama Panchayath, Malappuram District",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Ponnani",
+            "district": "Malappuram",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 10.739202917160512,
+            "longitude": 76.03934870019454
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 217,
+              "geometrySha256": "bc67d8f773f30da95b5934753dc334b505db8e91d9d87cea0d1f77f980b7a3a5",
+              "vertexCount": 244,
+              "bbox": [
+                10.7044268,
+                76.0082247,
+                10.7675357,
+                76.0696881
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 2
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 2,
+          "sourceEvidence": {
+            "ringMatches": {
+              "217": [
+                {
+                  "osmId": 1338782423,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Alamkode Grama Panchayath, Malappuram District"
+                  },
+                  "nodeCount": 422,
+                  "completeGeometry": true,
+                  "openGeometry": false,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              1338782423
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        },
+        {
+          "placeId": 9413,
+          "name": "Kollam",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            287,
+            288
+          ],
+          "record": {
+            "id": 9413,
+            "name": "Kollam",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Punalur",
+            "district": "Kollam",
+            "state": "Kerala",
+            "state_code": "IN-KL",
+            "latitude": 8.962501547886033,
+            "longitude": 76.87192841310005
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 287,
+              "geometrySha256": "47ac7807d9fa6e9485fee0a6063ed93875a5b0a226e74067e4743da94d89ba15",
+              "vertexCount": 1002,
+              "bbox": [
+                8.7609173,
+                76.4665741,
+                9.1740422,
+                77.2628861
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 759
+            },
+            {
+              "geometryId": 288,
+              "geometrySha256": "a86e64e79a5a2850d586df48cc816d5633c9bb9b76ae6848afc60da03e4a538d",
+              "vertexCount": 4,
+              "bbox": [
+                8.9353736,
+                76.538976,
+                8.9360519,
+                76.5394628
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 759,
+          "containedSettlementCount": 759,
+          "sourceEvidence": {
+            "ringMatches": {
+              "287": [],
+              "288": []
+            },
+            "exactNameWayIds": [
+              732409186,
+              835273076,
+              835273082,
+              835773572,
+              835773574,
+              835773578,
+              848548677,
+              848548678
+            ],
+            "exactNameRelationIds": [
+              2018154,
+              10124866,
+              11322518
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": [
+        {
+          "id": 8280,
+          "name": "Pallithode",
+          "oldLevel5Ids": [
+            9219,
+            9421
+          ],
+          "newLevel5Ids": [
+            9421
+          ],
+          "oldLevel6Ids": [
+            9459
+          ],
+          "newLevel6Ids": [
+            9459
+          ]
+        }
+      ]
+    },
+    {
+      "packId": "LA",
+      "sourceVersion": 4,
+      "sourceSha256": "d96fd8f3b2ba492fa9082a7c2933f90198e4d6f0206c327ee7f2d7d9514f045f",
+      "previousCandidateCount": 6,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 0,
+      "affectedSettlementCount": 0,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-29T03:16:20Z",
+      "osmResponseSha256": "74c77781783b4a13935643e92bc1b5010439bc58170f4075e50d868611c15982",
+      "candidates": [
+        {
+          "placeId": 1251,
+          "name": "Zanskar-Kargil boundary",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            16
+          ],
+          "record": {
+            "id": 1251,
+            "name": "Zanskar-Kargil boundary",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": null,
+            "district": "Zanskar",
+            "state": "Ladakh",
+            "state_code": "IN-LA",
+            "latitude": 33.893318655168436,
+            "longitude": 76.3892225448761
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 16,
+              "geometrySha256": "ce077cf7e28a860a7354f1f69579b5e5d352b4beb55f1d41031dc995ab7702f9",
+              "vertexCount": 60,
+              "bbox": [
+                33.7573521,
+                76.2422847,
+                33.9748265,
+                76.5245818
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "16": []
+            },
+            "exactNameWayIds": [],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        },
+        {
+          "placeId": 1252,
+          "name": "Leh-Nubra",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            17
+          ],
+          "record": {
+            "id": 1252,
+            "name": "Leh-Nubra",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": null,
+            "district": "Nubra",
+            "state": "Ladakh",
+            "state_code": "IN-LA",
+            "latitude": 34.07372084477025,
+            "longitude": 78.16216074887001
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 17,
+              "geometrySha256": "002d90f77de2d6a8bc909e246fd420d2236b2b98d7cfc41e08dd96fd64b52f1e",
+              "vertexCount": 23,
+              "bbox": [
+                33.9761079,
+                77.2586056,
+                34.3680948,
+                78.656517
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 14
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 14,
+          "sourceEvidence": {
+            "ringMatches": {
+              "17": []
+            },
+            "exactNameWayIds": [],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        },
+        {
+          "placeId": 1253,
+          "name": "Nubra-Sham Valley",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            18
+          ],
+          "record": {
+            "id": 1253,
+            "name": "Nubra-Sham Valley",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": null,
+            "district": "Nubra",
+            "state": "Ladakh",
+            "state_code": "IN-LA",
+            "latitude": 34.534109318009904,
+            "longitude": 76.95094554642897
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 18,
+              "geometrySha256": "7db2da7fc0c5e5432e4387293d820a4266f5c020cade096d09c1fd7ae26741f0",
+              "vertexCount": 10,
+              "bbox": [
+                34.3680948,
+                76.6631745,
+                34.7399602,
+                77.2586056
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "18": []
+            },
+            "exactNameWayIds": [],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        },
+        {
+          "placeId": 1254,
+          "name": "Leh-Sham Valley",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            19
+          ],
+          "record": {
+            "id": 1254,
+            "name": "Leh-Sham Valley",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": null,
+            "district": "Sham",
+            "state": "Ladakh",
+            "state_code": "IN-LA",
+            "latitude": 34.07102531981076,
+            "longitude": 77.07265389116418
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 19,
+              "geometrySha256": "098657656b8624ac9a2a6087be590633a28ccb6f48fef135941ba09546268288",
+              "vertexCount": 17,
+              "bbox": [
+                33.8043272,
+                76.7654227,
+                34.3680948,
+                77.2586056
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 17
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 17,
+          "sourceEvidence": {
+            "ringMatches": {
+              "19": []
+            },
+            "exactNameWayIds": [],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        },
+        {
+          "placeId": 1280,
+          "name": "Drass-Kargil boundary",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            45
+          ],
+          "record": {
+            "id": 1280,
+            "name": "Drass-Kargil boundary",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": null,
+            "district": "Drass",
+            "state": "Ladakh",
+            "state_code": "IN-LA",
+            "latitude": 34.56012738081527,
+            "longitude": 76.01612641109654
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 45,
+              "geometrySha256": "bf1e4f0af9ac1133017886c4a9ad9fe3b662800f045274111173df933c02d8e0",
+              "vertexCount": 26,
+              "bbox": [
+                34.4736078,
+                75.9880055,
+                34.6458478,
+                76.0520221
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "45": []
+            },
+            "exactNameWayIds": [
+              1327828454
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        },
+        {
+          "placeId": 1281,
+          "name": "Drass-Sankoo tehsil boundary",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            46
+          ],
+          "record": {
+            "id": 1281,
+            "name": "Drass-Sankoo tehsil boundary",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Sankoo tehsil",
+            "district": "Kargil district",
+            "state": "Ladakh",
+            "state_code": "IN-LA",
+            "latitude": 34.21683085,
+            "longitude": 75.70125978825918
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 46,
+              "geometrySha256": "2c896bfa123293c13c9631a7d2d3cf83202f3ed75671e13713d4e9a322318589",
+              "vertexCount": 51,
+              "bbox": [
+                34.2017748,
+                75.689829,
+                34.4736078,
+                75.9983163
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "46": []
+            },
+            "exactNameWayIds": [],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": []
+    },
+    {
+      "packId": "MH",
+      "sourceVersion": 5,
+      "sourceSha256": "358f0f62ea6953a84b06a88fcd0002691c28668e2f30516b6d9a97fd796cd557",
+      "previousCandidateCount": 1,
+      "absentCandidateCount": 1,
+      "fullyMatchedOpenSourceOwnerCount": 0,
+      "affectedSettlementCount": 0,
+      "sourceError": null,
+      "osmBaseTimestamp": null,
+      "osmResponseSha256": null,
+      "candidates": [
+        {
+          "placeId": 33834,
+          "name": "Karnataka - Maharashtra border",
+          "reason": "boundary_descriptor",
+          "status": "absent_from_current_pack",
+          "priorGeometryIds": [
+            61
+          ]
+        }
+      ],
+      "actualChangedContainmentRecords": []
+    },
+    {
+      "packId": "ML",
+      "sourceVersion": 3,
+      "sourceSha256": "3b7a25ceea889a52443458a3450e586c695e243317f33c927e13fd6a35a8031f",
+      "previousCandidateCount": 3,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 2,
+      "affectedSettlementCount": 9,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-28T20:36:08Z",
+      "osmResponseSha256": "e0bcf5bb3ea6aa15108400fd28730ec69356a74467de229b61a258336a35b985",
+      "candidates": [
+        {
+          "placeId": 362,
+          "name": "East Garo Hills",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            1
+          ],
+          "record": {
+            "id": 362,
+            "name": "East Garo Hills",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Chokpot",
+            "district": "South Garo Hills",
+            "state": "Meghalaya",
+            "state_code": "IN-ML",
+            "latitude": 25.44643743999614,
+            "longitude": 90.47081292366099
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 1,
+              "geometrySha256": "d5f416e368226ec9430a804553da3f1f7d65f571bb0aef11c0819ceb4fa3314a",
+              "vertexCount": 11,
+              "bbox": [
+                25.4211018,
+                90.3171313,
+                25.4655238,
+                90.5927896
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 9,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "1": [
+                {
+                  "osmId": 150469481,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "East Garo Hills"
+                  },
+                  "nodeCount": 10,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              150469481,
+              751308548,
+              751308567
+            ],
+            "exactNameRelationIds": [
+              2027474
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 366,
+          "name": "East Garo Hills",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            5
+          ],
+          "record": {
+            "id": 366,
+            "name": "East Garo Hills",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Samanda",
+            "district": "East Garo Hills",
+            "state": "Meghalaya",
+            "state_code": "IN-ML",
+            "latitude": 25.452473572879793,
+            "longitude": 90.64739200950824
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 5,
+              "geometrySha256": "0e60a439032b61b34d217b859e8ed029079b4f3bb375dc41fb8bcf9e9344a053",
+              "vertexCount": 7,
+              "bbox": [
+                25.4157497,
+                90.5927896,
+                25.5330507,
+                90.7303423
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 9,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "5": [
+                {
+                  "osmId": 751308548,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "East Garo Hills"
+                  },
+                  "nodeCount": 6,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              150469481,
+              751308548,
+              751308567
+            ],
+            "exactNameRelationIds": [
+              2027474
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 372,
+          "name": "East Garo Hills",
+          "reason": "duplicate_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            11
+          ],
+          "record": {
+            "id": 372,
+            "name": "East Garo Hills",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Songsak",
+            "district": "East Garo Hills",
+            "state": "Meghalaya",
+            "state_code": "IN-ML",
+            "latitude": 25.622666438090995,
+            "longitude": 90.63038052599562
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 11,
+              "geometrySha256": "a21ccc63f836e6d809be83bcfccf31db754119669d1eacf46239bf26a1fa4650",
+              "vertexCount": 266,
+              "bbox": [
+                25.4157497,
+                90.3161143,
+                25.8198265,
+                90.9823387
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 9
+            }
+          ],
+          "assignedSettlementCount": 9,
+          "containedSettlementCount": 9,
+          "sourceEvidence": {
+            "ringMatches": {
+              "11": []
+            },
+            "exactNameWayIds": [
+              150469481,
+              751308548,
+              751308567
+            ],
+            "exactNameRelationIds": [
+              2027474
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": []
+    },
+    {
+      "packId": "MN",
+      "sourceVersion": 3,
+      "sourceSha256": "9ab8c784d392b3fa263cb4fd6f55bfcab7739c0a908fc8c2ec6c04ff82db10fe",
+      "previousCandidateCount": 3,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 3,
+      "affectedSettlementCount": 6,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-29T03:16:20Z",
+      "osmResponseSha256": "2660d23c8cdc6fc11434ad72fca4a044aeb6b5054ab82b474c2a76e8acd6cb67",
+      "candidates": [
+        {
+          "placeId": 1546,
+          "name": "Kangpokpi-Ukhrul district boundary",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            3
+          ],
+          "record": {
+            "id": 1546,
+            "name": "Kangpokpi-Ukhrul district boundary",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Ukhrul subdivision",
+            "district": "Ukhrul district",
+            "state": "Manipur",
+            "state_code": "IN-MN",
+            "latitude": 25.128155316170165,
+            "longitude": 94.15299481643532
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 3,
+              "geometrySha256": "f6152ea663255a53185c92b73a8831b6e938e5bdee1b684986de7dc5b25093ca",
+              "vertexCount": 230,
+              "bbox": [
+                25.0771595,
+                94.1166943,
+                25.1832212,
+                94.2036412
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 2
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 2,
+          "sourceEvidence": {
+            "ringMatches": {
+              "3": [
+                {
+                  "osmId": 687019704,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Kangpokpi-Ukhrul district boundary"
+                  },
+                  "nodeCount": 600,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              687019704
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 1547,
+          "name": "Churachandpur-Kakching",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            4
+          ],
+          "record": {
+            "id": 1547,
+            "name": "Churachandpur-Kakching",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Churachandpur Subdivision",
+            "district": "Churachandpur district",
+            "state": "Manipur",
+            "state_code": "IN-MN",
+            "latitude": 24.2133332,
+            "longitude": 93.86847701492566
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 4,
+              "geometrySha256": "b8fad3e37c5f68cf79ea9823da1187b908402243415b7450c9377c30c0a112d9",
+              "vertexCount": 39,
+              "bbox": [
+                24.2129467,
+                93.8596129,
+                24.250809,
+                93.8808024
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 2
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 2,
+          "sourceEvidence": {
+            "ringMatches": {
+              "4": [
+                {
+                  "osmId": 728855914,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Churachandpur-Kakching"
+                  },
+                  "nodeCount": 61,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              728855914,
+              1410089546
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 1551,
+          "name": "Churachandpur-Kakching",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            8
+          ],
+          "record": {
+            "id": 1551,
+            "name": "Churachandpur-Kakching",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Kakching subdivision",
+            "district": "Kakching district",
+            "state": "Manipur",
+            "state_code": "IN-MN",
+            "latitude": 24.2511416,
+            "longitude": 93.86460773050543
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 8,
+              "geometrySha256": "9aa6a7fdadafdaf97eb6bcfcb0273cf5c5151d8cbf0c33e36b79d3afa3deffbf",
+              "vertexCount": 28,
+              "bbox": [
+                24.250809,
+                93.859967,
+                24.2912319,
+                93.8793111
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 2
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 2,
+          "sourceEvidence": {
+            "ringMatches": {
+              "8": [
+                {
+                  "osmId": 1410089546,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Churachandpur-Kakching"
+                  },
+                  "nodeCount": 52,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              728855914,
+              1410089546
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": [
+        {
+          "id": 172,
+          "name": "New Bijang",
+          "oldLevel5Ids": [
+            1547,
+            1554
+          ],
+          "newLevel5Ids": [
+            1554
+          ],
+          "oldLevel6Ids": [
+            1586
+          ],
+          "newLevel6Ids": [
+            1586
+          ]
+        },
+        {
+          "id": 175,
+          "name": "Jangmun",
+          "oldLevel5Ids": [
+            1547,
+            1554
+          ],
+          "newLevel5Ids": [
+            1554
+          ],
+          "oldLevel6Ids": [
+            1586
+          ],
+          "newLevel6Ids": [
+            1586
+          ]
+        },
+        {
+          "id": 605,
+          "name": "Tanrui",
+          "oldLevel5Ids": [
+            1546,
+            1562
+          ],
+          "newLevel5Ids": [
+            1562
+          ],
+          "oldLevel6Ids": [
+            1570
+          ],
+          "newLevel6Ids": [
+            1570
+          ]
+        },
+        {
+          "id": 972,
+          "name": "Hengken",
+          "oldLevel5Ids": [
+            1551,
+            1554
+          ],
+          "newLevel5Ids": [
+            1554
+          ],
+          "oldLevel6Ids": [
+            1586
+          ],
+          "newLevel6Ids": [
+            1586
+          ]
+        },
+        {
+          "id": 973,
+          "name": "Dongjang",
+          "oldLevel5Ids": [
+            1551,
+            1554
+          ],
+          "newLevel5Ids": [
+            1554
+          ],
+          "oldLevel6Ids": [
+            1586
+          ],
+          "newLevel6Ids": [
+            1586
+          ]
+        },
+        {
+          "id": 1417,
+          "name": "Khomunnom",
+          "oldLevel5Ids": [
+            1546,
+            1562
+          ],
+          "newLevel5Ids": [
+            1562
+          ],
+          "oldLevel6Ids": [
+            1570
+          ],
+          "newLevel6Ids": [
+            1570
+          ]
+        }
+      ]
+    },
+    {
+      "packId": "OD",
+      "sourceVersion": 5,
+      "sourceSha256": "0d7b6db8561b2c908fb9bcc2ba16d22f605b9142413fbe3854ccfa43003daa18",
+      "previousCandidateCount": 1,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 0,
+      "affectedSettlementCount": 0,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-28T20:36:08Z",
+      "osmResponseSha256": "2e71622a44a2a425573c5c6cfceb7a842c35374a3615978a06c8f1c9647470f8",
+      "candidates": [
+        {
+          "placeId": 13491,
+          "name": "Bhusan Steel Limited",
+          "reason": "non_revenue_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            312
+          ],
+          "record": {
+            "id": 13491,
+            "name": "Bhusan Steel Limited",
+            "place_type": "administrative_boundary",
+            "admin_level": "6",
+            "sub_district": "Bhusan Steel Limited",
+            "district": "Dhenkanal",
+            "state": "Odisha",
+            "state_code": "IN-OD",
+            "latitude": 20.74062295,
+            "longitude": 85.24083851217206
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 312,
+              "geometrySha256": "5dd0a91a7f87912fa2d268b8d8f94759cbbe196ba0aeb84f0c8c072b4603f1eb",
+              "vertexCount": 116,
+              "bbox": [
+                20.740342,
+                85.1949834,
+                20.892374,
+                85.2919292
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "312": []
+            },
+            "exactNameWayIds": [],
+            "exactNameRelationIds": [
+              10103710
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": []
+    },
+    {
+      "packId": "PB",
+      "sourceVersion": 4,
+      "sourceSha256": "30c0748e0ec5f42d3248e432933bee9f33f04f56eaba0e6014c338d3b0f2dd27",
+      "previousCandidateCount": 1,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 1,
+      "affectedSettlementCount": 11,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-29T03:16:20Z",
+      "osmResponseSha256": "f59c18156fced30cfa37a343dcf486f37387b272b410a9bbc3529825fdeda4ba",
+      "candidates": [
+        {
+          "placeId": 7927,
+          "name": "Faridkot Ferozepur Boundry",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            247
+          ],
+          "record": {
+            "id": 7927,
+            "name": "Faridkot Ferozepur Boundry",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Faridkot Tahsil",
+            "district": "Faridkot",
+            "state": "Punjab",
+            "state_code": "IN-PB",
+            "latitude": 30.73643371238178,
+            "longitude": 74.51462768993986
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 247,
+              "geometrySha256": "21afac92f1cf2bae981c214e564cdd1aa3dbc1895260f43bfeba83634a2c3351",
+              "vertexCount": 58,
+              "bbox": [
+                30.6691031,
+                74.4688314,
+                30.8081919,
+                74.5833089
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 11
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 11,
+          "sourceEvidence": {
+            "ringMatches": {
+              "247": [
+                {
+                  "osmId": 1237224220,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Faridkot Ferozepur Boundry"
+                  },
+                  "nodeCount": 183,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              1237224220
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": [
+        {
+          "id": 3166,
+          "name": "Jhok Sarkari",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 3168,
+          "name": "Koni",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 3170,
+          "name": "Pindi Balochan",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 3203,
+          "name": "Araianwala Khurd",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 3204,
+          "name": "Butter",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 6324,
+          "name": "Saideke",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 6327,
+          "name": "Chak Sema",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 6328,
+          "name": "Ahel",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 6329,
+          "name": "Deep Singh Wala",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 6330,
+          "name": "Kanianwali",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        },
+        {
+          "id": 7904,
+          "name": "Jhok Sarkari",
+          "oldLevel5Ids": [
+            7927,
+            7950
+          ],
+          "newLevel5Ids": [
+            7950
+          ],
+          "oldLevel6Ids": [
+            7991
+          ],
+          "newLevel6Ids": [
+            7991
+          ]
+        }
+      ]
+    },
+    {
+      "packId": "TN",
+      "sourceVersion": 5,
+      "sourceSha256": "03cfa550b9bf1e7bb3968ae0fd637ba3c9d732ab2fe5bb07c9496acdb37a2beb",
+      "previousCandidateCount": 5,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 4,
+      "affectedSettlementCount": 1521,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-28T20:36:08Z",
+      "osmResponseSha256": "d9ef50ef798e1f4072f6bf2a231a198ff9fa412b3c95f703fe9e71bc02b756ff",
+      "candidates": [
+        {
+          "placeId": 21921,
+          "name": "திருவில்லிபுத்தூர் தொகுதி எல்லை - Srivilliputtur  Constiuency limit",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            70
+          ],
+          "record": {
+            "id": 21921,
+            "name": "திருவில்லிபுத்தூர் தொகுதி எல்லை - Srivilliputtur  Constiuency limit",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Srivilliputhur",
+            "district": "Virudhunagar",
+            "state": "Tamil Nadu",
+            "state_code": "IN-TN",
+            "latitude": 9.5280795,
+            "longitude": 77.40697503592727
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 70,
+              "geometrySha256": "72fd15ca34355aa7c6a59139986ec569a6fc915f822f53a366e3cfdd8d7f9376",
+              "vertexCount": 19,
+              "bbox": [
+                9.5252776,
+                77.4024474,
+                9.563148,
+                77.4779256
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "70": [
+                {
+                  "osmId": 135170337,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "திருவில்லிபுத்தூர் தொகுதி எல்லை - Srivilliputtur  Constiuency limit"
+                  },
+                  "nodeCount": 20,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              135170337,
+              746746956,
+              746763170,
+              746763196
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 22153,
+          "name": "திருவில்லிபுத்தூர் தொகுதி எல்லை - Srivilliputtur  Constiuency limit",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            302
+          ],
+          "record": {
+            "id": 22153,
+            "name": "திருவில்லிபுத்தூர் தொகுதி எல்லை - Srivilliputtur  Constiuency limit",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Srivilliputhur",
+            "district": "Virudhunagar",
+            "state": "Tamil Nadu",
+            "state_code": "IN-TN",
+            "latitude": 9.640083463699717,
+            "longitude": 77.63305256106959
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 302,
+              "geometrySha256": "3dd37dc57b275014fdb4ada75dcff795c2843c182d2ab850bb38186f656c46f3",
+              "vertexCount": 194,
+              "bbox": [
+                9.563148,
+                77.475167,
+                9.7059263,
+                77.7889331
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 6
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 6,
+          "sourceEvidence": {
+            "ringMatches": {
+              "302": [
+                {
+                  "osmId": 746746956,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "திருவில்லிபுத்தூர் தொகுதி எல்லை - Srivilliputtur  Constiuency limit"
+                  },
+                  "nodeCount": 264,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              135170337,
+              746746956,
+              746763170,
+              746763196
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 22155,
+          "name": "SALEM",
+          "reason": "duplicate_or_variant_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            304
+          ],
+          "record": {
+            "id": 22155,
+            "name": "SALEM",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Salem",
+            "district": "Salem",
+            "state": "Tamil Nadu",
+            "state_code": "IN-TN",
+            "latitude": 11.559742115898636,
+            "longitude": 78.19198855862172
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 304,
+              "geometrySha256": "912ac7061f2011ad042612dca08d0867918f7f340fc40bb33d653a0794d68699",
+              "vertexCount": 80,
+              "bbox": [
+                11.5374474,
+                78.1101107,
+                11.5885313,
+                78.3106327
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 3
+            }
+          ],
+          "assignedSettlementCount": 1515,
+          "containedSettlementCount": 3,
+          "sourceEvidence": {
+            "ringMatches": {
+              "304": [
+                {
+                  "osmId": 747831307,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "SALEM"
+                  },
+                  "nodeCount": 110,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              747831307,
+              747831313,
+              747831315,
+              748838130,
+              748838132
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 22156,
+          "name": "SALEM",
+          "reason": "duplicate_or_variant_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            305
+          ],
+          "record": {
+            "id": 22156,
+            "name": "SALEM",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Salem",
+            "district": "Salem",
+            "state": "Tamil Nadu",
+            "state_code": "IN-TN",
+            "latitude": 11.782737863480431,
+            "longitude": 78.31525851538709
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 305,
+              "geometrySha256": "e779d6d3bdfca1560635b837a9951ab190a8d7bdc911a19006a63e244c1cb5de",
+              "vertexCount": 4,
+              "bbox": [
+                11.7812976,
+                78.3150942,
+                11.7836934,
+                78.3153932
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 1515,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "305": [
+                {
+                  "osmId": 747831313,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "SALEM"
+                  },
+                  "nodeCount": 3,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              747831307,
+              747831313,
+              747831315,
+              748838130,
+              748838132
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 22378,
+          "name": "Salem",
+          "reason": "duplicate_or_variant_district_objects",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            575
+          ],
+          "record": {
+            "id": 22378,
+            "name": "Salem",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Salem",
+            "district": "Salem",
+            "state": "Tamil Nadu",
+            "state_code": "IN-TN",
+            "latitude": 11.677369223715532,
+            "longitude": 78.22261886839708
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 575,
+              "geometrySha256": "d5997ba2546ee61e36a7a328e72609f7210fc78999820dff4dae1c659f1a4c05",
+              "vertexCount": 1711,
+              "bbox": [
+                11.3154087,
+                77.6462602,
+                11.9783712,
+                78.8430834
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 1515
+            }
+          ],
+          "assignedSettlementCount": 1515,
+          "containedSettlementCount": 1515,
+          "sourceEvidence": {
+            "ringMatches": {
+              "575": []
+            },
+            "exactNameWayIds": [
+              340479231,
+              747831308
+            ],
+            "exactNameRelationIds": [
+              1819322,
+              10322213
+            ],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": [
+        {
+          "id": 48,
+          "name": "Maharajapuram",
+          "oldLevel5Ids": [
+            22153,
+            22370
+          ],
+          "newLevel5Ids": [
+            22370
+          ],
+          "oldLevel6Ids": [
+            22488
+          ],
+          "newLevel6Ids": [
+            22488
+          ]
+        },
+        {
+          "id": 781,
+          "name": "Mallur",
+          "oldLevel5Ids": [
+            22155,
+            22378
+          ],
+          "newLevel5Ids": [
+            22378
+          ],
+          "oldLevel6Ids": [
+            22586
+          ],
+          "newLevel6Ids": [
+            22586
+          ]
+        },
+        {
+          "id": 2830,
+          "name": "Watrap",
+          "oldLevel5Ids": [
+            22153,
+            22370
+          ],
+          "newLevel5Ids": [
+            22370
+          ],
+          "oldLevel6Ids": [
+            22488
+          ],
+          "newLevel6Ids": [
+            22488
+          ]
+        },
+        {
+          "id": 7099,
+          "name": "Koomapatti",
+          "oldLevel5Ids": [
+            22153,
+            22370
+          ],
+          "newLevel5Ids": [
+            22370
+          ],
+          "oldLevel6Ids": [
+            22488
+          ],
+          "newLevel6Ids": [
+            22488
+          ]
+        },
+        {
+          "id": 7250,
+          "name": "Kansapuram",
+          "oldLevel5Ids": [
+            22153,
+            22370
+          ],
+          "newLevel5Ids": [
+            22370
+          ],
+          "oldLevel6Ids": [
+            22488
+          ],
+          "newLevel6Ids": [
+            22488
+          ]
+        },
+        {
+          "id": 7251,
+          "name": "W. Pudupatti",
+          "oldLevel5Ids": [
+            22153,
+            22370
+          ],
+          "newLevel5Ids": [
+            22370
+          ],
+          "oldLevel6Ids": [
+            22488
+          ],
+          "newLevel6Ids": [
+            22488
+          ]
+        },
+        {
+          "id": 7404,
+          "name": "Alagapuri",
+          "oldLevel5Ids": [
+            22153,
+            22370
+          ],
+          "newLevel5Ids": [
+            22370
+          ],
+          "oldLevel6Ids": [
+            22488
+          ],
+          "newLevel6Ids": [
+            22488
+          ]
+        },
+        {
+          "id": 19040,
+          "name": "Pichampalayam",
+          "oldLevel5Ids": [
+            22155,
+            22378
+          ],
+          "newLevel5Ids": [
+            22378
+          ],
+          "oldLevel6Ids": [
+            22586
+          ],
+          "newLevel6Ids": [
+            22586
+          ]
+        },
+        {
+          "id": 19041,
+          "name": "P.Metur",
+          "oldLevel5Ids": [
+            22155,
+            22378
+          ],
+          "newLevel5Ids": [
+            22378
+          ],
+          "oldLevel6Ids": [
+            22586
+          ],
+          "newLevel6Ids": [
+            22586
+          ]
+        }
+      ]
+    },
+    {
+      "packId": "UP",
+      "sourceVersion": 5,
+      "sourceSha256": "c8ca0bda0e233fb031bb6a37063e7711cb676a4770a3141a53d97423eba543b4",
+      "previousCandidateCount": 1,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 0,
+      "affectedSettlementCount": 0,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-29T03:16:20Z",
+      "osmResponseSha256": "947d2e01f5967870197026d86c2108d0e29ae1db453e2dc89c372a68274231bd",
+      "candidates": [
+        {
+          "placeId": 5135,
+          "name": "Security Men Path Way",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            35
+          ],
+          "record": {
+            "id": 5135,
+            "name": "Security Men Path Way",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Dudhi",
+            "district": "Sonbhadra",
+            "state": "Uttar Pradesh",
+            "state_code": "IN-UP",
+            "latitude": 24.215976847371053,
+            "longitude": 83.03913566011671
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 35,
+              "geometrySha256": "67c6ccdf140116fb26523443170f32784d1c0d03a1a05c66d74dbf3e0074aaaa",
+              "vertexCount": 32,
+              "bbox": [
+                24.210281,
+                83.0343136,
+                24.221642,
+                83.0445476
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 1
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 1,
+          "sourceEvidence": {
+            "ringMatches": {
+              "35": [
+                {
+                  "osmId": 288480127,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "fixme": "admin_level may be wrong here ! (mistagging)",
+                    "name": "Security Men Path Way"
+                  },
+                  "nodeCount": 88,
+                  "completeGeometry": true,
+                  "openGeometry": false,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              288480127
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": false
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": []
+    },
+    {
+      "packId": "WB",
+      "sourceVersion": 4,
+      "sourceSha256": "f5d778bd939f8e73f9de5dc391bc7c7728216169fb7ec824db30f809e65d634b",
+      "previousCandidateCount": 2,
+      "absentCandidateCount": 0,
+      "fullyMatchedOpenSourceOwnerCount": 2,
+      "affectedSettlementCount": 0,
+      "sourceError": null,
+      "osmBaseTimestamp": "2026-12-28T20:36:08Z",
+      "osmResponseSha256": "206bb318b18bd492d268dd5c795cee5530c5cb981d96ed690f413a869d2c6264",
+      "candidates": [
+        {
+          "placeId": 4821,
+          "name": "Border Kamimpong - Jalpaiguri",
+          "reason": "boundary_descriptor",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            48
+          ],
+          "record": {
+            "id": 4821,
+            "name": "Border Kamimpong - Jalpaiguri",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": "Nagrakata",
+            "district": "Jalpaiguri",
+            "state": "West Bengal",
+            "state_code": "IN-WB",
+            "latitude": 26.964559369613198,
+            "longitude": 88.86762017750944
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 48,
+              "geometrySha256": "d558fd1164cdb4fa7de7f4498afe5d01f445c4fe22bad0b703c8da69ed9065ee",
+              "vertexCount": 4,
+              "bbox": [
+                26.9642007,
+                88.8640094,
+                26.9647648,
+                88.872056
+              ],
+              "polygonValid": true,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "48": [
+                {
+                  "osmId": 751563120,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Border Kamimpong - Jalpaiguri"
+                  },
+                  "nodeCount": 3,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "full_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              751563120
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        },
+        {
+          "placeId": 4822,
+          "name": "Eastern Metropolitan Bypass",
+          "reason": "non_district_feature",
+          "status": "retained_for_source_review",
+          "priorGeometryIds": [
+            49
+          ],
+          "record": {
+            "id": 4822,
+            "name": "Eastern Metropolitan Bypass",
+            "place_type": "administrative_boundary",
+            "admin_level": "5",
+            "sub_district": null,
+            "district": "Kolkata",
+            "state": "West Bengal",
+            "state_code": "IN-WB",
+            "latitude": 22.583157739366673,
+            "longitude": 88.39953786198649
+          },
+          "geometryEvidence": [
+            {
+              "geometryId": 49,
+              "geometrySha256": "f615b6d433e2f41bffa9fbf660e597c9d9b235d8bc231d2e9f568de489f1b852",
+              "vertexCount": 6,
+              "bbox": [
+                22.5700376,
+                88.3954693,
+                22.5920032,
+                88.4045849
+              ],
+              "polygonValid": false,
+              "containedSettlementCount": 0
+            }
+          ],
+          "assignedSettlementCount": 0,
+          "containedSettlementCount": 0,
+          "sourceEvidence": {
+            "ringMatches": {
+              "49": [
+                {
+                  "osmId": 752701472,
+                  "tags": {
+                    "admin_level": "5",
+                    "boundary": "administrative",
+                    "name": "Eastern Metropolitan Bypass"
+                  },
+                  "nodeCount": 28,
+                  "completeGeometry": true,
+                  "openGeometry": true,
+                  "matchMethod": "builder_simplified_forward"
+                }
+              ]
+            },
+            "exactNameWayIds": [
+              150612579,
+              153580896,
+              153753347,
+              153753348,
+              153753349,
+              153755340,
+              153755342,
+              153755754,
+              153755756,
+              153755757,
+              153755758,
+              153755759,
+              153755760,
+              153755865,
+              153760217,
+              153760218,
+              153790976,
+              153898246,
+              153898251,
+              153898262,
+              153898264,
+              154991868,
+              213852694,
+              241577665,
+              350535963,
+              549861283,
+              549861284,
+              562946628,
+              581959803,
+              752701472,
+              1040241772,
+              1128048137,
+              1128131496,
+              1128131497,
+              1128131498,
+              1130844567,
+              1130844568,
+              1133378200,
+              1133679623,
+              1137238270,
+              1138319998,
+              1138319999,
+              1148137258,
+              1148198547,
+              1152420478,
+              1152420482,
+              1252286295,
+              1252286296,
+              1252286297,
+              1252330485,
+              1287651664,
+              1287659277,
+              1311467838,
+              1311467839,
+              1352010599,
+              1373609570,
+              1373610103,
+              1373610836,
+              1373610837,
+              1428302761,
+              1546886658,
+              1546886659
+            ],
+            "exactNameRelationIds": [],
+            "allOwnedRingsUniqueOpenSourceMatches": true
+          }
+        }
+      ],
+      "actualChangedContainmentRecords": []
+    }
+  ]
+}

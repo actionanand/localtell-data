@@ -31,6 +31,7 @@ from test_locality_lookup import contains,parse_ring,SETTLEMENT_TYPES
 PRIOR="10e796e484b14dad1ad4a5c4abfd3bac6d34ba7d097b5679c07a54f0b8f7baa2"
 PRIOR_QA="c92df110b90137a1b620441680599ed347b5a9ef084557e2517321a1265ecb92"
 LGD_REVIEW="9aee8c22cc7bbbc2217b9a3807078be0cc2b951cf2ae83d8d544cfbdbf79f4ee"
+BALADIYA_REVIEW="7bd757876cb9ce4934762b17f8c7c475247fa7312eb567212324d531f0cc289a"
 # owner id -> (invalid geometry, exact name, parent district, actual other pack, LGD code, local alternative owner)
 REMOVE={
  "CG":{5203:(212,"Raidih","Jashpur","JH","2716",5118)},
@@ -135,9 +136,8 @@ def foreign_plan(p,neighbor,i,spec,review,refs,home):
             "affectedRecords":affected,"settlementAssignments":sorted(expected)}
 
 
-def genuine_plan(p,i,review,refs):
+def genuine_plan(p,i,review,refs,baladiya_review):
     from shapely.geometry import Point
-    from shapely.prepared import prep
     gid,name,typ,level,owned=REPAIR[i];r=p.rows[i]
     require((r["name"],r["place_type"],r["admin_level"],r["state_code"])==(name,typ,level,"IN-GJ")
             and set(p.raw[i])==owned,"Wrong genuine owner")
@@ -147,21 +147,11 @@ def genuine_plan(p,i,review,refs):
         require(a["record"]==r and code(lgd["village_code"])=="506907" and code(lgd["subdistrict_code"])=="3726"
                 and a["containingSOIStates"]==["GJ"] and [v["code"] for v in a["containingReferenceSubdistricts"]]==["3726"]
                 and refs["3726"].covers(Point(r["longitude"],r["latitude"])),"Baladiya identity unconfirmed")
-        # Client tie-break uses individual polygon bounding-box area. If
-        # Baladiya intersects another same-priority settlement interior, a split could change
-        # ranking even with equivalent area. Reject any positive-area overlap.
-        old=parity_area(p.rings[gid][1]);gprep=prep(old);touch=[]
-        for other,(pid,ring) in p.rings.items():
-            if pid==i or p.rows[pid]["place_type"]!=r["place_type"]:continue
-            y0,y1,x0,x1=bbox(ring);a0,a1,b0,b1=bbox(p.rings[gid][1])
-            if y1<a0 or y0>a1 or x1<b0 or x0>b1:continue
-            shape=parity_area(ring)
-            if not gprep.intersects(shape):continue
-            intersect=old.intersection(shape)
-            require(exact_angular_area(intersect)==0,"Baladiya overlaps another village interior; ranking safety unconfirmed")
-            touch.append({"placeId":pid,"geometryId":other})
-        source={"identityLGDCode":"506907","localSubdistrictCode":"3726","samePrioritySettlementBoundaryTouches":touch,
-                "sourceGeometryNotIndependentlyVerified":True}
+        b=verify_baladiya(p,baladiya_review)
+        source={"identityLGDCode":"506907","localSubdistrictCode":"3726",
+                "reviewedSameDisplayOverlap":b["overlappingVillageRings"],
+                "reviewedLookupWinnerChanges":b["lookupWinnerChanges"],
+                "overlapReviewSha256":BALADIYA_REVIEW,"sourceGeometryNotIndependentlyVerified":True}
     else:
         require(review["sourceLGDIdentities"]==[["Gujarat","Surat","Chorasi","3938"]]
                 and review["localNamedSubdistrictCodeMatches"]==["3938"] and len(review["affectedRecords"])==7
@@ -233,25 +223,67 @@ def apply(before,after,pack,repairs,removals,assign,version,new_version):
     return mapping
 
 
-def baladiya_lookup_checks(p,after,gid):
-    ring=p.rings[gid][1];lo,hi,west,east=bbox(ring)
-    coordinates={(r["latitude"],r["longitude"]) for r in p.rows.values() if r["latitude"] is not None
-        and r["longitude"] is not None and lo<=r["latitude"]<=hi and west<=r["longitude"]<=east}
-    coordinates|={(lo+(hi-lo)*iy/30,west+(east-west)*ix/30) for iy in range(31) for ix in range(31)}
-    for (y,x),(v,w) in zip(ring,ring[1:]):
-        dy,dx=v-y,w-x;length=(dy*dy+dx*dx)**.5
-        if length:
-            for epsilon in (1e-7,1e-6):
-                for sign in (-1,1):coordinates.add(((y+v)/2+sign*epsilon*dx/length,(x+w)/2-sign*epsilon*dy/length))
-    for y,x in coordinates:
-        require(winning_id(p.conn,y,x)==winning_id(after,y,x),f"Baladiya lookup winner changed {y},{x}")
-    return len(coordinates)
+def same_display_switch(old,new):
+    """Only the pinned, direction-specific Baladiya pair may switch IDs."""
+    if old is None or new is None or (old["id"],new["id"])!=(3604,3605):
+        return False
+    if old["name"]!="બળધિયા (Baladiya)" or old["state_code"]!="IN-GJ" or old["place_type"]!="village":
+        return False
+    ignore={"id","latitude","longitude"}
+    return {k:v for k,v in old.items() if k not in ignore}=={k:v for k,v in new.items() if k not in ignore}
+
+
+def verify_baladiya(p,review,after=None):
+    from review_india_baladiya_and_ghora_khera import review_baladiya
+    expected=review["baladiya"]
+    actual=json.loads(json.dumps(review_baladiya(p,staged=after),ensure_ascii=False))
+    require(actual==expected,"Fresh Baladiya overlap/lookup evidence differs")
+    require(actual["continuityError"] is None and actual.get("repairPreviewError") is None
+            and actual["lookupCoordinatesTested"]==1105 and actual["lookupWinnerChangeCount"]==14
+            and actual["positiveAreaOverlapCount"]==actual["relativeRankInversionCount"]==1
+            and actual["sourceRingSha256"]=="60be86a215c99dd831b19b222b1ab6edeb764068e0edb2f574c9f42774a92b21",
+            "Baladiya repair scope differs")
+    [overlap]=actual["overlappingVillageRings"]
+    require(overlap["geometryId"]==120 and overlap["geometrySha256"]==
+            "634b526ff66e00d19bc72b0344f9897f1a784d82a7400db851a555897b42ed21"
+            and 0<overlap["oldOverlapAreaUpperBoundKm2"]<=0.000000546
+            and same_display_switch(overlap["competingRecord"],actual["record"]),
+            "Not exclusively the approved same-display overlap")
+    require(len(actual["lookupWinnerChanges"])==14,"Missing complete winner changes")
+    for c in actual["lookupWinnerChanges"]:
+        old,new=c["oldWinner"],c["newWinner"]
+        require(same_display_switch(old,new) and old==p.rows[3604] and new==p.rows[3605],
+                "Unapproved display change")
+        y,x=c["latitude"],c["longitude"]
+        require(actual_owner_hits(p.conn,3604,y,x),"Original winner not a polygon lookup")
+        if after is not None:
+            require(actual_owner_hits(after,3605,y,x),"New winner not a polygon lookup")
+    return actual
+
+
+def verify_name_source(review,raw_path):
+    osm=review["osm"];require(not review["osmError"] and not review["osmSkipped"] and
+        sha256(raw_path)==osm["responseSha256"],"Wrong nearby raw source evidence")
+    raw=read(raw_path)
+    require(not raw.get("remark") and raw.get("osm3s",{}).get("timestamp_osm_base")==osm["osmBaseTimestamp"],
+            "Incomplete nearby source evidence")
+    nodes=[v for v in raw["elements"] if v.get("type")=="node" and v.get("id")==8221520041]
+    [node]=nodes
+    r=review["ghoraKhera"]["target"]
+    require(r["id"]==20120 and r["name"]==ASSIGN[20120][-1] and (node["lat"],node["lon"])==
+            (r["latitude"],r["longitude"]) and node["tags"]["name"]==r["name"] and node["tags"]["place"]=="village",
+            "Ghorakhera name-and-coordinate evidence differs")
+    # The local spelling is corroborated by the exact mapped source. Revenue
+    # village identity remains separate; no rename or fuzzy code assignment.
+    return {"sourceNodeId":node["id"],"sourceTags":node["tags"],"record":r,
+            "namePreserved":True,"osmResponseSha256":osm["responseSha256"],
+            "osmBaseTimestamp":osm["osmBaseTimestamp"]}
 
 
 def main():
     a=argparse.ArgumentParser(description=__doc__)
     for n in ("release-dir","source-review-dir","special-review-dir","prior-candidate-dir","hierarchy-review",
-              "soi-states","lgd-boundaries","lgd-parquet","lgd-metadata","output-dir"):
+              "soi-states","lgd-boundaries","lgd-parquet","lgd-metadata","baladiya-review","output-dir"):
         a.add_argument("--"+n,type=Path,required=True)
     args=a.parse_args();require(not args.output_dir.exists(),"Choose fresh candidate directory")
     from review_bihar_foreign_boundaries import feature_list
@@ -259,9 +291,12 @@ def main():
     mp=args.release_dir/"manifest.json";rp=args.source_review_dir/"india-residual-geometry-review.json"
     sp=args.special_review_dir/"india-residual-special-review.json";pm=args.prior_candidate_dir/"manifest.json"
     pq=args.prior_candidate_dir/"publication-review.json"
-    require(tuple(map(sha256,(mp,rp,sp,pm,pq,args.hierarchy_review,args.soi_states)))==
-            (MANIFEST,REPORT,SPECIAL,PRIOR,PRIOR_QA,LGD_REVIEW,SOI),"Wrong pinned evidence")
+    require(tuple(map(sha256,(mp,rp,sp,pm,pq,args.hierarchy_review,args.soi_states,args.baladiya_review)))==
+            (MANIFEST,REPORT,SPECIAL,PRIOR,PRIOR_QA,LGD_REVIEW,SOI,BALADIYA_REVIEW),"Wrong pinned evidence")
     original=read(mp);prior=read(pm);prev=read(pq);review=read(rp);special=read(sp);lgd_report=read(args.hierarchy_review)
+    bal_review=read(args.baladiya_review)
+    require(bal_review["candidateManifestSha256"]==PRIOR and bal_review["hierarchyReviewSha256"]==LGD_REVIEW,"Wrong follow-up scope")
+    name_evidence=verify_name_source(bal_review,args.baladiya_review.parent/"nearby-osm.json")
     base={e["id"]:e for e in original["packs"]};pre={e["id"]:e for e in prior["packs"]}
     changed={k for k in pre if pre[k]!=base[k]}
     require(changed==set(prev["changedPackIds"]) and len(base)==len(pre)==36 and prev["remainingInvalidPolygons"]==5
@@ -297,7 +332,7 @@ def main():
                 # JSON report canonicalizes tuple identities into arrays.
                 fresh=json.loads(json.dumps(fresh,ensure_ascii=False));actual_review_matches(fresh,reviewed[k,i])
                 if k=="GJ":
-                    gid,raws,ev=genuine_plan(p,i,fresh,refs);repair[gid]=(i,raws);proof.append(ev)
+                    gid,raws,ev=genuine_plan(p,i,fresh,refs,bal_review);repair[gid]=(i,raws);proof.append(ev)
                 else:
                     spec=REMOVE[k][i];ev=foreign_plan(p,packs[spec[3]],i,spec,fresh,refs,home);remove[i]=spec[0]
                     assign.update({j:ASSIGN[j][1] for j in ev["settlementAssignments"]});proof.append(ev)
@@ -310,7 +345,8 @@ def main():
                 mapping=apply(p.conn,after,k,repair,remove,assign,pre[k]["version"],version)
                 now=rows(after);require(not geometry_inventory(after,now)[1],"Residual invalid polygons remain")
                 checks=[continuity_checks(p,after,gid,parts) for gid,parts in mapping.items()]
-                balchecks=baladiya_lookup_checks(p,after,121) if k=="GJ" else 0
+                bal=verify_baladiya(p,bal_review,after) if k=="GJ" else None
+                balchecks=bal["lookupCoordinatesTested"] if bal else 0
                 reg=[]
                 # Only the five reviewed hierarchy fields may affect the
                 # displayed result. State gate + all settled rows/shapes
@@ -332,21 +368,22 @@ def main():
             updates[k]=entry;folder=dest/k/"final-residual";folder.mkdir(parents=True)
             write(folder/"changes.json",{"evidence":evidence[k],"replacedGeometryIds":mapping,"removedAdminObjects":remove,
                                          "updatedSubdistricts":assign})
-            write(folder/"coverage-review.json",{"ringChecks":checks,"baladiyaLookupChecks":balchecks,"hierarchyLookupChecks":reg})
+            write(folder/"coverage-review.json",{"ringChecks":checks,"baladiyaLookupChecks":balchecks,"baladiyaReviewedWinnerChanges":bal["lookupWinnerChanges"] if bal else [],"hierarchyLookupChecks":reg})
+            if k=="RJ":write(folder/"ghorakhera-name-source.json",name_evidence)
             qa[k]={"entry":entry,"records":n,"geometryRows":m,"invalidPolygonsEliminated":EXPECTED[k],"remainingInvalidPolygons":0,
                    "genuineSettlementsRemoved":0,"removedWrongPackAdministrativeOwners":sorted(remove),
                    "repairedGeometryIds":sorted(repair),"updatedSettlementSubdistricts":assign,
                    "unchangedAllOtherLogicalRowsAndRTree":True,"stateGeometryUnchanged":True,
                    "representativeChecks":sum(v["representativesChecked"] for v in checks),
                    "gridSamples":sum(v["gridSamples"] for v in checks),"nearEdgeSamples":sum(v["nearEdgeSamples"] for v in checks),
-                   "baladiyaLookupChecks":balchecks,"hierarchyLookupChecks":len(reg),
+                   "baladiyaLookupChecks":balchecks,"baladiyaSameDisplayWinnerSwitches":14 if bal else 0,"unapprovedLookupWinnerSwitches":0,"hierarchyLookupChecks":len(reg),
                    "geographicValidatorPassed":True,"gzipRoundTripPassed":True,
                    "changesSha256":sha256(folder/"changes.json"),"coverageReviewSha256":sha256(folder/"coverage-review.json")}
             print(f"PASS {k}: {EXPECTED[k]} invalid polygons resolved; no genuine settlement removed",flush=True)
         manifest=dict(prior,packs=[updates.get(e["id"],e) for e in prior["packs"]]);write(dest/"manifest.json",manifest)
         require(set(updates)==changed|{"CG"},"Changed-pack scope differs")
         result={"sourceManifestSha256":MANIFEST,"priorCandidateManifestSha256":PRIOR,"priorQASha256":PRIOR_QA,
-                "lgdReviewSha256":LGD_REVIEW,"candidateManifestSha256":sha256(dest/"manifest.json"),
+                "lgdReviewSha256":LGD_REVIEW,"baladiyaReviewSha256":BALADIYA_REVIEW,"ghorakheraNameSource":name_evidence,"candidateManifestSha256":sha256(dest/"manifest.json"),
                 "changedPackIds":sorted(updates),"unchangedPackCount":36-len(updates),"entries":updates,"packQA":qa,
                 "invalidPolygonsEliminatedSinceBaseline":75,"remainingInvalidPolygonsWithinReviewedScope":0,
                 "additionalGenuineSettlementRowsRemoved":0,"additionalIncorrectCrossStateAdminRowsRemoved":3,

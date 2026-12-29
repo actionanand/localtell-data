@@ -1,0 +1,159 @@
+{
+  "baseManifestSha256": "e2e3d266f61b92b6d4e846d6b6a4ab93de9cbde1bd94d57537ef114fde9951ae",
+  "evidenceSha256": "88394060ae04cecc7e9cba28a9f99638c3c81259a604306ed943ebf6e2cf4465",
+  "adminEvidenceSha256": "6771b8d64941a63287d154a63fda6e294f3bc64d74c10cf296e7a84c55caea02",
+  "transliterationRulesSha256": "c16ba052ff115eac26856b0e6e88d594bfd7c085588c7342dedb6e0228c88459",
+  "releaseTag": "localized-names-in-v1",
+  "packs": {
+    "TN": {
+      "baseRecords": 22653,
+      "baseGeometryRows": 1023,
+      "sidecarRows": 90323,
+      "fieldCoverage": {
+        "name": {
+          "translated": 22653,
+          "populatedBase": 22653,
+          "missing": 0
+        },
+        "sub_district": {
+          "translated": 22364,
+          "populatedBase": 22364,
+          "missing": 0
+        },
+        "district": {
+          "translated": 22653,
+          "populatedBase": 22653,
+          "missing": 0
+        },
+        "state": {
+          "translated": 22653,
+          "populatedBase": 22653,
+          "missing": 0
+        }
+      },
+      "settlements": 22350,
+      "settlementsWithTamilName": 22350,
+      "sources": {
+        "official_state": 22654,
+        "official_district": 22691,
+        "osm_node": 5218,
+        "official_taluk": 22378,
+        "base_bilingual": 14,
+        "osm_area": 153,
+        "reviewed_spellings": 309,
+        "rule_based_transliteration": 14872,
+        "reference_spelling_hint": 2034
+      },
+      "sourceKindCounts": {
+        "verified_name": 73108,
+        "reviewed_transliteration": 309,
+        "generated_transliteration": 16906
+      },
+      "primaryNameKindCounts": {
+        "verified_name": 5674,
+        "reviewed_transliteration": 73,
+        "generated_transliteration": 16906
+      },
+      "transliterationReviewSha256": "8235df9d4cb16f85516ecfaee38725a2f64412417d3d6864587ebeae5a4b9e43",
+      "allPopulatedFieldsCoveredInTamil": true,
+      "entry": {
+        "packId": "TN",
+        "language": "ta",
+        "version": 1,
+        "basePackVersion": 7,
+        "basePackSha256": "fe7fd4bd09765cfe9e829bd4293dde3d20b605770e65a80cfb4628fdeb0e81dc",
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v1/TN-ta-base-v7-names-v1.db.gz",
+        "sha256": "667731bc751d1dba2d320cfb1af34e1fb0f9ad4d78b3afbf819f95306bcc96cf",
+        "compressedBytes": 1760212,
+        "uncompressedBytes": 8028160
+      }
+    },
+    "PY": {
+      "baseRecords": 111,
+      "baseGeometryRows": 59,
+      "sidecarRows": 444,
+      "fieldCoverage": {
+        "name": {
+          "translated": 111,
+          "populatedBase": 111,
+          "missing": 0
+        },
+        "sub_district": {
+          "translated": 111,
+          "populatedBase": 111,
+          "missing": 0
+        },
+        "district": {
+          "translated": 111,
+          "populatedBase": 111,
+          "missing": 0
+        },
+        "state": {
+          "translated": 111,
+          "populatedBase": 111,
+          "missing": 0
+        }
+      },
+      "settlements": 100,
+      "settlementsWithTamilName": 100,
+      "sources": {
+        "official_state": 112,
+        "official_district": 113,
+        "osm_node": 66,
+        "official_taluk": 119,
+        "osm_area": 4,
+        "reviewed_spellings": 30
+      },
+      "sourceKindCounts": {
+        "verified_name": 414,
+        "reviewed_transliteration": 30
+      },
+      "primaryNameKindCounts": {
+        "verified_name": 81,
+        "reviewed_transliteration": 30
+      },
+      "transliterationReviewSha256": "32475ac74d81f3c36c186194419d07a99754730974d276b3630c981ed91fc83d",
+      "allPopulatedFieldsCoveredInTamil": true,
+      "entry": {
+        "packId": "PY",
+        "language": "ta",
+        "version": 1,
+        "basePackVersion": 5,
+        "basePackSha256": "c23e6c8f40378cce85b5fad98c5f93737abf00b25000d1c89920006ab3e73757",
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v1/PY-ta-base-v5-names-v1.db.gz",
+        "sha256": "38fe9961eb42828843feee0381d79246953f94ce7d8309317fc9cea2c08f6532",
+        "compressedBytes": 9365,
+        "uncompressedBytes": 61440
+      }
+    }
+  },
+  "published": false,
+  "reviewOnly": true,
+  "candidateManifestSha256": "e172ad4d25b9545db41d8a11582e6095ab13c093554789c5019d0e07f1b8c1b2",
+  "independentCoverageAndPreservationCheck": {
+    "TN": {
+      "requiredPopulatedDisplayFields": 90323,
+      "actualLocalizedFields": 90323,
+      "missingFields": 0,
+      "unexpectedFields": 0,
+      "LatinOrInvalidNFCFields": 0,
+      "previousSourceBackedRowsPreserved": 73108,
+      "baseArchiveSha256Unchanged": true,
+      "integrityCheck": "ok"
+    },
+    "PY": {
+      "requiredPopulatedDisplayFields": 444,
+      "actualLocalizedFields": 444,
+      "missingFields": 0,
+      "unexpectedFields": 0,
+      "LatinOrInvalidNFCFields": 0,
+      "previousSourceBackedRowsPreserved": 414,
+      "baseArchiveSha256Unchanged": true,
+      "integrityCheck": "ok"
+    }
+  },
+  "hostTestsPassed": 24,
+  "archiveVerifyPassed": true,
+  "androidDeviceTested": false,
+  "releasePublished": false
+}

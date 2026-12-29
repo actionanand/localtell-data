@@ -90,7 +90,7 @@ CREATE TABLE localized_place_name (
     place_id INTEGER NOT NULL,
     field TEXT NOT NULL CHECK(field IN ('name','sub_district','district','state')),
     name TEXT NOT NULL,
-    source_kind TEXT NOT NULL CHECK(source_kind IN ('verified_name','reviewed_transliteration')),
+    source_kind TEXT NOT NULL CHECK(source_kind IN ('verified_name','reviewed_transliteration','generated_transliteration')),
     PRIMARY KEY(place_id, field)
 );
 ```
@@ -98,9 +98,19 @@ CREATE TABLE localized_place_name (
 Required `pack_meta` values (string representations where applicable):
 `schema_version=1`, `country_code`, `pack_id`, `language`, `version`,
 `base_pack_version`, `base_pack_sha256`. Sidecars must match the exact
-base archive and the base's stable `place.id` values. Store only reviewed,
-nonblank, NFC-normalized display names; missing rows fall back to the existing
-base name. Preserve IDs, all geometry, coordinates and administrative
+base archive and the base's stable `place.id` values. Store nonblank NFC-normalized display names with honest provenance:
+`verified_name` is source-backed, `reviewed_transliteration` is an explicitly
+reviewed rendering (not necessarily official), and `generated_transliteration`
+is a deterministic phonetic rendering or unconfirmed spelling hint. The third
+value was added before any localized assets were published; the table shape and
+schema version remain unchanged. The Android reader must accept all three
+values before these assets are advertised.
+
+Missing rows remain valid for other catalogs and older clients use existing
+base names. The full Tamil Nadu/Puducherry pilot requires a Tamil-script row
+for every nonblank base display field, so it never falls back to a populated
+English/base label when the exact compatible Tamil sidecar is active.
+An empty base field stays empty, rather than inventing a locality. Preserve IDs, all geometry, coordinates and administrative
 assignments. Do not translate official identifiers or overwrite canonical
 names. Keep source-name evidence and attribution with future releases.
 Before publication, validate each SQLite asset against the base archive
@@ -131,7 +141,9 @@ file only after successful activation. If a base update invalidates a sidecar,
 do not apply stale names; preserve the old working combination until update
 or use the verified new base with default names after explicit appropriate
 action. Missing names use existing default names, which are not guaranteed
-to be English-only. Do not fabricate names.
+to be English-only (the TN/PY Tamil pilot has complete display-field coverage).
+An explicitly generated Tamil transcription is not a new place or a verified
+official spelling. Do not fabricate identities or administrative membership.
 
 Downloaded tab comes from actual installed data, not remote availability.
 Show only installed countries/zones/packs with active language, versions and

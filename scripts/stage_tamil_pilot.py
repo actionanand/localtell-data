@@ -13,6 +13,7 @@ import tempfile
 import unicodedata
 
 from validate_runtime_catalog import validate_localized_names_manifest
+from tamil_transliteration import TamilTransliterator
 
 MANIFEST_SHA = "e2e3d266f61b92b6d4e846d6b6a4ab93de9cbde1bd94d57537ef114fde9951ae"
 PACKS = ("TN", "PY")
@@ -51,7 +52,7 @@ CREATE TABLE localized_place_name (
     place_id INTEGER NOT NULL,
     field TEXT NOT NULL CHECK(field IN ('name','sub_district','district','state')),
     name TEXT NOT NULL,
-    source_kind TEXT NOT NULL CHECK(source_kind IN ('verified_name','reviewed_transliteration')),
+    source_kind TEXT NOT NULL CHECK(source_kind IN ('verified_name','reviewed_transliteration','generated_transliteration')),
     PRIMARY KEY(place_id, field)
 );
 """
@@ -96,7 +97,7 @@ def tamil_name(value):
         return None
     if not re.fullmatch(r"[\u0b80-\u0bff 0-9().,\-–/&]+", value):
         return None
-    if not ("\u0b85" <= value[0] <= "\u0bb9" or value[0].isdigit()):
+    if not ("\u0b85" <= value[0] <= "\u0bb9" or value[0] == "ஃ" or value[0].isdigit()):
         return None
     return value
 
@@ -272,6 +273,44 @@ def prepare_rows(code, rows, rings, pack_evidence, admin_evidence=()):
     return inventory, sources
 
 
+def complete_rows(code, rows, rings, pack_evidence, admin_evidence=()):
+    """Source-backed rows always win; every populated base field must have Tamil."""
+    verified, sources = prepare_rows(code, rows, rings, pack_evidence, admin_evidence)
+    names = {(i, field): (name, kind) for i, field, name, kind in verified}
+    renderer = TamilTransliterator((rows[i]["district"], rows[i][field], name)
+                                  for i, field, name, _ in verified)
+    required = {(i, field) for i, row in rows.items() for field in FIELDS
+                if isinstance(row[field], str) and row[field].strip()}
+    for i, field in sorted(required - names.keys()):
+        base = rows[i][field]
+        try:
+            name, method = renderer.render(base, rows[i]["district"])
+            require(tamil_name(name) == name and not re.search(r"(?<![\u0b95-\u0bb9])[\u0bbe-\u0bcc\u0bcd]", name),
+                    f"Not a valid Tamil-only display label: {name!r}")
+        except ValueError as exc:
+            raise ValueError(f"{code}/{i}/{field}: {base!r}: {exc}") from exc
+        kind = ("reviewed_transliteration" if method == "reviewed_spellings"
+                else "generated_transliteration")
+        names[i, field] = (name, kind)
+        sources[i, field] = method
+    require(set(names) == required, f"{code}: populated-field coverage differs")
+    require(all(names[i, f] == (n, k) for i, f, n, k in verified),
+            f"{code}: source-backed name changed")
+    return [(i, f, n, k) for (i, f), (n, k) in sorted(names.items())], sources
+
+
+def write_transliteration_review(path, code, rows, expected, sources):
+    """Export every fallback with base identity and honest provenance for review."""
+    import csv
+    with path.open("x", encoding="utf-8", newline="") as dest:
+        writer = csv.writer(dest, delimiter="\t", lineterminator="\n")
+        writer.writerow(("packId", "placeId", "field", "base", "tamil", "district", "sub_district", "source_kind", "method"))
+        for i, field, name, kind in expected:
+            if kind != "verified_name":
+                writer.writerow((code, i, field, rows[i][field], name, rows[i]["district"],
+                                 rows[i]["sub_district"], kind, sources[i, field]))
+
+
 def validate_sidecar(path, entry, expected, base_ids):
     with closing(readonly(path)) as conn:
         require([tuple(r) for r in conn.execute("PRAGMA integrity_check")] == [("ok",)], "Sidecar integrity failed")
@@ -290,7 +329,7 @@ def validate_sidecar(path, entry, expected, base_ids):
         require(dict(conn.execute("SELECT key,value FROM pack_meta")) == meta_for(entry), "Sidecar metadata mismatch")
         actual = [tuple(r) for r in conn.execute("SELECT place_id,field,name,source_kind FROM localized_place_name ORDER BY place_id,field")]
         require(actual == expected and bool(actual), "Sidecar differs from reviewed name inventory")
-        require(all(i in base_ids and f in FIELDS and tamil_name(n) == n and s == "verified_name"
+        require(all(i in base_ids and f in FIELDS and tamil_name(n) == n and s in ("verified_name", "reviewed_transliteration", "generated_transliteration")
                     for i, f, n, s in actual), "Invalid sidecar identity or text")
 
 
@@ -320,12 +359,12 @@ def build(base_dir, evidence_path, output, existing_manifest=None, admin_path=AD
     output.mkdir(parents=True, exist_ok=False)
     manifest = {"schemaVersion": 1, "countryCode": "IN", "packs": []}
     report = {"baseManifestSha256": MANIFEST_SHA, "evidenceSha256": sha256(evidence_path),
-              "adminEvidenceSha256": ADMIN_SHA, "releaseTag": RELEASE, "packs": {}, "published": False, "reviewOnly": True}
+              "adminEvidenceSha256": ADMIN_SHA, "transliterationRulesSha256": sha256(Path(__file__).with_name("tamil_transliteration.py")), "releaseTag": RELEASE, "packs": {}, "published": False, "reviewOnly": True}
     for code in PACKS:
         base_entry = entries[code]
         with open_base(base_dir, base_entry) as conn:
             rows, rings = rows_and_rings(conn)
-            expected, sources = prepare_rows(code, rows, rings, evidence["packs"][code], admin["packs"][code])
+            expected, sources = complete_rows(code, rows, rings, evidence["packs"][code], admin["packs"][code])
             name = f"{code}-ta-base-v{base_entry['version']}-names-v1.db.gz"
             entry = {"packId": code, "language": "ta", "version": 1,
                      "basePackVersion": base_entry["version"], "basePackSha256": base_entry["sha256"],
@@ -347,17 +386,26 @@ def build(base_dir, evidence_path, output, existing_manifest=None, admin_path=AD
                 validate_sidecar(roundtrip, entry, expected, rows)
             manifest["packs"].append(entry)
             counts = Counter(f for _, f, _, _ in expected)
+            kind_counts = Counter(k for _, _, _, k in expected)
+            primary_kinds = Counter(k for _, f, _, k in expected if f == "name")
+            translit_file = output / f"{code}-transliteration-review.tsv"
+            write_transliteration_review(translit_file, code, rows, expected, sources)
             coverage = {field: {"translated": counts[field],
-                                "populatedBase": sum(bool(r[field]) for r in rows.values()),
-                                "missing": sum(bool(r[field]) for r in rows.values()) - counts[field]}
+                                "populatedBase": sum(isinstance(r[field], str) and bool(r[field].strip()) for r in rows.values()),
+                                "missing": sum(isinstance(r[field], str) and bool(r[field].strip()) for r in rows.values()) - counts[field]}
                         for field in FIELDS}
-            # Print precise per-field and settlement coverage; no claims of full Tamil coverage.
+            # Full display coverage is not the same as full officially verified name coverage.
             settlements = {i for i,r in rows.items() if r["place_type"] != "administrative_boundary"}
             names = {i for i, f, _, _ in expected if f == "name"}
             report["packs"][code] = {"baseRecords": len(rows), "baseGeometryRows": sum(map(len,rings.values())),
                     "sidecarRows": len(expected), "fieldCoverage": coverage,
                     "settlements": len(settlements), "settlementsWithTamilName": len(settlements & names),
-                    "sources": dict(Counter(sources.values())), "entry": entry}
+                    "sources": dict(Counter(sources.values())),
+                    "sourceKindCounts": dict(kind_counts),
+                    "primaryNameKindCounts": dict(primary_kinds),
+                    "transliterationReviewSha256": sha256(translit_file),
+                    "allPopulatedFieldsCoveredInTamil": all(x["missing"] == 0 for x in coverage.values()),
+                    "entry": entry}
             print(code, json.dumps(report["packs"][code], ensure_ascii=False))
     require(validate_localized_names_manifest(manifest, "IN", base) == len(PACKS), "Invalid candidate manifest")
     write_json(output / "IN.json", manifest)
@@ -380,7 +428,7 @@ def verify(base_dir, evidence_path, admin_path, candidate):
                 "Unexpected pilot version or URL")
         with open_base(base_dir, bases[code]) as conn, tempfile.TemporaryDirectory() as tmp:
             rows, rings = rows_and_rings(conn)
-            expected, _ = prepare_rows(code, rows, rings, evidence["packs"][code], admin["packs"][code])
+            expected, _ = complete_rows(code, rows, rings, evidence["packs"][code], admin["packs"][code])
             db = Path(tmp) / "names.db"
             verify_archive(candidate / filename, entry["sha256"], entry["compressedBytes"], entry["uncompressedBytes"], db)
             validate_sidecar(db, entry, expected, rows)

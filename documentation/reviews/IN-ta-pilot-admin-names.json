@@ -1,0 +1,2620 @@
+{
+  "sourceURLs": {
+    "TN": [
+      "https://www.tnpsc.gov.in/english/districts.html",
+      "https://www.tnpsc.gov.in/Tamil/districts.html"
+    ],
+    "PY": [
+      "https://puducherry-dt.gov.in/ta/முன்மொழியப்பட்ட-glr-மதிப்ப/",
+      "https://karaikal.gov.in/ta/வருவாய்-நிர்வாகம்/"
+    ]
+  },
+  "tnpscHtmlSha256": {
+    "en": "c502c2b8efae05d6010eb02bbe1fad5b02c7732344b21d74ec3f799c22f926a5",
+    "ta": "97e53d0055cbdff879b9a21cbe9a0ca9afea0b4c38f09d235f328d4a0e80546c"
+  },
+  "packs": {
+    "TN": [
+      {
+        "district": "Ariyalur",
+        "base": "Andimadam",
+        "sourceName": "Andimadam",
+        "sourceDistrict": "Ariyalur",
+        "sourceCentreCode": 30,
+        "sourceTamil": "ஆண்டிமடம்",
+        "tamil": "ஆண்டிமடம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ariyalur",
+        "base": "Ariyalur",
+        "sourceName": "Ariyalur",
+        "sourceDistrict": "Ariyalur",
+        "sourceCentreCode": 30,
+        "sourceTamil": "அரியலூர்",
+        "tamil": "அரியலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ariyalur",
+        "base": "Sendurai",
+        "sourceName": "Sendurai",
+        "sourceDistrict": "Ariyalur",
+        "sourceCentreCode": 30,
+        "sourceTamil": "செந்துறை",
+        "tamil": "செந்துறை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ariyalur",
+        "base": "Udayarpalayam",
+        "sourceName": "Udaiyarpalayam",
+        "sourceDistrict": "Ariyalur",
+        "sourceCentreCode": 30,
+        "sourceTamil": "உடையார்பாளையம்",
+        "tamil": "உடையார்பாளையம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Chengalpattu",
+        "base": "Chengalpattu",
+        "sourceName": "Chengalpattu",
+        "sourceDistrict": "Chengalpattu",
+        "sourceCentreCode": 33,
+        "sourceTamil": "செங்கல்பட்டு",
+        "tamil": "செங்கல்பட்டு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Chengalpattu",
+        "base": "Cheyyur",
+        "sourceName": "Cheyyur",
+        "sourceDistrict": "Chengalpattu",
+        "sourceCentreCode": 33,
+        "sourceTamil": "செய்யூர்",
+        "tamil": "செய்யூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Chengalpattu",
+        "base": "Maduranthakam",
+        "sourceName": "Maduranthakam",
+        "sourceDistrict": "Chengalpattu",
+        "sourceCentreCode": 33,
+        "sourceTamil": "மதுராந்தகம்",
+        "tamil": "மதுராந்தகம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Chengalpattu",
+        "base": "Pallavaram",
+        "sourceName": "Pallavaram",
+        "sourceDistrict": "Chengalpattu",
+        "sourceCentreCode": 33,
+        "sourceTamil": "பல்லாவரம்",
+        "tamil": "பல்லாவரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Chengalpattu",
+        "base": "Tambaram",
+        "sourceName": "Tambaram",
+        "sourceDistrict": "Chengalpattu",
+        "sourceCentreCode": 33,
+        "sourceTamil": "தாம்பரம்",
+        "tamil": "தாம்பரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Chengalpattu",
+        "base": "Tirukalukundram",
+        "sourceName": "Thirukalukundram",
+        "sourceDistrict": "Chengalpattu",
+        "sourceCentreCode": 33,
+        "sourceTamil": "திருக்கழுகுன்றம்",
+        "tamil": "திருக்கழுகுன்றம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Chengalpattu",
+        "base": "Tiruporur",
+        "sourceName": "Tiruporur",
+        "sourceDistrict": "Chengalpattu",
+        "sourceCentreCode": 33,
+        "sourceTamil": "திருப்போரூர்",
+        "tamil": "திருப்போரூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Chennai",
+        "base": "Alandur",
+        "sourceName": "Alandur",
+        "sourceDistrict": "Chennai",
+        "sourceCentreCode": 1,
+        "sourceTamil": "ஆலந்தூர்",
+        "tamil": "ஆலந்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Chennai",
+        "base": "Sholinganallur",
+        "sourceName": "Sholinganallur",
+        "sourceDistrict": "Chennai",
+        "sourceCentreCode": 1,
+        "sourceTamil": "சோழிங்கநல்லூர்",
+        "tamil": "சோழிங்கநல்லூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Coimbatore",
+        "base": "Coimbatore North",
+        "sourceName": "Coimbatore(North)",
+        "sourceDistrict": "Coimbatore",
+        "sourceCentreCode": 2,
+        "sourceTamil": "கோயம்புத்தூர் (வடக்கு)",
+        "tamil": "கோயம்புத்தூர் (வடக்கு)",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Coimbatore",
+        "base": "Coimbatore South",
+        "sourceName": "Coimbatore(South)",
+        "sourceDistrict": "Coimbatore",
+        "sourceCentreCode": 2,
+        "sourceTamil": "கோயம்புத்தூர்(தெற்கு)",
+        "tamil": "கோயம்புத்தூர்(தெற்கு)",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Coimbatore",
+        "base": "Mettupalayam",
+        "sourceName": "Mettupalayam",
+        "sourceDistrict": "Coimbatore",
+        "sourceCentreCode": 2,
+        "sourceTamil": "மேட்டுப்பாளையம்",
+        "tamil": "மேட்டுப்பாளையம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Coimbatore",
+        "base": "Pollachi",
+        "sourceName": "Pollachi",
+        "sourceDistrict": "Coimbatore",
+        "sourceCentreCode": 2,
+        "sourceTamil": "பொள்ளாச்சி",
+        "tamil": "பொள்ளாச்சி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Coimbatore",
+        "base": "Sulur",
+        "sourceName": "Sulur",
+        "sourceDistrict": "Coimbatore",
+        "sourceCentreCode": 2,
+        "sourceTamil": "சூலூர்",
+        "tamil": "சூலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Coimbatore",
+        "base": "Valparai",
+        "sourceName": "Valparai",
+        "sourceDistrict": "Coimbatore",
+        "sourceCentreCode": 2,
+        "sourceTamil": "வால்பாறை",
+        "tamil": "வால்பாறை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Bhuvanagiri",
+        "sourceName": "Bhuvanagiri",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "புவனகிரி",
+        "tamil": "புவனகிரி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Chidambaram",
+        "sourceName": "Chidambaram",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "சிதம்பரம்",
+        "tamil": "சிதம்பரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Cuddalore",
+        "sourceName": "Cuddalore",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "கடலூர்",
+        "tamil": "கடலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Kattumannarkoil",
+        "sourceName": "Kattumannarkoil",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "காட்டுமன்னார்கோயில்",
+        "tamil": "காட்டுமன்னார்கோயில்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Kurinjipadi",
+        "sourceName": "Kurinjipadi",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "குறிஞ்சிப்பாடி",
+        "tamil": "குறிஞ்சிப்பாடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Panruti",
+        "sourceName": "Panruti",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "பண்ருட்டி",
+        "tamil": "பண்ருட்டி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Srimushnam",
+        "sourceName": "Srimushnam",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "ஸ்ரீமுஷ்ணம்",
+        "tamil": "ஸ்ரீமுஷ்ணம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Tittakudi",
+        "sourceName": "Thittakudi",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "திட்டக்குடி",
+        "tamil": "திட்டக்குடி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Veppur",
+        "sourceName": "Veppur",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "வேப்பூர்",
+        "tamil": "வேப்பூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Cuddalore",
+        "base": "Virudhachalam",
+        "sourceName": "Virudhachalam",
+        "sourceDistrict": "Cuddalore",
+        "sourceCentreCode": 3,
+        "sourceTamil": "விருத்தாச்சலம்",
+        "tamil": "விருத்தாச்சலம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dharmapuri",
+        "base": "Dharmapuri",
+        "sourceName": "Dharmapuri",
+        "sourceDistrict": "Dharmapuri",
+        "sourceCentreCode": 4,
+        "sourceTamil": "தர்மபுரி",
+        "tamil": "தர்மபுரி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dharmapuri",
+        "base": "Harur",
+        "sourceName": "Harur",
+        "sourceDistrict": "Dharmapuri",
+        "sourceCentreCode": 4,
+        "sourceTamil": "அரூர்",
+        "tamil": "அரூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dharmapuri",
+        "base": "Karimangalam",
+        "sourceName": "Karimangalam",
+        "sourceDistrict": "Dharmapuri",
+        "sourceCentreCode": 4,
+        "sourceTamil": "காரிமங்கலம்",
+        "tamil": "காரிமங்கலம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dharmapuri",
+        "base": "Nallampalli",
+        "sourceName": "Nallampalli",
+        "sourceDistrict": "Dharmapuri",
+        "sourceCentreCode": 4,
+        "sourceTamil": "நல்லம்பள்ளி",
+        "tamil": "நல்லம்பள்ளி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dharmapuri",
+        "base": "Palakkodu",
+        "sourceName": "Palacode",
+        "sourceDistrict": "Dharmapuri",
+        "sourceCentreCode": 4,
+        "sourceTamil": "பாலக்கோடு",
+        "tamil": "பாலக்கோடு",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Dharmapuri",
+        "base": "Pappireddipatti",
+        "sourceName": "Pappireddipatti",
+        "sourceDistrict": "Dharmapuri",
+        "sourceCentreCode": 4,
+        "sourceTamil": "பாப்பிரெட்டிப்பட்டி",
+        "tamil": "பாப்பிரெட்டிப்பட்டி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dharmapuri",
+        "base": "Pennagaram",
+        "sourceName": "Pennagaram",
+        "sourceDistrict": "Dharmapuri",
+        "sourceCentreCode": 4,
+        "sourceTamil": "பென்னாகரம்",
+        "tamil": "பென்னாகரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dindigul",
+        "base": "Athoor",
+        "sourceName": "Atthur",
+        "sourceDistrict": "Dindigul",
+        "sourceCentreCode": 5,
+        "sourceTamil": "ஆத்தூர்",
+        "tamil": "ஆத்தூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Dindigul",
+        "base": "Kodaikanal",
+        "sourceName": "Kodaikanal",
+        "sourceDistrict": "Dindigul",
+        "sourceCentreCode": 5,
+        "sourceTamil": "கொடைக்கானல்",
+        "tamil": "கொடைக்கானல்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dindigul",
+        "base": "Natham",
+        "sourceName": "Natham",
+        "sourceDistrict": "Dindigul",
+        "sourceCentreCode": 5,
+        "sourceTamil": "நத்தம்",
+        "tamil": "நத்தம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dindigul",
+        "base": "Nilakkottai",
+        "sourceName": "Nilakottai",
+        "sourceDistrict": "Dindigul",
+        "sourceCentreCode": 5,
+        "sourceTamil": "நிலக்கோட்டை",
+        "tamil": "நிலக்கோட்டை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Dindigul",
+        "base": "Oddanchatram",
+        "sourceName": "Oddanchatram",
+        "sourceDistrict": "Dindigul",
+        "sourceCentreCode": 5,
+        "sourceTamil": "ஒட்டன்சத்திரம்",
+        "tamil": "ஒட்டன்சத்திரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dindigul",
+        "base": "Palani",
+        "sourceName": "Palani",
+        "sourceDistrict": "Dindigul",
+        "sourceCentreCode": 5,
+        "sourceTamil": "பழனி",
+        "tamil": "பழனி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Dindigul",
+        "base": "Vedasandur",
+        "sourceName": "Vedasandur",
+        "sourceDistrict": "Dindigul",
+        "sourceCentreCode": 5,
+        "sourceTamil": "வேடசந்தூர்",
+        "tamil": "வேடசந்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Erode",
+        "base": "Anthiyur",
+        "sourceName": "Anthiyur",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "அந்தியூர்",
+        "tamil": "அந்தியூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Erode",
+        "base": "Bhavani",
+        "sourceName": "Bhavani",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "பவானி",
+        "tamil": "பவானி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Erode",
+        "base": "Erode",
+        "sourceName": "Erode",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "ஈரோடு",
+        "tamil": "ஈரோடு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Erode",
+        "base": "Gobichettipalayam",
+        "sourceName": "Gobichettipalayam",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "கோபிசெட்டிப்பாளையம்",
+        "tamil": "கோபிசெட்டிப்பாளையம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Erode",
+        "base": "Kodumudi",
+        "sourceName": "Kodumudi",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "கொடுமுடி",
+        "tamil": "கொடுமுடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Erode",
+        "base": "Modakkurichi",
+        "sourceName": "Modakurichi",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "மொடக்குறிச்சி",
+        "tamil": "மொடக்குறிச்சி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Erode",
+        "base": "Nambiyur",
+        "sourceName": "Nambiyur",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "நம்பியூர்",
+        "tamil": "நம்பியூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Erode",
+        "base": "Perundurai",
+        "sourceName": "Perundurai",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "பெருந்துறை",
+        "tamil": "பெருந்துறை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Erode",
+        "base": "Sathyamangalam",
+        "sourceName": "Sathiyamangalam",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "சத்தியமங்கலம்",
+        "tamil": "சத்தியமங்கலம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Erode",
+        "base": "Thalavadi",
+        "sourceName": "Thalavadi",
+        "sourceDistrict": "Erode",
+        "sourceCentreCode": 6,
+        "sourceTamil": "தாளவாடி",
+        "tamil": "தாளவாடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Kallakurichi",
+        "base": "Kallakkurichi",
+        "sourceName": "Kallakurichi",
+        "sourceDistrict": "Kallakurichi",
+        "sourceCentreCode": 34,
+        "sourceTamil": "கள்ளக்குறிச்சி",
+        "tamil": "கள்ளக்குறிச்சி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Kallakurichi",
+        "base": "Sankarapuram",
+        "sourceName": "Sankarapuram",
+        "sourceDistrict": "Kallakurichi",
+        "sourceCentreCode": 34,
+        "sourceTamil": "சங்கராபுரம்",
+        "tamil": "சங்கராபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Kallakurichi",
+        "base": "Tirukkoyilur",
+        "sourceName": "Tirukoilur",
+        "sourceDistrict": "Kallakurichi",
+        "sourceCentreCode": 34,
+        "sourceTamil": "திருக்கோயிலூர்",
+        "tamil": "திருக்கோயிலூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Kallakurichi",
+        "base": "Ulundurpettai",
+        "sourceName": "Ulundurpet",
+        "sourceDistrict": "Kallakurichi",
+        "sourceCentreCode": 34,
+        "sourceTamil": "உளுந்தூர்பேட்டை",
+        "tamil": "உளுந்தூர்பேட்டை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Kanchipuram",
+        "base": "Kancheepuram",
+        "sourceName": "Kancheepuram",
+        "sourceDistrict": "Kancheepuram",
+        "sourceCentreCode": 7,
+        "sourceTamil": "காஞ்சிபுரம்",
+        "tamil": "காஞ்சிபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Kanchipuram",
+        "base": "Sriperumbudur",
+        "sourceName": "Sriperumbudur",
+        "sourceDistrict": "Kancheepuram",
+        "sourceCentreCode": 7,
+        "sourceTamil": "ஸ்ரீபெரும்புதூர்",
+        "tamil": "ஸ்ரீபெரும்புதூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Kanchipuram",
+        "base": "Uthiramerur",
+        "sourceName": "Uthiramerur",
+        "sourceDistrict": "Kancheepuram",
+        "sourceCentreCode": 7,
+        "sourceTamil": "உத்திரமேரூர்",
+        "tamil": "உத்திரமேரூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Kanchipuram",
+        "base": "Walajabad",
+        "sourceName": "Walajabad",
+        "sourceDistrict": "Kancheepuram",
+        "sourceCentreCode": 7,
+        "sourceTamil": "வாலாஜாபாத்",
+        "tamil": "வாலாஜாபாத்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Kanniyakumari",
+        "base": "Agastheeswaram",
+        "sourceName": "Agasteeswaram",
+        "sourceDistrict": "Kanniyakumari",
+        "sourceCentreCode": 8,
+        "sourceTamil": "அகஸ்தீஸ்வரம்",
+        "tamil": "அகஸ்தீஸ்வரம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Kanniyakumari",
+        "base": "Kalkulam",
+        "sourceName": "Kalkulam",
+        "sourceDistrict": "Kanniyakumari",
+        "sourceCentreCode": 8,
+        "sourceTamil": "கல்குளம்",
+        "tamil": "கல்குளம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Kanniyakumari",
+        "base": "Thovalai",
+        "sourceName": "Thovalai",
+        "sourceDistrict": "Kanniyakumari",
+        "sourceCentreCode": 8,
+        "sourceTamil": "தோவாளை",
+        "tamil": "தோவாளை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Kanniyakumari",
+        "base": "Vilavancode",
+        "sourceName": "Vilavankodu",
+        "sourceDistrict": "Kanniyakumari",
+        "sourceCentreCode": 8,
+        "sourceTamil": "விளவங்கோடு",
+        "tamil": "விளவங்கோடு",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Karur",
+        "base": "Aravakurichi",
+        "sourceName": "Aravakurichi",
+        "sourceDistrict": "Karur",
+        "sourceCentreCode": 9,
+        "sourceTamil": "அரவக்குறிச்சி",
+        "tamil": "அரவக்குறிச்சி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Karur",
+        "base": "Kadavur",
+        "sourceName": "Kadavur",
+        "sourceDistrict": "Karur",
+        "sourceCentreCode": 9,
+        "sourceTamil": "கடவூர்",
+        "tamil": "கடவூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Karur",
+        "base": "Karur",
+        "sourceName": "Karur",
+        "sourceDistrict": "Karur",
+        "sourceCentreCode": 9,
+        "sourceTamil": "கரூர்",
+        "tamil": "கரூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Karur",
+        "base": "Krishnarayapuram",
+        "sourceName": "Krishnarayapuram",
+        "sourceDistrict": "Karur",
+        "sourceCentreCode": 9,
+        "sourceTamil": "கிருஷ்ணராயபுரம்",
+        "tamil": "கிருஷ்ணராயபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Karur",
+        "base": "Kulithalai",
+        "sourceName": "Kulithalai",
+        "sourceDistrict": "Karur",
+        "sourceCentreCode": 9,
+        "sourceTamil": "குளித்தலை",
+        "tamil": "குளித்தலை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Krishnagiri",
+        "base": "Anchetty",
+        "sourceName": "Anjetty",
+        "sourceDistrict": "Krishnagiri",
+        "sourceCentreCode": 31,
+        "sourceTamil": "அஞ்செட்டி",
+        "tamil": "அஞ்செட்டி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Krishnagiri",
+        "base": "Bargur",
+        "sourceName": "Bargur",
+        "sourceDistrict": "Krishnagiri",
+        "sourceCentreCode": 31,
+        "sourceTamil": "பர்கூர்",
+        "tamil": "பர்கூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Krishnagiri",
+        "base": "Denkanikottai",
+        "sourceName": "Thenkanikottai",
+        "sourceDistrict": "Krishnagiri",
+        "sourceCentreCode": 31,
+        "sourceTamil": "தேன்கனிக்கோட்டை",
+        "tamil": "தேன்கனிக்கோட்டை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Krishnagiri",
+        "base": "Hosur",
+        "sourceName": "Hosur",
+        "sourceDistrict": "Krishnagiri",
+        "sourceCentreCode": 31,
+        "sourceTamil": "ஓசூர்",
+        "tamil": "ஓசூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Krishnagiri",
+        "base": "Krishnagiri",
+        "sourceName": "Krishnagiri",
+        "sourceDistrict": "Krishnagiri",
+        "sourceCentreCode": 31,
+        "sourceTamil": "கிருஷ்ணகிரி",
+        "tamil": "கிருஷ்ணகிரி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Krishnagiri",
+        "base": "Pochampalli",
+        "sourceName": "Pochampalli",
+        "sourceDistrict": "Krishnagiri",
+        "sourceCentreCode": 31,
+        "sourceTamil": "போச்சம்பள்ளி",
+        "tamil": "போச்சம்பள்ளி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Krishnagiri",
+        "base": "Shoolagiri",
+        "sourceName": "Sulagiri",
+        "sourceDistrict": "Krishnagiri",
+        "sourceCentreCode": 31,
+        "sourceTamil": "சூளகிரி",
+        "tamil": "சூளகிரி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Krishnagiri",
+        "base": "Uthangarai",
+        "sourceName": "Uthangarai",
+        "sourceDistrict": "Krishnagiri",
+        "sourceCentreCode": 31,
+        "sourceTamil": "ஊத்தங்கரை",
+        "tamil": "ஊத்தங்கரை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Madurai",
+        "base": "Madurai North",
+        "sourceName": "Madurai (North)",
+        "sourceDistrict": "Madurai",
+        "sourceCentreCode": 10,
+        "sourceTamil": "மதுரை (வடக்கு)",
+        "tamil": "மதுரை (வடக்கு)",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Madurai",
+        "base": "Madurai South",
+        "sourceName": "Madurai (South)",
+        "sourceDistrict": "Madurai",
+        "sourceCentreCode": 10,
+        "sourceTamil": "மதுரை (தெற்கு)",
+        "tamil": "மதுரை (தெற்கு)",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Madurai",
+        "base": "Melur",
+        "sourceName": "Melur",
+        "sourceDistrict": "Madurai",
+        "sourceCentreCode": 10,
+        "sourceTamil": "மேலூர்",
+        "tamil": "மேலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Madurai",
+        "base": "Peraiyur",
+        "sourceName": "Peraiyur",
+        "sourceDistrict": "Madurai",
+        "sourceCentreCode": 10,
+        "sourceTamil": "பேரையூர்",
+        "tamil": "பேரையூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Madurai",
+        "base": "Thirumangalam",
+        "sourceName": "Thirumangalam",
+        "sourceDistrict": "Madurai",
+        "sourceCentreCode": 10,
+        "sourceTamil": "திருமங்கலம்",
+        "tamil": "திருமங்கலம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Madurai",
+        "base": "Usilampatti",
+        "sourceName": "Usilampatti",
+        "sourceDistrict": "Madurai",
+        "sourceCentreCode": 10,
+        "sourceTamil": "உசிலம்பட்டி",
+        "tamil": "உசிலம்பட்டி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Madurai",
+        "base": "Vadipatti",
+        "sourceName": "Vadipatti",
+        "sourceDistrict": "Madurai",
+        "sourceCentreCode": 10,
+        "sourceTamil": "வாடிப்பட்டி",
+        "tamil": "வாடிப்பட்டி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Mayiladuthurai",
+        "base": "Kuthalam",
+        "sourceName": "Kuthalam",
+        "sourceDistrict": "Mayiladuthurai",
+        "sourceCentreCode": 38,
+        "sourceTamil": "குத்தாலம்",
+        "tamil": "குத்தாலம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Mayiladuthurai",
+        "base": "Mayiladuthurai",
+        "sourceName": "Mayiladuthurai",
+        "sourceDistrict": "Mayiladuthurai",
+        "sourceCentreCode": 38,
+        "sourceTamil": "மயிலாடுதுறை",
+        "tamil": "மயிலாடுதுறை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Mayiladuthurai",
+        "base": "Sirkali",
+        "sourceName": "Sirkali",
+        "sourceDistrict": "Mayiladuthurai",
+        "sourceCentreCode": 38,
+        "sourceTamil": "சீர்காழி",
+        "tamil": "சீர்காழி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Mayiladuthurai",
+        "base": "Tharangambadi",
+        "sourceName": "Tharangambadi",
+        "sourceDistrict": "Mayiladuthurai",
+        "sourceCentreCode": 38,
+        "sourceTamil": "தரங்கம்பாடி",
+        "tamil": "தரங்கம்பாடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nagapattinam",
+        "base": "Kilvelur",
+        "sourceName": "Kilvelur",
+        "sourceDistrict": "Nagapattinam",
+        "sourceCentreCode": 11,
+        "sourceTamil": "கீழ்வேளூர்",
+        "tamil": "கீழ்வேளூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nagapattinam",
+        "base": "Nagapattinam",
+        "sourceName": "Nagapattinam",
+        "sourceDistrict": "Nagapattinam",
+        "sourceCentreCode": 11,
+        "sourceTamil": "நாகப்பட்டினம்",
+        "tamil": "நாகப்பட்டினம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nagapattinam",
+        "base": "Thirukkuvalai",
+        "sourceName": "Thirukkuvalai",
+        "sourceDistrict": "Nagapattinam",
+        "sourceCentreCode": 11,
+        "sourceTamil": "திருக்குவளை",
+        "tamil": "திருக்குவளை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nagapattinam",
+        "base": "Vedaranyam",
+        "sourceName": "Vedaranyam",
+        "sourceDistrict": "Nagapattinam",
+        "sourceCentreCode": 11,
+        "sourceTamil": "வேதாரண்யம்",
+        "tamil": "வேதாரண்யம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Namakkal",
+        "base": "KOLLI HILLS",
+        "sourceName": "Kholli Hills",
+        "sourceDistrict": "Namakkal",
+        "sourceCentreCode": 12,
+        "sourceTamil": "கொல்லிமலை",
+        "tamil": "கொல்லிமலை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Namakkal",
+        "base": "Kumarapalayam",
+        "sourceName": "Kumarapalayam",
+        "sourceDistrict": "Namakkal",
+        "sourceCentreCode": 12,
+        "sourceTamil": "குமாரபாளையம்",
+        "tamil": "குமாரபாளையம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Namakkal",
+        "base": "Mohanur",
+        "sourceName": "Mohanoor",
+        "sourceDistrict": "Namakkal",
+        "sourceCentreCode": 12,
+        "sourceTamil": "மோகனூர்",
+        "tamil": "மோகனூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Namakkal",
+        "base": "Namakkal",
+        "sourceName": "Namakkal",
+        "sourceDistrict": "Namakkal",
+        "sourceCentreCode": 12,
+        "sourceTamil": "நாமக்கல்",
+        "tamil": "நாமக்கல்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Namakkal",
+        "base": "Paramathi-Velur",
+        "sourceName": "Paramathi Velur",
+        "sourceDistrict": "Namakkal",
+        "sourceCentreCode": 12,
+        "sourceTamil": "பரமத்திவேலூர்",
+        "tamil": "பரமத்திவேலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Namakkal",
+        "base": "Rasipuram",
+        "sourceName": "Rasipuram",
+        "sourceDistrict": "Namakkal",
+        "sourceCentreCode": 12,
+        "sourceTamil": "இராசிபுரம்",
+        "tamil": "இராசிபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Namakkal",
+        "base": "Sendamangalam",
+        "sourceName": "Senthamangalam",
+        "sourceDistrict": "Namakkal",
+        "sourceCentreCode": 12,
+        "sourceTamil": "சேந்தமங்கலம்",
+        "tamil": "சேந்தமங்கலம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Namakkal",
+        "base": "Tiruchengode",
+        "sourceName": "Tiruchengode",
+        "sourceDistrict": "Namakkal",
+        "sourceCentreCode": 12,
+        "sourceTamil": "திருச்செங்கோடு",
+        "tamil": "திருச்செங்கோடு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nilgiris",
+        "base": "Coonoor",
+        "sourceName": "Coonoor",
+        "sourceDistrict": "The Nilgiris (Udagamandalam)",
+        "sourceCentreCode": 13,
+        "sourceTamil": "குன்னூர்",
+        "tamil": "குன்னூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nilgiris",
+        "base": "Gudalur",
+        "sourceName": "Gudalur",
+        "sourceDistrict": "The Nilgiris (Udagamandalam)",
+        "sourceCentreCode": 13,
+        "sourceTamil": "கூடலூர்",
+        "tamil": "கூடலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nilgiris",
+        "base": "Kotagiri",
+        "sourceName": "Kothagiri",
+        "sourceDistrict": "The Nilgiris (Udagamandalam)",
+        "sourceCentreCode": 13,
+        "sourceTamil": "கோத்தகிரி",
+        "tamil": "கோத்தகிரி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Nilgiris",
+        "base": "Kundah",
+        "sourceName": "Kundah",
+        "sourceDistrict": "The Nilgiris (Udagamandalam)",
+        "sourceCentreCode": 13,
+        "sourceTamil": "குந்தா",
+        "tamil": "குந்தா",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nilgiris",
+        "base": "Pandalur",
+        "sourceName": "Pandalur",
+        "sourceDistrict": "The Nilgiris (Udagamandalam)",
+        "sourceCentreCode": 13,
+        "sourceTamil": "பந்தலூர்",
+        "tamil": "பந்தலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Nilgiris",
+        "base": "Udhagamandalam",
+        "sourceName": "Udagamandalam",
+        "sourceDistrict": "The Nilgiris (Udagamandalam)",
+        "sourceCentreCode": 13,
+        "sourceTamil": "உதகமண்டலம்",
+        "tamil": "உதகமண்டலம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Perambalur",
+        "base": "Alathur",
+        "sourceName": "Alathur",
+        "sourceDistrict": "Perambalur",
+        "sourceCentreCode": 14,
+        "sourceTamil": "ஆலத்தூர்",
+        "tamil": "ஆலத்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Perambalur",
+        "base": "Kunnam",
+        "sourceName": "Kunnam",
+        "sourceDistrict": "Perambalur",
+        "sourceCentreCode": 14,
+        "sourceTamil": "குன்னம்",
+        "tamil": "குன்னம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Perambalur",
+        "base": "Perambalur",
+        "sourceName": "Perambalur",
+        "sourceDistrict": "Perambalur",
+        "sourceCentreCode": 14,
+        "sourceTamil": "பெரம்பலூர்",
+        "tamil": "பெரம்பலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Perambalur",
+        "base": "Veppanthattai",
+        "sourceName": "Veppanthattai",
+        "sourceDistrict": "Perambalur",
+        "sourceCentreCode": 14,
+        "sourceTamil": "வேப்பந்தட்டை",
+        "tamil": "வேப்பந்தட்டை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Alangudi taluk",
+        "sourceName": "Alangudi",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "ஆலங்குடி",
+        "tamil": "ஆலங்குடி வட்டம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Aranthangi taluk",
+        "sourceName": "Aranthangi",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "அறந்தாங்கி",
+        "tamil": "அறந்தாங்கி வட்டம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Avudayarkoil taluk",
+        "sourceName": "Avudiyarkoil",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "ஆவுடையார்கோயில்",
+        "tamil": "ஆவுடையார்கோயில் வட்டம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Gandarvakkottai taluk",
+        "sourceName": "Gandarvakottai",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "கந்தர்வகோட்டை",
+        "tamil": "கந்தர்வகோட்டை வட்டம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Illuppur taluk",
+        "sourceName": "Iluppur",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "இலுப்பூர்",
+        "tamil": "இலுப்பூர் வட்டம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Karambakudi taluk",
+        "sourceName": "Karambakudi",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "கறம்பக்குடி",
+        "tamil": "கறம்பக்குடி வட்டம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Kulathur taluk",
+        "sourceName": "Kulathur",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "குளத்தூர்",
+        "tamil": "குளத்தூர் வட்டம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Manamelkudi taluk",
+        "sourceName": "Manamelkudi",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "மணமேல்குடி",
+        "tamil": "மணமேல்குடி வட்டம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Ponnamaravathi taluk",
+        "sourceName": "Ponnamaravathi",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "பொன்னமராவதி",
+        "tamil": "பொன்னமராவதி வட்டம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Pudukkottai taluk",
+        "sourceName": "Pudukottai",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "புதுக்கோட்டை",
+        "tamil": "புதுக்கோட்டை வட்டம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Thirumayam taluk",
+        "sourceName": "Thirumayam",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "திருமயம்",
+        "tamil": "திருமயம் வட்டம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Pudukkottai",
+        "base": "Viralimalai",
+        "sourceName": "Viralimalai",
+        "sourceDistrict": "Pudukottai",
+        "sourceCentreCode": 15,
+        "sourceTamil": "விராலிமலை",
+        "tamil": "விராலிமலை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ramanathapuram",
+        "base": "Kadaladi",
+        "sourceName": "Kadaladi",
+        "sourceDistrict": "Ramanathapuram",
+        "sourceCentreCode": 16,
+        "sourceTamil": "கடலாடி",
+        "tamil": "கடலாடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ramanathapuram",
+        "base": "Kamuthi",
+        "sourceName": "Kamuthi",
+        "sourceDistrict": "Ramanathapuram",
+        "sourceCentreCode": 16,
+        "sourceTamil": "கமுதி",
+        "tamil": "கமுதி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ramanathapuram",
+        "base": "Mudukulathur",
+        "sourceName": "Mudukulathur",
+        "sourceDistrict": "Ramanathapuram",
+        "sourceCentreCode": 16,
+        "sourceTamil": "முதுகுளத்தூர்",
+        "tamil": "முதுகுளத்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ramanathapuram",
+        "base": "Paramakudi",
+        "sourceName": "Paramakudi",
+        "sourceDistrict": "Ramanathapuram",
+        "sourceCentreCode": 16,
+        "sourceTamil": "பரமக்குடி",
+        "tamil": "பரமக்குடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ramanathapuram",
+        "base": "Ramanathapuram",
+        "sourceName": "Ramanathapuram",
+        "sourceDistrict": "Ramanathapuram",
+        "sourceCentreCode": 16,
+        "sourceTamil": "இராமநாதபுரம்",
+        "tamil": "இராமநாதபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ramanathapuram",
+        "base": "Rameswaram",
+        "sourceName": "Rameswaram",
+        "sourceDistrict": "Ramanathapuram",
+        "sourceCentreCode": 16,
+        "sourceTamil": "இராமேஸ்வரம்",
+        "tamil": "இராமேஸ்வரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ramanathapuram",
+        "base": "Tiruvadanai",
+        "sourceName": "Tiruvadanai",
+        "sourceDistrict": "Ramanathapuram",
+        "sourceCentreCode": 16,
+        "sourceTamil": "திருவாடானை",
+        "tamil": "திருவாடானை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ranipet",
+        "base": "Arakonam",
+        "sourceName": "Arakkonam",
+        "sourceDistrict": "Ranipet",
+        "sourceCentreCode": 35,
+        "sourceTamil": "அரக்கோணம்",
+        "tamil": "அரக்கோணம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Ranipet",
+        "base": "Arcot",
+        "sourceName": "Arcot",
+        "sourceDistrict": "Ranipet",
+        "sourceCentreCode": 35,
+        "sourceTamil": "ஆற்காடு",
+        "tamil": "ஆற்காடு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Ranipet",
+        "base": "Wallajah",
+        "sourceName": "Walajah",
+        "sourceDistrict": "Ranipet",
+        "sourceCentreCode": 35,
+        "sourceTamil": "வாலாஜா",
+        "tamil": "வாலாஜா",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Salem",
+        "base": "Attur",
+        "sourceName": "Attur",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "ஆத்தூர்",
+        "tamil": "ஆத்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Edappadi",
+        "sourceName": "Edapadi",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "எடப்பாடி",
+        "tamil": "எடப்பாடி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Salem",
+        "base": "Gangavalli",
+        "sourceName": "Gangavalli",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "கங்கவள்ளி",
+        "tamil": "கங்கவள்ளி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Mettur",
+        "sourceName": "Mettur",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "மேட்டூர்",
+        "tamil": "மேட்டூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Omalur",
+        "sourceName": "Omalur",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "ஒமலூர்",
+        "tamil": "ஒமலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Salem",
+        "sourceName": "Salem",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "சேலம்",
+        "tamil": "சேலம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Salem South",
+        "sourceName": "Salem South",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "சேலம் (தெற்கு)",
+        "tamil": "சேலம் (தெற்கு)",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Salem West",
+        "sourceName": "Salem West",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "சேலம் (மேற்கு)",
+        "tamil": "சேலம் (மேற்கு)",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Sankari",
+        "sourceName": "Sankari",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "சங்ககிரி",
+        "tamil": "சங்ககிரி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Vazhapadi",
+        "sourceName": "Vazhapadi",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "வாழப்பாடி",
+        "tamil": "வாழப்பாடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Salem",
+        "base": "Yercaud",
+        "sourceName": "Yercaud",
+        "sourceDistrict": "Salem",
+        "sourceCentreCode": 17,
+        "sourceTamil": "ஏற்காடு",
+        "tamil": "ஏற்காடு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Sivagangai",
+        "base": "Devakottai",
+        "sourceName": "Devakottai",
+        "sourceDistrict": "Sivagangai",
+        "sourceCentreCode": 18,
+        "sourceTamil": "தேவகோட்டை",
+        "tamil": "தேவகோட்டை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Sivagangai",
+        "base": "Ilayangudi",
+        "sourceName": "Ilayankudi",
+        "sourceDistrict": "Sivagangai",
+        "sourceCentreCode": 18,
+        "sourceTamil": "இளையான்குடி",
+        "tamil": "இளையான்குடி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Sivagangai",
+        "base": "Karaikkudi",
+        "sourceName": "Karaikudi",
+        "sourceDistrict": "Sivagangai",
+        "sourceCentreCode": 18,
+        "sourceTamil": "காரைக்குடி",
+        "tamil": "காரைக்குடி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Sivagangai",
+        "base": "Manamadurai",
+        "sourceName": "Manamadurai",
+        "sourceDistrict": "Sivagangai",
+        "sourceCentreCode": 18,
+        "sourceTamil": "மானாமதுரை",
+        "tamil": "மானாமதுரை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Sivagangai",
+        "base": "Sivaganga",
+        "sourceName": "Sivagangai",
+        "sourceDistrict": "Sivagangai",
+        "sourceCentreCode": 18,
+        "sourceTamil": "சிவகங்கை",
+        "tamil": "சிவகங்கை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Sivagangai",
+        "base": "Thiruppathur",
+        "sourceName": "Tirupathur",
+        "sourceDistrict": "Sivagangai",
+        "sourceCentreCode": 18,
+        "sourceTamil": "திருப்பத்தூர்",
+        "tamil": "திருப்பத்தூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tenkasi",
+        "base": "Alangulam",
+        "sourceName": "Alangulam",
+        "sourceDistrict": "Tenkasi",
+        "sourceCentreCode": 36,
+        "sourceTamil": "ஆலங்குளம்",
+        "tamil": "ஆலங்குளம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tenkasi",
+        "base": "Sankarankoil",
+        "sourceName": "Sankarankovil",
+        "sourceDistrict": "Tenkasi",
+        "sourceCentreCode": 36,
+        "sourceTamil": "சங்கரன்கோவில்",
+        "tamil": "சங்கரன்கோவில்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tenkasi",
+        "base": "Shenkottai",
+        "sourceName": "Shenkottai",
+        "sourceDistrict": "Tenkasi",
+        "sourceCentreCode": 36,
+        "sourceTamil": "செங்கோட்டை",
+        "tamil": "செங்கோட்டை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tenkasi",
+        "base": "Sivagiri",
+        "sourceName": "Sivagiri",
+        "sourceDistrict": "Tenkasi",
+        "sourceCentreCode": 36,
+        "sourceTamil": "சிவகிரி",
+        "tamil": "சிவகிரி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tenkasi",
+        "base": "Tenkasi",
+        "sourceName": "Tenkasi",
+        "sourceDistrict": "Tenkasi",
+        "sourceCentreCode": 36,
+        "sourceTamil": "தென்காசி",
+        "tamil": "தென்காசி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tenkasi",
+        "base": "Veerakeralamputhur",
+        "sourceName": "Veerakeralampudur",
+        "sourceDistrict": "Tenkasi",
+        "sourceCentreCode": 36,
+        "sourceTamil": "வீரகேரளம்புதூர்",
+        "tamil": "வீரகேரளம்புதூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Thanjavur",
+        "base": "Kumbakonam",
+        "sourceName": "Kumbakonam",
+        "sourceDistrict": "Thanjavur",
+        "sourceCentreCode": 19,
+        "sourceTamil": "கும்பகோணம்",
+        "tamil": "கும்பகோணம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thanjavur",
+        "base": "Orathanadu",
+        "sourceName": "Orathanadu",
+        "sourceDistrict": "Thanjavur",
+        "sourceCentreCode": 19,
+        "sourceTamil": "ஒரத்தநாடு",
+        "tamil": "ஒரத்தநாடு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thanjavur",
+        "base": "Papanasam",
+        "sourceName": "Papanasam",
+        "sourceDistrict": "Thanjavur",
+        "sourceCentreCode": 19,
+        "sourceTamil": "பாபநாசம்",
+        "tamil": "பாபநாசம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thanjavur",
+        "base": "Pattukkottai",
+        "sourceName": "Pattukottai",
+        "sourceDistrict": "Thanjavur",
+        "sourceCentreCode": 19,
+        "sourceTamil": "பட்டுக்கோட்டை",
+        "tamil": "பட்டுக்கோட்டை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Thanjavur",
+        "base": "Peravurani",
+        "sourceName": "Peravurani",
+        "sourceDistrict": "Thanjavur",
+        "sourceCentreCode": 19,
+        "sourceTamil": "பேராவூரணி",
+        "tamil": "பேராவூரணி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thanjavur",
+        "base": "Thanjavur",
+        "sourceName": "Thanjavur",
+        "sourceDistrict": "Thanjavur",
+        "sourceCentreCode": 19,
+        "sourceTamil": "தஞ்சாவூர்",
+        "tamil": "தஞ்சாவூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thanjavur",
+        "base": "Thiruvaiyaru",
+        "sourceName": "Thiruvaiyaru",
+        "sourceDistrict": "Thanjavur",
+        "sourceCentreCode": 19,
+        "sourceTamil": "திருவையாறு",
+        "tamil": "திருவையாறு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thanjavur",
+        "base": "Thiruvidaimarudur",
+        "sourceName": "Thiruvidaimaruthur",
+        "sourceDistrict": "Thanjavur",
+        "sourceCentreCode": 19,
+        "sourceTamil": "திருவிடைமருதூர்",
+        "tamil": "திருவிடைமருதூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Theni",
+        "base": "Andipatti",
+        "sourceName": "Aandipatti",
+        "sourceDistrict": "Theni",
+        "sourceCentreCode": 20,
+        "sourceTamil": "ஆண்டிபட்டி",
+        "tamil": "ஆண்டிபட்டி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Theni",
+        "base": "Bodinayakanur",
+        "sourceName": "Bodinayakanur",
+        "sourceDistrict": "Theni",
+        "sourceCentreCode": 20,
+        "sourceTamil": "போடிநாயக்கனூர்",
+        "tamil": "போடிநாயக்கனூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Theni",
+        "base": "Periyakulam",
+        "sourceName": "Periyakulam",
+        "sourceDistrict": "Theni",
+        "sourceCentreCode": 20,
+        "sourceTamil": "பெரியகுளம்",
+        "tamil": "பெரியகுளம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Theni",
+        "base": "Theni",
+        "sourceName": "Theni",
+        "sourceDistrict": "Theni",
+        "sourceCentreCode": 20,
+        "sourceTamil": "தேனி",
+        "tamil": "தேனி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Theni",
+        "base": "Uthamapalayam",
+        "sourceName": "Uthamapalayam",
+        "sourceDistrict": "Theni",
+        "sourceCentreCode": 20,
+        "sourceTamil": "உத்தமபாளையம்",
+        "tamil": "உத்தமபாளையம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvallur",
+        "base": "Gummidipoondi",
+        "sourceName": "Gummidipoondi",
+        "sourceDistrict": "Thiruvallur",
+        "sourceCentreCode": 21,
+        "sourceTamil": "கும்மிடிப்பூண்டி",
+        "tamil": "கும்மிடிப்பூண்டி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvallur",
+        "base": "Pallipattu",
+        "sourceName": "Pallipattu",
+        "sourceDistrict": "Thiruvallur",
+        "sourceCentreCode": 21,
+        "sourceTamil": "பள்ளிப்பட்டு",
+        "tamil": "பள்ளிப்பட்டு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvallur",
+        "base": "Ponneri",
+        "sourceName": "Ponneri",
+        "sourceDistrict": "Thiruvallur",
+        "sourceCentreCode": 21,
+        "sourceTamil": "பொன்னேரி",
+        "tamil": "பொன்னேரி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvallur",
+        "base": "Poonamallee",
+        "sourceName": "Poonamallee",
+        "sourceDistrict": "Thiruvallur",
+        "sourceCentreCode": 21,
+        "sourceTamil": "பூவிருந்தவல்லி",
+        "tamil": "பூவிருந்தவல்லி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvallur",
+        "base": "Thiruvallur",
+        "sourceName": "Thiruvallur",
+        "sourceDistrict": "Thiruvallur",
+        "sourceCentreCode": 21,
+        "sourceTamil": "திருவள்ளூர்",
+        "tamil": "திருவள்ளூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvallur",
+        "base": "Tiruttani",
+        "sourceName": "Tiruthani",
+        "sourceDistrict": "Thiruvallur",
+        "sourceCentreCode": 21,
+        "sourceTamil": "திருத்தணி",
+        "tamil": "திருத்தணி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Thiruvallur",
+        "base": "Uthukkottai",
+        "sourceName": "Uthukottai",
+        "sourceDistrict": "Thiruvallur",
+        "sourceCentreCode": 21,
+        "sourceTamil": "ஊத்துக்கோட்டை",
+        "tamil": "ஊத்துக்கோட்டை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Thiruvarur",
+        "base": "Kudavasal",
+        "sourceName": "Kodavasal",
+        "sourceDistrict": "Thiruvarur",
+        "sourceCentreCode": 23,
+        "sourceTamil": "குடவாசல்",
+        "tamil": "குடவாசல்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Thiruvarur",
+        "base": "Mannargudi",
+        "sourceName": "Mannargudi",
+        "sourceDistrict": "Thiruvarur",
+        "sourceCentreCode": 23,
+        "sourceTamil": "மன்னார்குடி",
+        "tamil": "மன்னார்குடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvarur",
+        "base": "Nannilam",
+        "sourceName": "Nannilam",
+        "sourceDistrict": "Thiruvarur",
+        "sourceCentreCode": 23,
+        "sourceTamil": "நன்னிலம்",
+        "tamil": "நன்னிலம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvarur",
+        "base": "Needamangalam",
+        "sourceName": "Needamangalam",
+        "sourceDistrict": "Thiruvarur",
+        "sourceCentreCode": 23,
+        "sourceTamil": "நீடாமங்கலம்",
+        "tamil": "நீடாமங்கலம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvarur",
+        "base": "Thiruthuraipoondi",
+        "sourceName": "Thiruthuraipoondi",
+        "sourceDistrict": "Thiruvarur",
+        "sourceCentreCode": 23,
+        "sourceTamil": "திருத்துறைப்பூண்டி",
+        "tamil": "திருத்துறைப்பூண்டி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvarur",
+        "base": "Thiruvarur",
+        "sourceName": "Thiruvarur",
+        "sourceDistrict": "Thiruvarur",
+        "sourceCentreCode": 23,
+        "sourceTamil": "திருவாரூர்",
+        "tamil": "திருவாரூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thiruvarur",
+        "base": "Valangaiman",
+        "sourceName": "Valangaiman",
+        "sourceDistrict": "Thiruvarur",
+        "sourceCentreCode": 23,
+        "sourceTamil": "வலங்கைமான்",
+        "tamil": "வலங்கைமான்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thoothukudi",
+        "base": "Ettayapuram",
+        "sourceName": "Ettayapuram",
+        "sourceDistrict": "Thoothukudi",
+        "sourceCentreCode": 24,
+        "sourceTamil": "எட்டயபுரம்",
+        "tamil": "எட்டயபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thoothukudi",
+        "base": "Kovilpatti",
+        "sourceName": "Kovilpatti",
+        "sourceDistrict": "Thoothukudi",
+        "sourceCentreCode": 24,
+        "sourceTamil": "கோவில்பட்டி",
+        "tamil": "கோவில்பட்டி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thoothukudi",
+        "base": "Ottapidaram",
+        "sourceName": "Ottapidaram",
+        "sourceDistrict": "Thoothukudi",
+        "sourceCentreCode": 24,
+        "sourceTamil": "ஒட்டப்பிடாரம்",
+        "tamil": "ஒட்டப்பிடாரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thoothukudi",
+        "base": "Sathankulam",
+        "sourceName": "Sattankulam",
+        "sourceDistrict": "Thoothukudi",
+        "sourceCentreCode": 24,
+        "sourceTamil": "சாத்தான்குளம்",
+        "tamil": "சாத்தான்குளம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Thoothukudi",
+        "base": "Srivaikuntam",
+        "sourceName": "Srivaikundam",
+        "sourceDistrict": "Thoothukudi",
+        "sourceCentreCode": 24,
+        "sourceTamil": "ஸ்ரீவைகுண்டம்",
+        "tamil": "ஸ்ரீவைகுண்டம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Thoothukudi",
+        "base": "Thoothukkudi",
+        "sourceName": "Thoothukudi",
+        "sourceDistrict": "Thoothukudi",
+        "sourceCentreCode": 24,
+        "sourceTamil": "தூத்துக்குடி",
+        "tamil": "தூத்துக்குடி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Thoothukudi",
+        "base": "Tiruchendur",
+        "sourceName": "Tiruchendur",
+        "sourceDistrict": "Thoothukudi",
+        "sourceCentreCode": 24,
+        "sourceTamil": "திருச்செந்தூர்",
+        "tamil": "திருச்செந்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Thoothukudi",
+        "base": "Vilathikulam",
+        "sourceName": "Vilathikulam",
+        "sourceDistrict": "Thoothukudi",
+        "sourceCentreCode": 24,
+        "sourceTamil": "விளாத்திகுளம்",
+        "tamil": "விளாத்திகுளம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruchirappalli",
+        "base": "Lalgudi",
+        "sourceName": "Lalgudi",
+        "sourceDistrict": "Tiruchirappalli",
+        "sourceCentreCode": 25,
+        "sourceTamil": "இலால்குடி",
+        "tamil": "இலால்குடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruchirappalli",
+        "base": "Manachanallur",
+        "sourceName": "Manachanallur",
+        "sourceDistrict": "Tiruchirappalli",
+        "sourceCentreCode": 25,
+        "sourceTamil": "மணச்சநல்லூர்",
+        "tamil": "மணச்சநல்லூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruchirappalli",
+        "base": "Manapparai",
+        "sourceName": "Manapparai",
+        "sourceDistrict": "Tiruchirappalli",
+        "sourceCentreCode": 25,
+        "sourceTamil": "மணப்பாறை",
+        "tamil": "மணப்பாறை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruchirappalli",
+        "base": "Musiri",
+        "sourceName": "Musiri",
+        "sourceDistrict": "Tiruchirappalli",
+        "sourceCentreCode": 25,
+        "sourceTamil": "முசிறி",
+        "tamil": "முசிறி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruchirappalli",
+        "base": "Srirangam",
+        "sourceName": "Srirangam",
+        "sourceDistrict": "Tiruchirappalli",
+        "sourceCentreCode": 25,
+        "sourceTamil": "ஸ்ரீரங்கம்",
+        "tamil": "ஸ்ரீரங்கம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruchirappalli",
+        "base": "Thiruverumbur",
+        "sourceName": "Tiruverumbur",
+        "sourceDistrict": "Tiruchirappalli",
+        "sourceCentreCode": 25,
+        "sourceTamil": "திருவெறும்பூர்",
+        "tamil": "திருவெறும்பூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruchirappalli",
+        "base": "Thottiyam",
+        "sourceName": "Thottiam",
+        "sourceDistrict": "Tiruchirappalli",
+        "sourceCentreCode": 25,
+        "sourceTamil": "தொட்டியம்",
+        "tamil": "தொட்டியம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruchirappalli",
+        "base": "Thuraiyur",
+        "sourceName": "Thuraiyur",
+        "sourceDistrict": "Tiruchirappalli",
+        "sourceCentreCode": 25,
+        "sourceTamil": "துறையூர்",
+        "tamil": "துறையூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirunelveli",
+        "base": "Ambasamudram",
+        "sourceName": "Ambasamudram",
+        "sourceDistrict": "Tirunelveli",
+        "sourceCentreCode": 26,
+        "sourceTamil": "அம்பாசமுத்திரம்",
+        "tamil": "அம்பாசமுத்திரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirunelveli",
+        "base": "Cheranmahadevi",
+        "sourceName": "Cheranmahadevi",
+        "sourceDistrict": "Tirunelveli",
+        "sourceCentreCode": 26,
+        "sourceTamil": "சேரன்மகாதேவி",
+        "tamil": "சேரன்மகாதேவி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirunelveli",
+        "base": "Manur",
+        "sourceName": "Manur",
+        "sourceDistrict": "Tirunelveli",
+        "sourceCentreCode": 26,
+        "sourceTamil": "மானூர்",
+        "tamil": "மானூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirunelveli",
+        "base": "Nanguneri",
+        "sourceName": "Nanguneri",
+        "sourceDistrict": "Tirunelveli",
+        "sourceCentreCode": 26,
+        "sourceTamil": "நாங்குநேரி",
+        "tamil": "நாங்குநேரி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirunelveli",
+        "base": "Palayamkottai",
+        "sourceName": "Palayamkottai",
+        "sourceDistrict": "Tirunelveli",
+        "sourceCentreCode": 26,
+        "sourceTamil": "பாளையங்கோட்டை",
+        "tamil": "பாளையங்கோட்டை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirunelveli",
+        "base": "Radhapuram",
+        "sourceName": "Radhapuram",
+        "sourceDistrict": "Tirunelveli",
+        "sourceCentreCode": 26,
+        "sourceTamil": "இராதாபுரம்",
+        "tamil": "இராதாபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirunelveli",
+        "base": "Tirunelveli",
+        "sourceName": "Tirunelveli",
+        "sourceDistrict": "Tirunelveli",
+        "sourceCentreCode": 26,
+        "sourceTamil": "திருநெல்வேலி",
+        "tamil": "திருநெல்வேலி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirunelveli",
+        "base": "Tisayanvilai",
+        "sourceName": "Thisayanvilai",
+        "sourceDistrict": "Tirunelveli",
+        "sourceCentreCode": 26,
+        "sourceTamil": "திசையன்விளை",
+        "tamil": "திசையன்விளை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tirupattur",
+        "base": "Ambur",
+        "sourceName": "Ambur",
+        "sourceDistrict": "Tirupathur",
+        "sourceCentreCode": 37,
+        "sourceTamil": "ஆம்பூர்",
+        "tamil": "ஆம்பூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirupattur",
+        "base": "Tirupathur",
+        "sourceName": "Tirupathur",
+        "sourceDistrict": "Tirupathur",
+        "sourceCentreCode": 37,
+        "sourceTamil": "திருப்பத்தூர்",
+        "tamil": "திருப்பத்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tirupattur",
+        "base": "Vaniyambadi",
+        "sourceName": "Vaniyambadi",
+        "sourceDistrict": "Tirupathur",
+        "sourceCentreCode": 37,
+        "sourceTamil": "வாணியம்பாடி",
+        "tamil": "வாணியம்பாடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "Avanashi",
+        "sourceName": "Avinashi",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "அவிநாசி",
+        "tamil": "அவிநாசி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "Dharapuram",
+        "sourceName": "Dharapuram",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "தாராபுரம்",
+        "tamil": "தாராபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "Kangeyam",
+        "sourceName": "Kangeyam",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "காங்கேயம்",
+        "tamil": "காங்கேயம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "Madathukulam",
+        "sourceName": "Madathukkulam",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "மடத்துக்குளம்",
+        "tamil": "மடத்துக்குளம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "Palladam",
+        "sourceName": "Palladam",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "பல்லடம்",
+        "tamil": "பல்லடம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "Tiruppur South",
+        "sourceName": "Tiruppur (South)",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "திருப்பூர் (தெற்கு)",
+        "tamil": "திருப்பூர் (தெற்கு)",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "TiruppurNorth",
+        "sourceName": "Tiruppur (North)",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "திருப்பூர் (வடக்கு)",
+        "tamil": "திருப்பூர் (வடக்கு)",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "Udumalaipettai",
+        "sourceName": "Udumalaipettai",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "உடுமலைப்பேட்டை",
+        "tamil": "உடுமலைப்பேட்டை",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruppur",
+        "base": "Uthukuli",
+        "sourceName": "Oothukuli",
+        "sourceDistrict": "Tiruppur",
+        "sourceCentreCode": 32,
+        "sourceTamil": "ஊத்துக்குளி",
+        "tamil": "ஊத்துக்குளி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Arani",
+        "sourceName": "Arni",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "ஆரணி",
+        "tamil": "ஆரணி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Chengam",
+        "sourceName": "Chengam",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "செங்கம்",
+        "tamil": "செங்கம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Chetpet",
+        "sourceName": "Chetpet",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "சேத்துப்பட்டு",
+        "tamil": "சேத்துப்பட்டு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Cheyyar",
+        "sourceName": "Cheyyar",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "செய்யாறு",
+        "tamil": "செய்யாறு",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Jamunamarathoor",
+        "sourceName": "Jamunamarathur",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "ஜமுனாமரத்தூர்",
+        "tamil": "ஜமுனாமரத்தூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Kalasapakkam",
+        "sourceName": "Kalasapakkam",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "கலசப்பாக்கம்",
+        "tamil": "கலசப்பாக்கம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Kilpennathur",
+        "sourceName": "Kilpennathur",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "கீழ்பென்னாத்தூர்",
+        "tamil": "கீழ்பென்னாத்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Polur",
+        "sourceName": "Polur",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "போளூர்",
+        "tamil": "போளூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Thandrampet",
+        "sourceName": "Thandramet",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "தண்டராம்பட்டு",
+        "tamil": "தண்டராம்பட்டு",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Tiruvannamalai",
+        "sourceName": "Thiruvannamalai",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "திருவண்ணாமலை",
+        "tamil": "திருவண்ணாமலை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Vandavasi",
+        "sourceName": "Vandavasi",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "வந்தவாசி",
+        "tamil": "வந்தவாசி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Tiruvannamalai",
+        "base": "Vembakkam",
+        "sourceName": "Vembakkam",
+        "sourceDistrict": "Thiruvannamalai",
+        "sourceCentreCode": 22,
+        "sourceTamil": "வெம்பாக்கம்",
+        "tamil": "வெம்பாக்கம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Vellore",
+        "base": "Gudiyatham",
+        "sourceName": "Gudiyatham",
+        "sourceDistrict": "Vellore",
+        "sourceCentreCode": 27,
+        "sourceTamil": "குடியாத்தம்",
+        "tamil": "குடியாத்தம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Vellore",
+        "base": "Katpadi",
+        "sourceName": "Katpadi",
+        "sourceDistrict": "Vellore",
+        "sourceCentreCode": 27,
+        "sourceTamil": "காட்பாடி",
+        "tamil": "காட்பாடி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Vellore",
+        "base": "Vellore",
+        "sourceName": "Vellore",
+        "sourceDistrict": "Vellore",
+        "sourceCentreCode": 27,
+        "sourceTamil": "வேலூர்",
+        "tamil": "வேலூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Gingee",
+        "sourceName": "Gingee",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "செஞ்சி",
+        "tamil": "செஞ்சி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Kandachipuram",
+        "sourceName": "Kandachipuram",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "கண்டாச்சிபுரம்",
+        "tamil": "கண்டாச்சிபுரம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Marakanam",
+        "sourceName": "Marakanam",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "மரக்காணம்",
+        "tamil": "மரக்காணம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Melmalaiyanur",
+        "sourceName": "Melmalaiyanur",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "மேல்மலையனூர்",
+        "tamil": "மேல்மலையனூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Thiruvennainallur",
+        "sourceName": "Thiruvennainallur",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "திருவெண்ணெய்நல்லூர்",
+        "tamil": "திருவெண்ணெய்நல்லூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Tindivanam",
+        "sourceName": "Tindivanam",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "திண்டிவனம்",
+        "tamil": "திண்டிவனம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Vanur",
+        "sourceName": "Vanur",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "வானூர்",
+        "tamil": "வானூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Vikravandi",
+        "sourceName": "Vikravandi",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "விக்கிரவாண்டி",
+        "tamil": "விக்கிரவாண்டி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Viluppuram",
+        "base": "Viluppuram",
+        "sourceName": "Villupuram",
+        "sourceDistrict": "Villupuram",
+        "sourceCentreCode": 28,
+        "sourceTamil": "விழுப்புரம்",
+        "tamil": "விழுப்புரம்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Virudhunagar",
+        "base": "Aruppukkottai",
+        "sourceName": "Aruppukottai",
+        "sourceDistrict": "Virudhunagar",
+        "sourceCentreCode": 29,
+        "sourceTamil": "அருப்புக்கோட்டை",
+        "tamil": "அருப்புக்கோட்டை",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Virudhunagar",
+        "base": "Kariapatti",
+        "sourceName": "Kariyapatti",
+        "sourceDistrict": "Virudhunagar",
+        "sourceCentreCode": 29,
+        "sourceTamil": "காரியாபட்டி",
+        "tamil": "காரியாபட்டி",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Virudhunagar",
+        "base": "Rajapalayam",
+        "sourceName": "Rajapalayam",
+        "sourceDistrict": "Virudhunagar",
+        "sourceCentreCode": 29,
+        "sourceTamil": "இராஜபாளையம்",
+        "tamil": "இராஜபாளையம்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Virudhunagar",
+        "base": "Sattur",
+        "sourceName": "Sathur",
+        "sourceDistrict": "Virudhunagar",
+        "sourceCentreCode": 29,
+        "sourceTamil": "சாத்தூர்",
+        "tamil": "சாத்தூர்",
+        "match": "reviewed_spelling_variant"
+      },
+      {
+        "district": "Virudhunagar",
+        "base": "Sivakasi",
+        "sourceName": "Sivakasi",
+        "sourceDistrict": "Virudhunagar",
+        "sourceCentreCode": 29,
+        "sourceTamil": "சிவகாசி",
+        "tamil": "சிவகாசி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Virudhunagar",
+        "base": "Srivilliputhur",
+        "sourceName": "Srivilliputhur",
+        "sourceDistrict": "Virudhunagar",
+        "sourceCentreCode": 29,
+        "sourceTamil": "ஸ்ரீவில்லிபுத்தூர்",
+        "tamil": "ஸ்ரீவில்லிபுத்தூர்",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Virudhunagar",
+        "base": "Tiruchuli",
+        "sourceName": "Tiruchuli",
+        "sourceDistrict": "Virudhunagar",
+        "sourceCentreCode": 29,
+        "sourceTamil": "திருச்சுழி",
+        "tamil": "திருச்சுழி",
+        "match": "exact_normalized_label"
+      },
+      {
+        "district": "Virudhunagar",
+        "base": "Virudhunagar",
+        "sourceName": "Virudhunagar",
+        "sourceDistrict": "Virudhunagar",
+        "sourceCentreCode": 29,
+        "sourceTamil": "விருதுநகர்",
+        "tamil": "விருதுநகர்",
+        "match": "exact_normalized_label"
+      }
+    ],
+    "PY": [
+      {
+        "district": "Karaikal",
+        "base": "Karaikal Taluk",
+        "sourceTamil": "காரைக்கால்",
+        "tamil": "காரைக்கால் வட்டம்",
+        "match": "reviewed_official_subdivision"
+      },
+      {
+        "district": "Karaikal",
+        "base": "Thirunallar Taluk",
+        "sourceTamil": "திருநள்ளார்",
+        "tamil": "திருநள்ளார் வட்டம்",
+        "match": "reviewed_official_subdivision"
+      },
+      {
+        "district": "Puducherry",
+        "base": "Bahour Taluk",
+        "sourceTamil": "பாகூர்",
+        "tamil": "பாகூர் வட்டம்",
+        "match": "reviewed_official_subdivision"
+      },
+      {
+        "district": "Puducherry",
+        "base": "Mahe Taluk",
+        "sourceTamil": "மாஹே",
+        "tamil": "மாஹே வட்டம்",
+        "match": "reviewed_official_subdivision"
+      },
+      {
+        "district": "Puducherry",
+        "base": "Ozhukarai Taluk",
+        "sourceTamil": "உழவர்கரை",
+        "tamil": "உழவர்கரை வட்டம்",
+        "match": "reviewed_official_subdivision"
+      },
+      {
+        "district": "Puducherry",
+        "base": "Puducherry Taluk",
+        "sourceTamil": "புதுச்சேரி",
+        "tamil": "புதுச்சேரி வட்டம்",
+        "match": "reviewed_official_subdivision"
+      },
+      {
+        "district": "Puducherry",
+        "base": "Villianur Taluk",
+        "sourceTamil": "வில்லியனூர்",
+        "tamil": "வில்லியனூர் வட்டம்",
+        "match": "reviewed_official_subdivision"
+      },
+      {
+        "district": "Puducherry",
+        "base": "Yanam Taluk",
+        "sourceTamil": "ஏனாம்",
+        "tamil": "ஏனாம் வட்டம்",
+        "match": "reviewed_official_subdivision"
+      }
+    ]
+  },
+  "withheld": [
+    {
+      "district": "Dindigul",
+      "base": "Dindigul",
+      "rows": 33,
+      "reason": "older, different district, or unspecific hierarchy label"
+    },
+    {
+      "district": "Thanjavur",
+      "base": "Karambakudi taluk",
+      "rows": 1,
+      "reason": "older, different district, or unspecific hierarchy label"
+    },
+    {
+      "district": "Thiruvallur",
+      "base": "Ambattur",
+      "rows": 122,
+      "reason": "older, different district, or unspecific hierarchy label"
+    },
+    {
+      "district": "Thiruvallur",
+      "base": "Madhavaram",
+      "rows": 49,
+      "reason": "older, different district, or unspecific hierarchy label"
+    },
+    {
+      "district": "Tiruchirappalli",
+      "base": "Tiruchirappalli",
+      "rows": 31,
+      "reason": "older, different district, or unspecific hierarchy label"
+    }
+  ]
+}

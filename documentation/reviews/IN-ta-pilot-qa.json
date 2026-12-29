@@ -1,0 +1,106 @@
+{
+  "baseManifestSha256": "e2e3d266f61b92b6d4e846d6b6a4ab93de9cbde1bd94d57537ef114fde9951ae",
+  "evidenceSha256": "88394060ae04cecc7e9cba28a9f99638c3c81259a604306ed943ebf6e2cf4465",
+  "adminEvidenceSha256": "6771b8d64941a63287d154a63fda6e294f3bc64d74c10cf296e7a84c55caea02",
+  "releaseTag": "localized-names-in-v1",
+  "packs": {
+    "TN": {
+      "baseRecords": 22653,
+      "baseGeometryRows": 1023,
+      "sidecarRows": 73108,
+      "fieldCoverage": {
+        "name": {
+          "translated": 5674,
+          "populatedBase": 22653,
+          "missing": 16979
+        },
+        "sub_district": {
+          "translated": 22128,
+          "populatedBase": 22364,
+          "missing": 236
+        },
+        "district": {
+          "translated": 22653,
+          "populatedBase": 22653,
+          "missing": 0
+        },
+        "state": {
+          "translated": 22653,
+          "populatedBase": 22653,
+          "missing": 0
+        }
+      },
+      "settlements": 22350,
+      "settlementsWithTamilName": 5384,
+      "sources": {
+        "official_state": 22654,
+        "official_district": 22691,
+        "osm_node": 5218,
+        "official_taluk": 22378,
+        "base_bilingual": 14,
+        "osm_area": 153
+      },
+      "entry": {
+        "packId": "TN",
+        "language": "ta",
+        "version": 1,
+        "basePackVersion": 7,
+        "basePackSha256": "fe7fd4bd09765cfe9e829bd4293dde3d20b605770e65a80cfb4628fdeb0e81dc",
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v1/TN-ta-base-v7-names-v1.db.gz",
+        "sha256": "0afcbe1ad38af23178c0ed0e0761fbcb04b84781d31166c572dfa0f4124e6f8d",
+        "compressedBytes": 1264712,
+        "uncompressedBytes": 6373376
+      }
+    },
+    "PY": {
+      "baseRecords": 111,
+      "baseGeometryRows": 59,
+      "sidecarRows": 414,
+      "fieldCoverage": {
+        "name": {
+          "translated": 81,
+          "populatedBase": 111,
+          "missing": 30
+        },
+        "sub_district": {
+          "translated": 111,
+          "populatedBase": 111,
+          "missing": 0
+        },
+        "district": {
+          "translated": 111,
+          "populatedBase": 111,
+          "missing": 0
+        },
+        "state": {
+          "translated": 111,
+          "populatedBase": 111,
+          "missing": 0
+        }
+      },
+      "settlements": 100,
+      "settlementsWithTamilName": 70,
+      "sources": {
+        "official_state": 112,
+        "official_district": 113,
+        "osm_node": 66,
+        "official_taluk": 119,
+        "osm_area": 4
+      },
+      "entry": {
+        "packId": "PY",
+        "language": "ta",
+        "version": 1,
+        "basePackVersion": 5,
+        "basePackSha256": "c23e6c8f40378cce85b5fad98c5f93737abf00b25000d1c89920006ab3e73757",
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v1/PY-ta-base-v5-names-v1.db.gz",
+        "sha256": "b48ad3410b5c7580cafea29e13a18a62d72ba0e5c04d32aa5265cd033c31345b",
+        "compressedBytes": 8629,
+        "uncompressedBytes": 57344
+      }
+    }
+  },
+  "published": false,
+  "reviewOnly": true,
+  "candidateManifestSha256": "b77e2b927333fa01083059c9c763216e72e085c13ab76bb0ff162d8bae65fb03"
+}

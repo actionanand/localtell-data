@@ -75,10 +75,11 @@ it is not a published asset, and the checksums must be real before publication.
 - Manifest maximum: 512 KiB UTF-8, at most 1,000 entries per country.
   An empty list is valid and does not advertise a nonexistent download.
 
-## Future names-only SQLite asset contract
+## Names-only SQLite asset contract
 
-No translation database is produced or published by this API change.
-The planned compressed SQLite sidecar contains only:
+The original API change produced no translation database. The first Tamil
+pilot is prepared separately; see [Tamil pilot staging and publication](tamil-pilot.md).
+The compressed SQLite sidecar contains only:
 
 ```sql
 CREATE TABLE pack_meta (
@@ -102,9 +103,10 @@ nonblank, NFC-normalized display names; missing rows fall back to the existing
 base name. Preserve IDs, all geometry, coordinates and administrative
 assignments. Do not translate official identifiers or overwrite canonical
 names. Keep source-name evidence and attribution with future releases.
-Before any later publication, implement a SQLite asset validator against the
-base archive (schema, integrity, size, identity, IDs, uniqueness, text,
-provenance). The current JSON validator does not certify future SQLite assets.
+Before publication, validate each SQLite asset against the base archive
+(schema, integrity, size, identity, IDs, uniqueness, text, provenance). The
+Tamil pilot stager includes this validation for its pinned evidence. The
+generic JSON validator does not certify SQLite assets.
 
 ## Client contract
 

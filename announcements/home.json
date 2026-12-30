@@ -2,30 +2,10 @@
   "schemaVersion": 1,
   "announcements": [
     {
-      "id": "sri-lanka-support-2026-10",
-      "repeatPolicy": "every_launch",
-      "enabled": false,
-      "priority": 100,
-      "publishedAt": "2026-10-15T00:00:00Z",
-      "expiresAt": "2027-01-15T00:00:00Z",
-      "minVersionCode": 30,
-      "title": {
-        "en": "Sri Lanka is now supported",
-        "ta": "இலங்கை ஆதரவு இப்போது கிடைக்கிறது",
-        "sa": "श्रीलङ्कायाः समर्थनम् अधुना उपलब्धम्"
-      },
-      "message": {
-        "en": "Offline locality data is now available for all 9 Sri Lankan Provinces.",
-        "ta": "இலங்கையின் 9 மாகாணங்களுக்கும் இணையமில்லா பகுதி தரவு இப்போது கிடைக்கிறது.",
-        "sa": "श्रीलङ्कायाः सर्वेषां नवप्रान्तानां कृते अन्तर्जालरहित-स्थानीयस्थानदत्तांशः अधुना उपलब्धः अस्ति।"
-      },
-      "action": "offline_data"
-    },
-    {
       "id": "india-localized-names-2026-12",
       "enabled": true,
       "type": "feature",
-      "revision": 2,
+      "revision": 3,
       "repeatPolicy": "every_launch",
       "priority": 102,
       "title": {
@@ -39,7 +19,6 @@
         "sa": "भारतस्य सर्वेषां २८ राज्यानां तथा ८ केन्द्रशासितप्रदेशानां स्थाननामानि तमिऴ्-संस्कृतभाषयोः अधुना उपलब्धानि सन्ति। अन्तर्जालरहितदत्तांशविभागे भाषासञ्चयान् अवरोहयन्तु।"
       },
       "action": "offline_data",
-      "publishedAt": "2026-12-30T18:30:00Z",
       "minVersionCode": 50,
       "expiresAt": "2027-03-25T00:00:00Z"
     }

@@ -265,6 +265,94 @@
       "sha256": "efe70f848d8f8fd8d5c47b5ac7d03b92f8a1eb782f0a448fabb604386d6a4190",
       "compressedBytes": 4347,
       "uncompressedBytes": 36864
+    },
+    {
+      "packId": "MP",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 4,
+      "basePackSha256": "d20eb24ca2fb815d7707214263efd041cd6918237fd48056056042111b81aa6f",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v5/MP-ta-base-v4-names-v1.db.gz",
+      "sha256": "400cab7735a8f2fee15b7fefdf20878e255860811334ad39d97257649391f77e",
+      "compressedBytes": 1995936,
+      "uncompressedBytes": 12410880
+    },
+    {
+      "packId": "MP",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 4,
+      "basePackSha256": "d20eb24ca2fb815d7707214263efd041cd6918237fd48056056042111b81aa6f",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v5/MP-sa-base-v4-names-v1.db.gz",
+      "sha256": "17cb07a26ed036115ecbbad714624ca57069f35749978db3443e03c4fcb8b0cb",
+      "compressedBytes": 2004602,
+      "uncompressedBytes": 11980800
+    },
+    {
+      "packId": "CG",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "8bddbbbb7afbd0c0d92c16981797c6fc7d311794d88f0b7d07ee3b7f1cb79871",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v5/CG-ta-base-v6-names-v1.db.gz",
+      "sha256": "945d21e8cb60306f892f6d2601a9819784d3b8863b24f16ed1259130e83cc5e9",
+      "compressedBytes": 335307,
+      "uncompressedBytes": 2027520
+    },
+    {
+      "packId": "CG",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "8bddbbbb7afbd0c0d92c16981797c6fc7d311794d88f0b7d07ee3b7f1cb79871",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v5/CG-sa-base-v6-names-v1.db.gz",
+      "sha256": "34628cc5b78d3364f66a0b295acecd814e2f49eba02e2a314adb60ec74458b27",
+      "compressedBytes": 341831,
+      "uncompressedBytes": 2297856
+    },
+    {
+      "packId": "UP",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "5a9a2347b0519d5349be2b7f8acc9d09fddffa60b83d9fa139a60eb726faf075",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v5/UP-ta-base-v6-names-v1.db.gz",
+      "sha256": "b4b4c2574da7e892535051be8a01b3dad05fcc1ca6406f5e6aa8827c3918a95b",
+      "compressedBytes": 390311,
+      "uncompressedBytes": 2117632
+    },
+    {
+      "packId": "UP",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "5a9a2347b0519d5349be2b7f8acc9d09fddffa60b83d9fa139a60eb726faf075",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v5/UP-sa-base-v6-names-v1.db.gz",
+      "sha256": "4ab60652943a22adaeefc94d46c9d44b573f9baf21d2a32d199ca3d18cad0083",
+      "compressedBytes": 392752,
+      "uncompressedBytes": 2064384
+    },
+    {
+      "packId": "UK",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 4,
+      "basePackSha256": "201bd5fb1aeb321ad49998f41060999c5745569ba3cf9131363e6b6bc25a7190",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v5/UK-ta-base-v4-names-v1.db.gz",
+      "sha256": "e89cee6a917ee964ed391c7dc93e40dce359ee5ebc14b4050d3b842f3b0f7fca",
+      "compressedBytes": 910506,
+      "uncompressedBytes": 5312512
+    },
+    {
+      "packId": "UK",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 4,
+      "basePackSha256": "201bd5fb1aeb321ad49998f41060999c5745569ba3cf9131363e6b6bc25a7190",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v5/UK-sa-base-v4-names-v1.db.gz",
+      "sha256": "0b79c720319834592e7231f3b4aa208bb6caaa54237e5d8e405794fb5164ac1b",
+      "compressedBytes": 919729,
+      "uncompressedBytes": 5353472
     }
   ]
 }

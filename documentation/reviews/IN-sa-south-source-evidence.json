@@ -1,0 +1,109 @@
+{
+  "source": "https://overpass.kumi.systems/api/interpreter",
+  "license": "ODbL-1.0; © OpenStreetMap contributors",
+  "captureSha256": "afa7a60559f9d9bfe423774e8e6405ea96e2643cd13e7cbac2c942fe775dc688",
+  "osmBaseTimestamp": "2026-12-29T15:05:03Z",
+  "scope": "Retained Tamil-source node capture, not exhaustive Sanskrit discovery",
+  "nodes": [
+    {
+      "packId": "KL",
+      "placeId": 3,
+      "base": {
+        "id": 3,
+        "name": "Kollam",
+        "place_type": "city",
+        "admin_level": null,
+        "sub_district": "Kollam",
+        "district": "Kollam",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 8.8870533,
+        "longitude": 76.5906696
+      },
+      "osmId": 245582090,
+      "osmType": "node",
+      "sourceName": "Kollam",
+      "sourcePlace": "city",
+      "sourceCoordinate": [
+        8.8870533,
+        76.5906696
+      ],
+      "sourceSanskrit": "कोल्लम्"
+    },
+    {
+      "packId": "PY",
+      "placeId": 1,
+      "base": {
+        "id": 1,
+        "name": "Puducherry",
+        "place_type": "city",
+        "admin_level": null,
+        "sub_district": "Puducherry Taluk",
+        "district": "Puducherry",
+        "state": "Puducherry",
+        "state_code": "IN-PY",
+        "latitude": 11.9340568,
+        "longitude": 79.8306447
+      },
+      "osmId": 245600130,
+      "osmType": "node",
+      "sourceName": "Puducherry",
+      "sourcePlace": "city",
+      "sourceCoordinate": [
+        11.9340568,
+        79.8306447
+      ],
+      "sourceSanskrit": "पाण्डीचेरीनगरम्"
+    },
+    {
+      "packId": "KL",
+      "placeId": 850,
+      "base": {
+        "id": 850,
+        "name": "Guruvayur",
+        "place_type": "town",
+        "admin_level": null,
+        "sub_district": "Chavakkad",
+        "district": "Thrissur",
+        "state": "Kerala",
+        "state_code": "IN-KL",
+        "latitude": 10.5950431,
+        "longitude": 76.0417924
+      },
+      "osmId": 1981613388,
+      "osmType": "node",
+      "sourceName": "Guruvayur",
+      "sourcePlace": "town",
+      "sourceCoordinate": [
+        10.5950431,
+        76.0417924
+      ],
+      "sourceSanskrit": "गुरुवायुपुरम्"
+    },
+    {
+      "packId": "KA",
+      "placeId": 12485,
+      "base": {
+        "id": 12485,
+        "name": "Bengaluru",
+        "place_type": "city",
+        "admin_level": null,
+        "sub_district": "Bangalore North",
+        "district": "Bengaluru Urban",
+        "state": "Karnataka",
+        "state_code": "IN-KA",
+        "latitude": 12.9767936,
+        "longitude": 77.590082
+      },
+      "osmId": 3401391999,
+      "osmType": "node",
+      "sourceName": "Bengaluru",
+      "sourcePlace": "city",
+      "sourceCoordinate": [
+        12.9767936,
+        77.590082
+      ],
+      "sourceSanskrit": "बेङ्गळूरु"
+    }
+  ]
+}

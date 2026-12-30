@@ -17,6 +17,7 @@ from validate_runtime_catalog import validate_localized_names_manifest
 from east_india_transliteration import render, validate
 import stage_central_india_languages as central
 import sanskrit_name_policy as policy
+from stage_india_tamil_revision import EVIDENCE as TAMIL_EVIDENCE
 
 BASE_SHA = "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173"
 RELEASE_TAG = "localized-names-in-v6"
@@ -86,6 +87,20 @@ def complete(code, rows, lang):
     return localized, reasons
 
 
+def require_audited_tamil(code, rows, expected):
+    evidence = read_json(TAMIL_EVIDENCE)
+    require(evidence["countryCode"] == "IN" and evidence["baseManifestSha256"] == BASE_SHA,
+            "Tamil correction evidence does not match Eastern base")
+    actual = {(i, f): (name, kind) for i, f, name, kind in expected}
+    for item in evidence["easternExpectedCorrections"]:
+        if item["pack"] != code:
+            continue
+        i, f = item["placeId"], item["field"]
+        require(rows[i][f] == item["canonical"] and
+                actual[i, f] == (item["after"], item["beforeProvenance"]),
+                f"{code}/{i}/{f}: audited Tamil correction differs")
+
+
 def filename(entry):
     return f"{entry['packId']}-{entry['language']}-base-v{entry['basePackVersion']}-names-v{entry['version']}.db.gz"
 
@@ -120,6 +135,8 @@ def report(candidate, inventories, prior_catalog):
     return {"baseManifestSha256": BASE_SHA, "priorNamesManifestSha256": sha256(prior_catalog),
             "candidateNamesManifestSha256": sha256(candidate / "IN.json"),
             "transliterationRulesSha256": sha256(Path(__file__).with_name("east_india_transliteration.py")),
+            "tamilCorrectionEvidenceSha256": sha256(TAMIL_EVIDENCE),
+            "tamilQualifierRulesSha256": sha256(Path(__file__).with_name("tamil_name_policy.py")),
             "centralPhoneticRulesSha256": sha256(Path(__file__).with_name("central_india_transliteration.py")),
             "sanskritPolicySha256": sha256(Path(policy.__file__)),
             "sanskritEvidenceSha256": sha256(policy.EVIDENCE),
@@ -148,6 +165,8 @@ def stage(base_dir, prior_catalog, output):
                 rows = source_rows(conn, code)
                 for lang in LANGUAGES:
                     expected, reasons = complete(code, rows, lang)
+                    if lang == "ta":
+                        require_audited_tamil(code, rows, expected)
                     entry = offer(bases[code], lang)
                     db = Path(tmp) / f"{code}-{lang}.db"
                     with closing(sqlite3.connect(db)) as dest:
@@ -196,6 +215,8 @@ def verify(base_dir, prior_catalog, candidate):
                     verify_archive(candidate / filename(entry), entry["sha256"], entry["compressedBytes"],
                                    entry["uncompressedBytes"], db)
                     expected, reasons = complete(code, rows, lang)
+                    if lang == "ta":
+                        require_audited_tamil(code, rows, expected)
                     validate_sidecar(db, entry, expected, rows, name_validator=lambda n: validate(n, lang))
                     with closing(sqlite3.connect(db)) as names:
                         actual = names.execute("SELECT place_id,field,name,source_kind FROM localized_place_name").fetchall()

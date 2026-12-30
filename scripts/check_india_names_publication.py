@@ -12,8 +12,9 @@ def offers(catalog):
     return {(entry["packId"], entry["language"]): entry for entry in catalog["packs"]}
 
 
-def check_handoff(base_path, live_path, directory, *, revisions=None):
-    """Accept only the exact parent and the authorized Sanskrit or Eastern delta."""
+def check_handoff(base_path, live_path, directory, *, revisions=None, language="sa", after_sanskrit=None):
+    """Accept only the exact parent and authorized Sanskrit, Tamil, or Eastern delta."""
+    require(language in {"ta", "sa"} and (not revisions or (language == "sa" and after_sanskrit is None)), "Invalid handoff mode")
     base, live = read_json(base_path), read_json(live_path)
     result_path, review_path = directory / "IN.json", directory / "review.json"
     proposed, review = read_json(result_path), read_json(review_path)
@@ -31,14 +32,26 @@ def check_handoff(base_path, live_path, directory, *, revisions=None):
     additions = set(after) - set(before)
     if revisions is None:
         require(sha256(live_path) == review["priorCatalogSha256"],
-                "Stale Sanskrit revision parent; the live catalog changed")
+                f"Stale {language} revision parent; the live catalog changed")
+        require(review.get("language", "sa") == language, "Revision language differs")
+        if language == "ta":
+            require(after_sanskrit is not None, "Tamil handoff requires the reviewed Sanskrit parent")
+            parent_path = after_sanskrit / "IN.json"
+            parent_review = read_json(after_sanskrit / "review.json")
+            require(sha256(live_path) == sha256(parent_path) == parent_review["candidateCatalogSha256"]
+                    and parent_review["baseManifestSha256"] == review["baseManifestSha256"]
+                    and parent_review.get("language", "sa") == "sa"
+                    and parent_review["candidateReleaseTag"] != review["candidateReleaseTag"],
+                    "Tamil handoff must follow the reviewed Sanskrit revision")
+        else:
+            require(after_sanskrit is None, "Unexpected Sanskrit predecessor")
         expected = {p["packId"] for p in review["packs"] if p["candidateNamesVersion"] != p["previousNamesVersion"]}
-        require(not additions and updates == {(code, "sa") for code in expected},
-                "Unexpected Sanskrit revision delta")
+        require(not additions and updates == {(code, language) for code in expected},
+                f"Unexpected {language} revision delta")
         for key in updates:
             old, new = before[key], after[key]
             require(new["version"] == old["version"] + 1 and new["sha256"] != old["sha256"],
-                    f"Invalid Sanskrit revision: {key}")
+                    f"Invalid {language} revision: {key}")
     else:
         revision_path = revisions / "IN.json"
         require(sha256(live_path) == sha256(revision_path) == review["priorNamesManifestSha256"],
@@ -48,6 +61,10 @@ def check_handoff(base_path, live_path, directory, *, revisions=None):
                 and revision_review["baseManifestSha256"] == review["baseManifestSha256"]
                 and revision_review["candidateReleaseTag"] != review["releaseTag"],
                 "Eastern handoff must follow the reviewed Sanskrit revision")
+        if "tamilCorrectionEvidenceSha256" in review:
+            require(revision_review.get("language") == "ta" and
+                    revision_review.get("correctionEvidenceSha256") == review["tamilCorrectionEvidenceSha256"],
+                    "Eastern handoff must follow the reviewed Tamil revision")
         require(not updates and additions == {(code, lang) for code in east.PACKS for lang in east.LANGUAGES},
                 "Eastern handoff must preserve all prior offers and add only the eight Eastern offers")
         require(all(after[key]["version"] == 1 for key in additions), "Unexpected initial Eastern version")
@@ -68,10 +85,14 @@ def main():
     parser.add_argument("--live-catalog", type=Path, required=True)
     parser.add_argument("--candidate", type=Path, required=True)
     parser.add_argument("--after-revisions", type=Path,
-                        help="reviewed Sanskrit revision directory, required for the Eastern handoff")
+                        help="reviewed final revision directory, required for the Eastern handoff")
+    parser.add_argument("--language", choices=("sa", "ta"), default="sa",
+                        help="Language of a revision (not used for Eastern additions)")
+    parser.add_argument("--after-sanskrit", type=Path,
+                        help="reviewed Sanskrit revision directory, required for Tamil revisions")
     args = parser.parse_args()
     entries = check_handoff(args.base_manifest, args.live_catalog, args.candidate,
-                            revisions=args.after_revisions)
+                            revisions=args.after_revisions, language=args.language, after_sanskrit=args.after_sanskrit)
     print(f"PASS: exact live parent and {len(entries)} authorized offers. No publication.")
 
 

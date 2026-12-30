@@ -5,6 +5,7 @@ local names use pronunciation-based transliteration, not a claim of official
 Sanskrit or Tamil names. In particular a written Sanskrit consonant with no
 vowel is marked with virama, including within explicit consonant clusters.
 """
+import tamil_name_policy as tamil_policy
 import re
 import unicodedata as ud
 
@@ -471,6 +472,7 @@ def render(raw, code, lang, *, field="name", row=None):
                 raise ValueError(f"Unsupported character {ch!r}: {raw!r}")
     flush()
     result = ud.normalize("NFC", " ".join("".join(chunks).split()).strip(" ./-"))
+    result = tamil_policy.translate_qualifiers(raw, result)
     if validate(result, lang) != result:
         raise ValueError(f"Invalid {lang} label: {raw!r} -> {result!r}")
     return result, "generated_transliteration", "romanized_source"

@@ -14,6 +14,7 @@ import unicodedata
 
 from validate_runtime_catalog import validate_localized_names_manifest
 from tamil_transliteration import TamilTransliterator
+from tamil_name_policy import render_qualified_native
 
 MANIFEST_SHA = "e2e3d266f61b92b6d4e846d6b6a4ab93de9cbde1bd94d57537ef114fde9951ae"
 PACKS = ("TN", "PY")
@@ -104,6 +105,8 @@ def tamil_name(value):
 
 def embedded_name(value):
     # Only extract a single unambiguous Tamil component from the base label.
+    if (qualified := render_qualified_native(value)) is not None:
+        return tamil_name(qualified)
     if tamil_name(value):
         return tamil_name(value)
     match = re.fullmatch(r"([\u0b80-\u0bff 0-9.\-]+) \([A-Za-z][^\u0b80-\u0bff]*\)", value)

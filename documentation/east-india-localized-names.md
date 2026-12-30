@@ -13,7 +13,9 @@ versions remain unchanged.
 | WB | 6 | 5,264 | 20,935 |
 | Total | | 28,159 | 112,507 |
 
-The existing Tamil spellings and reviewed Tamil source matches carry forward.
+The existing Tamil spellings and reviewed Tamil source matches carry forward,
+except for 107 audited Tamil qualifier corrections (see the
+[India Tamil naming policy](india-tamil-naming-policy.md)).
 Sanskrit staging uses the [current India naming policy](india-sanskrit-naming-policy.md)
 with the base feature type and administrative field supplied for each decision.
 
@@ -33,7 +35,8 @@ further evidence. [Survey of India political map](https://surveyofindia.gov.in/U
 
 ## Reproduce
 
-Use the verified 32-offer Sanskrit revision candidate as the parent. Eight
+Use the verified 32-offer Tamil revision candidate (which preserves the
+Sanskrit revisions) as the parent. Eight
 new language archives use schema 1, names version 1 and the existing
 proposed Eastern tag `localized-names-in-v6`. Staging and verification
 check exact place and field coverage, archive integrity, source binding,
@@ -42,27 +45,28 @@ each parent offer and review digests.
 ```bash
 python3 -m unittest discover -s tests -p 'test_east_india_languages.py' -v
 python3 scripts/stage_east_india_languages.py --base-dir "$WORK" \
-  --prior-catalog "$REVISIONS/IN.json" --output-dir "$EAST"
+  --prior-catalog "$TAMIL/IN.json" --output-dir "$EAST"
 python3 scripts/stage_east_india_languages.py --base-dir "$WORK" \
-  --prior-catalog "$REVISIONS/IN.json" --verify-dir "$EAST"
+  --prior-catalog "$TAMIL/IN.json" --verify-dir "$EAST"
 ```
 
 ## Publication order after approval
 
-1. Take a fresh live `IN.json` snapshot from the same master revision that will
-   receive the catalog update. Run
-   `check_india_names_publication.py --base-manifest "$WORK/manifest.json" --live-catalog "$LIVE" --candidate "$REVISIONS"`.
-   Verify the approved Sanskrit assets, publish the 16 Sanskrit revisions
-   under the reviewed revision tag, and activate their 32-offer catalog.
-2. Retrieve the newly live 32-offer catalog and run
-   `check_india_names_publication.py --base-manifest "$WORK/manifest.json" --live-catalog "$LIVE" --candidate "$EAST" --after-revisions "$REVISIONS"`.
-   The checker requires the exact revision catalog as the live parent, checks
-   staged archive hashes, and permits only the eight new Eastern offers.
-3. Publish the verified Eastern assets and activate the 40-offer catalog.
-   Apply each catalog update on the exact checked master revision through a
-   fast-forward update or equivalent conditional write. If the reference
-   advances before activation, stop and repeat the checks against the new
-   live state. A stale or incompatible parent requires a fresh candidate.
+Follow the three-stage [India publication sequence](india-tamil-naming-policy.md#publication-order):
+Sanskrit-only revisions, Tamil-only revisions, then Eastern additions. A
+fresh live catalog must be fetched and matched to each verified predecessor
+before its successor is activated. The Eastern preflight requires the
+reviewed Tamil candidate as its exact parent, and checks the eight new
+archives and all unchanged prior offers.
+
+```bash
+python3 scripts/check_india_names_publication.py --base-manifest "$WORK/manifest.json" \
+  --live-catalog "$LIVE" --candidate "$EAST" --after-revisions "$TAMIL"
+```
+
+Apply each catalog update on the exact checked master revision through a
+fast-forward update or equivalent conditional write. If master advances
+before activation, stop and repeat the checks against the new live state.
 
 The release tag identifies the asset location. Each offer has its own sidecar
 version. Both staging commands and the handoff checker operate on local files.

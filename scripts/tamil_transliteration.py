@@ -5,6 +5,7 @@ even when an identical label elsewhere has a source-backed Tamil spelling.
 No network calls, geographic edits, or claim of official spelling.
 """
 from collections import defaultdict, Counter
+from tamil_name_policy import render_qualified_native, translate_qualifiers
 import re
 import unicodedata
 
@@ -471,6 +472,8 @@ class TamilTransliterator:
 
     def render(self, value, district=None):
         value=unicodedata.normalize("NFC",value.strip())
+        if (qualified := render_qualified_native(value)) is not None:
+            return qualified,"rule_based_transliteration"
         k=key(value)
         if k in REVIEWED:
             return REVIEWED[k],"reviewed_spellings"
@@ -505,4 +508,4 @@ class TamilTransliterator:
             else:
                 raise ValueError(f"Unsupported label punctuation {t!r}: {value!r}")
         result=" ".join("".join(out).replace("..",".").split())
-        return unicodedata.normalize("NFC",result),"rule_based_transliteration"
+        return unicodedata.normalize("NFC",translate_qualifiers(value,result)),"rule_based_transliteration"

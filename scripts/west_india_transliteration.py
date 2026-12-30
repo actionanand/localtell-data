@@ -4,6 +4,7 @@ Native Gujarati/Marathi labels are phonetic evidence, not official Tamil or
 Sanskrit names. Roman fallback is deliberately approximate. Existing canonical
 names, including ambiguous numeric labels, are never edited.
 """
+import tamil_name_policy as tamil_policy
 import re
 import unicodedata as ud
 
@@ -408,6 +409,7 @@ def render(raw, code, lang, *, field="name", row=None):
     # An intact native spelling with a Roman parenthetical is preferred.
     # Do not infer source identity from unrelated rows or strip meaningful
     # alternate native names; the original full label remains in the review.
+    alias_digits, alias_terms = [], []
     if value.endswith(")"):
         # Find the entire final balanced parenthetical, including nested
         # Roman aliases. Preserve any preceding native alternative names.
@@ -421,6 +423,7 @@ def render(raw, code, lang, *, field="name", row=None):
                         and any(script(c)=="roman" for c in alias)
                         and not any(script(c)=="native" for c in alias)
                         and alias.count("(")<=before.count("(")):
+                    alias_digits, alias_terms = tamil_policy.alias_identifiers(alias)
                     value=before
                 break
     value=value.replace("\u200c","").replace("\u200d","")
@@ -443,6 +446,15 @@ def render(raw, code, lang, *, field="name", row=None):
     flush()
     result=ud.normalize("NFC"," ".join("".join(chunks).split()).strip(" ./-"))
     result=re.sub(r"\s+\)",")",result)
+    # Preserve disambiguating source suffixes, including numbers in the alias.
+    result = tamil_policy.translate_qualifiers(raw, result)
+    for digit in alias_digits:
+        if digit not in re.findall(r"\d+", result):
+            result += " (" + digit + ")"
+    for term in alias_terms:
+        tamil = tamil_policy.TERMS[term]
+        if tamil not in result:
+            result += " (" + tamil + ")"
     if not validate(result,lang):raise ValueError(f"Invalid {lang} result {result!r} for {raw!r}")
     native=any(script(c)=="native" for c in value)
     reason="source_native_script" if native else "romanized_source"

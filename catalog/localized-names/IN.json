@@ -441,6 +441,182 @@
       "sha256": "ab232823c412cfae999bb229e34b4fa1cc34f9d811194f56d743d18a37b401d5",
       "compressedBytes": 363205,
       "uncompressedBytes": 1970176
+    },
+    {
+      "packId": "RJ",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "f00ecd259d5d402656da79aa8be21d24ed66a2a538536cf4a63bd0ee5d8786ac",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/RJ-ta-base-v6-names-v1.db.gz",
+      "sha256": "e1a6728e6ff64149b64804e98fd1d45164453918f48e6fc2f25f15d0ae8bffc1",
+      "compressedBytes": 2345336,
+      "uncompressedBytes": 13332480
+    },
+    {
+      "packId": "RJ",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "f00ecd259d5d402656da79aa8be21d24ed66a2a538536cf4a63bd0ee5d8786ac",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/RJ-sa-base-v6-names-v1.db.gz",
+      "sha256": "356ccfbfc257d2f28384f326fb7ddd794ed1ba420c1a1d69a22a4809537a9a63",
+      "compressedBytes": 2363091,
+      "uncompressedBytes": 13471744
+    },
+    {
+      "packId": "PB",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "cbe2a7a4ab557eff194989d09278f3773038edf098ad7a29183c1b6a9b5419f3",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/PB-ta-base-v6-names-v1.db.gz",
+      "sha256": "e46ae246adf1c7a7bde9eb0f0765ee744bb081baae2b70e3e69225f5bf86a7b6",
+      "compressedBytes": 530034,
+      "uncompressedBytes": 2953216
+    },
+    {
+      "packId": "PB",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "cbe2a7a4ab557eff194989d09278f3773038edf098ad7a29183c1b6a9b5419f3",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/PB-sa-base-v6-names-v1.db.gz",
+      "sha256": "1839cd0b2d094e7335e6a9f8fface31379e2430df302b9edb64e45947fed0fea",
+      "compressedBytes": 532988,
+      "uncompressedBytes": 2924544
+    },
+    {
+      "packId": "HR",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 5,
+      "basePackSha256": "e31c536c5c4f01f547f7bff760fe411cbbd6c027007efd594cc68482bdc5dc7a",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/HR-ta-base-v5-names-v1.db.gz",
+      "sha256": "e64bf6beefb8df0731d6c13f701a61551c6d849b58f5d6ca046c57e3dd73e0f3",
+      "compressedBytes": 179412,
+      "uncompressedBytes": 901120
+    },
+    {
+      "packId": "HR",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 5,
+      "basePackSha256": "e31c536c5c4f01f547f7bff760fe411cbbd6c027007efd594cc68482bdc5dc7a",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/HR-sa-base-v5-names-v1.db.gz",
+      "sha256": "fac0a0399da0fa8e5d6784aa24379b8601a54e0c206080d7e40a69ff28d665aa",
+      "compressedBytes": 180342,
+      "uncompressedBytes": 901120
+    },
+    {
+      "packId": "HP",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "a8fc8607d9da9042bc2bd55bd781c603f4f3f540d7fa1c003369b85599c001f0",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/HP-ta-base-v6-names-v1.db.gz",
+      "sha256": "c4b702038acded6e75de5527da96724010168900bee1dc80b8f618879acf260b",
+      "compressedBytes": 896361,
+      "uncompressedBytes": 5074944
+    },
+    {
+      "packId": "HP",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 6,
+      "basePackSha256": "a8fc8607d9da9042bc2bd55bd781c603f4f3f540d7fa1c003369b85599c001f0",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/HP-sa-base-v6-names-v1.db.gz",
+      "sha256": "b3848a56281c914af8a7fa0b0b4bef2cd54904d4587beb7748cface99f196513",
+      "compressedBytes": 898249,
+      "uncompressedBytes": 4980736
+    },
+    {
+      "packId": "CH",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 3,
+      "basePackSha256": "26414777abb11374454a049a20eb9864373968d0efaadbf015ee02335a002d42",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/CH-ta-base-v3-names-v1.db.gz",
+      "sha256": "e050fafbfd8cc3a09f2ae04613ae4286f9e702d7d9a0d45f572afeeec7a7c3b5",
+      "compressedBytes": 5776,
+      "uncompressedBytes": 49152
+    },
+    {
+      "packId": "CH",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 3,
+      "basePackSha256": "26414777abb11374454a049a20eb9864373968d0efaadbf015ee02335a002d42",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/CH-sa-base-v3-names-v1.db.gz",
+      "sha256": "16a8f931ebfe3da23f97dd54f31ce1fc23486619a53f1016978e50cb56977918",
+      "compressedBytes": 5813,
+      "uncompressedBytes": 49152
+    },
+    {
+      "packId": "DL",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 3,
+      "basePackSha256": "b0584f67265bd640f00e94214563818251439726facff8341dafec17013b3bc4",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/DL-ta-base-v3-names-v1.db.gz",
+      "sha256": "875ba3100f4476a5116945ae52d4650349ba808d78e9169b0b8572abad86dfa2",
+      "compressedBytes": 59723,
+      "uncompressedBytes": 319488
+    },
+    {
+      "packId": "DL",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 3,
+      "basePackSha256": "b0584f67265bd640f00e94214563818251439726facff8341dafec17013b3bc4",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/DL-sa-base-v3-names-v1.db.gz",
+      "sha256": "e5001612f03f77c94eada08e9becd525199e7925346d6910d278209781a327a4",
+      "compressedBytes": 60044,
+      "uncompressedBytes": 315392
+    },
+    {
+      "packId": "JK",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 5,
+      "basePackSha256": "133ccc366ef8aef23a45ec7c373a226ddc19f2ee43ee5c1544948d1720031cd3",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/JK-ta-base-v5-names-v1.db.gz",
+      "sha256": "91211f38110fddf3be2c4578a064fb99e4b9ca5e33c313c89f96e897f1b96e18",
+      "compressedBytes": 321809,
+      "uncompressedBytes": 1826816
+    },
+    {
+      "packId": "JK",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 5,
+      "basePackSha256": "133ccc366ef8aef23a45ec7c373a226ddc19f2ee43ee5c1544948d1720031cd3",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/JK-sa-base-v5-names-v1.db.gz",
+      "sha256": "d17bdcec5d4e6c6e6acd6a247075e0c151494b5f768a7a143b10799ac776f67f",
+      "compressedBytes": 320975,
+      "uncompressedBytes": 1703936
+    },
+    {
+      "packId": "LA",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 5,
+      "basePackSha256": "f912efd1fde8370a434a3dd68ec3bc2216a18c5adfe6d9758ffc14684ed541ab",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/LA-ta-base-v5-names-v1.db.gz",
+      "sha256": "50dd9aafbc7cc896dbcf9bdf1ead2c9436ea9784d6b896d7e0eb74c7822f2256",
+      "compressedBytes": 79845,
+      "uncompressedBytes": 368640
+    },
+    {
+      "packId": "LA",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 5,
+      "basePackSha256": "f912efd1fde8370a434a3dd68ec3bc2216a18c5adfe6d9758ffc14684ed541ab",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v9/LA-sa-base-v5-names-v1.db.gz",
+      "sha256": "cc46e8014c4f86598ca7f62e089f03daa591f142dec728bc199d95f6d749cbe4",
+      "compressedBytes": 80443,
+      "uncompressedBytes": 372736
     }
   ]
 }

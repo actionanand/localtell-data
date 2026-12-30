@@ -186,8 +186,9 @@ def ring_set(raws):
     return sorted(ring_digest(raw) for raw in raws)
 
 
-def meta_for(entry):
-    return {"schema_version": "1", "country_code": "IN", "pack_id": entry["packId"],
+def meta_for(entry, *, country_code="IN"):
+    require(re.fullmatch(r"[A-Z]{2}", country_code) is not None, "Invalid sidecar country")
+    return {"schema_version": "1", "country_code": country_code, "pack_id": entry["packId"],
             "language": entry["language"], "version": str(entry["version"]),
             "base_pack_version": str(entry["basePackVersion"]), "base_pack_sha256": entry["basePackSha256"]}
 
@@ -314,7 +315,7 @@ def write_transliteration_review(path, code, rows, expected, sources):
                                  rows[i]["sub_district"], kind, sources[i, field]))
 
 
-def validate_sidecar(path, entry, expected, base_ids, *, name_validator=tamil_name):
+def validate_sidecar(path, entry, expected, base_ids, *, name_validator=tamil_name, country_code="IN"):
     with closing(readonly(path)) as conn:
         require([tuple(r) for r in conn.execute("PRAGMA integrity_check")] == [("ok",)], "Sidecar integrity failed")
         objects = {(r["type"], r["name"]) for r in conn.execute(
@@ -329,7 +330,7 @@ def validate_sidecar(path, entry, expected, base_ids, *, name_validator=tamil_na
                 actual = [tuple(x) for x in conn.execute(f"PRAGMA table_info({table})")]
                 reference = [tuple(x) for x in template.execute(f"PRAGMA table_info({table})")]
                 require(actual == reference, f"Unexpected sidecar column schema: {table}")
-        require(dict(conn.execute("SELECT key,value FROM pack_meta")) == meta_for(entry), "Sidecar metadata mismatch")
+        require(dict(conn.execute("SELECT key,value FROM pack_meta")) == meta_for(entry, country_code=country_code), "Sidecar metadata mismatch")
         actual = [tuple(r) for r in conn.execute("SELECT place_id,field,name,source_kind FROM localized_place_name ORDER BY place_id,field")]
         require(actual == expected and bool(actual), "Sidecar differs from reviewed name inventory")
         require(all(i in base_ids and f in FIELDS and name_validator(n) == n and s in ("verified_name", "reviewed_transliteration", "generated_transliteration")

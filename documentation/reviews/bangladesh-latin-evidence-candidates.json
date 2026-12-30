@@ -1,0 +1,449 @@
+{
+  "sourceSha256": "da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74",
+  "note": "Exact source candidates, not an attestation or approved overrides. The 308 unresolved names remain blocked.",
+  "records": [
+    {
+      "identity": "node:3601734718",
+      "name": "গিলাতলা",
+      "point": [
+        22.9261241,
+        89.5077865
+      ],
+      "placeType": "suburb",
+      "divisions": [
+        "BD-D"
+      ],
+      "sourceNames": {
+        "name:en": "গিলাতলা-Gilatala",
+        "name": "গিলাতলা"
+      },
+      "districts": [
+        "BD-27"
+      ],
+      "sourceTag": "name:en",
+      "sourceLatinCandidate": "Gilatala",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "node:5154489190",
+      "name": "Rahamgang Bazar (রহমগঞ্জ বাজার)",
+      "point": [
+        22.5359558,
+        90.3191309
+      ],
+      "placeType": "locality",
+      "divisions": [
+        "BD-A"
+      ],
+      "sourceNames": {
+        "name": "Rahamgang Bazar (রহমগঞ্জ বাজার)"
+      },
+      "districts": [
+        "BD-06"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "Rahamgang Bazar",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:524963639",
+      "name": "বেলখুর | BELKHUR",
+      "point": [
+        25.209580480078504,
+        89.11089895848015
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "বেলখুর | BELKHUR"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "BELKHUR",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:822959785",
+      "name": "Tarchoka - তারচুকা",
+      "point": [
+        24.934021298857612,
+        91.54040086753639
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-G"
+      ],
+      "sourceNames": {
+        "name": "Tarchoka - তারচুকা"
+      },
+      "districts": [
+        "BD-61"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "Tarchoka",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1057120218",
+      "name": "Arfangashia আড়ফাঙ্গাশিয়া",
+      "point": [
+        22.96930137024853,
+        89.65339278228589
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-D"
+      ],
+      "sourceNames": {
+        "name:en": "Arfangashia আড়ফাঙ্গাশিয়া",
+        "name": "Arfangashia আড়ফাঙ্গাশিয়া"
+      },
+      "districts": [
+        "BD-27"
+      ],
+      "sourceTag": "name:en",
+      "sourceLatinCandidate": "Arfangashia",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1395034238",
+      "name": "Kandargaon কান্দারগাঁও",
+      "point": [
+        23.561772286330743,
+        90.71388477564936
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-B"
+      ],
+      "sourceNames": {
+        "name": "Kandargaon কান্দারগাঁও"
+      },
+      "districts": [
+        "BD-08"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "Kandargaon",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427471619",
+      "name": "নিকড়দিঘী | NIKARDIGHI",
+      "point": [
+        25.21090518302632,
+        89.12838886340765
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "নিকড়দিঘী | NIKARDIGHI"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "NIKARDIGHI",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427478147",
+      "name": "লকনাহাড় | LOKNAHAR",
+      "point": [
+        25.201072221910255,
+        89.13258544187534
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "লকনাহাড় | LOKNAHAR"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "LOKNAHAR",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427478396",
+      "name": "ঢাকারপাড়া | DHAKARPARA",
+      "point": [
+        25.189434660377177,
+        89.1292288286185
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "ঢাকারপাড়া | DHAKARPARA"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "DHAKARPARA",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427479420",
+      "name": "ধাওয়া | DHAWA",
+      "point": [
+        25.219387458822837,
+        89.12650578827261
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "ধাওয়া | DHAWA"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "DHAWA",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427479450",
+      "name": "বড়াইল | BORAIL",
+      "point": [
+        25.224052023042137,
+        89.12439798545341
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "বড়াইল | BORAIL"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "BORAIL",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427479588",
+      "name": "সড়াইল | SORAIL",
+      "point": [
+        25.232334748386908,
+        89.11893198633298
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "সড়াইল | SORAIL"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "SORAIL",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427479671",
+      "name": "নন্দীগ্রাম | NONDIGRAM",
+      "point": [
+        25.20759977054861,
+        89.14266656448379
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "নন্দীগ্রাম | NONDIGRAM"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "NONDIGRAM",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427479811",
+      "name": "কামাড়গ্রাম | KAMARGRAM",
+      "point": [
+        25.19587108477225,
+        89.14500817595909
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "কামাড়গ্রাম | KAMARGRAM"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "KAMARGRAM",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427479929",
+      "name": "কয়েসকুল | KOISKUL",
+      "point": [
+        25.18905461279432,
+        89.14185222377618
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "কয়েসকুল | KOISKUL"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "KOISKUL",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427479953",
+      "name": "আমিরপুর | AMIRPUR",
+      "point": [
+        25.185684155249973,
+        89.14465344154904
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "আমিরপুর | AMIRPUR"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "AMIRPUR",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1427480211",
+      "name": "কুসুম্বা | KUSUMBA",
+      "point": [
+        25.17714644954937,
+        89.14180152649395
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "কুসুম্বা | KUSUMBA"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "sourceTag": "name",
+      "sourceLatinCandidate": "KUSUMBA",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "way:1448626307",
+      "name": "তিতার কান্দি",
+      "point": [
+        23.420062585967315,
+        90.74243212114251
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-B"
+      ],
+      "sourceNames": {
+        "name": "তিতার কান্দি",
+        "alt_name": "Titar Kandi"
+      },
+      "districts": [
+        "BD-09"
+      ],
+      "sourceTag": "alt_name",
+      "sourceLatinCandidate": "Titar Kandi",
+      "decision": "candidate-only; confirm equivalence and full name"
+    },
+    {
+      "identity": "node:3980091337",
+      "name": "তুষভান্ডার",
+      "point": [
+        25.9683526,
+        89.2059091
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-F"
+      ],
+      "sourceNames": {
+        "name:en": "Tushbandar;Tushbhandar",
+        "name": "তুষভান্ডার"
+      },
+      "districts": [
+        "BD-32"
+      ],
+      "decision": "hold",
+      "reason": "Multiple source Latin variants; do not pick automatically."
+    },
+    {
+      "identity": "way:1427478214",
+      "name": "লকনাহাড় খাড়িপাড়া | KHARIPARA",
+      "point": [
+        25.195642574576073,
+        89.13256128607881
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-E"
+      ],
+      "sourceNames": {
+        "name": "লকনাহাড় খাড়িপাড়া | KHARIPARA"
+      },
+      "districts": [
+        "BD-24"
+      ],
+      "decision": "hold",
+      "reason": "Latin fragment KHARIPARA omits native qualifier Loknahar; preserve full label."
+    },
+    {
+      "identity": "node:5647961208",
+      "name": "৩২",
+      "point": [
+        24.4237471,
+        90.7799408
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [
+        "BD-C"
+      ],
+      "sourceNames": {
+        "name:en": "32",
+        "name": "৩২"
+      },
+      "districts": [
+        "BD-26"
+      ],
+      "decision": "hold",
+      "reason": "Source explicitly has ASCII 32 and Bengali ৩২; neighbourhood label requires numeric-name policy decision, not invented Ward prefix."
+    }
+  ]
+}

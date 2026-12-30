@@ -1,0 +1,2133 @@
+{
+  "divisionOverlap": [],
+  "districtOverlap": [],
+  "districtOutsideParent": [],
+  "districtGaps": [
+    {
+      "division": "BD-A",
+      "districtCount": 6,
+      "uncoveredKm2": 0.0,
+      "divisionKm2": 17241.95214174494
+    },
+    {
+      "division": "BD-B",
+      "districtCount": 11,
+      "uncoveredKm2": 0.0,
+      "divisionKm2": 46952.578591241734
+    },
+    {
+      "division": "BD-C",
+      "districtCount": 13,
+      "uncoveredKm2": 0.0,
+      "divisionKm2": 20459.841727563664
+    },
+    {
+      "division": "BD-D",
+      "districtCount": 10,
+      "uncoveredKm2": 0.0,
+      "divisionKm2": 25683.786388016022
+    },
+    {
+      "division": "BD-E",
+      "districtCount": 8,
+      "uncoveredKm2": 0.0,
+      "divisionKm2": 18278.07855464362
+    },
+    {
+      "division": "BD-F",
+      "districtCount": 8,
+      "uncoveredKm2": 0.0,
+      "divisionKm2": 16309.354791210195
+    },
+    {
+      "division": "BD-G",
+      "districtCount": 4,
+      "uncoveredKm2": 0.0,
+      "divisionKm2": 12461.899875399557
+    },
+    {
+      "division": "BD-H",
+      "districtCount": 4,
+      "uncoveredKm2": 0.0,
+      "divisionKm2": 10509.302839538657
+    }
+  ],
+  "indiaOverlap": [
+    {
+      "division": "BD-B",
+      "indiaPack": "MZ",
+      "areaKm2": 0.5382427881607476,
+      "boundsLonLat": [
+        92.2655021,
+        21.9746709,
+        92.6126152,
+        23.728474
+      ]
+    },
+    {
+      "division": "BD-B",
+      "indiaPack": "TR",
+      "areaKm2": 1.0550499694186066,
+      "boundsLonLat": [
+        91.1508098,
+        22.9376106,
+        92.2657464298185,
+        23.9944324
+      ]
+    },
+    {
+      "division": "BD-D",
+      "indiaPack": "WB",
+      "areaKm2": 0.5033025117061944,
+      "boundsLonLat": [
+        88.5540689,
+        22.1986895,
+        89.0695287,
+        24.206778
+      ]
+    },
+    {
+      "division": "BD-E",
+      "indiaPack": "WB",
+      "areaKm2": 0.40734986651403443,
+      "boundsLonLat": [
+        88.007915,
+        24.205556,
+        89.0082381,
+        25.2748504
+      ]
+    },
+    {
+      "division": "BD-F",
+      "indiaPack": "AS",
+      "areaKm2": 0.056240532258426956,
+      "boundsLonLat": [
+        89.7191363,
+        25.4665198,
+        89.8872818,
+        26.1664059
+      ]
+    },
+    {
+      "division": "BD-F",
+      "indiaPack": "ML",
+      "areaKm2": 0.00025096277869507384,
+      "boundsLonLat": [
+        89.827173,
+        25.4120185,
+        89.8528711,
+        25.4665198
+      ]
+    },
+    {
+      "division": "BD-F",
+      "indiaPack": "WB",
+      "areaKm2": 1.725728137388252,
+      "boundsLonLat": [
+        88.0855127,
+        25.2678359,
+        89.7193303,
+        26.6358859
+      ]
+    },
+    {
+      "division": "BD-G",
+      "indiaPack": "AS",
+      "areaKm2": 0.18724437061226165,
+      "boundsLonLat": [
+        92.2145927,
+        24.5029747,
+        92.4994356,
+        25.0323633
+      ]
+    },
+    {
+      "division": "BD-G",
+      "indiaPack": "ML",
+      "areaKm2": 0.18512556971956523,
+      "boundsLonLat": [
+        90.9665808,
+        25.0306475,
+        92.4238801,
+        25.2073482
+      ]
+    },
+    {
+      "division": "BD-G",
+      "indiaPack": "TR",
+      "areaKm2": 0.385668838105675,
+      "boundsLonLat": [
+        91.3034061,
+        23.9743765,
+        92.21210202554957,
+        24.5308438
+      ]
+    },
+    {
+      "division": "BD-H",
+      "indiaPack": "ML",
+      "areaKm2": 0.07620569069322476,
+      "boundsLonLat": [
+        89.814444,
+        25.1446386,
+        90.9643011,
+        25.4120185
+      ]
+    }
+  ],
+  "indiaOverlapPoints": [],
+  "outsideDivisionPoints": [
+    {
+      "identity": "node:245710527",
+      "name": "Demagiri",
+      "point": [
+        22.9137889,
+        92.4472822
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Demagiri",
+        "name": "Demagiri"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:245711451",
+      "name": "Sabroom",
+      "point": [
+        23.0031179,
+        91.7294043
+      ],
+      "placeType": "town",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Sabroom",
+        "alt_name": "Sabrum"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:245718375",
+      "name": "Bamutia",
+      "point": [
+        23.9612637,
+        91.2853504
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bamutia"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:245730192",
+      "name": "Sibbari",
+      "point": [
+        25.175148,
+        90.5053143
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Sibbari"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:830103865",
+      "name": "Dawki",
+      "point": [
+        25.1856343,
+        92.0215717
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Dawki"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:1262014179",
+      "name": "Nolikata",
+      "point": [
+        25.2106682,
+        91.2546962
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Nolikata"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:1262014635",
+      "name": "Muktapur",
+      "point": [
+        25.1651253,
+        92.1259474
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Muktapur"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:1296963980",
+      "name": "Gede",
+      "point": [
+        23.486201,
+        88.7831648
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Gede"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:1313568399",
+      "name": "Phansidewa Hat",
+      "point": [
+        26.5881165,
+        88.3733318
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Phansidewa Hat"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:1472108326",
+      "name": "Hili",
+      "point": [
+        25.2807979,
+        89.0033726
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Hili",
+        "name": "হিলি"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:2083635817",
+      "name": "Marpeta",
+      "point": [
+        23.2674216,
+        92.4035244
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Marpeta",
+        "name": "Marpeta"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:2083635818",
+      "name": "Mauzam",
+      "point": [
+        23.184429,
+        92.3720563
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Mauzam",
+        "name": "Mauzam"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:2671615976",
+      "name": "Belonia",
+      "point": [
+        23.2497879,
+        91.4550309
+      ],
+      "placeType": "town",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Belonia",
+        "name": "Belonia"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:3324506591",
+      "name": "Haridaspur",
+      "point": [
+        23.0383033,
+        88.8679012
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Haridaspur"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:3968351552",
+      "name": "Chandmoua",
+      "point": [
+        25.356954,
+        88.850112
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Chandmoua"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:3968442028",
+      "name": "Chak-Bansi",
+      "point": [
+        25.3617565,
+        88.8432754
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Chak-Bansi"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:3968442029",
+      "name": "Bansipur",
+      "point": [
+        25.3670139,
+        88.830337
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bansipur"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:4827050741",
+      "name": "Taungpyoletwea",
+      "point": [
+        21.1994718,
+        92.199488
+      ],
+      "placeType": "town",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Taungpyoletwea",
+        "name": "တောင်ပြိုလက်ဝဲ"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:5095552696",
+      "name": "Baw Tu Lar",
+      "point": [
+        21.4098235,
+        92.2803364
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Baw Tu Lar",
+        "name": "ဘော်တူလာ",
+        "alt_name:en": "Bandoola"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:5095554323",
+      "name": "In Tu Lar",
+      "point": [
+        21.4034975,
+        92.2821721
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "In Tu Lar",
+        "name": "အင်တူလာ",
+        "alt_name:en": "An Tu La"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:5095555797",
+      "name": "Kyauk Chaung Ywar Thit",
+      "point": [
+        21.0972075,
+        92.2502484
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Kyauk Chaung Ywar Thit",
+        "name": "ကျောက်ချောင်းရွာသစ်"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:5095557742",
+      "name": "Na Khaung To",
+      "point": [
+        20.7028488,
+        92.3868706
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Na Khaung To",
+        "name": "နခေါင်းတို",
+        "alt_name:en": "Na Khaug Diya"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:5095557794",
+      "name": "Naw Yar",
+      "point": [
+        21.3682574,
+        92.2801804
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Naw Yar",
+        "name": "နော်ယာ"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:5232535021",
+      "name": "Raishyabari",
+      "point": [
+        23.4530893,
+        91.9129943
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Raishyabari",
+        "name": "Raishyabari, PHC"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:5372576826",
+      "name": "Umkren",
+      "point": [
+        25.1868842,
+        91.9942465
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Umkren"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:5940474808",
+      "name": "Purbba Gomaidighi",
+      "point": [
+        26.2676915,
+        88.3462572
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Purbba Gomaidighi"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:6127940020",
+      "name": "Kuchlibari",
+      "point": [
+        26.2715013,
+        88.9914036
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Kuchlibari"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:6127940028",
+      "name": "Tin Bigha Corridor",
+      "point": [
+        26.3008886,
+        88.9839631
+      ],
+      "placeType": "locality",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Tin Bigha Corridor"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:6206207760",
+      "name": "Silsuri",
+      "point": [
+        23.3815692,
+        92.365247
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Silsuri",
+        "name": "Silsuri"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:7021034861",
+      "name": "Narsingarh",
+      "point": [
+        23.9095854,
+        91.2524628
+      ],
+      "placeType": "suburb",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Narsingarh"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:7076761052",
+      "name": "Mullickpur",
+      "point": [
+        22.8133323,
+        88.9282488
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Mullickpur"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:7076761054",
+      "name": "Boyarghata",
+      "point": [
+        22.8204061,
+        88.9254007
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Boyarghata"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:7076761055",
+      "name": "Balthi",
+      "point": [
+        22.8187637,
+        88.9430364
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Balthi"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:7154647118",
+      "name": "Hingalganj",
+      "point": [
+        22.4727477,
+        88.987112
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Hingalganj"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:7157132731",
+      "name": "Saheb Ganj",
+      "point": [
+        26.1193383,
+        89.600501
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Saheb Ganj"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:7161931783",
+      "name": "Bardos",
+      "point": [
+        23.23551,
+        91.3927745
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bardos"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:7161931784",
+      "name": "Hrishyamukh",
+      "point": [
+        23.1237953,
+        91.5222487
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Hrishyamukh"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:7161971605",
+      "name": "Boxanagar",
+      "point": [
+        23.6115761,
+        91.1670398
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Boxanagar"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:7284724233",
+      "name": "Silachari",
+      "point": [
+        23.2315861,
+        91.7734981
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Silachari"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:7654188698",
+      "name": "Muhuri Ghat",
+      "point": [
+        23.2450133,
+        91.450485
+      ],
+      "placeType": "locality",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Muhuri Ghat"
+      },
+      "indiaPacks": [
+        "TR"
+      ]
+    },
+    {
+      "identity": "node:7724983541",
+      "name": "Mahadipur",
+      "point": [
+        24.8477434,
+        88.1261873
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Mahadipur"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:8432198293",
+      "name": "Jalalpur",
+      "point": [
+        24.9918781,
+        92.4580407
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Jalalpur"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:8792655595",
+      "name": "Ladmawlongbah",
+      "point": [
+        25.2027811,
+        91.2791262
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Ladmawlongbah"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:9763550552",
+      "name": "Jhargaon",
+      "point": [
+        26.2253778,
+        88.3040254
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Jhargaon"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9763583507",
+      "name": "Barakhanti",
+      "point": [
+        26.2182685,
+        88.3267189
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Barakhanti"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9836697046",
+      "name": "Kalughat",
+      "point": [
+        26.3054656,
+        88.3587269
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Kalughat"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9843778314",
+      "name": "Benikandar Alias Satvita",
+      "point": [
+        26.1658747,
+        88.2072738
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Benikandar Alias Satvita"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9843979645",
+      "name": "Bhojpur",
+      "point": [
+        26.2158681,
+        88.2717353
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bhojpur"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9857481117",
+      "name": "Kachri Basti",
+      "point": [
+        26.1742765,
+        88.2001403
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Kachri Basti"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9857481119",
+      "name": "Poravita",
+      "point": [
+        26.1602155,
+        88.1854482
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Poravita"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9857481120",
+      "name": "Milik Basti",
+      "point": [
+        26.159611,
+        88.1825668
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Milik Basti"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9857481121",
+      "name": "Sonamoti",
+      "point": [
+        26.1485214,
+        88.1734635
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Sonamoti"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9857953061",
+      "name": "Farabari",
+      "point": [
+        25.9644659,
+        88.1057564
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Farabari"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9858006122",
+      "name": "Pouti",
+      "point": [
+        25.9204304,
+        88.0797051
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Pouti"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9858006123",
+      "name": "Goamdighi",
+      "point": [
+        25.9128101,
+        88.0804376
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Goamdighi"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9858006124",
+      "name": "Dumuria",
+      "point": [
+        25.9082182,
+        88.0847538
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Dumuria"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:9917744605",
+      "name": "Bulungsury",
+      "point": [
+        22.8641644,
+        92.4801421
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bulungsury"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:9917804358",
+      "name": "Tungasora",
+      "point": [
+        22.6586952,
+        92.5375789
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Tungasora"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:9917849180",
+      "name": "Borapansury",
+      "point": [
+        22.7081653,
+        92.5234437
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Borapansury"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:9917849181",
+      "name": "Borapansury II",
+      "point": [
+        22.7017357,
+        92.5192192
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Borapansury II"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:9917854759",
+      "name": "Borapansury I",
+      "point": [
+        22.7104416,
+        92.5240499
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Borapansury I"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:10725655724",
+      "name": "Bholaganj",
+      "point": [
+        25.1600965,
+        91.7416046
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bholaganj"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:10725655725",
+      "name": "Chaklabasti",
+      "point": [
+        25.1528369,
+        91.7374267
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Chaklabasti"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:10725655726",
+      "name": "Nayabasti",
+      "point": [
+        25.1554171,
+        91.7421247
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Nayabasti"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:10725655727",
+      "name": "Majai",
+      "point": [
+        25.1642072,
+        91.7429642
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Majai"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:10725655728",
+      "name": "Bholaganj Bazar",
+      "point": [
+        25.1653874,
+        91.7443549
+      ],
+      "placeType": "neighbourhood",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bholaganj Bazar"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "node:12195539978",
+      "name": "Reng Tlang",
+      "point": [
+        21.9813793,
+        92.6036135
+      ],
+      "placeType": "locality",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Reng Tlang"
+      },
+      "indiaPacks": [
+        "MZ"
+      ]
+    },
+    {
+      "identity": "node:12288765922",
+      "name": "Sayedpur",
+      "point": [
+        24.9442151,
+        92.4920511
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Sayedpur"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12288807072",
+      "name": "Harinagar",
+      "point": [
+        24.8988936,
+        92.5024527
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Harinagar",
+        "name": "Harinagar"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12288807073",
+      "name": "Bhanga",
+      "point": [
+        24.8650327,
+        92.4755716
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Bhanga",
+        "name": "Bhanga"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12338037035",
+      "name": "Lautisi",
+      "point": [
+        24.8731411,
+        92.2611236
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Lautisi",
+        "name": "Lautisi"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12386956769",
+      "name": "Bagarsangan",
+      "point": [
+        24.9037447,
+        92.2970572
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Bagarsangan",
+        "name": "Bagarsangan"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12386956770",
+      "name": "Lakhibazar",
+      "point": [
+        24.9056763,
+        92.2603726
+      ],
+      "placeType": "locality",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Lakhibazar",
+        "name": "Lakhibazar"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12386956772",
+      "name": "Naldari",
+      "point": [
+        24.903117,
+        92.2692561
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Naldari",
+        "name": "Naldari"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12386956773",
+      "name": "Panighat",
+      "point": [
+        24.8963001,
+        92.2968614
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Panighat",
+        "name": "Pānighat"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12386970008",
+      "name": "Suterkandi",
+      "point": [
+        24.8734817,
+        92.2542894
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Suterkandi",
+        "name": "Suterkandi"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12444448687",
+      "name": "Lakhipur",
+      "point": [
+        24.6444428,
+        92.2764659
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Lakhipur",
+        "name": "Lakhipur"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12451156096",
+      "name": "Billbari",
+      "point": [
+        24.7040789,
+        92.294147
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Billbari",
+        "name": "Billbari"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12451156097",
+      "name": "Fulkanda Camp",
+      "point": [
+        24.6938479,
+        92.2855224
+      ],
+      "placeType": "locality",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Fulkanda Camp",
+        "name": "Fulnanda Camp"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:12451419216",
+      "name": "Sonatola",
+      "point": [
+        24.6732115,
+        92.2826377
+      ],
+      "placeType": "hamlet",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Sonatola"
+      },
+      "indiaPacks": [
+        "AS"
+      ]
+    },
+    {
+      "identity": "node:13179926169",
+      "name": "Auk Pyin So",
+      "point": [
+        21.3712294,
+        92.6817482
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Auk Pyin So",
+        "name": "အောက်ပြင်စို"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13179926196",
+      "name": "Twi See Wa",
+      "point": [
+        21.4728508,
+        92.6606216
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Twi See Wa",
+        "name": "တွီဆီးဝ"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13179926197",
+      "name": "Nat Chaung Wa",
+      "point": [
+        21.4671707,
+        92.6677322
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Nat Chaung Wa",
+        "name": "နတ်ချောင်းဝ"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13179926198",
+      "name": "Let Pan Kaing",
+      "point": [
+        21.4685482,
+        92.6741675
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Let Pan Kaing",
+        "name": "လက်ပံကိုင်း"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13179926199",
+      "name": "Ah Htet Ta Woe Pwee",
+      "point": [
+        21.4841644,
+        92.6602985
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Ah Htet Ta Woe Pwee",
+        "name": "အထက်တဝိုးပွီး"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13179926201",
+      "name": "Sat Chaung Wa",
+      "point": [
+        21.5207297,
+        92.6547785
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Sat Chaung Wa",
+        "name": "ဆတ်ချောင်းဝ"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13253391955",
+      "name": "Bonapara",
+      "point": [
+        26.3589005,
+        88.7314546
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bonapara"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13253391961",
+      "name": "Malkanipara",
+      "point": [
+        26.367783,
+        88.7118959
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Malkanipara"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13253855368",
+      "name": "South Berubari",
+      "point": [
+        26.3056399,
+        88.7396139
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "South Berubari"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13253855384",
+      "name": "Binnaguri",
+      "point": [
+        26.3123433,
+        88.6854815
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Binnaguri"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13259770092",
+      "name": "Nant Thar Taung",
+      "point": [
+        21.1441381,
+        92.2148047
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Nant Thar Taung",
+        "name": "နံ့သာတောင်"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13259771803",
+      "name": "Koe Ein Su",
+      "point": [
+        21.3981781,
+        92.2818375
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Koe Ein Su",
+        "name": "ကိုးအိမ်စု"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13259771804",
+      "name": "Aung Chan Thar",
+      "point": [
+        21.3944124,
+        92.2811678
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Aung Chan Thar",
+        "name": "အောင်ချမ်းသာ"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:13324912397",
+      "name": "Jeropani",
+      "point": [
+        26.4556666,
+        88.3460425
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Jeropani"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13324912400",
+      "name": "Fatehabad",
+      "point": [
+        26.4882432,
+        88.325057
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Fatehabad"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13324944502",
+      "name": "Uttar Jibhakata",
+      "point": [
+        26.4615066,
+        88.4505842
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Uttar Jibhakata"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13324944503",
+      "name": "Uttar Atharkhai",
+      "point": [
+        26.4673462,
+        88.4282683
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Uttar Atharkhai"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13324944504",
+      "name": "Paschim Atharokhai",
+      "point": [
+        26.4718025,
+        88.4097288
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Paschim Atharokhai"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13324944506",
+      "name": "Uttar Ariagaon",
+      "point": [
+        26.4791781,
+        88.3676718
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Uttar Ariagaon"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13334380342",
+      "name": "Dakshin Kadamgachhi",
+      "point": [
+        26.2393834,
+        88.3096502
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Dakshin Kadamgachhi"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13334380345",
+      "name": "Gadiatol",
+      "point": [
+        26.2546257,
+        88.3194349
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Gadiatol"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13334380346",
+      "name": "Agdimti",
+      "point": [
+        26.2456961,
+        88.2959173
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Agdimti"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13334380347",
+      "name": "Bhagmahima",
+      "point": [
+        26.2603218,
+        88.329048
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bhagmahima"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13334380348",
+      "name": "Pothia",
+      "point": [
+        26.2472357,
+        88.3175467
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Pothia"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13334380349",
+      "name": "Bhangamali",
+      "point": [
+        26.2553954,
+        88.3329962
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Bhangamali"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13334380351",
+      "name": "Nandoi",
+      "point": [
+        26.2435406,
+        88.3441542
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Nandoi"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13334380352",
+      "name": "Goalgachh",
+      "point": [
+        26.2589362,
+        88.3424376
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Goalgachh"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "node:13351074057",
+      "name": "Kyaung Toe",
+      "point": [
+        21.3270108,
+        92.2323054
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name:en": "Kyaung Toe",
+        "name": "ကြောင်တိုး",
+        "alt_name:en": "Purang Majja"
+      },
+      "indiaPacks": []
+    },
+    {
+      "identity": "node:14491994596",
+      "name": "Rangchikipgre",
+      "point": [
+        25.1774409,
+        90.5840714
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Rangchikipgre"
+      },
+      "indiaPacks": [
+        "ML"
+      ]
+    },
+    {
+      "identity": "way:393617445",
+      "name": "Trimohini",
+      "point": [
+        25.28319548337008,
+        88.93953920341863
+      ],
+      "placeType": "town",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Trimohini"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "way:1025443094",
+      "name": "Kumargram",
+      "point": [
+        25.32806254974351,
+        88.89528136965211
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Kumargram"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    },
+    {
+      "identity": "way:1025443589",
+      "name": "Thakurpura",
+      "point": [
+        25.311831453896307,
+        88.89351542915915
+      ],
+      "placeType": "village",
+      "divisions": [],
+      "sourceNames": {
+        "name": "Thakurpura"
+      },
+      "indiaPacks": [
+        "WB"
+      ]
+    }
+  ],
+  "ambiguousDivisionPoints": [],
+  "districtMembershipIssues": [],
+  "invalidSettlementGeometry": [],
+  "settlementGeometryOutsideDivision": [
+    {
+      "identity": "way:790315348",
+      "name": "N'Mouja",
+      "point": [
+        24.347032170594957,
+        91.97871335440107
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-G"
+      ],
+      "sourceNames": {
+        "name:en": "N'Mouja",
+        "name": "নমৌজা"
+      },
+      "areaKm2": 0.07889871191802394
+    },
+    {
+      "identity": "way:1470860122",
+      "name": "Hoglabunia",
+      "point": [
+        22.785264566008436,
+        89.94153218416338
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-A"
+      ],
+      "sourceNames": {
+        "name": "Hoglabunia"
+      },
+      "areaKm2": 7.494148403862789e-05
+    }
+  ],
+  "settlementGeometryIndiaOverlap": [
+    {
+      "identity": "way:790315348",
+      "name": "N'Mouja",
+      "point": [
+        24.347032170594957,
+        91.97871335440107
+      ],
+      "placeType": "village",
+      "divisions": [
+        "BD-G"
+      ],
+      "sourceNames": {
+        "name:en": "N'Mouja",
+        "name": "নমৌজা"
+      },
+      "indiaPack": "TR",
+      "areaKm2": 0.07790128441075168
+    },
+    {
+      "identity": "way:1556817344",
+      "name": "Jhalangi",
+      "point": [
+        26.45673612551156,
+        88.96278742742044
+      ],
+      "placeType": "hamlet",
+      "divisions": [
+        "BD-F"
+      ],
+      "sourceNames": {
+        "name:en": "Jhalangi",
+        "name": "ঝালাংগী"
+      },
+      "indiaPack": "WB",
+      "areaKm2": 0.0011007849965777893
+    }
+  ],
+  "countsByDivision": {
+    "BD-A": {
+      "settlements": 194,
+      "name": 115,
+      "name:en": 58,
+      "unresolved": 21
+    },
+    "BD-B": {
+      "settlements": 2247,
+      "name:en": 1954,
+      "name": 246,
+      "unresolved": 47
+    },
+    "BD-C": {
+      "settlements": 1105,
+      "name:en": 821,
+      "name": 264,
+      "unresolved": 20
+    },
+    "BD-D": {
+      "settlements": 471,
+      "name:en": 214,
+      "name": 187,
+      "unresolved": 70
+    },
+    "BD-E": {
+      "settlements": 557,
+      "name:en": 345,
+      "name": 94,
+      "unresolved": 118
+    },
+    "BD-F": {
+      "settlements": 644,
+      "name:en": 623,
+      "name": 7,
+      "unresolved": 14
+    },
+    "BD-G": {
+      "settlements": 234,
+      "name:en": 70,
+      "name": 163,
+      "unresolved": 1
+    },
+    "BD-H": {
+      "settlements": 437,
+      "name:en": 129,
+      "name": 291,
+      "unresolved": 17
+    }
+  },
+  "note": "Diagnostic polygon intersections and point membership only. No clipping, territory decision, publication, or claim of official names.",
+  "sourceSha256": "da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74",
+  "indiaManifestSha256": "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173",
+  "indiaReferences": {
+    "AS": {
+      "sha256": "dc7102e81ff7730d63519f2443c789f5645d02c8df9ce8c39159bc9e8230a104",
+      "version": 6
+    },
+    "ML": {
+      "sha256": "cf0aee7ed48720159cb7b1e5c506d558456e8cdf999e13d47cb5305ca32c949a",
+      "version": 5
+    },
+    "MZ": {
+      "sha256": "e52ccbb40cc1a8823a08cd132ffaf5ab8460653c7d936036e3a9ed3bdd6901d8",
+      "version": 3
+    },
+    "TR": {
+      "sha256": "23f82b761437b42c6da2e4b9a448e720683c15f1bfb8d265c9a9c7b27ca0e28b",
+      "version": 5
+    },
+    "WB": {
+      "sha256": "1e14c8b26490e3299b0c6a730625427fea2b47347beedf4aeb1e2b47ebd2c4d5",
+      "version": 6
+    }
+  },
+  "areaMethod": "Approximate km²: square degrees scaled by cosine of centroid latitude",
+  "skippedRelations": 166
+}

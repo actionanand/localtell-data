@@ -9,7 +9,7 @@ The same SHA-256-pinned Geofabrik PBFs supplied in the WSL2 discovery handoff we
 | Maldives | `36f8145e4cd02d30493a35c84a37eb3971b1a1a3751f913582a2fb5cd83c12d9` | 21 candidate packs built, validated and packaged; see [geometry and coverage review](maldives-schema-v3-geometry.md). |
 | Bhutan | `0222e6adabbc5d5e5c50989816b6173fb4a5e987051f9081eb2fa77749f28cb5` | 19/20 usable country-coded extent candidates. Chukha relation 3899603 lacks way 751503085. |
 | Pakistan | `e2f81be71ad5300838dbebbf85e1ea86804eb91be18b31f0610b30980e03195c` | 6/7 usable source-coded extent candidates before hole review. Sindh relation 357981 has 77 outer and seven inner ways, all present with closed endpoint connectivity. Territorial scope is not approved. |
-| Bangladesh | `da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74` | Eight usable country-coded division candidates and 64 named, uniquely parented district relations. Point/name audit completed; 308 source names unresolved. Full polygon containment still required. |
+| Bangladesh | `da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74` | Eight usable country-coded division candidates and 64 named, uniquely parented district relations. Point/name audit completed; 308 source names unresolved. Full internal polygon containment subsequently passed; cross-border and naming gates remain (see [Bangladesh review](bangladesh-boundary-review.md)). |
 
 See [candidate identities](reviews/neighbour-country-candidates.json) for source codes, relation IDs and preliminary hierarchy. These are source objects, not a declaration of sovereignty or final coverage.
 
@@ -52,4 +52,4 @@ npm run data:bd:discover
 python scripts/countries/audit_country_candidates.py --config config/countries/bangladesh.json
 ```
 
-The next planned production candidate is Bangladesh, followed by Bhutan after source repair and Pakistan after source and scope review. Tamil and Sanskrit sidecars are a later independent step after the canonical base IDs and names are frozen. Preserve attested Tamil/native names, authentic Sanskrit where attested, and native pronunciation with explicit halants when needed; neither a generated transliteration nor a Latin source label is proof of official naming.
+Bangladesh has advanced to a full [polygon and cross-border review](bangladesh-boundary-review.md) but is still draft. Bhutan follows after source repair and Pakistan after source and scope review. Tamil and Sanskrit sidecars are a later independent step after the canonical base IDs and names are frozen. Preserve attested Tamil/native names, authentic Sanskrit where attested, and native pronunciation with explicit halants when needed; neither a generated transliteration nor a Latin source label is proof of official naming.

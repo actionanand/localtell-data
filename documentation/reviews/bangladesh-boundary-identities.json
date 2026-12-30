@@ -1,0 +1,360 @@
+{
+  "sourceSha256": "da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74",
+  "note": "Pinned discovery identities only; not production scope approval.",
+  "divisions": {
+    "BD-A": {
+      "osmId": 3921298,
+      "name": "Barishal Division"
+    },
+    "BD-B": {
+      "osmId": 3824588,
+      "name": "Chattogram Division"
+    },
+    "BD-C": {
+      "osmId": 3921322,
+      "name": "Dhaka Division"
+    },
+    "BD-D": {
+      "osmId": 3825003,
+      "name": "Khulna Division"
+    },
+    "BD-E": {
+      "osmId": 3859335,
+      "name": "Rajshahi Division"
+    },
+    "BD-F": {
+      "osmId": 3921211,
+      "name": "Rangpur Division"
+    },
+    "BD-G": {
+      "osmId": 3921222,
+      "name": "Sylhet Division"
+    },
+    "BD-H": {
+      "osmId": 7318343,
+      "name": "Mymensingh Division"
+    }
+  },
+  "districts": {
+    "BD-01": {
+      "osmId": 3824576,
+      "name": "Bandarban Hill District",
+      "division": "BD-B"
+    },
+    "BD-02": {
+      "osmId": 4666255,
+      "name": "Barguna District",
+      "division": "BD-A"
+    },
+    "BD-03": {
+      "osmId": 9494884,
+      "name": "Bogura District",
+      "division": "BD-E"
+    },
+    "BD-04": {
+      "osmId": 3824840,
+      "name": "Brahmanbaria District",
+      "division": "BD-B"
+    },
+    "BD-05": {
+      "osmId": 14326909,
+      "name": "Bagerhat District",
+      "division": "BD-D"
+    },
+    "BD-06": {
+      "osmId": 4644905,
+      "name": "Barisal District",
+      "division": "BD-A"
+    },
+    "BD-07": {
+      "osmId": 4666454,
+      "name": "Bhola District",
+      "division": "BD-A"
+    },
+    "BD-08": {
+      "osmId": 3824842,
+      "name": "Cumilla District",
+      "division": "BD-B"
+    },
+    "BD-09": {
+      "osmId": 3824841,
+      "name": "Chandpur District",
+      "division": "BD-B"
+    },
+    "BD-10": {
+      "osmId": 3824577,
+      "name": "Chattogram District",
+      "division": "BD-B"
+    },
+    "BD-11": {
+      "osmId": 3824578,
+      "name": "Cox's Bazar District",
+      "division": "BD-B"
+    },
+    "BD-12": {
+      "osmId": 9517098,
+      "name": "Chuadanga District",
+      "division": "BD-D"
+    },
+    "BD-13": {
+      "osmId": 4773565,
+      "name": "Dhaka District",
+      "division": "BD-C"
+    },
+    "BD-14": {
+      "osmId": 9461341,
+      "name": "Dinajpur District",
+      "division": "BD-F"
+    },
+    "BD-15": {
+      "osmId": 9523499,
+      "name": "Faridpur District",
+      "division": "BD-C"
+    },
+    "BD-16": {
+      "osmId": 3824791,
+      "name": "Feni District",
+      "division": "BD-B"
+    },
+    "BD-17": {
+      "osmId": 9523569,
+      "name": "Gopalganj District",
+      "division": "BD-C"
+    },
+    "BD-18": {
+      "osmId": 9514452,
+      "name": "Gazipur District",
+      "division": "BD-C"
+    },
+    "BD-19": {
+      "osmId": 9463907,
+      "name": "Gaibandha District",
+      "division": "BD-F"
+    },
+    "BD-20": {
+      "osmId": 9514616,
+      "name": "Habiganj District",
+      "division": "BD-G"
+    },
+    "BD-21": {
+      "osmId": 9512010,
+      "name": "Jamalpur District",
+      "division": "BD-H"
+    },
+    "BD-22": {
+      "osmId": 9521180,
+      "name": "Jashore District",
+      "division": "BD-D"
+    },
+    "BD-23": {
+      "osmId": 9521179,
+      "name": "Jhenaidah District",
+      "division": "BD-D"
+    },
+    "BD-24": {
+      "osmId": 9498768,
+      "name": "Joypurhat District",
+      "division": "BD-E"
+    },
+    "BD-25": {
+      "osmId": 4660221,
+      "name": "Jhalokathi District",
+      "division": "BD-A"
+    },
+    "BD-26": {
+      "osmId": 9512092,
+      "name": "Kishoreganj District",
+      "division": "BD-C"
+    },
+    "BD-27": {
+      "osmId": 14326913,
+      "name": "Khulna District",
+      "division": "BD-D"
+    },
+    "BD-28": {
+      "osmId": 8419493,
+      "name": "Kurigram District",
+      "division": "BD-F"
+    },
+    "BD-29": {
+      "osmId": 3824617,
+      "name": "Khagrachari Hill District",
+      "division": "BD-B"
+    },
+    "BD-30": {
+      "osmId": 9517082,
+      "name": "Kushtia District",
+      "division": "BD-D"
+    },
+    "BD-31": {
+      "osmId": 3824843,
+      "name": "Lakshmipur District",
+      "division": "BD-B"
+    },
+    "BD-32": {
+      "osmId": 9455570,
+      "name": "Lalmonirhat District",
+      "division": "BD-F"
+    },
+    "BD-33": {
+      "osmId": 4773521,
+      "name": "Manikganj District",
+      "division": "BD-C"
+    },
+    "BD-34": {
+      "osmId": 9508253,
+      "name": "Mymensingh District",
+      "division": "BD-H"
+    },
+    "BD-35": {
+      "osmId": 9523777,
+      "name": "Munshiganj District",
+      "division": "BD-C"
+    },
+    "BD-36": {
+      "osmId": 9523678,
+      "name": "Madaripur District",
+      "division": "BD-C"
+    },
+    "BD-37": {
+      "osmId": 9521225,
+      "name": "Magura District",
+      "division": "BD-D"
+    },
+    "BD-38": {
+      "osmId": 9514617,
+      "name": "Moulvibazar District",
+      "division": "BD-G"
+    },
+    "BD-39": {
+      "osmId": 9517072,
+      "name": "Meherpur District",
+      "division": "BD-D"
+    },
+    "BD-40": {
+      "osmId": 9501715,
+      "name": "Narayanganj District",
+      "division": "BD-C"
+    },
+    "BD-41": {
+      "osmId": 9511903,
+      "name": "Netrokona District",
+      "division": "BD-H"
+    },
+    "BD-42": {
+      "osmId": 9514427,
+      "name": "Narsingdi District",
+      "division": "BD-C"
+    },
+    "BD-43": {
+      "osmId": 9521327,
+      "name": "Narail District",
+      "division": "BD-D"
+    },
+    "BD-44": {
+      "osmId": 9505582,
+      "name": "Natore District",
+      "division": "BD-E"
+    },
+    "BD-45": {
+      "osmId": 9503468,
+      "name": "Chapai Nawabganj District",
+      "division": "BD-E"
+    },
+    "BD-46": {
+      "osmId": 9452227,
+      "name": "Nilphamari District",
+      "division": "BD-F"
+    },
+    "BD-47": {
+      "osmId": 3824792,
+      "name": "Noakhali District",
+      "division": "BD-B"
+    },
+    "BD-48": {
+      "osmId": 9498745,
+      "name": "Naogaon District",
+      "division": "BD-E"
+    },
+    "BD-49": {
+      "osmId": 9505655,
+      "name": "Pabna District",
+      "division": "BD-E"
+    },
+    "BD-50": {
+      "osmId": 4631898,
+      "name": "Pirojpur District",
+      "division": "BD-A"
+    },
+    "BD-51": {
+      "osmId": 4666451,
+      "name": "Patuakhali District",
+      "division": "BD-A"
+    },
+    "BD-52": {
+      "osmId": 7804420,
+      "name": "Panchagarh District",
+      "division": "BD-F"
+    },
+    "BD-53": {
+      "osmId": 4810111,
+      "name": "Rajbari District",
+      "division": "BD-C"
+    },
+    "BD-54": {
+      "osmId": 9503379,
+      "name": "Rajshahi District",
+      "division": "BD-E"
+    },
+    "BD-55": {
+      "osmId": 9458329,
+      "name": "Rangpur District",
+      "division": "BD-F"
+    },
+    "BD-56": {
+      "osmId": 3824602,
+      "name": "Rangamati Hill District",
+      "division": "BD-B"
+    },
+    "BD-57": {
+      "osmId": 9512004,
+      "name": "Sherpur District",
+      "division": "BD-H"
+    },
+    "BD-58": {
+      "osmId": 14326914,
+      "name": "Satkhira District",
+      "division": "BD-D"
+    },
+    "BD-59": {
+      "osmId": 9505654,
+      "name": "Sirajganj District",
+      "division": "BD-E"
+    },
+    "BD-60": {
+      "osmId": 9514619,
+      "name": "Sylhet District",
+      "division": "BD-G"
+    },
+    "BD-61": {
+      "osmId": 9514618,
+      "name": "Sunamganj District",
+      "division": "BD-G"
+    },
+    "BD-62": {
+      "osmId": 9523768,
+      "name": "Shariatpur District",
+      "division": "BD-C"
+    },
+    "BD-63": {
+      "osmId": 9509440,
+      "name": "Tangail District",
+      "division": "BD-C"
+    },
+    "BD-64": {
+      "osmId": 9449351,
+      "name": "Thakurgaon District",
+      "division": "BD-F"
+    }
+  }
+}

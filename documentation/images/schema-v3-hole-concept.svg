@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 315" role="img" aria-labelledby="title desc">
+  <title id="title">Single-ring geometry and safe hole decomposition</title>
+  <desc id="desc">Three diagrams show a solid polygon, a polygon with an excluded central area, and eight triangular polygons covering the original polygon without filling its hole.</desc>
+  <rect width="1100" height="315" rx="14" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172b4d">
+    <text x="30" y="35" font-size="23" font-weight="700">Schema-v3: represent the same area without inner rings</text>
+    <g transform="translate(30 62)">
+      <rect width="310" height="220" rx="10" fill="#f6f9fc" stroke="#c9d6e5"/>
+      <text x="16" y="28" font-size="16" font-weight="700">One exterior ring</text>
+      <path d="M76 53H234V163H76Z" fill="#aed7f4" stroke="#1e619d" stroke-width="2"/>
+      <text x="155" y="112" font-size="15" text-anchor="middle">Included area</text>
+      <text x="155" y="191" font-size="14" text-anchor="middle">Supported directly</text>
+    </g>
+    <g transform="translate(395 62)">
+      <rect width="310" height="220" rx="10" fill="#f6f9fc" stroke="#c9d6e5"/>
+      <text x="16" y="28" font-size="16" font-weight="700">Exterior + inner ring</text>
+      <path d="M76 53H234V163H76Z M125 89H185V127H125Z" fill="#aed7f4" fill-rule="evenodd" stroke="#1e619d" stroke-width="2"/>
+      <rect x="125" y="89" width="60" height="38" fill="#fee4c7" stroke="#bf641a" stroke-width="1.6"/>
+      <text x="155" y="112" font-size="12" text-anchor="middle">Excluded</text>
+      <text x="155" y="191" font-size="14" text-anchor="middle">Cannot encode in one ring</text>
+    </g>
+    <g transform="translate(760 62)">
+      <rect width="310" height="220" rx="10" fill="#f6f9fc" stroke="#c9d6e5"/>
+      <text x="16" y="28" font-size="16" font-weight="700">Hole-free pieces</text>
+      <g fill="#aed7f4" stroke="#1e619d" stroke-width="1.5">
+        <path d="M76 53H234L185 89Z M76 53L185 89H125Z M234 53V163L185 127Z M234 53L185 127V89Z M234 163H76L125 127Z M234 163L125 127H185Z M76 163V53L125 89Z M76 163L125 89V127Z"/>
+      </g>
+      <rect x="125" y="89" width="60" height="38" fill="#fee4c7" stroke="#bf641a" stroke-width="1.6"/>
+      <text x="155" y="112" font-size="12" text-anchor="middle">Excluded</text>
+      <text x="155" y="191" font-size="14" text-anchor="middle">Same area; multiple geometry rows</text>
+    </g>
+    <g stroke="#526b86" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M349 169H385M376 162L385 169L376 176"/>
+      <path d="M714 169H750M741 162L750 169L741 176"/>
+    </g>
+    <text x="550" y="305" font-size="12" text-anchor="middle" fill="#526b86">Conceptual illustration, not geographic scale. Orange denotes the excluded area.</text>
+  </g>
+</svg>

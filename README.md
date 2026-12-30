@@ -80,6 +80,8 @@ state/UT, level 5 district, and level 6 taluk/subdistrict. Polygon geometry is
 simplified at the documented default 0.00015 degrees and explicitly closed.
 Multipolygon outer rings become separate rows. Inner holes are not encoded because
 the current Android single-ring point-in-polygon contract cannot represent them.
+For the Maldives case study, source-verified hole decomposition experiment and
+compatibility considerations, see [Maldives schema-v3 geometry](documentation/maldives-schema-v3-geometry.md).
 
 Before lookup, the resolver confirms the coordinate is inside a level-4 state
 boundary. Outside coordinates return no result from that pack. Polygon matches

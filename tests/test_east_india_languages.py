@@ -27,7 +27,10 @@ class EastLanguagesTest(unittest.TestCase):
             self.assertEqual(tr.render(raw, code, "sa", field="state")[0], sa)
 
     def test_sanskrit_names_and_roles(self):
-        self.assertEqual(tr.render("অমরকানন (Amarkanan)", "WB", "sa")[0], "अमर्कानन्")
+        self.assertEqual(tr.render("অমরকানন (Amarkanan)", "WB", "sa", row={
+            "id": 1128, "latitude": 23.3939714, "longitude": 87.110119, "place_type": "village",
+            "district": "Bankura", "sub_district": "Gangajalghati",
+        })[0], "अमर्कानन्")
         self.assertTrue(tr.render("Jagatsinghapur", "OD", "sa")[0].endswith("पुर्"))
         self.assertTrue(tr.render("Koraput district", "OD", "sa")[0].endswith(" जनपदः"))
 
@@ -73,22 +76,24 @@ class EastLanguagesTest(unittest.TestCase):
         combined = {**original, "packs": original["packs"] + [
             entry(code, lang, stage.central.RELEASE_TAG)
             for code in stage.central.PACKS for lang in stage.LANGUAGES]}
-        with tempfile.TemporaryDirectory() as t, patch.object(
-                stage.central, "inputs", return_value=(base, bases, original)):
-            path = Path(t)/"prior.json"
-            path.write_text(json.dumps(combined))
-            self.assertEqual(stage.inputs(Path(t), path)[2], combined)
-            changed = deepcopy(combined)
-            changed["packs"][0]["sha256"] = "c"*64
-            path.write_text(json.dumps(changed))
-            with self.assertRaises(ValueError):
-                stage.inputs(Path(t), path)
-            changed = deepcopy(combined)
-            changed["packs"][-1]["downloadUrl"] = changed["packs"][-1]["downloadUrl"].replace(
-                stage.central.RELEASE_TAG, stage.RELEASE_TAG)
-            path.write_text(json.dumps(changed))
-            with self.assertRaises(ValueError):
-                stage.inputs(Path(t), path)
+        with tempfile.TemporaryDirectory() as t:
+            directory = Path(t)
+            base_path = directory / "manifest.json"
+            base_path.write_text(json.dumps(base))
+            path = directory / "prior.json"
+            with patch.object(stage, "BASE_SHA", stage.sha256(base_path)):
+                path.write_text(json.dumps(combined))
+                self.assertEqual(stage.inputs(directory, path)[2], combined)
+                changed = deepcopy(combined)
+                changed["packs"][0]["basePackSha256"] = "c"*64
+                path.write_text(json.dumps(changed))
+                with self.assertRaises(ValueError):
+                    stage.inputs(directory, path)
+                changed = deepcopy(combined)
+                changed["packs"].append(changed["packs"][-1])
+                path.write_text(json.dumps(changed))
+                with self.assertRaises(ValueError):
+                    stage.inputs(directory, path)
 
     def test_exact_identity(self):
         rows={1:{"name":"Konark","district":"Puri","state":"Odisha","sub_district":None},

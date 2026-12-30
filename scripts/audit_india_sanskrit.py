@@ -120,9 +120,10 @@ def correction_types(previous, current, previous_kind, new_kind, reason):
     return tags
 
 
-def manual_review_flags(raw, name):
+def manual_review_flags(raw, name, reason):
     flags = ["pronunciation"]
-    if re.search(r"\([^()]+\)| / ", name) and not re.fullmatch(r"\d+(?:/\d+)*", raw):
+    if ("qualifier" in reason or
+            re.search(r"\([^()]+\)| / ", name) and not re.fullmatch(r"\d+(?:/\d+)*", raw)):
         flags.append("possible_alias_or_qualifier")
     if re.search(r"(?:पुरम्|नगरम्|गढः|गडः|गिरिः|भूमिः|श्वरः)(?: |$)", name):
         flags.append("possible_grammatical_ending")
@@ -137,9 +138,8 @@ def review_pack(entry, rows, previous, native, legacy, report_path):
     manual_labels = set()
 
     @lru_cache(maxsize=8192)
-    def render_field(raw, field, place_type, district, admin_level, old, source):
-        owner = {"place_type": place_type, "district": district, "admin_level": admin_level}
-        return decide(raw, code, field=field, row=owner,
+    def render_field(raw, field, owner, old, source):
+        return decide(raw, code, field=field, row=dict(owner),
                       previous=old, native_evidence=source)
 
     with report_path.open("wb") as report, gzip.GzipFile(
@@ -156,8 +156,10 @@ def review_pack(entry, rows, previous, native, legacy, report_path):
                 options = native.get((code, i, identity), {})
                 if len(options) == 1:
                     external = next(iter(options.items()))
-            decision = render_field(raw, field, row["place_type"], row["district"],
-                                    row["admin_level"], old, external)
+            owner_fields = (("id", "latitude", "longitude", "place_type", "admin_level", "sub_district")
+                            if field == "name" else ())
+            owner = tuple((key, row[key]) for key in ("state", "district", *owner_fields))
+            decision = render_field(raw, field, owner, old, external)
             reason, source = decision.reason, decision.source
             if decision.classification == policy.MANUAL and decision.name == old:
                 # Unsettled legacy classifications remain visible in the audit.
@@ -182,7 +184,7 @@ def review_pack(entry, rows, previous, native, legacy, report_path):
             flags = []
             if decision.classification == policy.MANUAL:
                 manual_labels.add((field, raw))
-                flags = manual_review_flags(raw, decision.name)
+                flags = manual_review_flags(raw, decision.name, reason)
                 manual_flags.update(flags)
             previous_classes[old_kind] += 1
             results.append((i, field, decision.name, new_kind))

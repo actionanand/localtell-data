@@ -49,7 +49,7 @@ def inputs(base_dir):
 
 def source_rows(conn, code):
     rows = {}
-    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code,place_type,admin_level FROM place ORDER BY id"):
+    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code,place_type,admin_level,latitude,longitude FROM place ORDER BY id"):
         require(r["state_code"] == "IN-" + code, "Unexpected state identity")
         require(isinstance(r["name"], str) and bool(r["name"].strip()), "Missing primary name")
         rows[r["id"]] = dict(r)

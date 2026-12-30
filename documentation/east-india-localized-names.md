@@ -33,21 +33,36 @@ further evidence. [Survey of India political map](https://surveyofindia.gov.in/U
 
 ## Reproduce
 
-Use the original 24-offer source bundle and the actual verified 32-offer
-catalog published after Central India. The candidate must preserve all 32
-entries exactly, including the actual Central India SHA-256 digests.
+Use the verified 32-offer Sanskrit revision candidate as the parent. Eight
+new language archives use schema 1, names version 1 and the existing
+proposed Eastern tag `localized-names-in-v6`. Staging and verification
+check exact place and field coverage, archive integrity, source binding,
+each parent offer and review digests.
 
 ```bash
 python3 -m unittest discover -s tests -p 'test_east_india_languages.py' -v
 python3 scripts/stage_east_india_languages.py --base-dir "$WORK" \
-  --prior-catalog "$PRIOR" --output-dir "$FINAL"
+  --prior-catalog "$REVISIONS/IN.json" --output-dir "$EAST"
 python3 scripts/stage_east_india_languages.py --base-dir "$WORK" \
-  --prior-catalog "$PRIOR" --verify-dir "$FINAL"
+  --prior-catalog "$REVISIONS/IN.json" --verify-dir "$EAST"
 ```
 
-Eight new language archives use schema 1, names version 1 and proposed
-release tag `localized-names-in-v6`. Staging and verification check exact
-place/field coverage, archive integrity, source binding, previous offers,
-and review digests. The resulting 40-offer candidate is never published
-by the staging script. Publish only after a fresh live-catalog and archive
-verification.
+## Publication order after approval
+
+1. Take a fresh live `IN.json` snapshot from the same master revision that will
+   receive the catalog update. Run
+   `check_india_names_publication.py --base-manifest "$WORK/manifest.json" --live-catalog "$LIVE" --candidate "$REVISIONS"`.
+   Verify the approved Sanskrit assets, publish the 16 Sanskrit revisions
+   under the reviewed revision tag, and activate their 32-offer catalog.
+2. Retrieve the newly live 32-offer catalog and run
+   `check_india_names_publication.py --base-manifest "$WORK/manifest.json" --live-catalog "$LIVE" --candidate "$EAST" --after-revisions "$REVISIONS"`.
+   The checker requires the exact revision catalog as the live parent, checks
+   staged archive hashes, and permits only the eight new Eastern offers.
+3. Publish the verified Eastern assets and activate the 40-offer catalog.
+   Apply each catalog update on the exact checked master revision through a
+   fast-forward update or equivalent conditional write. If the reference
+   advances before activation, stop and repeat the checks against the new
+   live state. A stale or incompatible parent requires a fresh candidate.
+
+The release tag identifies the asset location. Each offer has its own sidecar
+version. Both staging commands and the handoff checker operate on local files.

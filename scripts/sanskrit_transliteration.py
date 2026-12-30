@@ -211,7 +211,34 @@ def with_supported_halants(native, roman, code):
     return native, True
 
 
-def transcription(raw, code):
+SPELLING_EQUIVALENTS = str.maketrans({
+    "्": "", "ा": "", "ी": "ि", "ू": "ु", "ण": "न", "ळ": "ल",
+    "ङ": "न", "ञ": "न", "ट": "त", "ड": "द", "ढ": "ध",
+})
+
+
+def same_native_name(primary, alternate, code):
+    """Compare the full native and Roman reading after predictable spelling differences."""
+    if (not NATIVE_WORD.search(primary) or ROMAN_WORD.search(primary)
+            or NATIVE_WORD.search(alternate) or not ROMAN_WORD.search(alternate)
+            or not re.fullmatch(r"[A-Za-zÀ-žḀ-ỿ .’'-]+", alternate)):
+        return False
+    try:
+        native = native_spelling(primary, alternate, code)
+        roman = transcription(alternate, code)
+    except ValueError:
+        return False
+
+    def comparable(value):
+        return re.sub(r"[ .’'-]+", "", value.translate(SPELLING_EQUIVALENTS))
+
+    return comparable(native) == comparable(roman)
+
+
+def transcription(raw, code, *, qualifier=False):
+    terms = policy.QUALIFIER_TERMS if qualifier else policy.TERMS
+    if qualifier and policy.key(raw) in terms:
+        return terms[policy.key(raw)]
     value = raw.translate(SEPARATORS)
     parts = []
     cursor = 0
@@ -224,8 +251,8 @@ def transcription(raw, code):
             # Nagar and Mandal require identity or administrative context.
             if term in {"and", "of"}:
                 out = {"and": "एवं", "of": "सम्बद्ध"}[term]
-            elif term in policy.TERMS and term != "mandal":
-                out = policy.TERMS[term]
+            elif term in terms and (qualifier or term != "mandal"):
+                out = terms[term]
             else:
                 out = roman_word(word, code)
             parts.append(out)
@@ -257,19 +284,23 @@ def decide(raw, code, *, field="name", row=None, previous=None, native_evidence=
                                reviewed.reason + " Translate the explicit administrative role.",
                                reviewed.source, reviewed.spelling)
 
-    primary, alternate = policy.single_source(proper)
+    label = policy.single_source(proper, lambda a, b: same_native_name(a, b, code))
+    primary, alternate = label.primary, label.alias
     native = bool(NATIVE_WORD.search(primary))
     mixed = native and bool(ROMAN_WORD.search(primary))
     native_alternate = bool(alternate and native and not NATIVE_WORD.search(alternate))
     exact_duplicate = bool(alternate and policy.key(primary) == policy.key(alternate))
-    nested = re.search(r"\(([^()]+)\)$", alternate) if native_alternate else None
-    if nested and previous:
-        return policy.Decision(previous, policy.MANUAL,
-                               "Confirm the nested qualifier before removing the Roman alias.",
-                               "Canonical base field", raw)
-    if native_evidence and not any(token in policy.TERMS for token in policy.key(primary).split()):
-        if not native:
-            alternate = primary
+    qualifier = (" (" + transcription(label.qualifier, code, qualifier=True) + ")"
+                 if label.qualifier else "")
+    # A coordinate-matched local spelling can supply the whole name. Company
+    # identifiers and numeric qualifiers must still survive substitution.
+    reading = native_evidence[0] if native_evidence else ""
+    identifiers = re.findall(r"\d+", primary)
+    if native_evidence and not (
+        native or qualifier or label.ambiguous or any(identifier not in reading for identifier in identifiers)
+        or any(token in policy.TERMS for token in policy.key(primary).split())
+    ):
+        alternate = primary
         primary, source = native_evidence
         native = True
     else:
@@ -280,7 +311,6 @@ def decide(raw, code, *, field="name", row=None, previous=None, native_evidence=
                                "Preserve the numeric identifier.", source, primary)
     if native and not mixed:
         name = native_spelling(primary, alternate, code)
-        qualifier = " (" + transcription(nested[1], code) + ")" if nested else ""
         displayed_pair = bool(
             native_alternate and previous and (
                 "(" in previous or " / " in previous
@@ -303,7 +333,14 @@ def decide(raw, code, *, field="name", row=None, previous=None, native_evidence=
                 if previous:
                     old_primary = previous
                     reason = "Native spelling is available. Inherent vowels need local pronunciation evidence."
-                    if displayed_pair and "(" in previous:
+                    if qualifier:
+                        if "(" in previous:
+                            old_primary = previous.split("(", 1)[0].strip()
+                        else:
+                            old_primary = name
+                        old_primary += qualifier + (" " + role if role else "")
+                        reason += " Preserve the distinguishing qualifier."
+                    elif displayed_pair and "(" in previous:
                         old_primary = previous.split("(", 1)[0].strip()
                         reason += " Remove the duplicate Roman rendering."
                     return policy.Decision(old_primary, policy.MANUAL, reason, source, primary)
@@ -316,10 +353,26 @@ def decide(raw, code, *, field="name", row=None, previous=None, native_evidence=
             if displayed_pair:
                 reason += " Remove the duplicate Roman rendering."
             if qualifier:
-                reason += " Confirm the nested qualifier."
-            return policy.Decision(new, policy.MANUAL if qualifier else policy.GENERATED, reason, source, primary)
+                reason += " Preserve the distinguishing qualifier."
+            if label.ambiguous:
+                reason += " Confirm the ambiguous qualifier."
+            return policy.Decision(new, policy.MANUAL if label.ambiguous else policy.GENERATED,
+                                   reason, source, primary)
 
     if previous:
+        if qualifier:
+            prior = re.fullmatch(r"(.*?)\s*\(([^()]*)\)(.*)", previous)
+            if prior and (label.ambiguous or prior[2].strip() == qualifier[2:-1]):
+                tail = prior[3]
+                if role and tail.strip() in {"मण्डलम्", "तालुक", "तालुका", "तालुक्", "तहसील", "तहसील्"}:
+                    tail = " " + role
+                return policy.Decision(previous[:prior.start(3)] + tail, policy.MANUAL,
+                                       "Preserve the distinguishing qualifier.", source, raw)
+            stem = prior[1].rstrip() if prior else transcription(primary, code)
+            new = stem + qualifier + (" " + role if role else "")
+            if valid_name(new):
+                return policy.Decision(new, policy.MANUAL, "Preserve the distinguishing qualifier.",
+                                       source, raw)
         if native and source != "Canonical base field":
             return policy.Decision(previous, policy.MANUAL, "Check conflicting native spelling and canonical label.", source, primary)
         if exact_duplicate and "(" in previous:
@@ -344,16 +397,15 @@ def decide(raw, code, *, field="name", row=None, previous=None, native_evidence=
         name = roman_word(primary, code)
     else:
         name = transcription(primary, code)
-    if role:
-        name += " " + role
+    name += qualifier + (" " + role if role else "")
     if not valid_name(name):
         raise ValueError(f"Unmappable Sanskrit label: {raw!r}")
     reason = "Generated from the available spelling. Pronunciation requires local evidence."
-    if alternate:
-        reason += " The canonical label also contains an alternative requiring review."
+    if label.ambiguous:
+        reason += " Confirm the ambiguous qualifier or alternative in the canonical label."
     elif native:
         reason += " Native and Roman material requires review."
-    return policy.Decision(name, policy.MANUAL if alternate or native else policy.GENERATED,
+    return policy.Decision(name, policy.MANUAL if label.ambiguous or native else policy.GENERATED,
                            reason, source, primary)
 
 

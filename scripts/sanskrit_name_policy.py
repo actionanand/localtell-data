@@ -36,6 +36,14 @@ TERMS = {
     "north": "उत्तर", "south": "दक्षिण", "east": "पूर्व",
     "west": "पश्चिम", "central": "मध्य",
 }
+QUALIFIER_TERMS = {
+    **TERMS,
+    "temple": "मन्दिरम्", "old": "पुरातन", "new": "नव",
+    "part": "भागः", "upper": "ऊर्ध्व", "lower": "अधः",
+    "hill": "गिरिः", "station": "स्थानकम्", "bridge": "सेतुः",
+    "subdivision": "उपविभागः", "m.corp.": "महानगरपालिका", "municipal corporation": "महानगरपालिका",
+    "old location": "पुरातनस्थलम्",
+}
 ADMIN_ROLES = {
     "district": {"district"},
     "sub_district": {"subdistrict", "taluk", "taluka", "tehsil", "tahsil", "tahsīl", "mandal"},
@@ -57,6 +65,14 @@ class Decision:
     spelling: str = ""
 
 
+@dataclass(frozen=True)
+class SourceLabel:
+    primary: str
+    alias: str = ""
+    qualifier: str = ""
+    ambiguous: bool = False
+
+
 def key(value):
     return " ".join(ud.normalize("NFC", value).casefold().split())
 
@@ -72,19 +88,23 @@ def reviewed_evidence():
     for item in records:
         for field in item["fields"]:
             selector = item["pack"], field, key(item["canonical"])
-            index.setdefault(selector, []).append(item)
+            scope = {"name": {"id", "latitude", "longitude", "place_type", "district"},
+                     "district": {"state"}, "sub_district": {"state", "district"}, "state": set()}[field]
+            if not scope <= item.get("owner", {}).keys() or selector in index:
+                raise ValueError(f"Missing or duplicate geographical evidence scope: {selector!r}")
+            index[selector] = item
     return index
 
 
 def evidence_for(raw, code, field, row=None):
-    """Check attestation against a state field or the specific named feature."""
-    items = reviewed_evidence().get((code, field, key(raw)), ())
-    for item in items:
-        if any(row is None or row.get(k) != v for k, v in item.get("owner", {}).items()):
-            continue
-        return Decision(item["display"], ATTESTED if item.get("attested") else REVIEWED,
-                        item["reason"], item["source"], item["spelling"])
-    return None
+    """Require the recorded owner for names and the recorded administrative parent for hierarchy fields."""
+    item = reviewed_evidence().get((code, field, key(raw)))
+    if not item or any(row is None or row.get(k) != v for k, v in item.get("owner", {}).items()):
+        return None
+    if field == "state" and row and row.get("state") and key(row["state"]) != key(raw):
+        return None
+    return Decision(item["display"], ATTESTED if item.get("attested") else REVIEWED,
+                    item["reason"], item["source"], item["spelling"])
 
 
 def administrative_parts(raw, field, place_type=None):
@@ -97,44 +117,64 @@ def administrative_parts(raw, field, place_type=None):
     return raw, ""
 
 
-def single_source(raw):
-    """Return one primary source spelling and any removed alternative."""
+def known_qualifier(value):
+    words = key(value)
+    return (words in QUALIFIER_TERMS
+            or bool(re.fullmatch(r"(?:north|south)[ -](?:east|west)", words))
+            or bool(re.fullmatch(r"[0-9]+(?:[ ./-][0-9]+)*[A-Za-z]?", value))
+            or bool(re.fullmatch(r"(?:[A-Z]\.?\s*){1,3}", value))
+            or all(word in QUALIFIER_TERMS or word.isdecimal() for word in words.split()))
+
+
+def compare_spellings(primary, other, same_name):
+    nested = re.fullmatch(r"(.+?)\s*\((.+)\)", other)
+    if nested and same_name(primary, nested[1].strip()):
+        tail = nested[2].strip()
+        return SourceLabel(primary, nested[1].strip(), tail, not known_qualifier(tail))
+    if known_qualifier(other):
+        return SourceLabel(primary, qualifier=other)
+    if same_name(primary, other):
+        return SourceLabel(primary, other)
+    if re.search(NATIVE, primary):
+        for split in re.finditer(r"\s+", other):
+            prefix, tail = other[:split.start()], other[split.end():]
+            if known_qualifier(tail) and same_name(primary, prefix):
+                return SourceLabel(primary, prefix, tail)
+    return SourceLabel(primary, qualifier=other, ambiguous=True)
+
+
+def single_source(raw, same_name):
+    """Remove corroborated duplicates and retain distinguishing qualifiers."""
     clean = ud.normalize("NFC", raw.strip()).translate(
         str.maketrans({"\u200c": "", "\u200d": "", "\u2060": ""}))
-    # On a bilingual row the native spelling takes priority. Preserve
-    # identifiers such as (R), (001) and (East) in the single display name.
     pair = re.fullmatch(r"(.+?)\s*\((.+)\)", clean)
     if pair:
         primary, other = (part.strip() for part in pair.groups())
-        if re.fullmatch(r"[\u0600-\u06ff ]+", primary) and re.fullmatch(r"[A-Za-zÀ-ž .'-]+", other):
-            return other, primary
-        if (NATIVE_LABEL.fullmatch(primary) and re.search(NATIVE, primary)
-                and re.search(LATIN, other) and not re.search(NATIVE, other)):
-            return primary, other
+        if not re.search(r"[^\W\d_]", primary):
+            return SourceLabel(clean)
         if key(primary) == key(other):
-            return primary, other
-        letters = re.sub(r"[\W_]", "", other)
-        qualifier = (any(c.isdigit() for c in other) or
-                     (letters.isascii() and letters.isupper() and len(letters) <= 3) or
-                     key(other) in {"north", "south", "east", "west", "urban", "rural", "new", "old",
-                                    "village", "part", "old location"})
-        if not qualifier and not re.search(r"[()]", primary) and re.search(r"[^\W\d_]", primary):
-            return primary, other
-    bilingual = re.fullmatch(r"(.+?)\s*(?:\|| / | - )\s*(.+)", clean)
-    if bilingual:
-        first, second = (part.strip() for part in bilingual.groups())
-        if key(first) == key(second):
-            return first, second
-        if bool(re.search(NATIVE, first)) != bool(re.search(NATIVE, second)):
-            native, roman = (first, second) if re.search(NATIVE, first) else (second, first)
-            if NATIVE_LABEL.fullmatch(native) and re.search(LATIN, roman):
-                return native, roman
+            return SourceLabel(primary, other)
+        if re.fullmatch(r"[\u0600-\u06ff ]+", primary) and re.fullmatch(r"[A-Za-zÀ-ž .'-]+", other):
+            # Use the supplied reading for scripts the converter cannot render.
+            return SourceLabel(other, ambiguous=True)
+        if "(" not in primary and ")" not in primary:
+            return compare_spellings(primary, other, same_name)
+        return SourceLabel(clean, ambiguous=True)
+    separated = re.fullmatch(r"(.+?)\s*(?:\|| / | - )\s*(.+)", clean)
+    if separated and key(separated[1]) == key(separated[2]):
+        return SourceLabel(separated[1].strip(), separated[2].strip())
     if re.search(NATIVE, clean) and re.search(LATIN, clean):
-        for pattern in (rf"(.+?)\s+({NATIVE}.+)", rf"({NATIVE}.+?)\s+(.+)"):
-            for match in re.finditer(pattern, clean):
-                a, b = match.groups()
-                native, roman = (a, b) if re.search(NATIVE, a) else (b, a)
-                if (NATIVE_LABEL.fullmatch(native) and re.search(LATIN, roman)
-                        and not re.search(NATIVE, roman) and len(roman.strip()) > 2):
-                    return native.strip(), roman.strip()
-    return clean, ""
+        split = separated or re.fullmatch(rf"({NATIVE}.*?)\s+({LATIN}.*)", clean) or re.fullmatch(
+            rf"({LATIN}.*?)\s+({NATIVE}.*)", clean)
+        if split:
+            first, second = (v.strip() for v in split.groups())
+            if NATIVE_LABEL.fullmatch(first) and not re.search(NATIVE, second):
+                return compare_spellings(first, second, same_name)
+            if NATIVE_LABEL.fullmatch(second) and not re.search(NATIVE, first):
+                comparison = compare_spellings(second, first, same_name)
+                if comparison.alias:
+                    return comparison
+                # Preserve source order when the Latin prefix could govern
+                # the native name (for example, an administrative label).
+                return SourceLabel(clean, ambiguous=True)
+    return SourceLabel(clean, ambiguous=bool(separated and ("|" in clean or " / " in clean)))

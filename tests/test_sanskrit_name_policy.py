@@ -40,10 +40,12 @@ class SanskritPolicyTest(unittest.TestCase):
                 self.assertEqual(decide(native, code).name, expected)
 
     def test_attestation_is_exact_and_not_inherited_by_boundaries(self):
-        city = {"place_type": "city", "district": "Ujjain"}
+        city = {"id": 74, "latitude": 23.1885131, "longitude": 75.7716562,
+                "place_type": "city", "district": "Ujjain"}
         self.assertEqual(render_regional("Ujjain", "MP", row=city)[:2],
                          ("उज्जयिनी", "verified_name"))
-        district = {"place_type": "administrative_boundary", "admin_level": "5", "district": "Ujjain"}
+        district = {"place_type": "administrative_boundary", "admin_level": "5",
+                     "district": "Ujjain", "state": "Madhya Pradesh"}
         self.assertEqual(render_regional("Ujjain", "MP", row=district)[:2],
                          ("उज्जैन्", "reviewed_transliteration"))
         self.assertEqual(decide("Kerala", "KL", field="state").classification, policy.ATTESTED)
@@ -55,7 +57,10 @@ class SanskritPolicyTest(unittest.TestCase):
             self.assertTrue(decision.name.endswith("र्"))
             self.assertNotEqual(decision.classification, policy.ATTESTED)
         self.assertEqual(decide("Kottayam", "KL").name[-2:], "म्")
-        example = decide("অমরকানন (Amarkanan)", "WB")
+        example = decide("অমরকানন (Amarkanan)", "WB", row={
+            "id": 1128, "latitude": 23.3939714, "longitude": 87.110119, "place_type": "village",
+            "district": "Bankura", "sub_district": "Gangajalghati",
+        })
         self.assertEqual(example.name, "अमर्कानन्")
         self.assertEqual(example.classification, policy.REVIEWED)
 
@@ -67,9 +72,9 @@ class SanskritPolicyTest(unittest.TestCase):
         self.assertEqual(state.name, "छत्तीसगढ़ः")
         qualified = "ફુલાય (Fulay (Bhuj))"
         prior = "फुलाय (फुलाय् (भुज्))"
-        self.assertEqual(decide(qualified, "GJ", previous=prior).name, prior)
+        self.assertEqual(decide(qualified, "GJ", previous=prior).name, "फुलाय् (भुज्)")
         new = decide(qualified, "GJ")
-        self.assertEqual(new.name, "फुलाय (भुज्)")
+        self.assertEqual(new.name, "फुलाय् (भुज्)")
         self.assertEqual(new.classification, policy.MANUAL)
 
     def test_admin_role_depends_on_context(self):

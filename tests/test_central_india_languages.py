@@ -27,7 +27,8 @@ class CentralLanguagesTest(unittest.TestCase):
 
     def test_sanskrit_terms_and_reviewed_names(self):
         self.assertEqual(tr.render("Ujjain", "MP", "sa",
-                                    row={"place_type":"city", "district":"Ujjain"})[:2],
+                                    row={"id": 74, "latitude": 23.1885131, "longitude": 75.7716562,
+                                         "place_type": "city", "district": "Ujjain"})[:2],
                          ("उज्जयिनी", "verified_name"))
         self.assertTrue(tr.render("Alirajpur Tehsil", "MP", "sa",
                                   field="sub_district")[0].endswith(" उपजनपदः"))

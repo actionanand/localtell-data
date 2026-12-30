@@ -31,7 +31,8 @@ class SanskritCoverageTests(unittest.TestCase):
             ("AP", "Visakhapatnam", "district", "विशाखपट्नम्"),
             ("LD", "Lakshadweep", "state", "लक्षद्वीपम्"),
         ):
-            self.assertEqual(tr.decide(raw, code, field=field).name, expected)
+            row = {"state": {"TN": "Tamil Nadu", "AP": "Andhra Pradesh"}.get(code)}
+            self.assertEqual(tr.decide(raw, code, field=field, row=row).name, expected)
 
     def test_native_bilingual_numeric_and_opaque_labels(self):
         for code, raw in (

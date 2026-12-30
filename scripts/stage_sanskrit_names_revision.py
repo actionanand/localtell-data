@@ -47,7 +47,7 @@ def inputs(base_dir):
 
 def rows_for(conn, code):
     rows = {}
-    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code,place_type,admin_level FROM place ORDER BY id"):
+    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code,place_type,admin_level,latitude,longitude FROM place ORDER BY id"):
         require(r["state_code"] == "IN-" + code and isinstance(r["name"], str) and r["name"].strip(),
                 "Unexpected base identity or missing primary name")
         rows[r["id"]] = dict(r)

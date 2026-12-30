@@ -23,8 +23,11 @@ class WestLanguagesTest(unittest.TestCase):
             self.assertEqual(render(original, code, "ta"),
                              (expected, "reviewed_transliteration", "reviewed_display_spelling"))
         self.assertEqual(render("Goa", "GA", "sa", field="state")[0], "गोवा")
-        self.assertEqual(render("Sri Vijaya Puram", "AN", "sa")[0], "श्री विजय पुरम्")
-        self.assertEqual(render("Gandhinagar", "GJ", "sa", field="district")[0], "गान्धीनगर्")
+        self.assertEqual(render("Sri Vijaya Puram", "AN", "sa", row={
+            "id": 17, "latitude": 11.6645348, "longitude": 92.7390448,
+            "place_type": "city", "district": "South Andaman",
+        })[0], "श्री विजय पुरम्")
+        self.assertEqual(render("Gandhinagar", "GJ", "sa", field="district", row={"state": "Gujarat"})[0], "गान्धीनगर्")
 
     def test_native_source_and_nested_aliases(self):
         out, kind, reason = render("અંબાર (અમારા ) (Ambara (Amara))", "GJ", "ta")

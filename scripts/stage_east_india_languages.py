@@ -19,7 +19,6 @@ import stage_central_india_languages as central
 import sanskrit_name_policy as policy
 
 BASE_SHA = "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173"
-ORIGINAL_PRIOR_SHA = central.PRIOR_SHA
 RELEASE_TAG = "localized-names-in-v6"
 PACKS = {
     "BR": (5, 2220, 8872),
@@ -32,20 +31,14 @@ LANGUAGES = ("ta", "sa")
 
 
 def inputs(base_dir, prior_catalog):
-    # The already-reviewed source bundle contains the original 24 offers.
-    # Central India's archive digests may vary between SQLite builds, so
-    # preserve the actual verified 32-offer catalog, not a guessed digest.
-    manifest, bases, original = central.inputs(base_dir)
+    base_path = base_dir / "manifest.json"
+    require(sha256(base_path) == BASE_SHA, "Geographic base manifest changed")
+    manifest = read_json(base_path)
+    bases = {e["id"]: e for e in manifest["packs"]}
     prior = read_json(prior_catalog)
     require(validate_localized_names_manifest(prior, "IN", manifest) == 32 and
             {(e["packId"], e["language"]) for e in prior["packs"]} ==
             {(c, l) for c in PRIOR_PACKS for l in LANGUAGES}, "Unexpected prior offers")
-    require({**prior, "packs": prior["packs"][:24]} == original,
-            "The original 24 offers changed")
-    for e in prior["packs"][24:]:
-        require(e["packId"] in central.PACKS and all(e.get(k) == v for k, v in
-                central.offer(bases[e["packId"]], e["language"]).items()),
-                "Unexpected Central India offer identity")
     require(all(bases[c]["version"] == info[0] for c, info in PACKS.items()),
             "Base version changed")
     return manifest, bases, prior
@@ -53,7 +46,7 @@ def inputs(base_dir, prior_catalog):
 
 def source_rows(conn, code):
     rows = {}
-    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code,place_type,admin_level FROM place ORDER BY id"):
+    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code,place_type,admin_level,latitude,longitude FROM place ORDER BY id"):
         require(r["state_code"] == "IN-" + code, "Unexpected state identity")
         require(isinstance(r["name"], str) and bool(r["name"].strip()), "Missing primary name")
         rows[r["id"]] = dict(r)
@@ -142,6 +135,7 @@ def report(candidate, inventories, prior_catalog):
 
 
 def stage(base_dir, prior_catalog, output):
+    prior_digest = sha256(prior_catalog)
     manifest, bases, prior = inputs(base_dir, prior_catalog)
     require(not output.exists(), "Choose a fresh output directory")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -174,6 +168,7 @@ def stage(base_dir, prior_catalog, output):
                     print(f"STAGED {code}/{lang}: {len(rows)} places, {len(expected)} fields", flush=True)
         combined = {**prior, "packs": prior["packs"] + entries}
         require(validate_localized_names_manifest(combined, "IN", manifest) == 40, "Invalid candidate manifest")
+        require(sha256(prior_catalog) == prior_digest, "Parent catalog changed during staging")
         write_json(candidate / "IN.json", combined)
         write_json(candidate / "review.json", report(candidate, inventories, prior_catalog))
         candidate.rename(output)
@@ -181,6 +176,7 @@ def stage(base_dir, prior_catalog, output):
 
 
 def verify(base_dir, prior_catalog, candidate):
+    prior_digest = sha256(prior_catalog)
     manifest, bases, prior = inputs(base_dir, prior_catalog)
     combined = read_json(candidate / "IN.json")
     require(validate_localized_names_manifest(combined, "IN", manifest) == 40, "Invalid candidate manifest")
@@ -210,6 +206,7 @@ def verify(base_dir, prior_catalog, candidate):
                     inventories.append(inventory(entry, rows, actual, reasons, path))
                     print(f"PASS {code}/{lang}: {len(rows)} places, {len(actual)} fields; exact archive/base identity", flush=True)
     result = report(candidate, inventories, prior_catalog)
+    require(sha256(prior_catalog) == prior_digest, "Parent catalog changed during verification")
     require(read_json(candidate / "review.json") == result, "Review report differs from verification")
     print(f"PASS: {result['totalPlacesPerLanguage']} places and {result['totalFieldsPerLanguage']} fields per language; "
           "zero missing; all 32 prior offers unchanged; no publication", flush=True)

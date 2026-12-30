@@ -1,0 +1,228 @@
+{
+  "sourceSha256": "da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74",
+  "note": "Coordinates from pinned OSM source or interior witness points of the actual source/published-India overlap. Not external geodetic evidence. Exact names are checked in stored rows; the normal locality resolver may choose a higher-priority settlement polygon.",
+  "tests": [
+    {
+      "label": "Barishal",
+      "lat": 22.7047521,
+      "lon": 90.370729,
+      "expectedPackId": "BD-A",
+      "expectedDistrict": "Barisal District",
+      "kind": "division-city"
+    },
+    {
+      "label": "Chattogram",
+      "lat": 22.333778,
+      "lon": 91.8344348,
+      "expectedPackId": "BD-B",
+      "expectedDistrict": "Chattogram District",
+      "kind": "division-city"
+    },
+    {
+      "label": "Dhaka",
+      "lat": 23.7643863,
+      "lon": 90.3890144,
+      "expectedPackId": "BD-C",
+      "expectedDistrict": "Dhaka District",
+      "kind": "division-city"
+    },
+    {
+      "label": "Khulna",
+      "lat": 22.8171664,
+      "lon": 89.563759,
+      "expectedPackId": "BD-D",
+      "expectedDistrict": "Khulna District",
+      "kind": "division-city"
+    },
+    {
+      "label": "Rajshahi",
+      "lat": 24.3715513,
+      "lon": 88.5921038,
+      "expectedPackId": "BD-E",
+      "expectedDistrict": "Rajshahi District",
+      "kind": "division-city"
+    },
+    {
+      "label": "Rangpur",
+      "lat": 25.7569808,
+      "lon": 89.241459,
+      "expectedPackId": "BD-F",
+      "expectedDistrict": "Rangpur District",
+      "kind": "division-city"
+    },
+    {
+      "label": "Sylhet",
+      "lat": 24.89922,
+      "lon": 91.8685271,
+      "expectedPackId": "BD-G",
+      "expectedDistrict": "Sylhet District",
+      "kind": "division-city"
+    },
+    {
+      "label": "Mymensingh",
+      "lat": 24.7482129,
+      "lon": 90.4099158,
+      "expectedPackId": "BD-H",
+      "expectedDistrict": "Mymensingh District",
+      "kind": "division-city"
+    },
+    {
+      "label": "Previously overlapping BD-B/MZ",
+      "lat": 23.0966746,
+      "lon": 92.36942565578029,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "MZ",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-B/TR",
+      "lat": 23.03977890861949,
+      "lon": 91.54371558436245,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "TR",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-D/WB",
+      "lat": 23.0061432151293,
+      "lon": 88.86572568700367,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "WB",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-E/WB",
+      "lat": 25.208042550000002,
+      "lon": 88.69104304364194,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "WB",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-F/AS",
+      "lat": 25.94350688470776,
+      "lon": 89.85724748647186,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "AS",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-F/ML",
+      "lat": 25.42763765,
+      "lon": 89.83153095553142,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "ML",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-F/WB",
+      "lat": 26.47096735,
+      "lon": 88.61122781610138,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "WB",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-G/AS",
+      "lat": 24.99287125,
+      "lon": 92.41999895863073,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "AS",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-G/ML",
+      "lat": 25.186428749999997,
+      "lon": 92.04262571376012,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "ML",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-G/TR",
+      "lat": 24.099331499999998,
+      "lon": 91.43072292999997,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "TR",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "Previously overlapping BD-H/ML",
+      "lat": 25.2243255,
+      "lon": 90.14696836073028,
+      "expectedPackId": null,
+      "expectedIndiaPackId": "ML",
+      "kind": "india-overlap-witness"
+    },
+    {
+      "label": "way:790315348: N'Mouja",
+      "lat": 24.347032170594957,
+      "lon": 91.97871335440107,
+      "expectedPackId": "BD-G",
+      "expectedDistrict": "Moulvibazar District",
+      "kind": "retained-source-name-or-point",
+      "sourceIdentity": "way:790315348",
+      "storedName": "N'Mouja"
+    },
+    {
+      "label": "way:1470860122: Hoglabunia",
+      "lat": 22.785264566008436,
+      "lon": 89.94153218416338,
+      "expectedPackId": "BD-A",
+      "expectedDistrict": "Pirojpur District",
+      "kind": "retained-source-name-or-point",
+      "sourceIdentity": "way:1470860122",
+      "storedName": "Hoglabunia"
+    },
+    {
+      "label": "way:1556817344: Jhalangi",
+      "lat": 26.45673612551156,
+      "lon": 88.96278742742044,
+      "expectedPackId": "BD-F",
+      "expectedDistrict": "Lalmonirhat District",
+      "kind": "retained-source-name-or-point",
+      "sourceIdentity": "way:1556817344",
+      "storedName": "Jhalangi"
+    },
+    {
+      "label": "node:2815723777: মাইজবাগ",
+      "lat": 24.5990738,
+      "lon": 90.616503,
+      "expectedPackId": "BD-H",
+      "expectedDistrict": "Mymensingh District",
+      "kind": "retained-source-name-or-point",
+      "sourceIdentity": "node:2815723777",
+      "storedName": "মাইজবাগ"
+    },
+    {
+      "label": "node:3601734718: Gilatala",
+      "lat": 22.9261241,
+      "lon": 89.5077865,
+      "expectedPackId": "BD-D",
+      "expectedDistrict": "Khulna District",
+      "kind": "retained-source-name-or-point",
+      "sourceIdentity": "node:3601734718",
+      "storedName": "Gilatala"
+    },
+    {
+      "label": "node:5647961208: 32",
+      "lat": 24.4237471,
+      "lon": 90.7799408,
+      "expectedPackId": "BD-C",
+      "expectedDistrict": "Kishoreganj District",
+      "kind": "retained-source-name-or-point",
+      "sourceIdentity": "node:5647961208",
+      "storedName": "32"
+    },
+    {
+      "label": "way:1427478214: লকনাহাড় খাড়িপাড়া",
+      "lat": 25.195642574576073,
+      "lon": 89.13256128607881,
+      "expectedPackId": "BD-E",
+      "expectedDistrict": "Joypurhat District",
+      "kind": "retained-source-name-or-point",
+      "sourceIdentity": "way:1427478214",
+      "storedName": "লকনাহাড় খাড়িপাড়া"
+    }
+  ]
+}

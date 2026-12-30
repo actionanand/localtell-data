@@ -1,6 +1,6 @@
 # Bangladesh geographic pack review
 
-**Status: reviewed discovery; production blocked.** No new pack, release, runtime
+**Status: reviewed discovery; production still blocked.** The subsequent [review-only schema-v3 candidate](bangladesh-candidate-review.md) verifies a conservative lookup-footprint adjustment and the approved source-name fallback without activating Bangladesh. No new pack, release, runtime
 catalog entry or announcement is activated. India, Sri Lanka, Nepal and Maldives
 remain unchanged. This document reports the exact source snapshot and the actual
 published India geometry, not a claim about legal or international boundaries.

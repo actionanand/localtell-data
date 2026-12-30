@@ -1,0 +1,614 @@
+{
+  "status": "review-only; not publication ready",
+  "sourceSha256": "da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74",
+  "indiaManifestSha256": "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173",
+  "indiaReferences": {
+    "AS": {
+      "sha256": "dc7102e81ff7730d63519f2443c789f5645d02c8df9ce8c39159bc9e8230a104",
+      "version": 6
+    },
+    "ML": {
+      "sha256": "cf0aee7ed48720159cb7b1e5c506d558456e8cdf999e13d47cb5305ca32c949a",
+      "version": 5
+    },
+    "MZ": {
+      "sha256": "e52ccbb40cc1a8823a08cd132ffaf5ab8460653c7d936036e3a9ed3bdd6901d8",
+      "version": 3
+    },
+    "TR": {
+      "sha256": "23f82b761437b42c6da2e4b9a448e720683c15f1bfb8d265c9a9c7b27ca0e28b",
+      "version": 5
+    },
+    "WB": {
+      "sha256": "1e14c8b26490e3299b0c6a730625427fea2b47347beedf4aeb1e2b47ebd2c4d5",
+      "version": 6
+    }
+  },
+  "boundaryPolicy": "bd-review-india-priority-grid-v1",
+  "gridDegrees": 1e-07,
+  "clearanceDegrees": 2e-07,
+  "divisions": 8,
+  "districts": 64,
+  "settlements": 5889,
+  "outsidePoints": 112,
+  "zeroPositiveAreaIndiaOverlap": true,
+  "districtUnionExact": true,
+  "namePolicy": "source-latin-or-original-bengali-v1",
+  "nameDecisionsSha256": "52d152788350935c7bc38a007037c1725b7f6f108a6a9103ab729fffd6162164",
+  "boundaryIdentitiesSha256": "193d0d54a3be0ae7b2fda9906a77cecf877b9099a1691ac9f6e8407ba19d35df",
+  "nameCounts": {
+    "source-latin": 5581,
+    "original-bengali": 288,
+    "source-latin-fragment": 18,
+    "source-number": 1,
+    "complete-bengali-fragment": 1
+  },
+  "pointOnlyExceptions": [
+    {
+      "identity": "way:790315348",
+      "name": "N'Mouja",
+      "division": "BD-G",
+      "outsideDivision": true,
+      "indiaOverlap": true
+    },
+    {
+      "identity": "way:1470860122",
+      "name": "Hoglabunia",
+      "division": "BD-A",
+      "outsideDivision": true,
+      "indiaOverlap": false
+    },
+    {
+      "identity": "way:1556817344",
+      "name": "Jhalangi",
+      "division": "BD-F",
+      "outsideDivision": true,
+      "indiaOverlap": true
+    }
+  ],
+  "excludedIdentities": [
+    "node:245710527",
+    "node:245711451",
+    "node:245718375",
+    "node:245730192",
+    "node:830103865",
+    "node:1262014179",
+    "node:1262014635",
+    "node:1296963980",
+    "node:1313568399",
+    "node:1472108326",
+    "node:2083635817",
+    "node:2083635818",
+    "node:2671615976",
+    "node:3324506591",
+    "node:3968351552",
+    "node:3968442028",
+    "node:3968442029",
+    "node:4827050741",
+    "node:5095552696",
+    "node:5095554323",
+    "node:5095555797",
+    "node:5095557742",
+    "node:5095557794",
+    "node:5232535021",
+    "node:5372576826",
+    "node:5940474808",
+    "node:6127940020",
+    "node:6127940028",
+    "node:6206207760",
+    "node:7021034861",
+    "node:7076761052",
+    "node:7076761054",
+    "node:7076761055",
+    "node:7154647118",
+    "node:7157132731",
+    "node:7161931783",
+    "node:7161931784",
+    "node:7161971605",
+    "node:7284724233",
+    "node:7654188698",
+    "node:7724983541",
+    "node:8432198293",
+    "node:8792655595",
+    "node:9763550552",
+    "node:9763583507",
+    "node:9836697046",
+    "node:9843778314",
+    "node:9843979645",
+    "node:9857481117",
+    "node:9857481119",
+    "node:9857481120",
+    "node:9857481121",
+    "node:9857953061",
+    "node:9858006122",
+    "node:9858006123",
+    "node:9858006124",
+    "node:9917744605",
+    "node:9917804358",
+    "node:9917849180",
+    "node:9917849181",
+    "node:9917854759",
+    "node:10725655724",
+    "node:10725655725",
+    "node:10725655726",
+    "node:10725655727",
+    "node:10725655728",
+    "node:12195539978",
+    "node:12288765922",
+    "node:12288807072",
+    "node:12288807073",
+    "node:12338037035",
+    "node:12386956769",
+    "node:12386956770",
+    "node:12386956772",
+    "node:12386956773",
+    "node:12386970008",
+    "node:12444448687",
+    "node:12451156096",
+    "node:12451156097",
+    "node:12451419216",
+    "node:13179926169",
+    "node:13179926196",
+    "node:13179926197",
+    "node:13179926198",
+    "node:13179926199",
+    "node:13179926201",
+    "node:13253391955",
+    "node:13253391961",
+    "node:13253855368",
+    "node:13253855384",
+    "node:13259770092",
+    "node:13259771803",
+    "node:13259771804",
+    "node:13324912397",
+    "node:13324912400",
+    "node:13324944502",
+    "node:13324944503",
+    "node:13324944504",
+    "node:13324944506",
+    "node:13334380342",
+    "node:13334380345",
+    "node:13334380346",
+    "node:13334380347",
+    "node:13334380348",
+    "node:13334380349",
+    "node:13334380351",
+    "node:13334380352",
+    "node:13351074057",
+    "node:14491994596",
+    "way:393617445",
+    "way:1025443094",
+    "way:1025443589"
+  ],
+  "adminPointChanges": [],
+  "divisionRemovedKm2": 5.175417735197524,
+  "divisionAddedKm2": 0.0005976506179553449,
+  "adjustments": {
+    "BD-A": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-B": {
+      "removedKm2": 1.6047326494591758,
+      "addedKm2": 0.00015944880813234096,
+      "storedRings": 1
+    },
+    "BD-C": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-D": {
+      "removedKm2": 0.5105440487059989,
+      "addedKm2": 6.202869147093438e-05,
+      "storedRings": 1
+    },
+    "BD-E": {
+      "removedKm2": 0.41325542289795747,
+      "addedKm2": 4.461993440781702e-05,
+      "storedRings": 1
+    },
+    "BD-F": {
+      "removedKm2": 1.8003903630746982,
+      "addedKm2": 0.00022975507525650486,
+      "storedRings": 2
+    },
+    "BD-G": {
+      "removedKm2": 0.7668326568397543,
+      "addedKm2": 9.101992328524534e-05,
+      "storedRings": 1
+    },
+    "BD-H": {
+      "removedKm2": 0.07966259421993856,
+      "addedKm2": 1.0778185402502393e-05,
+      "storedRings": 1
+    },
+    "BD-01": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-02": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-03": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-04": {
+      "removedKm2": 0.1704049360881975,
+      "addedKm2": 1.3688924781124363e-05,
+      "storedRings": 1
+    },
+    "BD-05": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-06": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-07": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-08": {
+      "removedKm2": 0.18641852293727104,
+      "addedKm2": 1.6264177911763266e-05,
+      "storedRings": 1
+    },
+    "BD-09": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-10": {
+      "removedKm2": 0.03786462402344615,
+      "addedKm2": 9.010876254661238e-06,
+      "storedRings": 1
+    },
+    "BD-11": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-12": {
+      "removedKm2": 0.04187520427212782,
+      "addedKm2": 9.321171269882234e-06,
+      "storedRings": 1
+    },
+    "BD-13": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-14": {
+      "removedKm2": 0.23400743849162325,
+      "addedKm2": 2.977429381133303e-05,
+      "storedRings": 1
+    },
+    "BD-15": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-16": {
+      "removedKm2": 0.2038380935638053,
+      "addedKm2": 1.6488214345993935e-05,
+      "storedRings": 1
+    },
+    "BD-17": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-18": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-19": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-20": {
+      "removedKm2": 0.1158857345223284,
+      "addedKm2": 1.388344980609192e-05,
+      "storedRings": 1
+    },
+    "BD-21": {
+      "removedKm2": 0.0013415490815827207,
+      "addedKm2": 2.031202526675681e-06,
+      "storedRings": 1
+    },
+    "BD-22": {
+      "removedKm2": 0.1148426833804365,
+      "addedKm2": 1.576931704589089e-05,
+      "storedRings": 1
+    },
+    "BD-23": {
+      "removedKm2": 0.06716609035774619,
+      "addedKm2": 6.858031429324625e-06,
+      "storedRings": 1
+    },
+    "BD-24": {
+      "removedKm2": 0.038640455909777154,
+      "addedKm2": 6.382373917517795e-06,
+      "storedRings": 1
+    },
+    "BD-25": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-26": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-27": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-28": {
+      "removedKm2": 0.29537192176570076,
+      "addedKm2": 5.3080253732120424e-05,
+      "storedRings": 1
+    },
+    "BD-29": {
+      "removedKm2": 0.3523771379919674,
+      "addedKm2": 3.286827790100332e-05,
+      "storedRings": 1
+    },
+    "BD-30": {
+      "removedKm2": 0.022495730984767363,
+      "addedKm2": 8.710386899865567e-06,
+      "storedRings": 1
+    },
+    "BD-31": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-32": {
+      "removedKm2": 0.5662525572776624,
+      "addedKm2": 6.0213270203342923e-05,
+      "storedRings": 2
+    },
+    "BD-33": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-34": {
+      "removedKm2": 0.026896366949470365,
+      "addedKm2": 3.396650728737384e-06,
+      "storedRings": 1
+    },
+    "BD-35": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-36": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-37": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-38": {
+      "removedKm2": 0.37171763506254885,
+      "addedKm2": 4.570005972649511e-05,
+      "storedRings": 1
+    },
+    "BD-39": {
+      "removedKm2": 0.03955129965315734,
+      "addedKm2": 7.15083850026939e-06,
+      "storedRings": 1
+    },
+    "BD-40": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-41": {
+      "removedKm2": 0.007495858367363998,
+      "addedKm2": 2.431816278422895e-06,
+      "storedRings": 1
+    },
+    "BD-42": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-43": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-44": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-45": {
+      "removedKm2": 0.18106111138552164,
+      "addedKm2": 1.171140747393848e-05,
+      "storedRings": 1
+    },
+    "BD-46": {
+      "removedKm2": 0.08127151114825888,
+      "addedKm2": 9.068821266097561e-06,
+      "storedRings": 1
+    },
+    "BD-47": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-48": {
+      "removedKm2": 0.15602224701597375,
+      "addedKm2": 2.234193098800583e-05,
+      "storedRings": 1
+    },
+    "BD-49": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-50": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-51": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-52": {
+      "removedKm2": 0.36306702877091396,
+      "addedKm2": 5.008315953691744e-05,
+      "storedRings": 1
+    },
+    "BD-53": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-54": {
+      "removedKm2": 0.037526853680933635,
+      "addedKm2": 4.961934229818591e-06,
+      "storedRings": 1
+    },
+    "BD-55": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-56": {
+      "removedKm2": 0.6538197604377007,
+      "addedKm2": 7.544053974848958e-05,
+      "storedRings": 1
+    },
+    "BD-57": {
+      "removedKm2": 0.043930342707601135,
+      "addedKm2": 4.466201236111168e-06,
+      "storedRings": 1
+    },
+    "BD-58": {
+      "removedKm2": 0.22460483388995756,
+      "addedKm2": 2.2366277721200386e-05,
+      "storedRings": 1
+    },
+    "BD-59": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-60": {
+      "removedKm2": 0.18986468392210237,
+      "addedKm2": 2.1407105545935964e-05,
+      "storedRings": 1
+    },
+    "BD-61": {
+      "removedKm2": 0.0893494305919217,
+      "addedKm2": 1.205770507938576e-05,
+      "storedRings": 1
+    },
+    "BD-62": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-63": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0,
+      "storedRings": 1
+    },
+    "BD-64": {
+      "removedKm2": 0.2603976078867056,
+      "addedKm2": 2.814458598937729e-05,
+      "storedRings": 1
+    }
+  },
+  "databases": {
+    "BD-A": {
+      "places": 201,
+      "districts": 6,
+      "settlements": 194,
+      "geometryRows": 42,
+      "sha256": "dac290eb9aa2be15979688643eb97d7e7d6cb2b6c6258979daa27fd981ab8acf",
+      "bytes": 356352
+    },
+    "BD-B": {
+      "places": 2259,
+      "districts": 11,
+      "settlements": 2247,
+      "geometryRows": 82,
+      "sha256": "9c1c083244628c70bf4f5ef26376f22b1eedb9182d23abf259a262c64a0f2ecd",
+      "bytes": 1646592
+    },
+    "BD-C": {
+      "places": 1119,
+      "districts": 13,
+      "settlements": 1105,
+      "geometryRows": 72,
+      "sha256": "f4c623d12b03c3e0f7e74dbfca9f59d665203078bf9a44f871cec5f819228141",
+      "bytes": 561152
+    },
+    "BD-D": {
+      "places": 482,
+      "districts": 10,
+      "settlements": 471,
+      "geometryRows": 22,
+      "sha256": "b9fcdcfa14888f480d8fa724c4cf874f144998d8b23b36dd1195a6fb0227b562",
+      "bytes": 479232
+    },
+    "BD-E": {
+      "places": 566,
+      "districts": 8,
+      "settlements": 557,
+      "geometryRows": 50,
+      "sha256": "2421f3a8be7d670e15c2d0133dbcc3d145b9a934d88ddb7c8de831c3c4ff1a2b",
+      "bytes": 397312
+    },
+    "BD-F": {
+      "places": 653,
+      "districts": 8,
+      "settlements": 644,
+      "geometryRows": 36,
+      "sha256": "1d28dd59372a78ac37faef15505f09a9197bab8a80d567a86b1938f17822435b",
+      "bytes": 1208320
+    },
+    "BD-G": {
+      "places": 239,
+      "districts": 4,
+      "settlements": 234,
+      "geometryRows": 33,
+      "sha256": "4bea0f6b8b7de1c8cbb89e30c27b0bf61c1a94f50de0a2be75a2fa9de566d0fc",
+      "bytes": 770048
+    },
+    "BD-H": {
+      "places": 442,
+      "districts": 4,
+      "settlements": 437,
+      "geometryRows": 13,
+      "sha256": "467cf9000ffba23963dd0e5b4082e97d4e42345c95be17520d1b99a192a3ce18",
+      "bytes": 454656
+    }
+  }
+}

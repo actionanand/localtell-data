@@ -1,0 +1,3708 @@
+{
+  "sourceSha256": "da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74",
+  "note": "Preliminary point membership in usable candidate extents, not publication scope.",
+  "records": [
+    {
+      "pack": "BD-H",
+      "identity": "node:2815723777",
+      "name": "মাইজবাগ",
+      "point": [
+        24.5990738,
+        90.616503
+      ],
+      "sourceNames": {
+        "name": "মাইজবাগ"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:3372064652",
+      "name": "তেলিগাতি",
+      "point": [
+        24.7617754,
+        90.8613745
+      ],
+      "sourceNames": {
+        "name": "তেলিগাতি"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:3601734718",
+      "name": "গিলাতলা",
+      "point": [
+        22.9261241,
+        89.5077865
+      ],
+      "sourceNames": {
+        "name:en": "গিলাতলা-Gilatala",
+        "name": "গিলাতলা"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:3779692579",
+      "name": "ঝলম",
+      "point": [
+        23.3805415,
+        90.9864364
+      ],
+      "sourceNames": {
+        "name": "ঝলম"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:3782957758",
+      "name": "শরাপতি",
+      "point": [
+        23.4036997,
+        91.0642034
+      ],
+      "sourceNames": {
+        "name": "শরাপতি"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:3805481370",
+      "name": "ফলকামুরি",
+      "point": [
+        23.3639115,
+        91.1176273
+      ],
+      "sourceNames": {
+        "name": "ফলকামুরি"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:3977920855",
+      "name": "বহুরিয়া",
+      "point": [
+        24.0501958,
+        90.1159261
+      ],
+      "sourceNames": {
+        "name": "বহুরিয়া"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:3980091337",
+      "name": "তুষভান্ডার",
+      "point": [
+        25.9683526,
+        89.2059091
+      ],
+      "sourceNames": {
+        "name:en": "Tushbandar;Tushbhandar",
+        "name": "তুষভান্ডার"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:3992028319",
+      "name": "সরিষা",
+      "point": [
+        23.7414673,
+        89.3693271
+      ],
+      "sourceNames": {
+        "name": "সরিষা"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5154489190",
+      "name": "Rahamgang Bazar (রহমগঞ্জ বাজার)",
+      "point": [
+        22.5359558,
+        90.3191309
+      ],
+      "sourceNames": {
+        "name": "Rahamgang Bazar (রহমগঞ্জ বাজার)"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5154491811",
+      "name": "কালিগঞ্জ বাজার",
+      "point": [
+        22.5246914,
+        90.3159969
+      ],
+      "sourceNames": {
+        "name": "কালিগঞ্জ বাজার"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5154537317",
+      "name": "কাঠালতলী বাজার",
+      "point": [
+        22.4592449,
+        90.2786728
+      ],
+      "sourceNames": {
+        "name": "কাঠালতলী বাজার"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5154662037",
+      "name": "সুবিদখালী",
+      "point": [
+        22.3692876,
+        90.220065
+      ],
+      "sourceNames": {
+        "name": "সুবিদখালী"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5179288686",
+      "name": "শিমুলতলা",
+      "point": [
+        22.1590007,
+        90.1287163
+      ],
+      "sourceNames": {
+        "name": "শিমুলতলা"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5181142264",
+      "name": "কেওড়াবুনিয়া",
+      "point": [
+        22.1688978,
+        90.1492402
+      ],
+      "sourceNames": {
+        "name": "কেওড়াবুনিয়া"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5181142351",
+      "name": "সোনাখালী",
+      "point": [
+        22.1602135,
+        90.147416
+      ],
+      "sourceNames": {
+        "name": "সোনাখালী"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5181144644",
+      "name": "পুরাকাটা",
+      "point": [
+        22.1507162,
+        90.2074626
+      ],
+      "sourceNames": {
+        "name": "পুরাকাটা"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5185199196",
+      "name": "বারঘর",
+      "point": [
+        22.2288227,
+        90.1325913
+      ],
+      "sourceNames": {
+        "name": "বারঘর"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5185278132",
+      "name": "লক্ষীপাশা",
+      "point": [
+        22.5045156,
+        90.3430908
+      ],
+      "sourceNames": {
+        "name": "লক্ষীপাশা"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5185433344",
+      "name": "বদরপুর",
+      "point": [
+        22.4235954,
+        90.3375287
+      ],
+      "sourceNames": {
+        "name": "বদরপুর"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5203614854",
+      "name": "পটুয়াখালী নিউ মার্কেট",
+      "point": [
+        22.3642638,
+        90.338906
+      ],
+      "sourceNames": {
+        "name": "পটুয়াখালী নিউ মার্কেট"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:5204114688",
+      "name": "আলীখালী",
+      "point": [
+        20.9803712,
+        92.2451748
+      ],
+      "sourceNames": {
+        "name": "আলীখালী"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218271820",
+      "name": "সান্দ্রা",
+      "point": [
+        24.474417,
+        89.2947057
+      ],
+      "sourceNames": {
+        "name": "সান্দ্রা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218277754",
+      "name": "মনোহরপুর",
+      "point": [
+        24.4782571,
+        89.3144181
+      ],
+      "sourceNames": {
+        "name": "মনোহরপুর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218281339",
+      "name": "সড়াবাড়ি",
+      "point": [
+        24.46993,
+        89.2929229
+      ],
+      "sourceNames": {
+        "name": "সড়াবাড়ি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218315679",
+      "name": "বিনোদপুর",
+      "point": [
+        24.451293,
+        89.3197746
+      ],
+      "sourceNames": {
+        "name": "বিনোদপুর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218318335",
+      "name": "চৌবাড়িয়া",
+      "point": [
+        24.4462836,
+        89.3309423
+      ],
+      "sourceNames": {
+        "name": "চৌবাড়িয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218319679",
+      "name": "কহিত",
+      "point": [
+        24.4402259,
+        89.3497615
+      ],
+      "sourceNames": {
+        "name": "কহিত"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218320887",
+      "name": "বিনসাড়া",
+      "point": [
+        24.4567618,
+        89.3543751
+      ],
+      "sourceNames": {
+        "name": "বিনসাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218322545",
+      "name": "কুসুম্বী",
+      "point": [
+        24.4602651,
+        89.3218139
+      ],
+      "sourceNames": {
+        "name": "কুসুম্বী"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5218370099",
+      "name": "ঠেঙা পাকুরিয়া",
+      "point": [
+        24.4664653,
+        89.2768601
+      ],
+      "sourceNames": {
+        "name": "ঠেঙা পাকুরিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5222004324",
+      "name": "বারুহাস",
+      "point": [
+        24.4691265,
+        89.2884459
+      ],
+      "sourceNames": {
+        "name": "বারুহাস"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5222051350",
+      "name": "কাছিকাটা",
+      "point": [
+        24.3482235,
+        89.293022
+      ],
+      "sourceNames": {
+        "name": "কাছিকাটা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5222059316",
+      "name": "প্রফেসর পাড়া",
+      "point": [
+        24.3685798,
+        89.2417002
+      ],
+      "sourceNames": {
+        "name": "প্রফেসর পাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5224547536",
+      "name": "তালম",
+      "point": [
+        24.5051903,
+        89.3068493
+      ],
+      "sourceNames": {
+        "name": "তালম"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5224557490",
+      "name": "বস্তুল",
+      "point": [
+        24.4847275,
+        89.3410565
+      ],
+      "sourceNames": {
+        "name": "বস্তুল"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5224605407",
+      "name": "ভাদাইশ",
+      "point": [
+        24.4372623,
+        89.384206
+      ],
+      "sourceNames": {
+        "name": "ভাদাইশ"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5229716224",
+      "name": "কমলাপুর",
+      "point": [
+        23.0472643,
+        90.2245343
+      ],
+      "sourceNames": {
+        "name": "কমলাপুর"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5229748314",
+      "name": "বার্থী",
+      "point": [
+        23.034265,
+        90.2082894
+      ],
+      "sourceNames": {
+        "name": "বার্থী"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5238870134",
+      "name": "ইল্লা",
+      "point": [
+        23.0496485,
+        90.2088067
+      ],
+      "sourceNames": {
+        "name": "ইল্লা"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5238885444",
+      "name": "ভালুকসী",
+      "point": [
+        23.0407537,
+        90.1825043
+      ],
+      "sourceNames": {
+        "name": "ভালুকসী"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5238924982",
+      "name": "মাগুরা",
+      "point": [
+        23.0430658,
+        90.1567461
+      ],
+      "sourceNames": {
+        "name": "মাগুরা"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5238935677",
+      "name": "ভালুকসী",
+      "point": [
+        23.0422253,
+        90.1689855
+      ],
+      "sourceNames": {
+        "name": "ভালুকসী"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:5240581890",
+      "name": "রাজিহার",
+      "point": [
+        23.0152691,
+        90.1597887
+      ],
+      "sourceNames": {
+        "name": "রাজিহার"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5269196611",
+      "name": "মৃধাপাড়া মাঠ",
+      "point": [
+        24.8027518,
+        88.9338215
+      ],
+      "sourceNames": {
+        "name": "মৃধাপাড়া মাঠ"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5269196616",
+      "name": "ফকির পাড়া",
+      "point": [
+        24.8024713,
+        88.9348404
+      ],
+      "sourceNames": {
+        "name": "ফকির পাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5302927934",
+      "name": "গাঁরাবাড়ি",
+      "point": [
+        24.4646605,
+        89.2673278
+      ],
+      "sourceNames": {
+        "name": "গাঁরাবাড়ি"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:5416062971",
+      "name": "চরশংকর",
+      "point": [
+        24.6267912,
+        90.6018662
+      ],
+      "sourceNames": {
+        "name": "চরশংকর"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:5423035273",
+      "name": "চর জামাইল",
+      "point": [
+        24.4039577,
+        90.6540406
+      ],
+      "sourceNames": {
+        "name": "চর জামাইল"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:5423035274",
+      "name": "ঢেকিয়া",
+      "point": [
+        24.4184194,
+        90.6609794
+      ],
+      "sourceNames": {
+        "name": "ঢেকিয়া"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:5424889332",
+      "name": "দীপের শহর",
+      "point": [
+        24.412145,
+        90.6546628
+      ],
+      "sourceNames": {
+        "name": "দীপের শহর"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:5447609635",
+      "name": "গড়বিশুদিয়া",
+      "point": [
+        24.4528167,
+        90.6309468
+      ],
+      "sourceNames": {
+        "name": "গড়বিশুদিয়া"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:5454755025",
+      "name": "তেড়চাটি",
+      "point": [
+        24.6334743,
+        90.6100175
+      ],
+      "sourceNames": {
+        "name": "তেড়চাটি"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:5549423617",
+      "name": "বটতলা",
+      "point": [
+        24.6203833,
+        90.6163931
+      ],
+      "sourceNames": {
+        "name": "বটতলা"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:5549423618",
+      "name": "বড়জোড়া",
+      "point": [
+        24.6325063,
+        90.6063831
+      ],
+      "sourceNames": {
+        "name": "বড়জোড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5586023723",
+      "name": "দিঘরিয়া",
+      "point": [
+        24.486047,
+        89.2903529
+      ],
+      "sourceNames": {
+        "name": "দিঘরিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5586593629",
+      "name": "কাউয়াটিকড়ি",
+      "point": [
+        24.4526077,
+        89.251191
+      ],
+      "sourceNames": {
+        "name": "কাউয়াটিকড়ি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5586593630",
+      "name": "পাড়িল",
+      "point": [
+        24.4645597,
+        89.2536604
+      ],
+      "sourceNames": {
+        "name": "পাড়িল"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:5647961208",
+      "name": "৩২",
+      "point": [
+        24.4237471,
+        90.7799408
+      ],
+      "sourceNames": {
+        "name:en": "32",
+        "name": "৩২"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:5698835672",
+      "name": "চাইন্দা ষ্টেশন",
+      "point": [
+        21.4127928,
+        92.0402804
+      ],
+      "sourceNames": {
+        "name": "চাইন্দা ষ্টেশন"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:5702835533",
+      "name": "ভাসা",
+      "point": [
+        24.609576,
+        90.6148937
+      ],
+      "sourceNames": {
+        "name": "ভাসা"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:5794151466",
+      "name": "কান্দা",
+      "point": [
+        24.6592749,
+        90.8609467
+      ],
+      "sourceNames": {
+        "name": "কান্দা"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:5881229645",
+      "name": "ভাষানী পাড়া",
+      "point": [
+        26.2171283,
+        88.8967885
+      ],
+      "sourceNames": {
+        "name": "ভাষানী পাড়া"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:5881231387",
+      "name": "পশ্চিম পাড়া",
+      "point": [
+        26.2171789,
+        88.8874329
+      ],
+      "sourceNames": {
+        "name": "পশ্চিম পাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5910228136",
+      "name": "সাচান দীঘি",
+      "point": [
+        24.4551526,
+        89.3078932
+      ],
+      "sourceNames": {
+        "name": "সাচান দীঘি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5942003997",
+      "name": "খড়খরিয়া",
+      "point": [
+        24.441343,
+        89.3202478
+      ],
+      "sourceNames": {
+        "name": "খড়খরিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5942021859",
+      "name": "সান্দুরিয়া",
+      "point": [
+        24.4431158,
+        89.3016359
+      ],
+      "sourceNames": {
+        "name": "সান্দুরিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5942021860",
+      "name": "লালুয়া মাঝিড়া",
+      "point": [
+        24.4309722,
+        89.3255244
+      ],
+      "sourceNames": {
+        "name": "লালুয়া মাঝিড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:5942103740",
+      "name": "কুন্দইল",
+      "point": [
+        24.4196434,
+        89.2970994
+      ],
+      "sourceNames": {
+        "name": "কুন্দইল"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:6037442119",
+      "name": "মাইজপাড়া",
+      "point": [
+        23.0858412,
+        90.1700413
+      ],
+      "sourceNames": {
+        "name": "মাইজপাড়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6089767685",
+      "name": "অভয়নগর",
+      "point": [
+        23.0167743,
+        89.4237229
+      ],
+      "sourceNames": {
+        "name": "অভয়নগর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6137147497",
+      "name": "বাহিরদিয়া মানসা",
+      "point": [
+        22.7742823,
+        89.6794223
+      ],
+      "sourceNames": {
+        "name": "বাহিরদিয়া মানসা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6137147500",
+      "name": "ঘাটভোগ",
+      "point": [
+        22.8278489,
+        89.6590804
+      ],
+      "sourceNames": {
+        "name": "ঘাটভোগ"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:6137223242",
+      "name": "পাটগাতী বাজার",
+      "point": [
+        22.8863761,
+        89.8942137
+      ],
+      "sourceNames": {
+        "name": "পাটগাতী বাজার"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6139761904",
+      "name": "জামিরা",
+      "point": [
+        22.9392664,
+        89.420986
+      ],
+      "sourceNames": {
+        "name": "জামিরা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6139817583",
+      "name": "আমিরপুর",
+      "point": [
+        22.7537046,
+        89.5888708
+      ],
+      "sourceNames": {
+        "name": "আমিরপুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6139818421",
+      "name": "রঘুনাথপুর",
+      "point": [
+        22.8793385,
+        89.4197844
+      ],
+      "sourceNames": {
+        "name": "রঘুনাথপুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6139818423",
+      "name": "ধামালিয়া",
+      "point": [
+        22.9103336,
+        89.3643377
+      ],
+      "sourceNames": {
+        "name": "ধামালিয়া"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:6197574079",
+      "name": "কুলটিয়া",
+      "point": [
+        23.7722156,
+        89.3987094
+      ],
+      "sourceNames": {
+        "name": "কুলটিয়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6235278022",
+      "name": "গাইদঘাট",
+      "point": [
+        23.6044378,
+        88.8287189
+      ],
+      "sourceNames": {
+        "name": "গাইদঘাট"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6241257950",
+      "name": "শিরোমনি ভারী শিল্প এলাকা",
+      "point": [
+        22.9125863,
+        89.51312
+      ],
+      "sourceNames": {
+        "name": "শিরোমনি ভারী শিল্প এলাকা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6271007810",
+      "name": "চন্দনীমহল",
+      "point": [
+        22.8540178,
+        89.5618824
+      ],
+      "sourceNames": {
+        "name": "চন্দনীমহল"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6271007811",
+      "name": "আড়ুয়া",
+      "point": [
+        22.9587194,
+        89.5562557
+      ],
+      "sourceNames": {
+        "name": "আড়ুয়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6271007812",
+      "name": "আবালগাতী",
+      "point": [
+        22.9627286,
+        89.5629504
+      ],
+      "sourceNames": {
+        "name": "আবালগাতী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6271007813",
+      "name": "গাজীর হাট",
+      "point": [
+        22.9890119,
+        89.5698845
+      ],
+      "sourceNames": {
+        "name": "গাজীর হাট"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6275775708",
+      "name": "খর্নিয়া",
+      "point": [
+        22.822545,
+        89.3515206
+      ],
+      "sourceNames": {
+        "name": "খর্নিয়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6341442659",
+      "name": "পালবাড়ী",
+      "point": [
+        23.1810324,
+        89.1922677
+      ],
+      "sourceNames": {
+        "name": "পালবাড়ী"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:6367402672",
+      "name": "খাল পাড়া",
+      "point": [
+        26.206541,
+        88.8795421
+      ],
+      "sourceNames": {
+        "name": "খাল পাড়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6387405085",
+      "name": "দক্ষিণ বেদকাশী",
+      "point": [
+        22.2463253,
+        89.3225984
+      ],
+      "sourceNames": {
+        "name": "দক্ষিণ বেদকাশী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6387405086",
+      "name": "উত্তর বেদকাশী",
+      "point": [
+        22.2968188,
+        89.2937817
+      ],
+      "sourceNames": {
+        "name": "উত্তর বেদকাশী"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:6401824809",
+      "name": "নাদুড়িয়া",
+      "point": [
+        23.6717335,
+        89.3672914
+      ],
+      "sourceNames": {
+        "name": "নাদুড়িয়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6401824810",
+      "name": "লাঙ্গলবাঁধ",
+      "point": [
+        23.6638209,
+        89.3657727
+      ],
+      "sourceNames": {
+        "name": "লাঙ্গলবাঁধ"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:6457080389",
+      "name": "মাদ্রাসা পাড়া",
+      "point": [
+        26.2180657,
+        88.893739
+      ],
+      "sourceNames": {
+        "name": "মাদ্রাসা পাড়া"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:6457216248",
+      "name": "ডিভিশন",
+      "point": [
+        26.1580333,
+        89.0335786
+      ],
+      "sourceNames": {
+        "name": "ডিভিশন"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:6461325753",
+      "name": "ঝাকুয়া পাড়া",
+      "point": [
+        26.212927,
+        88.8895252
+      ],
+      "sourceNames": {
+        "name": "ঝাকুয়া পাড়া"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:6465983553",
+      "name": "চৌধুরী পাড়া",
+      "point": [
+        26.2073477,
+        88.9065653
+      ],
+      "sourceNames": {
+        "name": "চৌধুরী পাড়া"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092316",
+      "name": "আমানউল্যা",
+      "point": [
+        22.5537818,
+        91.4455603
+      ],
+      "sourceNames": {
+        "name": "আমানউল্যা"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092318",
+      "name": "গাছুয়া",
+      "point": [
+        22.546172,
+        91.477661
+      ],
+      "sourceNames": {
+        "name": "গাছুয়া"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092319",
+      "name": "বাউরিয়া",
+      "point": [
+        22.5295241,
+        91.4821242
+      ],
+      "sourceNames": {
+        "name": "বাউরিয়া"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092320",
+      "name": "হারামিয়া",
+      "point": [
+        22.4957465,
+        91.4794635
+      ],
+      "sourceNames": {
+        "name": "হারামিয়া"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092321",
+      "name": "মগধরা",
+      "point": [
+        22.4495865,
+        91.5440939
+      ],
+      "sourceNames": {
+        "name": "মগধরা"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092323",
+      "name": "মুছাপুর",
+      "point": [
+        22.477665,
+        91.4823817
+      ],
+      "sourceNames": {
+        "name": "মুছাপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092324",
+      "name": "রহমতপুর",
+      "point": [
+        22.4792513,
+        91.4417837
+      ],
+      "sourceNames": {
+        "name": "রহমতপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092325",
+      "name": "আজিমপুর",
+      "point": [
+        22.4519663,
+        91.4587782
+      ],
+      "sourceNames": {
+        "name": "আজিমপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092326",
+      "name": "মাইটভাঙ্গা",
+      "point": [
+        22.436497,
+        91.4833689
+      ],
+      "sourceNames": {
+        "name": "মাইটভাঙ্গা"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092327",
+      "name": "সারিকাইত",
+      "point": [
+        22.418508,
+        91.4869788
+      ],
+      "sourceNames": {
+        "name": "সারিকাইত"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:6483092331",
+      "name": "কামলা চর",
+      "point": [
+        22.4015404,
+        91.5303499
+      ],
+      "sourceNames": {
+        "name": "কামলা চর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6514735960",
+      "name": "খাঁর আবাদ",
+      "point": [
+        22.7605082,
+        89.5809037
+      ],
+      "sourceNames": {
+        "name": "খাঁর আবাদ"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:6560530693",
+      "name": "কলতাপারা",
+      "point": [
+        24.7397463,
+        90.5254957
+      ],
+      "sourceNames": {
+        "name": "কলতাপারা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561008062",
+      "name": "শালমারা",
+      "point": [
+        24.5167202,
+        89.2514907
+      ],
+      "sourceNames": {
+        "name": "শালমারা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561008063",
+      "name": "সোনাপাতিল",
+      "point": [
+        24.5022962,
+        89.2488259
+      ],
+      "sourceNames": {
+        "name": "সোনাপাতিল"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561040886",
+      "name": "ইসল বাড়িয়া",
+      "point": [
+        24.4951731,
+        89.252682
+      ],
+      "sourceNames": {
+        "name": "ইসল বাড়িয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561084151",
+      "name": "পাচপাকিয়া",
+      "point": [
+        24.4897736,
+        89.2565356
+      ],
+      "sourceNames": {
+        "name": "পাচপাকিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561085839",
+      "name": "বাশবাড়িয়া",
+      "point": [
+        24.5232342,
+        89.2363944
+      ],
+      "sourceNames": {
+        "name": "বাশবাড়িয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561089013",
+      "name": "বুনকুড়ি",
+      "point": [
+        24.5313768,
+        89.2540282
+      ],
+      "sourceNames": {
+        "name": "বুনকুড়ি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561093899",
+      "name": "কুমগ্রাম",
+      "point": [
+        24.5307723,
+        89.2677198
+      ],
+      "sourceNames": {
+        "name": "কুমগ্রাম"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561094371",
+      "name": "ধামাইজ",
+      "point": [
+        24.5145873,
+        89.2582609
+      ],
+      "sourceNames": {
+        "name": "ধামাইজ"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561098041",
+      "name": "তিরাইল",
+      "point": [
+        24.5144222,
+        89.2199016
+      ],
+      "sourceNames": {
+        "name": "তিরাইল"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561098365",
+      "name": "ইন্দ্রাশন",
+      "point": [
+        24.5067562,
+        89.1999784
+      ],
+      "sourceNames": {
+        "name": "ইন্দ্রাশন"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561099653",
+      "name": "ছাতুয়া",
+      "point": [
+        24.5152341,
+        89.2669018
+      ],
+      "sourceNames": {
+        "name": "ছাতুয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6561102318",
+      "name": "ইটালি",
+      "point": [
+        24.5270971,
+        89.2086161
+      ],
+      "sourceNames": {
+        "name": "ইটালি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6565701473",
+      "name": "ডাহিয়া",
+      "point": [
+        24.4780305,
+        89.2347271
+      ],
+      "sourceNames": {
+        "name": "ডাহিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6565760404",
+      "name": "কদমকুরি",
+      "point": [
+        24.4740243,
+        89.2451389
+      ],
+      "sourceNames": {
+        "name": "কদমকুরি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6565764306",
+      "name": "বেড়াবাড়ি",
+      "point": [
+        24.4617584,
+        89.2380913
+      ],
+      "sourceNames": {
+        "name": "বেড়াবাড়ি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6566271855",
+      "name": "সাতপুকুরিয়া",
+      "point": [
+        24.4902527,
+        89.2010284
+      ],
+      "sourceNames": {
+        "name": "সাতপুকুরিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570892365",
+      "name": "মৌগ্রাম",
+      "point": [
+        24.5613828,
+        89.2747198
+      ],
+      "sourceNames": {
+        "name": "মৌগ্রাম"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570893690",
+      "name": "বাকুন্দা",
+      "point": [
+        24.5407242,
+        89.2636257
+      ],
+      "sourceNames": {
+        "name": "বাকুন্দা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570904020",
+      "name": "চাতরা",
+      "point": [
+        24.5447179,
+        89.2623739
+      ],
+      "sourceNames": {
+        "name": "চাতরা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570908414",
+      "name": "বামিহাল",
+      "point": [
+        24.5641616,
+        89.2866951
+      ],
+      "sourceNames": {
+        "name": "বামিহাল"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570911387",
+      "name": "ছতর",
+      "point": [
+        24.5491848,
+        89.2218409
+      ],
+      "sourceNames": {
+        "name": "ছতর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570916210",
+      "name": "বিনগ্রাম",
+      "point": [
+        24.5636765,
+        89.2386962
+      ],
+      "sourceNames": {
+        "name": "বিনগ্রাম"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570918113",
+      "name": "মানিকদিঘী",
+      "point": [
+        24.5514465,
+        89.2132954
+      ],
+      "sourceNames": {
+        "name": "মানিকদিঘী"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570928590",
+      "name": "মাগুরা",
+      "point": [
+        24.4994689,
+        89.2064215
+      ],
+      "sourceNames": {
+        "name": "মাগুরা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570932398",
+      "name": "পাকুরিয়া",
+      "point": [
+        24.5512873,
+        89.2026991
+      ],
+      "sourceNames": {
+        "name": "পাকুরিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570939523",
+      "name": "ছোট চৌগ্রাম",
+      "point": [
+        24.5597946,
+        89.2131847
+      ],
+      "sourceNames": {
+        "name": "ছোট চৌগ্রাম"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570940837",
+      "name": "কিস্টোপুর",
+      "point": [
+        24.4680257,
+        89.1858351
+      ],
+      "sourceNames": {
+        "name": "কিস্টোপুর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570941675",
+      "name": "জলারবাতা",
+      "point": [
+        24.5139058,
+        89.1565041
+      ],
+      "sourceNames": {
+        "name": "জলারবাতা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570943642",
+      "name": "জামতলি",
+      "point": [
+        24.5551331,
+        89.1966459
+      ],
+      "sourceNames": {
+        "name": "জামতলি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570946438",
+      "name": "বড় চৌগ্রাম",
+      "point": [
+        24.5403482,
+        89.185354
+      ],
+      "sourceNames": {
+        "name": "বড় চৌগ্রাম"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570946477",
+      "name": "ডেওবারি",
+      "point": [
+        24.5077725,
+        89.1836793
+      ],
+      "sourceNames": {
+        "name": "ডেওবারি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570946588",
+      "name": "তেরোবারিয়া",
+      "point": [
+        24.5541151,
+        89.1896749
+      ],
+      "sourceNames": {
+        "name": "তেরোবারিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570946895",
+      "name": "শহরবারি",
+      "point": [
+        24.4941643,
+        89.1667172
+      ],
+      "sourceNames": {
+        "name": "শহরবারি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570947577",
+      "name": "করাবারি",
+      "point": [
+        24.4943343,
+        89.1748804
+      ],
+      "sourceNames": {
+        "name": "করাবারি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570949036",
+      "name": "বড়িয়া",
+      "point": [
+        24.5170185,
+        89.1805557
+      ],
+      "sourceNames": {
+        "name": "বড়িয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570949037",
+      "name": "মাগুরা",
+      "point": [
+        24.4999279,
+        89.2114277
+      ],
+      "sourceNames": {
+        "name": "মাগুরা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570952208",
+      "name": "কান্তনগর",
+      "point": [
+        24.5048211,
+        89.1768347
+      ],
+      "sourceNames": {
+        "name": "কান্তনগর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570955364",
+      "name": "তাজপুর",
+      "point": [
+        24.4892942,
+        89.1916131
+      ],
+      "sourceNames": {
+        "name": "তাজপুর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6570957135",
+      "name": "হিজলী",
+      "point": [
+        24.4774699,
+        89.1960468
+      ],
+      "sourceNames": {
+        "name": "হিজলী"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:6572246071",
+      "name": "ঝাড়পাড়া",
+      "point": [
+        26.1958019,
+        88.8969355
+      ],
+      "sourceNames": {
+        "name": "ঝাড়পাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6572477383",
+      "name": "হরদমা",
+      "point": [
+        24.430975,
+        89.2427828
+      ],
+      "sourceNames": {
+        "name": "হরদমা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6572498980",
+      "name": "ফকিরপাড়া",
+      "point": [
+        24.4441471,
+        89.2264576
+      ],
+      "sourceNames": {
+        "name": "ফকিরপাড়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6588256384",
+      "name": "গদাইখালী",
+      "point": [
+        22.7703312,
+        89.6382815
+      ],
+      "sourceNames": {
+        "name": "গদাইখালী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6588274287",
+      "name": "সামন্তসেনা",
+      "point": [
+        22.7934336,
+        89.627635
+      ],
+      "sourceNames": {
+        "name": "সামন্তসেনা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6590403776",
+      "name": "পাথরঘাটা",
+      "point": [
+        22.7805968,
+        89.6369287
+      ],
+      "sourceNames": {
+        "name": "পাথরঘাটা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6590403777",
+      "name": "তিলক",
+      "point": [
+        22.7765942,
+        89.6205756
+      ],
+      "sourceNames": {
+        "name": "তিলক"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6590403778",
+      "name": "কিসমত খুলনা",
+      "point": [
+        22.8069566,
+        89.6010652
+      ],
+      "sourceNames": {
+        "name": "কিসমত খুলনা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6590435031",
+      "name": "লাখহাটী",
+      "point": [
+        22.9218936,
+        89.5481154
+      ],
+      "sourceNames": {
+        "name": "লাখহাটী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6590435032",
+      "name": "নন্দন প্রতাপ",
+      "point": [
+        22.9441148,
+        89.5403811
+      ],
+      "sourceNames": {
+        "name": "নন্দন প্রতাপ"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:6656639728",
+      "name": "স্বল্প বাহিরদিয়া",
+      "point": [
+        22.7838186,
+        89.6613446
+      ],
+      "sourceNames": {
+        "name": "স্বল্প বাহিরদিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6726026158",
+      "name": "রাণীরহাট",
+      "point": [
+        24.5626892,
+        89.3580209
+      ],
+      "sourceNames": {
+        "name": "রাণীরহাট"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:6831266628",
+      "name": "দিয়ারপাড়া",
+      "point": [
+        24.4931022,
+        89.2938013
+      ],
+      "sourceNames": {
+        "name": "দিয়ারপাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:7171271895",
+      "name": "কামারপাড়া",
+      "point": [
+        24.3709044,
+        89.2293801
+      ],
+      "sourceNames": {
+        "name": "কামারপাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:7171271897",
+      "name": "উত্তর নারিবাড়ি",
+      "point": [
+        24.371911,
+        89.2252065
+      ],
+      "sourceNames": {
+        "name": "উত্তর নারিবাড়ি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:7171271898",
+      "name": "বিয়াঘাট",
+      "point": [
+        24.3831198,
+        89.2097892
+      ],
+      "sourceNames": {
+        "name": "বিয়াঘাট"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:7171271899",
+      "name": "মোল্লাবাজার",
+      "point": [
+        24.3853478,
+        89.2065813
+      ],
+      "sourceNames": {
+        "name": "মোল্লাবাজার"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:7171285925",
+      "name": "খামারনাচকৈর",
+      "point": [
+        24.3708751,
+        89.2350556
+      ],
+      "sourceNames": {
+        "name": "খামারনাচকৈর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:7171285926",
+      "name": "নারায়ণপুর",
+      "point": [
+        24.3758102,
+        89.2265476
+      ],
+      "sourceNames": {
+        "name": "নারায়ণপুর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:7292496928",
+      "name": "আদিমপুর",
+      "point": [
+        24.4928279,
+        89.2741977
+      ],
+      "sourceNames": {
+        "name": "আদিমপুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7391474461",
+      "name": "পিলজংগ",
+      "point": [
+        22.741333,
+        89.6633858
+      ],
+      "sourceNames": {
+        "name": "পিলজংগ"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7391475032",
+      "name": "খাজুরা",
+      "point": [
+        22.766125,
+        89.6200526
+      ],
+      "sourceNames": {
+        "name": "খাজুরা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7391475033",
+      "name": "লখপুর",
+      "point": [
+        22.7498599,
+        89.6330774
+      ],
+      "sourceNames": {
+        "name": "লখপুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7391485804",
+      "name": "আলাইপুর",
+      "point": [
+        22.8121208,
+        89.6407547
+      ],
+      "sourceNames": {
+        "name": "আলাইপুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7391485805",
+      "name": "ইলাইপুর",
+      "point": [
+        22.7912363,
+        89.606945
+      ],
+      "sourceNames": {
+        "name": "ইলাইপুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7391497420",
+      "name": "খাজাডাঙ্গা",
+      "point": [
+        22.7713702,
+        89.6519489
+      ],
+      "sourceNames": {
+        "name": "খাজাডাঙ্গা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7391501785",
+      "name": "বাইনতলা",
+      "point": [
+        22.7559082,
+        89.6068203
+      ],
+      "sourceNames": {
+        "name": "বাইনতলা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:7461736070",
+      "name": "পলাশবাড়ী",
+      "point": [
+        25.0810903,
+        88.8416994
+      ],
+      "sourceNames": {
+        "name": "পলাশবাড়ী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7488864071",
+      "name": "আংটিহারা",
+      "point": [
+        22.2136024,
+        89.3236157
+      ],
+      "sourceNames": {
+        "name": "আংটিহারা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7488876258",
+      "name": "বুড়ি গোয়ালিনি",
+      "point": [
+        22.2529665,
+        89.2331295
+      ],
+      "sourceNames": {
+        "name": "বুড়ি গোয়ালিনি"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7488876259",
+      "name": "নীলডুমুর",
+      "point": [
+        22.2506032,
+        89.2411117
+      ],
+      "sourceNames": {
+        "name": "নীলডুমুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7546755768",
+      "name": "নলিয়ান",
+      "point": [
+        22.4622705,
+        89.4370283
+      ],
+      "sourceNames": {
+        "name": "নলিয়ান"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7546791944",
+      "name": "পানখালী",
+      "point": [
+        22.6342382,
+        89.5179615
+      ],
+      "sourceNames": {
+        "name": "পানখালী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7546795273",
+      "name": "নওয়াবেঁকি",
+      "point": [
+        22.3492893,
+        89.2025603
+      ],
+      "sourceNames": {
+        "name": "নওয়াবেঁকি"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:7577636011",
+      "name": "ভাটিয়াপাড়া",
+      "point": [
+        23.2135303,
+        89.7101058
+      ],
+      "sourceNames": {
+        "name": "ভাটিয়াপাড়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7599773028",
+      "name": "নৈহাটী",
+      "point": [
+        22.8002595,
+        89.6151339
+      ],
+      "sourceNames": {
+        "name": "নৈহাটী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7612617188",
+      "name": "রহিমনগর",
+      "point": [
+        22.8182515,
+        89.5783899
+      ],
+      "sourceNames": {
+        "name": "রহিমনগর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:7632359787",
+      "name": "জয়মনিরঘোল",
+      "point": [
+        22.3687433,
+        89.6354336
+      ],
+      "sourceNames": {
+        "name": "জয়মনিরঘোল"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:8722085253",
+      "name": "নড়াগাতী",
+      "point": [
+        23.0304988,
+        89.7282413
+      ],
+      "sourceNames": {
+        "name": "নড়াগাতী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:8738541971",
+      "name": "শেখপুরা",
+      "point": [
+        22.8680514,
+        89.6544276
+      ],
+      "sourceNames": {
+        "name": "শেখপুরা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:8738541972",
+      "name": "শিয়ালী",
+      "point": [
+        22.869732,
+        89.6770869
+      ],
+      "sourceNames": {
+        "name": "শিয়ালী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:8738568676",
+      "name": "শ্রীফলতলা",
+      "point": [
+        22.8332532,
+        89.5986105
+      ],
+      "sourceNames": {
+        "name": "শ্রীফলতলা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:8738568677",
+      "name": "আইচগাতী",
+      "point": [
+        22.8260614,
+        89.5703229
+      ],
+      "sourceNames": {
+        "name": "আইচগাতী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:8738568678",
+      "name": "শোলপুর",
+      "point": [
+        22.8517822,
+        89.568679
+      ],
+      "sourceNames": {
+        "name": "শোলপুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:8738568679",
+      "name": "যুগীহাটি",
+      "point": [
+        22.8415985,
+        89.5627352
+      ],
+      "sourceNames": {
+        "name": "যুগীহাটি"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:8738568680",
+      "name": "দেয়াড়া",
+      "point": [
+        22.8330752,
+        89.560053
+      ],
+      "sourceNames": {
+        "name": "দেয়াড়া"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:8999056542",
+      "name": "লস্কর দিঘীর পাড়",
+      "point": [
+        23.2705779,
+        89.8356828
+      ],
+      "sourceNames": {
+        "name": "লস্কর দিঘীর পাড়"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:9000219047",
+      "name": "২ নং ফুলহারা",
+      "point": [
+        23.2707773,
+        89.8386531
+      ],
+      "sourceNames": {
+        "name": "২ নং ফুলহারা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:9853921830",
+      "name": "পুড়াখালী",
+      "point": [
+        23.0595945,
+        89.3943493
+      ],
+      "sourceNames": {
+        "name": "পুড়াখালী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:9855071754",
+      "name": "নিউ মার্কেট",
+      "point": [
+        23.1803145,
+        89.2134164
+      ],
+      "sourceNames": {
+        "name": "নিউ মার্কেট"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:9855071755",
+      "name": "দড়াটানা",
+      "point": [
+        23.1661475,
+        89.2095146
+      ],
+      "sourceNames": {
+        "name": "দড়াটানা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:10284014041",
+      "name": "পূর্ব বয়রা",
+      "point": [
+        22.8347333,
+        89.5482234
+      ],
+      "sourceNames": {
+        "name": "পূর্ব বয়রা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:10304725281",
+      "name": "চক্রাখালী",
+      "point": [
+        22.7661272,
+        89.5267573
+      ],
+      "sourceNames": {
+        "name": "চক্রাখালী"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:10304725282",
+      "name": "জলমা",
+      "point": [
+        22.7538026,
+        89.5233982
+      ],
+      "sourceNames": {
+        "name": "জলমা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:11009774228",
+      "name": "নন্দনপ্রতাপ",
+      "point": [
+        22.9317223,
+        89.5265165
+      ],
+      "sourceNames": {
+        "name": "নন্দনপ্রতাপ"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:11153196401",
+      "name": "খানাতুয়া",
+      "point": [
+        23.1750629,
+        91.0845705
+      ],
+      "sourceNames": {
+        "name": "খানাতুয়া"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:11473129920",
+      "name": "মিজি বাড়ি",
+      "point": [
+        23.2908765,
+        90.7755393
+      ],
+      "sourceNames": {
+        "name": "মিজি বাড়ি"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:11473129921",
+      "name": "তপদার বাড়ি",
+      "point": [
+        23.2929012,
+        90.7739348
+      ],
+      "sourceNames": {
+        "name": "তপদার বাড়ি"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:11473129922",
+      "name": "হাজী বাড়ি",
+      "point": [
+        23.2933467,
+        90.7757434
+      ],
+      "sourceNames": {
+        "name": "হাজী বাড়ি"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:11968810743",
+      "name": "নাগিরাট",
+      "point": [
+        23.6396435,
+        89.2910108
+      ],
+      "sourceNames": {
+        "name": "নাগিরাট"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12088756863",
+      "name": "সোন্দড়া",
+      "point": [
+        23.118766,
+        90.8203907
+      ],
+      "sourceNames": {
+        "name": "সোন্দড়া"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12151388906",
+      "name": "নিজ কালিকাপুর",
+      "point": [
+        23.2537596,
+        91.4434726
+      ],
+      "sourceNames": {
+        "name": "নিজ কালিকাপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12167685612",
+      "name": "ফতেপুর",
+      "point": [
+        23.2312261,
+        91.1227317
+      ],
+      "sourceNames": {
+        "name": "ফতেপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12167826807",
+      "name": "মোহাম্মদপুর",
+      "point": [
+        23.2214387,
+        91.1031535
+      ],
+      "sourceNames": {
+        "name": "মোহাম্মদপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12167826808",
+      "name": "ইছাপুরা",
+      "point": [
+        23.2160988,
+        91.0850973
+      ],
+      "sourceNames": {
+        "name": "ইছাপুরা"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12234342813",
+      "name": "বড় কাঁছি",
+      "point": [
+        23.0941498,
+        91.1074311
+      ],
+      "sourceNames": {
+        "name": "বড় কাঁছি"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12317598843",
+      "name": "ডাবুরিয়া",
+      "point": [
+        23.1508803,
+        91.0389625
+      ],
+      "sourceNames": {
+        "name": "ডাবুরিয়া"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12535677933",
+      "name": "চৌয়ারা",
+      "point": [
+        23.4138489,
+        91.2223733
+      ],
+      "sourceNames": {
+        "name": "চৌয়ারা"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12585571950",
+      "name": "কৃষ্ণপুর",
+      "point": [
+        23.428194,
+        91.1507308
+      ],
+      "sourceNames": {
+        "name": "কৃষ্ণপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539271",
+      "name": "আনন্দপুর",
+      "point": [
+        23.4447732,
+        91.1035139
+      ],
+      "sourceNames": {
+        "name": "আনন্দপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539272",
+      "name": "বুধইর",
+      "point": [
+        23.46328,
+        91.1056306
+      ],
+      "sourceNames": {
+        "name": "বুধইর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539274",
+      "name": "কাচিয়াতলী",
+      "point": [
+        23.4866353,
+        91.1226
+      ],
+      "sourceNames": {
+        "name": "কাচিয়াতলী"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539276",
+      "name": "সৈয়দপুর",
+      "point": [
+        23.4620807,
+        91.0965476
+      ],
+      "sourceNames": {
+        "name": "সৈয়দপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539280",
+      "name": "কাচার",
+      "point": [
+        23.4433821,
+        91.1126484
+      ],
+      "sourceNames": {
+        "name": "কাচার"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539284",
+      "name": "দক্ষিণ শাহদৌলতপুর",
+      "point": [
+        23.4811987,
+        91.0965922
+      ],
+      "sourceNames": {
+        "name": "দক্ষিণ শাহদৌলতপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539289",
+      "name": "অলিপুর",
+      "point": [
+        23.4551025,
+        91.1094611
+      ],
+      "sourceNames": {
+        "name": "অলিপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539290",
+      "name": "পূর্ব শাহদৌলতপুর",
+      "point": [
+        23.492412,
+        91.1039627
+      ],
+      "sourceNames": {
+        "name": "পূর্ব শাহদৌলতপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539294",
+      "name": "নারায়ণসার",
+      "point": [
+        23.4750367,
+        91.1028276
+      ],
+      "sourceNames": {
+        "name": "নারায়ণসার"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539296",
+      "name": "করিমাবাদ",
+      "point": [
+        23.4703977,
+        91.1092226
+      ],
+      "sourceNames": {
+        "name": "করিমাবাদ"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539297",
+      "name": "মোস্তফাপুর",
+      "point": [
+        23.4465472,
+        91.1084404
+      ],
+      "sourceNames": {
+        "name": "মোস্তফাপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539298",
+      "name": "দীঘলগাঁও",
+      "point": [
+        23.4390726,
+        91.108121
+      ],
+      "sourceNames": {
+        "name": "দীঘলগাঁও"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12586539299",
+      "name": "চমুয়ারপাড়",
+      "point": [
+        23.4550022,
+        91.1029703
+      ],
+      "sourceNames": {
+        "name": "চমুয়ারপাড়"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:12650354998",
+      "name": "গজরাপাড়া",
+      "point": [
+        23.2061061,
+        91.0725961
+      ],
+      "sourceNames": {
+        "name": "গজরাপাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:12744434379",
+      "name": "চকচকী",
+      "point": [
+        24.975733,
+        88.7182347
+      ],
+      "sourceNames": {
+        "name": "চকচকী"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:13200597873",
+      "name": "হোগলাবুনিয়া",
+      "point": [
+        22.7855605,
+        89.9405245
+      ],
+      "sourceNames": {
+        "name": "হোগলাবুনিয়া"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "node:13227298512",
+      "name": "কুমিল্লা পলিটেকনিক মোড়",
+      "point": [
+        23.4379445,
+        91.1355569
+      ],
+      "sourceNames": {
+        "name": "কুমিল্লা পলিটেকনিক মোড়"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:13659494711",
+      "name": "চুঁচুঁয়া",
+      "point": [
+        24.940576,
+        90.7150657
+      ],
+      "sourceNames": {
+        "name": "চুঁচুঁয়া"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:13666725667",
+      "name": "জারিয়া-ঝাঞ্জাইল",
+      "point": [
+        25.0101649,
+        90.6466703
+      ],
+      "sourceNames": {
+        "name": "জারিয়া-ঝাঞ্জাইল"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:13666725668",
+      "name": "সিধলী",
+      "point": [
+        25.0128114,
+        90.7681067
+      ],
+      "sourceNames": {
+        "name": "সিধলী"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:13666725669",
+      "name": "চল্লিশা",
+      "point": [
+        24.8690465,
+        90.6805504
+      ],
+      "sourceNames": {
+        "name": "চল্লিশা"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:13666725670",
+      "name": "ঠাকুরাকোণা",
+      "point": [
+        24.9096899,
+        90.8240244
+      ],
+      "sourceNames": {
+        "name": "ঠাকুরাকোণা"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:13666725671",
+      "name": "রামপুর",
+      "point": [
+        24.7500716,
+        90.7583933
+      ],
+      "sourceNames": {
+        "name": "রামপুর"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:13666725672",
+      "name": "নাজিরপুর",
+      "point": [
+        25.1020352,
+        90.7880582
+      ],
+      "sourceNames": {
+        "name": "নাজিরপুর"
+      }
+    },
+    {
+      "pack": "BD-H",
+      "identity": "node:13666725674",
+      "name": "লেপসিয়া",
+      "point": [
+        24.7627203,
+        91.1008527
+      ],
+      "sourceNames": {
+        "name": "লেপসিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681160483",
+      "name": "লালবাজার",
+      "point": [
+        24.4161006,
+        88.9905138
+      ],
+      "sourceNames": {
+        "name": "লালবাজার"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681160484",
+      "name": "স্বর্ণকারপট্টি",
+      "point": [
+        24.416005,
+        88.9875091
+      ],
+      "sourceNames": {
+        "name": "স্বর্ণকারপট্টি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681160485",
+      "name": "উপরবাজার",
+      "point": [
+        24.4148928,
+        88.9868553
+      ],
+      "sourceNames": {
+        "name": "উপরবাজার"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681160486",
+      "name": "নিচাবাজার",
+      "point": [
+        24.4138393,
+        88.9858607
+      ],
+      "sourceNames": {
+        "name": "নিচাবাজার"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681160487",
+      "name": "কাপুড়িয়াপট্টি",
+      "point": [
+        24.414831,
+        88.990477
+      ],
+      "sourceNames": {
+        "name": "কাপুড়িয়াপট্টি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681160488",
+      "name": "চৌকিরপাড়",
+      "point": [
+        24.4175947,
+        88.9903213
+      ],
+      "sourceNames": {
+        "name": "চৌকিরপাড়"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681203231",
+      "name": "হরিশপুর",
+      "point": [
+        24.4105038,
+        89.007399
+      ],
+      "sourceNames": {
+        "name": "হরিশপুর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681203232",
+      "name": "চৌধুরীপাড়া",
+      "point": [
+        24.4119736,
+        88.9873331
+      ],
+      "sourceNames": {
+        "name": "চৌধুরীপাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681203233",
+      "name": "সায়েদবাড়ি",
+      "point": [
+        24.4103756,
+        88.9814715
+      ],
+      "sourceNames": {
+        "name": "সায়েদবাড়ি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681203234",
+      "name": "বড়গাছা",
+      "point": [
+        24.4099009,
+        88.9739156
+      ],
+      "sourceNames": {
+        "name": "বড়গাছা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681203235",
+      "name": "কান্দিভিটা",
+      "point": [
+        24.4089624,
+        88.9902579
+      ],
+      "sourceNames": {
+        "name": "কান্দিভিটা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681203236",
+      "name": "পালপাড়া",
+      "point": [
+        24.410462,
+        88.9781866
+      ],
+      "sourceNames": {
+        "name": "পালপাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681254289",
+      "name": "হাজরা নাটোর",
+      "point": [
+        24.4167573,
+        89.0102246
+      ],
+      "sourceNames": {
+        "name": "হাজরা নাটোর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681254290",
+      "name": "দিঘাপতিয়া",
+      "point": [
+        24.4387965,
+        89.0118393
+      ],
+      "sourceNames": {
+        "name": "দিঘাপতিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13681254291",
+      "name": "কানাইখালি",
+      "point": [
+        24.4115553,
+        88.9902334
+      ],
+      "sourceNames": {
+        "name": "কানাইখালি"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684010600",
+      "name": "পাইকপাড়া",
+      "point": [
+        23.4212773,
+        89.1492672
+      ],
+      "sourceNames": {
+        "name": "পাইকপাড়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684011891",
+      "name": "ফয়লা",
+      "point": [
+        23.4154386,
+        89.139767
+      ],
+      "sourceNames": {
+        "name": "ফয়লা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684011892",
+      "name": "বাজার",
+      "point": [
+        23.4105466,
+        89.1379658
+      ],
+      "sourceNames": {
+        "name": "বাজার"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684011893",
+      "name": "স্ট্যান্ড",
+      "point": [
+        23.4085115,
+        89.1349179
+      ],
+      "sourceNames": {
+        "name": "স্ট্যান্ড"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684011894",
+      "name": "থানাপাড়া",
+      "point": [
+        23.4133427,
+        89.136123
+      ],
+      "sourceNames": {
+        "name": "থানাপাড়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684011895",
+      "name": "নলডাঙ্গা",
+      "point": [
+        23.4385093,
+        89.1684814
+      ],
+      "sourceNames": {
+        "name": "নলডাঙ্গা"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684024301",
+      "name": "মাস্টারপাড়া",
+      "point": [
+        23.4134331,
+        89.1426155
+      ],
+      "sourceNames": {
+        "name": "মাস্টারপাড়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684024302",
+      "name": "নরেন্দ্রপুর",
+      "point": [
+        23.4042712,
+        89.1521939
+      ],
+      "sourceNames": {
+        "name": "নরেন্দ্রপুর"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "node:13684024303",
+      "name": "বনানী পাড়া",
+      "point": [
+        23.4059357,
+        89.1374622
+      ],
+      "sourceNames": {
+        "name": "বনানী পাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13684620649",
+      "name": "রাজবাড়ি",
+      "point": [
+        24.4194931,
+        88.9914554
+      ],
+      "sourceNames": {
+        "name": "রাজবাড়ি"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13684620650",
+      "name": "বঙ্গজল",
+      "point": [
+        24.418841,
+        88.9950834
+      ],
+      "sourceNames": {
+        "name": "বঙ্গজল"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "node:13716427907",
+      "name": "পণ্ডিতগ্রাম",
+      "point": [
+        24.427968,
+        88.9574105
+      ],
+      "sourceNames": {
+        "name": "পণ্ডিতগ্রাম"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:13732525853",
+      "name": "জরপাকুড়ি",
+      "point": [
+        26.1819413,
+        88.610872
+      ],
+      "sourceNames": {
+        "name": "জরপাকুড়ি"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "node:13732655831",
+      "name": "ভাটাপাড়া",
+      "point": [
+        26.1856726,
+        88.5648
+      ],
+      "sourceNames": {
+        "name": "ভাটাপাড়া"
+      }
+    },
+    {
+      "pack": "BD-A",
+      "identity": "node:13922399936",
+      "name": "সামন্তগাতী",
+      "point": [
+        22.7783585,
+        89.936898
+      ],
+      "sourceNames": {
+        "name": "সামন্তগাতী"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "node:14403792101",
+      "name": "সিরামিক্স, বেলতৈল পূর্বপাড়া",
+      "point": [
+        24.1351512,
+        90.1730384
+      ],
+      "sourceNames": {
+        "name": "সিরামিক্স, বেলতৈল পূর্বপাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:114602168",
+      "name": "রুহাই",
+      "point": [
+        24.418077335667284,
+        89.28024436144466
+      ],
+      "sourceNames": {
+        "name": "রুহাই"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "way:370138110",
+      "name": "মইতপুর",
+      "point": [
+        24.24844405977641,
+        90.89843354266415
+      ],
+      "sourceNames": {
+        "name": "মইতপুর"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "way:523594559",
+      "name": "রিকাবী চকচকা",
+      "point": [
+        25.292276526493783,
+        89.14164162743144
+      ],
+      "sourceNames": {
+        "name": "রিকাবী চকচকা",
+        "alt_name": "চকচকা"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:524963639",
+      "name": "বেলখুর | BELKHUR",
+      "point": [
+        25.209580480078504,
+        89.11089895848015
+      ],
+      "sourceNames": {
+        "name": "বেলখুর | BELKHUR"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "way:598804162",
+      "name": "কক্সবাজার যুব উন্নয়ন প্রশিক্ষণ কেন্দ্র",
+      "point": [
+        21.42264081154457,
+        92.0262690931399
+      ],
+      "sourceNames": {
+        "name": "কক্সবাজার যুব উন্নয়ন প্রশিক্ষণ কেন্দ্র"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:614777553",
+      "name": "পাড়িল",
+      "point": [
+        24.46385256043467,
+        89.25345864250092
+      ],
+      "sourceNames": {
+        "name": "পাড়িল"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:625622853",
+      "name": "চৌবাড়িয়া",
+      "point": [
+        24.446989843513098,
+        89.33118861003865
+      ],
+      "sourceNames": {
+        "name": "চৌবাড়িয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:629379894",
+      "name": "বিনোদপুর",
+      "point": [
+        24.450801785441953,
+        89.31985008923445
+      ],
+      "sourceNames": {
+        "name": "বিনোদপুর"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "way:688084744",
+      "name": "গুচ্ছ গ্রাম",
+      "point": [
+        26.190533641846127,
+        88.91791023021408
+      ],
+      "sourceNames": {
+        "name": "গুচ্ছ গ্রাম"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "way:689276125",
+      "name": "দাদা ভাই উপ শহর",
+      "point": [
+        23.359578489016506,
+        90.16240481265785
+      ],
+      "sourceNames": {
+        "name": "দাদা ভাই উপ শহর"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:703312247",
+      "name": "পালকুড়ি গ্রাম",
+      "point": [
+        24.90147938879591,
+        89.11521709969655
+      ],
+      "sourceNames": {
+        "name": "পালকুড়ি গ্রাম"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:703318176",
+      "name": "কাজীগাড়ি গ্রাম",
+      "point": [
+        24.899650297229762,
+        89.10564184174247
+      ],
+      "sourceNames": {
+        "name": "কাজীগাড়ি গ্রাম"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:703319239",
+      "name": "বেলহট্টি গ্রাম",
+      "point": [
+        24.895384967800343,
+        89.1004286224591
+      ],
+      "sourceNames": {
+        "name": "বেলহট্টি গ্রাম"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "way:789675889",
+      "name": "চুলা",
+      "point": [
+        24.109554022353624,
+        90.76906341843936
+      ],
+      "sourceNames": {
+        "name": "চুলা"
+      }
+    },
+    {
+      "pack": "BD-G",
+      "identity": "way:822959785",
+      "name": "Tarchoka - তারচুকা",
+      "point": [
+        24.934021298857612,
+        91.54040086753639
+      ],
+      "sourceNames": {
+        "name": "Tarchoka - তারচুকা"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "way:1055575070",
+      "name": "নলসন্ধ্যা জেলে পাড়া",
+      "point": [
+        24.100356684592654,
+        89.88491394605657
+      ],
+      "sourceNames": {
+        "name": "নলসন্ধ্যা জেলে পাড়া"
+      }
+    },
+    {
+      "pack": "BD-C",
+      "identity": "way:1055575093",
+      "name": "ঘুনিগজমতি পূর্ব পাড়া",
+      "point": [
+        24.10102918102793,
+        89.88223541389635
+      ],
+      "sourceNames": {
+        "name": "ঘুনিগজমতি পূর্ব পাড়া"
+      }
+    },
+    {
+      "pack": "BD-D",
+      "identity": "way:1057120218",
+      "name": "Arfangashia আড়ফাঙ্গাশিয়া",
+      "point": [
+        22.96930137024853,
+        89.65339278228589
+      ],
+      "sourceNames": {
+        "name:en": "Arfangashia আড়ফাঙ্গাশিয়া",
+        "name": "Arfangashia আড়ফাঙ্গাশিয়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1254793713",
+      "name": "জয়পুর পাড়া",
+      "point": [
+        24.881657410626993,
+        89.36264860386503
+      ],
+      "sourceNames": {
+        "name": "জয়পুর পাড়া"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1254794626",
+      "name": "ধরমপুর",
+      "point": [
+        24.87986777287158,
+        89.35559109856126
+      ],
+      "sourceNames": {
+        "name": "ধরমপুর"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "way:1395034238",
+      "name": "Kandargaon কান্দারগাঁও",
+      "point": [
+        23.561772286330743,
+        90.71388477564936
+      ],
+      "sourceNames": {
+        "name": "Kandargaon কান্দারগাঁও"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427471619",
+      "name": "নিকড়দিঘী | NIKARDIGHI",
+      "point": [
+        25.21090518302632,
+        89.12838886340765
+      ],
+      "sourceNames": {
+        "name": "নিকড়দিঘী | NIKARDIGHI"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427478147",
+      "name": "লকনাহাড় | LOKNAHAR",
+      "point": [
+        25.201072221910255,
+        89.13258544187534
+      ],
+      "sourceNames": {
+        "name": "লকনাহাড় | LOKNAHAR"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427478214",
+      "name": "লকনাহাড় খাড়িপাড়া | KHARIPARA",
+      "point": [
+        25.195642574576073,
+        89.13256128607881
+      ],
+      "sourceNames": {
+        "name": "লকনাহাড় খাড়িপাড়া | KHARIPARA"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427478396",
+      "name": "ঢাকারপাড়া | DHAKARPARA",
+      "point": [
+        25.189434660377177,
+        89.1292288286185
+      ],
+      "sourceNames": {
+        "name": "ঢাকারপাড়া | DHAKARPARA"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427479420",
+      "name": "ধাওয়া | DHAWA",
+      "point": [
+        25.219387458822837,
+        89.12650578827261
+      ],
+      "sourceNames": {
+        "name": "ধাওয়া | DHAWA"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427479450",
+      "name": "বড়াইল | BORAIL",
+      "point": [
+        25.224052023042137,
+        89.12439798545341
+      ],
+      "sourceNames": {
+        "name": "বড়াইল | BORAIL"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427479588",
+      "name": "সড়াইল | SORAIL",
+      "point": [
+        25.232334748386908,
+        89.11893198633298
+      ],
+      "sourceNames": {
+        "name": "সড়াইল | SORAIL"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427479671",
+      "name": "নন্দীগ্রাম | NONDIGRAM",
+      "point": [
+        25.20759977054861,
+        89.14266656448379
+      ],
+      "sourceNames": {
+        "name": "নন্দীগ্রাম | NONDIGRAM"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427479811",
+      "name": "কামাড়গ্রাম | KAMARGRAM",
+      "point": [
+        25.19587108477225,
+        89.14500817595909
+      ],
+      "sourceNames": {
+        "name": "কামাড়গ্রাম | KAMARGRAM"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427479929",
+      "name": "কয়েসকুল | KOISKUL",
+      "point": [
+        25.18905461279432,
+        89.14185222377618
+      ],
+      "sourceNames": {
+        "name": "কয়েসকুল | KOISKUL"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427479953",
+      "name": "আমিরপুর | AMIRPUR",
+      "point": [
+        25.185684155249973,
+        89.14465344154904
+      ],
+      "sourceNames": {
+        "name": "আমিরপুর | AMIRPUR"
+      }
+    },
+    {
+      "pack": "BD-E",
+      "identity": "way:1427480211",
+      "name": "কুসুম্বা | KUSUMBA",
+      "point": [
+        25.17714644954937,
+        89.14180152649395
+      ],
+      "sourceNames": {
+        "name": "কুসুম্বা | KUSUMBA"
+      }
+    },
+    {
+      "pack": "BD-B",
+      "identity": "way:1448626307",
+      "name": "তিতার কান্দি",
+      "point": [
+        23.420062585967315,
+        90.74243212114251
+      ],
+      "sourceNames": {
+        "name": "তিতার কান্দি",
+        "alt_name": "Titar Kandi"
+      }
+    },
+    {
+      "pack": "BD-F",
+      "identity": "way:1483758618",
+      "name": "বানিয়াপাড়া",
+      "point": [
+        26.16887791342164,
+        88.57668186465396
+      ],
+      "sourceNames": {
+        "name": "বানিয়াপাড়া"
+      }
+    }
+  ]
+}

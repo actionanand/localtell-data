@@ -54,15 +54,26 @@ class CountryCollector(_OSM_BASE):
         self.discovery = discovery
         self.places, self.ways, self.way_features, self.relation_features = [], {}, [], []
         self.needed_way_refs, self.skipped_relation_rings = None, 0
+        self.way_endpoints = {}
+        self.reviewed_holes_seen = set()
 
     @staticmethod
-    def feature_tags(tags, config=None, discovery=False):
+    def feature_tags(tags, config=None, discovery=False, identity=None):
         config = config or {}
         place_type = tags.get("place")
         levels = set(config.get("discoveryAdminLevels", ADMIN_LEVELS)) if discovery else ADMIN_LEVELS
         is_admin = tags.get("boundary") == "administrative" and tags.get("admin_level") in levels
         if discovery and not is_admin:
             return None
+        island = (config.get("reviewedIslandLocalities", {}).get(identity)
+                  if not discovery and not is_admin else None)
+        if island is not None:
+            if (place_type != island["sourceType"] or tags.get(island["sourceTag"]) != island["name"]
+                    or place_type not in {"island", "islet"}):
+                raise ValueError(f"reviewed island source identity changed: {identity}")
+            return {"name": island["name"], "place_type": "locality", "admin_level": None,
+                    "iso": None, "name_source": "reviewed:island:" + island["sourceTag"],
+                    "source_place_type": place_type, "name_candidates": {island["sourceTag"]: island["name"]}}
         if place_type not in SETTLEMENT_SET and not is_admin:
             return None
         naming = config.get("naming", {})
@@ -99,13 +110,13 @@ class CountryCollector(_OSM_BASE):
         return feature
 
     def node(self, node):
-        if (feature := self.feature_tags(node.tags, self.config, self.discovery)) and node.location.valid():
+        if (feature := self.feature_tags(node.tags, self.config, self.discovery, f"node:{node.id}")) and node.location.valid():
             feature.update({"point": (node.location.lat, node.location.lon), "rings": []})
             self.places.append(_prepare(self.identify(feature, "node", node.id)))
 
     def way(self, way):
         strict = self.discovery or self.config.get("strictGeometry")
-        feature = self.feature_tags(way.tags, self.config, self.discovery)
+        feature = self.feature_tags(way.tags, self.config, self.discovery, f"way:{way.id}")
         if strict and feature is None and self.needed_way_refs is not None and way.id not in self.needed_way_refs:
             return
         points = [(node.location.lat, node.location.lon) for node in way.nodes if node.location.valid()]
@@ -113,6 +124,8 @@ class CountryCollector(_OSM_BASE):
         if self.needed_way_refs is None or way.id in self.needed_way_refs:
             if not strict or complete:
                 self.ways[way.id] = points
+                if self.config.get("reviewedHoleRelations") and len(way.nodes) >= 2:
+                    self.way_endpoints[way.id] = (way.nodes[0].ref, way.nodes[-1].ref)
         if feature:
             rings = [points] if not strict or (complete and len(points) >= 4 and points[0] == points[-1] and interior_point(points)) else []
             feature.update({"point": None, "rings": rings})
@@ -121,7 +134,7 @@ class CountryCollector(_OSM_BASE):
             self.way_features.append(_prepare(self.identify(feature, "way", way.id)))
 
     def relation(self, relation):
-        feature = self.feature_tags(relation.tags, self.config, self.discovery)
+        feature = self.feature_tags(relation.tags, self.config, self.discovery, f"relation:{relation.id}")
         if not feature or relation.tags.get("type") not in {"multipolygon", "boundary"}:
             return
         strict = self.discovery or self.config.get("strictGeometry")
@@ -130,9 +143,25 @@ class CountryCollector(_OSM_BASE):
             holes = any(m.role == "inner" for m in relation.members)
             unsupported = any(m.role in {"outer", "inner"} and m.type != "w" for m in relation.members)
             refs = [m.ref for m in relation.members if m.type == "w" and m.role in {"", "outer"}]
-            rings = [] if holes or unsupported else strict_outer_rings(refs, self.ways)
-            feature["geometry_issue"] = ("inner rings unsupported by schema-v3" if holes else
-                "unsupported geometry member" if unsupported else None if rings else "missing or open outer rings")
+            approved = self.config.get("reviewedHoleRelations", {}).get(str(relation.id))
+            if approved is not None:
+                if (not holes or unsupported or feature.get("iso") != approved
+                        or feature.get("admin_level") != self.config["hierarchy"]["packBoundaryAdminLevel"]
+                        or feature.get("place_type") != "administrative_boundary"):
+                    raise ValueError(f"reviewed hole relation identity or membership changed: {relation.id}")
+                inner_refs = [m.ref for m in relation.members if m.type == "w" and m.role == "inner"]
+                if set(refs) & set(inner_refs):
+                    raise ValueError("outer and inner refs overlap")
+                from country_geometry import hole_cover
+                outer_rings = assemble_rings(refs, self.ways, self.way_endpoints)
+                inner_rings = assemble_rings(inner_refs, self.ways, self.way_endpoints)
+                rings, feature["geometry_review"] = hole_cover(outer_rings, inner_rings)
+                feature["geometry_issue"] = None
+                self.reviewed_holes_seen.add(str(relation.id))
+            else:
+                rings = [] if holes or unsupported else strict_outer_rings(refs, self.ways)
+                feature["geometry_issue"] = ("inner rings unsupported by schema-v3" if holes else
+                    "unsupported geometry member" if unsupported else None if rings else "missing or open outer rings")
         else:
             rings = assemble_rings(refs, self.ways)
         self.skipped_relation_rings += int(not rings) if strict else max(0, len(refs) - len(rings))
@@ -147,8 +176,10 @@ class CountryRelationIndex(_OSM_BASE):
         self.way_refs = set()
 
     def relation(self, relation):
-        if CountryCollector.feature_tags(relation.tags, self.config, self.discovery) and relation.tags.get("type") in {"multipolygon", "boundary"}:
-            self.way_refs.update(member.ref for member in relation.members if member.type == "w" and member.role != "inner")
+        if CountryCollector.feature_tags(relation.tags, self.config, self.discovery, f"relation:{relation.id}") and relation.tags.get("type") in {"multipolygon", "boundary"}:
+            reviewed = str(relation.id) in (self.config or {}).get("reviewedHoleRelations", {})
+            self.way_refs.update(member.ref for member in relation.members
+                                 if member.type == "w" and (member.role != "inner" or reviewed))
 
 
 def collect_country_features(pbf, progress=None, config=None, discovery=False):
@@ -165,7 +196,26 @@ def collect_country_features(pbf, progress=None, config=None, discovery=False):
     with phase(progress,"Feature/geometry collection (total unknown)"):
         collector.apply_file(pbf, locations=True)
     if progress: progress.line(f"Collection complete: places={len(collector.places)}, ways={len(collector.way_features)}, relations={len(collector.relation_features)}")
-    return collector.places + collector.way_features + collector.relation_features, collector.skipped_relation_rings
+    if collector.reviewed_holes_seen != set((config or {}).get("reviewedHoleRelations", {})):
+        raise ValueError("missing reviewed hole relation in source")
+    features = collector.places + collector.way_features + collector.relation_features
+    if not discovery and (approved := (config or {}).get("reviewedIslandLocalities", {})):
+        extents = [f for f in features if f["place_type"] == "administrative_boundary"
+                   and f.get("admin_level") == config["hierarchy"]["packBoundaryAdminLevel"]
+                   and (f.get("iso") or "") in {p["boundaryCode"] for p in config["packs"] if p["enabled"]}]
+        seen = set()
+        for f in features:
+            if not f.get("source_place_type"):
+                continue
+            key = f"{f['osm_type']}:{f['osm_id']}"
+            candidates = [e["iso"] for e in extents if f.get("point") and point_in_feature(f["point"], e)]
+            if (key in seen or key not in approved or candidates != [approved[key]["boundaryCode"]]
+                    or f.get("geometry_issue")):
+                raise ValueError(f"reviewed island has missing geometry or wrong country membership: {key}, {candidates}")
+            seen.add(key)
+        if seen != set(approved):
+            raise ValueError("missing reviewed island identities")
+    return features, collector.skipped_relation_rings
 
 
 def _filter(features, boundary_code, level, progress=None):
@@ -219,7 +269,7 @@ CREATE VIRTUAL TABLE place_geometry_rtree USING rtree(id, min_lat, max_lat, min_
         if config.get("strictGeometry") and feature["place_type"] != "administrative_boundary":
             feature_tolerance = config.get("settlementSimplificationTolerance", 0)
         for ring in feature["rings"]:
-            if not (ring := simplify_ring(ring, feature_tolerance)): continue
+            if not feature.get("geometry_review") and not (ring := simplify_ring(ring, feature_tolerance)): continue
             min_lat, max_lat, min_lng, max_lng = bbox(ring)
             cursor.execute("INSERT INTO place_geometry VALUES (?, ?, ?)", (geometry_id, place_id, format_geometry(ring)))
             cursor.execute("INSERT INTO place_geometry_rtree VALUES (?, ?, ?, ?, ?)", (geometry_id, min_lat, max_lat, min_lng, max_lng)); geometry_id += 1

@@ -1,0 +1,833 @@
+{
+  "bhutan": {
+    "sourceSha256": "0222e6adabbc5d5e5c50989816b6173fb4a5e987051f9081eb2fa77749f28cb5",
+    "packCandidates": [
+      {
+        "identity": "relation:3899602",
+        "code": "BT-33",
+        "name": "Bumthang District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899603",
+        "code": "BT-12",
+        "name": "Chukha",
+        "geometryIssue": "missing or open outer rings"
+      },
+      {
+        "identity": "relation:3899605",
+        "code": "BT-22",
+        "name": "Dagana District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899606",
+        "code": "BT-GA",
+        "name": "Gasa District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899607",
+        "code": "BT-13",
+        "name": "Haa District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899608",
+        "code": "BT-44",
+        "name": "Lhuntse District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899609",
+        "code": "BT-42",
+        "name": "Mongar District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899610",
+        "code": "BT-11",
+        "name": "Paro District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899611",
+        "code": "BT-43",
+        "name": "Pemagatshel District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899612",
+        "code": "BT-23",
+        "name": "Punakha District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899613",
+        "code": "BT-45",
+        "name": "Samdrup Jongkhar District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899614",
+        "code": "BT-14",
+        "name": "Samtse District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899615",
+        "code": "BT-31",
+        "name": "Sarpang District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899616",
+        "code": "BT-15",
+        "name": "Thimphu District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899617",
+        "code": "BT-41",
+        "name": "Trashigang District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899618",
+        "code": "BT-TY",
+        "name": "Trashiyangtse District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899619",
+        "code": "BT-32",
+        "name": "Trongsa District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899620",
+        "code": "BT-21",
+        "name": "Tsirang District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899621",
+        "code": "BT-24",
+        "name": "Wangdue Phodrang District",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3899622",
+        "code": "BT-34",
+        "name": "Zhemgang District",
+        "geometryIssue": null
+      }
+    ],
+    "districtCandidates": 239,
+    "pointNameAudit": {
+      "candidateCounts": {
+        "BT-33": {
+          "settlement": 30,
+          "name": 29,
+          "name:en": 1
+        },
+        "BT-22": {
+          "settlement": 46,
+          "name": 46
+        },
+        "BT-GA": {
+          "settlement": 15,
+          "name:en": 1,
+          "name": 14
+        },
+        "BT-13": {
+          "settlement": 59,
+          "name:en": 6,
+          "name": 53
+        },
+        "BT-44": {
+          "settlement": 93,
+          "name:en": 13,
+          "name": 78,
+          "unresolved": 2
+        },
+        "BT-42": {
+          "settlement": 85,
+          "name": 83,
+          "name:en": 2
+        },
+        "BT-11": {
+          "settlement": 31,
+          "name:en": 2,
+          "name": 28,
+          "unresolved": 1
+        },
+        "BT-43": {
+          "settlement": 101,
+          "name": 100,
+          "name:en": 1
+        },
+        "BT-23": {
+          "settlement": 22,
+          "name": 19,
+          "name:en": 3
+        },
+        "BT-45": {
+          "settlement": 46,
+          "name:en": 5,
+          "name": 41
+        },
+        "BT-14": {
+          "settlement": 166,
+          "name:en": 3,
+          "name": 163
+        },
+        "BT-31": {
+          "settlement": 14,
+          "name": 12,
+          "name:en": 2
+        },
+        "BT-15": {
+          "settlement": 114,
+          "name:en": 2,
+          "name": 112
+        },
+        "BT-41": {
+          "settlement": 38,
+          "name:en": 8,
+          "name": 30
+        },
+        "BT-TY": {
+          "settlement": 51,
+          "name:en": 3,
+          "name": 48
+        },
+        "BT-32": {
+          "settlement": 84,
+          "name": 82,
+          "name:en": 1,
+          "unresolved": 1
+        },
+        "BT-21": {
+          "settlement": 12,
+          "name": 12
+        },
+        "BT-24": {
+          "settlement": 59,
+          "name": 57,
+          "name:en": 2
+        },
+        "BT-34": {
+          "settlement": 53,
+          "name": 52,
+          "name:en": 1
+        }
+      },
+      "outsideOrAmbiguous": {
+        "0": 252
+      },
+      "topLevelUsable": 19,
+      "topLevelCandidates": 20,
+      "unresolvedCount": 4,
+      "ambiguousCount": 0
+    }
+  },
+  "pakistan": {
+    "sourceSha256": "e2f81be71ad5300838dbebbf85e1ea86804eb91be18b31f0610b30980e03195c",
+    "packCandidates": [
+      {
+        "identity": "relation:357968",
+        "code": "PK-BA",
+        "name": "Balochistan",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:357981",
+        "code": "PK-SD",
+        "name": "Sindh",
+        "geometryIssue": "inner rings unsupported by schema-v3"
+      },
+      {
+        "identity": "relation:357988",
+        "code": "PK-PB",
+        "name": "Punjab",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:357995",
+        "code": "PK-GB",
+        "name": "Gilgit-Baltistan",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:358002",
+        "code": "PK-IS",
+        "name": "Islamabad Capital Territory",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3780130",
+        "code": "PK-JK",
+        "name": "Azad Kashmir",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3780131",
+        "code": "PK-KP",
+        "name": "Khyber Pakhtunkhwa",
+        "geometryIssue": null
+      }
+    ],
+    "districtCandidates": 230,
+    "pointNameAudit": {
+      "candidateCounts": {
+        "PK-BA": {
+          "settlement": 1484,
+          "name:en": 1060,
+          "name": 347,
+          "unresolved": 77
+        },
+        "PK-PB": {
+          "settlement": 15695,
+          "name:en": 9001,
+          "name": 6433,
+          "unresolved": 253,
+          "int_name": 3,
+          "alt_name:en": 5
+        },
+        "PK-GB": {
+          "settlement": 876,
+          "name:en": 253,
+          "name": 604,
+          "unresolved": 18,
+          "alt_name:en": 1
+        },
+        "PK-IS": {
+          "settlement": 284,
+          "name:en": 109,
+          "name": 172,
+          "unresolved": 3
+        },
+        "PK-JK": {
+          "settlement": 487,
+          "name:en": 223,
+          "name": 258,
+          "unresolved": 6
+        },
+        "PK-KP": {
+          "settlement": 4930,
+          "name:en": 1981,
+          "name": 2832,
+          "unresolved": 116,
+          "alt_name:en": 1
+        }
+      },
+      "outsideOrAmbiguous": {
+        "0": 8573
+      },
+      "topLevelUsable": 6,
+      "topLevelCandidates": 7,
+      "unresolvedCount": 473,
+      "ambiguousCount": 0
+    }
+  },
+  "bangladesh": {
+    "sourceSha256": "da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74",
+    "packCandidates": [
+      {
+        "identity": "relation:3824588",
+        "code": "BD-B",
+        "name": "Chattogram Division",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3825003",
+        "code": "BD-D",
+        "name": "Khulna Division",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3859335",
+        "code": "BD-E",
+        "name": "Rajshahi Division",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3921211",
+        "code": "BD-F",
+        "name": "Rangpur Division",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3921222",
+        "code": "BD-G",
+        "name": "Sylhet Division",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3921298",
+        "code": "BD-A",
+        "name": "Barishal Division",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:3921322",
+        "code": "BD-C",
+        "name": "Dhaka Division",
+        "geometryIssue": null
+      },
+      {
+        "identity": "relation:7318343",
+        "code": "BD-H",
+        "name": "Mymensingh Division",
+        "geometryIssue": null
+      }
+    ],
+    "districtCandidates": 97,
+    "uniquelyParentedNamedDistrictRelations": [
+      {
+        "identity": "relation:3824576",
+        "name": "Bandarban Hill District",
+        "code": "BD-01",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824577",
+        "name": "Chattogram District",
+        "code": "BD-10",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824578",
+        "name": "Cox's Bazar District",
+        "code": "BD-11",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824602",
+        "name": "Rangamati Hill District",
+        "code": "BD-56",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824617",
+        "name": "Khagrachari Hill District",
+        "code": "BD-29",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824791",
+        "name": "Feni District",
+        "code": "BD-16",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824792",
+        "name": "Noakhali District",
+        "code": "BD-47",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824840",
+        "name": "Brahmanbaria District",
+        "code": "BD-04",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824841",
+        "name": "Chandpur District",
+        "code": "BD-09",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824842",
+        "name": "Cumilla District",
+        "code": "BD-08",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:3824843",
+        "name": "Lakshmipur District",
+        "code": "BD-31",
+        "parent": "BD-B"
+      },
+      {
+        "identity": "relation:4631898",
+        "name": "Pirojpur District",
+        "code": "BD-50",
+        "parent": "BD-A"
+      },
+      {
+        "identity": "relation:4644905",
+        "name": "Barisal District",
+        "code": "BD-06",
+        "parent": "BD-A"
+      },
+      {
+        "identity": "relation:4660221",
+        "name": "Jhalokathi District",
+        "code": "BD-25",
+        "parent": "BD-A"
+      },
+      {
+        "identity": "relation:4666255",
+        "name": "Barguna District",
+        "code": "BD-02",
+        "parent": "BD-A"
+      },
+      {
+        "identity": "relation:4666451",
+        "name": "Patuakhali District",
+        "code": "BD-51",
+        "parent": "BD-A"
+      },
+      {
+        "identity": "relation:4666454",
+        "name": "Bhola District",
+        "code": "BD-07",
+        "parent": "BD-A"
+      },
+      {
+        "identity": "relation:4773521",
+        "name": "Manikganj District",
+        "code": "BD-33",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:4773565",
+        "name": "Dhaka District",
+        "code": "BD-13",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:4810111",
+        "name": "Rajbari District",
+        "code": "BD-53",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:7804420",
+        "name": "Panchagarh District",
+        "code": "BD-52",
+        "parent": "BD-F"
+      },
+      {
+        "identity": "relation:8419493",
+        "name": "Kurigram District",
+        "code": "BD-28",
+        "parent": "BD-F"
+      },
+      {
+        "identity": "relation:9449351",
+        "name": "Thakurgaon District",
+        "code": "BD-64",
+        "parent": "BD-F"
+      },
+      {
+        "identity": "relation:9452227",
+        "name": "Nilphamari District",
+        "code": "BD-46",
+        "parent": "BD-F"
+      },
+      {
+        "identity": "relation:9455570",
+        "name": "Lalmonirhat District",
+        "code": "BD-32",
+        "parent": "BD-F"
+      },
+      {
+        "identity": "relation:9458329",
+        "name": "Rangpur District",
+        "code": "BD-55",
+        "parent": "BD-F"
+      },
+      {
+        "identity": "relation:9461341",
+        "name": "Dinajpur District",
+        "code": "BD-14",
+        "parent": "BD-F"
+      },
+      {
+        "identity": "relation:9463907",
+        "name": "Gaibandha District",
+        "code": "BD-19",
+        "parent": "BD-F"
+      },
+      {
+        "identity": "relation:9494884",
+        "name": "Bogura District",
+        "code": "BD-03",
+        "parent": "BD-E"
+      },
+      {
+        "identity": "relation:9498745",
+        "name": "Naogaon District",
+        "code": "BD-48",
+        "parent": "BD-E"
+      },
+      {
+        "identity": "relation:9498768",
+        "name": "Joypurhat District",
+        "code": "BD-24",
+        "parent": "BD-E"
+      },
+      {
+        "identity": "relation:9501715",
+        "name": "Narayanganj District",
+        "code": "BD-40",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9503379",
+        "name": "Rajshahi District",
+        "code": "BD-54",
+        "parent": "BD-E"
+      },
+      {
+        "identity": "relation:9503468",
+        "name": "Chapai Nawabganj District",
+        "code": "BD-45",
+        "parent": "BD-E"
+      },
+      {
+        "identity": "relation:9505582",
+        "name": "Natore District",
+        "code": "BD-44",
+        "parent": "BD-E"
+      },
+      {
+        "identity": "relation:9505654",
+        "name": "Sirajganj District",
+        "code": "BD-59",
+        "parent": "BD-E"
+      },
+      {
+        "identity": "relation:9505655",
+        "name": "Pabna District",
+        "code": "BD-49",
+        "parent": "BD-E"
+      },
+      {
+        "identity": "relation:9508253",
+        "name": "Mymensingh District",
+        "code": "BD-34",
+        "parent": "BD-H"
+      },
+      {
+        "identity": "relation:9509440",
+        "name": "Tangail District",
+        "code": "BD-63",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9511903",
+        "name": "Netrokona District",
+        "code": "BD-41",
+        "parent": "BD-H"
+      },
+      {
+        "identity": "relation:9512004",
+        "name": "Sherpur District",
+        "code": "BD-57",
+        "parent": "BD-H"
+      },
+      {
+        "identity": "relation:9512010",
+        "name": "Jamalpur District",
+        "code": "BD-21",
+        "parent": "BD-H"
+      },
+      {
+        "identity": "relation:9512092",
+        "name": "Kishoreganj District",
+        "code": "BD-26",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9514427",
+        "name": "Narsingdi District",
+        "code": "BD-42",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9514452",
+        "name": "Gazipur District",
+        "code": "BD-18",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9514616",
+        "name": "Habiganj District",
+        "code": "BD-20",
+        "parent": "BD-G"
+      },
+      {
+        "identity": "relation:9514617",
+        "name": "Moulvibazar District",
+        "code": "BD-38",
+        "parent": "BD-G"
+      },
+      {
+        "identity": "relation:9514618",
+        "name": "Sunamganj District",
+        "code": "BD-61",
+        "parent": "BD-G"
+      },
+      {
+        "identity": "relation:9514619",
+        "name": "Sylhet District",
+        "code": "BD-60",
+        "parent": "BD-G"
+      },
+      {
+        "identity": "relation:9517072",
+        "name": "Meherpur District",
+        "code": "BD-39",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:9517082",
+        "name": "Kushtia District",
+        "code": "BD-30",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:9517098",
+        "name": "Chuadanga District",
+        "code": "BD-12",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:9521179",
+        "name": "Jhenaidah District",
+        "code": "BD-23",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:9521180",
+        "name": "Jashore District",
+        "code": "BD-22",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:9521225",
+        "name": "Magura District",
+        "code": "BD-37",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:9521327",
+        "name": "Narail District",
+        "code": "BD-43",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:9523499",
+        "name": "Faridpur District",
+        "code": "BD-15",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9523569",
+        "name": "Gopalganj District",
+        "code": "BD-17",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9523678",
+        "name": "Madaripur District",
+        "code": "BD-36",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9523768",
+        "name": "Shariatpur District",
+        "code": "BD-62",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:9523777",
+        "name": "Munshiganj District",
+        "code": "BD-35",
+        "parent": "BD-C"
+      },
+      {
+        "identity": "relation:14326909",
+        "name": "Bagerhat District",
+        "code": "BD-05",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:14326913",
+        "name": "Khulna District",
+        "code": "BD-27",
+        "parent": "BD-D"
+      },
+      {
+        "identity": "relation:14326914",
+        "name": "Satkhira District",
+        "code": "BD-58",
+        "parent": "BD-D"
+      }
+    ],
+    "pointNameAudit": {
+      "candidateCounts": {
+        "BD-B": {
+          "settlement": 2247,
+          "name:en": 1954,
+          "name": 246,
+          "unresolved": 47
+        },
+        "BD-D": {
+          "settlement": 471,
+          "name:en": 214,
+          "name": 187,
+          "unresolved": 70
+        },
+        "BD-E": {
+          "settlement": 557,
+          "name:en": 345,
+          "name": 94,
+          "unresolved": 118
+        },
+        "BD-F": {
+          "settlement": 644,
+          "name:en": 623,
+          "name": 7,
+          "unresolved": 14
+        },
+        "BD-G": {
+          "settlement": 234,
+          "name:en": 70,
+          "name": 163,
+          "unresolved": 1
+        },
+        "BD-A": {
+          "settlement": 194,
+          "name": 115,
+          "name:en": 58,
+          "unresolved": 21
+        },
+        "BD-C": {
+          "settlement": 1105,
+          "name:en": 821,
+          "name": 264,
+          "unresolved": 20
+        },
+        "BD-H": {
+          "settlement": 437,
+          "name:en": 129,
+          "name": 291,
+          "unresolved": 17
+        }
+      },
+      "outsideOrAmbiguous": {
+        "0": 112
+      },
+      "topLevelUsable": 8,
+      "topLevelCandidates": 8,
+      "unresolvedCount": 308,
+      "ambiguousCount": 0
+    }
+  }
+}

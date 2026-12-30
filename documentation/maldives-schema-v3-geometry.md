@@ -1,12 +1,12 @@
 # Maldives: complex administrative boundaries in schema-v3
 
-**Status:** Experimental geometric proof completed; production builder integration, complete place coverage, Android testing and publication are pending.
+**Status:** Pinned production-builder candidate implemented and locally verified. Full native-name review, Android device validation and publication are pending.
 
 ## Executive summary
 
 Maldives is not incompatible with LocalTell's SQLite schema-v3. The current data preparation pipeline deliberately rejects administrative multipolygons with inner rings because the installed client encodes each geometry row as a single closed ring. This protects users against incorrect administrative membership.
 
-The reviewed Malé Atoll relation contains four holes matching Malé City's four exterior rings. An exact, hole-preserving decomposition can represent the same atoll as 980 simple polygons in existing geometry rows. The independently rerun proof confirmed geometrical equality, zero symmetric-difference area and zero area overlap with the capital. No change to the database schema, existing country packs, catalog or Android application is included in this documentation change.
+The reviewed Malé Atoll relation contains four holes matching Malé City's four exterior rings. An exact, hole-preserving decomposition can represent the same atoll as 980 simple polygons in existing geometry rows. The independently rerun proof confirmed geometrical equality, zero symmetric-difference area and zero area overlap with the capital. The follow-up implementation (section below) preserves the database schema, existing country packs, catalog and Android application.
 
 ![Conceptual comparison of a solid boundary, boundary with a hole, and equivalent simple polygons](images/schema-v3-hole-concept.svg)
 
@@ -259,3 +259,56 @@ Do not force-close incomplete geometry, change disputed boundaries or alter exis
 - [Current LocalTell geographic pack contract](../README.md).
 - [Country boundary builder](../scripts/countries/build_country_geographic_pack.py) and [schema-v3 lookup test utility](../scripts/test_locality_lookup.py).
 - WSL2 discovery reports supplied by the maintainer in `localtell-country-discovery.zip`. The full raw PBF and private working output are intentionally not committed here.
+
+## Production-builder follow-up
+
+The reviewed source is SHA-256 `36f8145e4cd02d30493a35c84a37eb3971b1a1a3751f913582a2fb5cd83c12d9`.
+Only relation 6599423 / MV-26 is opted in by the pinned Maldives config.
+Other relations still follow the existing strict validation, including rejection of unreviewed holes.
+
+The original 980-triangle proof had 11 misses at 2,949 sampled internal triangle seams under the current ray-casting predicate. The production candidate merges adjacent triangles where the union remains a simple polygon and adds same-place seam guards across remaining partition edges. Five partition rings and eight guards are stored (13 rings total). This intentional overlap is within one logical administrative place, not between the atoll and capital. The serialized ring union is exactly equal to the original source polygon and its intersection with the capital has zero area. The RTree plus Python implementation of the existing lookup predicate passed all 2,949 interior seam samples; four capital polygon interior samples were correctly excluded from MV-26. This is not an Android performance benchmark or a mathematical proof of floating-point behavior at every possible boundary coordinate.
+
+```mermaid
+flowchart TD
+    A[Exact pinned OSM source] --> B[Assemble outer and inner rings]
+    B --> C{Explicitly reviewed relation?}
+    C -->|No| D[Existing strict geometry rules]
+    C -->|Yes| E[980 constrained triangles]
+    E --> F[5 hole-free partition rings]
+    F --> G[8 same-place seam guards]
+    G --> H[13 ordinary schema-v3 geometry rows]
+    H --> I[Verify serialized union, city exclusion and coordinate lookup]
+    I --> J[Review-only candidate, not catalog activation]
+```
+
+### Coverage and naming
+
+The pinned source contains 693 island/islet objects with at least one reviewed naming tag. Of these, 656 source-backed island/islet candidates were added as existing `locality` rows; 33 need source-name review (native-only, generic or commercial-only), two have invalid or cross-pack geometry, one is missing an eligible feature, and one is a duplicate same-name geometry/contained point. See [object-level audit](reviews/maldives-island-review.tsv). The 21 databases contain 726 place rows (28 administrative, 698 settlement/locality rows). The seven mapped lower-level boundaries are **not** a complete verified lower-level hierarchy. Two existing settlement labels, `Staffarea` in MV-00 and MV-04, also need review. No invented Roman spellings or automatic Tamil/Sanskrit labels were introduced. A Latin spelling from OSM is source-backed, not necessarily independently attested as an official name.
+
+### Independent candidate checks
+
+| Check | Result |
+| --- | --- |
+| Country packs / DB validation | 21/21 |
+| Coordinate smoke tests | 23/23 |
+| Interior seam points with RTree and runtime-style ray casting | 2,949/2,949 |
+| Capital interior exclusions | 4/4 |
+| Gzip archives and manifest SHA-256 | 21/21 |
+| New geometry/naming and draft-gate regressions | 5/5 |
+
+Total compressed DB bytes: 392,293. The candidate used Shapely 2.2.0 and osmium 4.4.0 on Linux. Shapely is build-time only; no Android dependency or database schema change. An Android device still needs offline containment, naming, boundary and timing checks, including the Malé City hole. The artifact source is fixed; do not replace the pinned extract with a new latest download without rediscovery and review.
+
+### WSL2 rebuild (no publication)
+
+```bash
+cd /mnt/c/AR_Files/code/localtell-data
+conda activate wsl2
+python -m pip install 'shapely>=2.1,<3'
+npm run data:mv:build
+npm run data:mv:validate
+npm run data:mv:smoke
+npm run data:mv:package
+npm run data:mv:manifest
+```
+
+Reuse the existing PBF and matching MD5 in `~/localtell-osm-work/countries/maldives/source/`. The SHA-256 is enforced by the config. Output DBs and archives are in `output/`; the review manifest and provenance are in `release-test/`. If prior DBs exist, inspect them before rebuilding with `--force`. The manifest is a candidate, not a published release. No country-catalog pointer is modified by these commands.

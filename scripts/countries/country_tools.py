@@ -23,6 +23,27 @@ def load_country(path=None, *, allow_draft=False):
         raise ValueError("Nepal requires source-backed Latin naming policy")
     if enabled_policy(data):
         validate_config(data)
+    reviewed = data.get("reviewedHoleRelations", {})
+    if (not isinstance(reviewed, dict) or any(not re.fullmatch(r"[1-9][0-9]*", key)
+            or not isinstance(value, str) or not value.startswith(data["countryCode"] + "-")
+            for key, value in reviewed.items()) or len(set(reviewed.values())) != len(reviewed)
+            or (reviewed and (data.get("strictGeometry") is not True
+                or not re.fullmatch(r"[a-f0-9]{64}", data.get("sourceSha256", ""))))):
+        raise ValueError("reviewed hole relations require strict pinned country source and explicit relation codes")
+    islands = data.get("reviewedIslandLocalities", {})
+    if not isinstance(islands, dict):
+        raise ValueError("reviewed island localities must be identity-keyed")
+    if islands:
+        from country_names import DEFAULT_KEYS, is_latin
+        if (data["countryCode"] != "MV" or data.get("strictGeometry") is not True
+                or not enabled_policy(data) or not re.fullmatch(r"[a-f0-9]{64}", data.get("sourceSha256", ""))):
+            raise ValueError("reviewed islands require a pinned strict Maldives naming policy")
+        if any(not re.fullmatch(r"(node|way|relation):[1-9][0-9]*", key)
+               or not isinstance(entry, dict) or entry.get("sourceType") not in {"island", "islet"}
+               or entry.get("sourceTag") not in DEFAULT_KEYS or not is_latin(entry.get("name"))
+               or ";" in entry["name"] or not isinstance(entry.get("boundaryCode"), str)
+               or not entry["boundaryCode"].startswith("MV-") for key, entry in islands.items()):
+            raise ValueError("invalid reviewed island locality identity")
     if data.get("status") == "draft":
         if not allow_draft:
             raise ValueError("draft country: run discovery and finalize the configuration before building")
@@ -42,6 +63,10 @@ def load_country(path=None, *, allow_draft=False):
     district_codes=[code for pack in packs if pack.get("enabled") for code in pack.get("districtCodes",[])]
     if (data.get("expectedDistrictCount") is not None and len(district_codes)!=data["expectedDistrictCount"]) or len(set(district_codes))!=len(district_codes) or any(not code.startswith(data["countryCode"]+"-") for code in district_codes): raise ValueError("configured district codes must have expected count, be unique, and country-prefixed")
     if data.get("strictGeometry"):
+        if not set(reviewed.values()) <= {p["boundaryCode"] for p in enabled(data)}:
+            raise ValueError("reviewed hole relation must identify an enabled pack")
+        if not {entry["boundaryCode"] for entry in islands.values()} <= {p["boundaryCode"] for p in enabled(data)}:
+            raise ValueError("reviewed island must identify an enabled pack")
         if not 0 <= data.get("settlementSimplificationTolerance",0) <= 0.00015:
             raise ValueError("settlement simplification tolerance exceeds 0.00015 degrees")
         if [p["id"] for p in enabled(data)] != required:

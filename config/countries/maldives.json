@@ -1,0 +1,4383 @@
+{
+  "countryCode": "MV",
+  "countryName": "Maldives",
+  "packType": "atoll",
+  "status": "finalized",
+  "strictGeometry": true,
+  "expectedPackCount": 21,
+  "expectedDistrictCount": 7,
+  "requiredPackIds": [
+    "MV-07",
+    "MV-23",
+    "MV-25",
+    "MV-24",
+    "MV-03",
+    "MV-13",
+    "MV-20",
+    "MV-MLE",
+    "MV-02",
+    "MV-00",
+    "MV-12",
+    "MV-17",
+    "MV-14",
+    "MV-08",
+    "MV-05",
+    "MV-27",
+    "MV-28",
+    "MV-29",
+    "MV-01",
+    "MV-26",
+    "MV-04"
+  ],
+  "workspace": "~/localtell-osm-work/countries/maldives",
+  "source": {
+    "url": "https://download.geofabrik.de/asia/maldives-latest.osm.pbf",
+    "checksumUrl": "https://download.geofabrik.de/asia/maldives-latest.osm.pbf.md5",
+    "fileName": "maldives-latest.osm.pbf",
+    "checksumFileName": "maldives-latest.osm.pbf.md5"
+  },
+  "sourceSha256": "36f8145e4cd02d30493a35c84a37eb3971b1a1a3751f913582a2fb5cd83c12d9",
+  "hierarchy": {
+    "packBoundaryAdminLevel": "4",
+    "districtAdminLevel": "8",
+    "subDistrictAdminLevel": null
+  },
+  "reviewedHoleRelations": {
+    "6599423": "MV-26"
+  },
+  "boundaryIdentityOverrides": {
+    "relation:8419061": "MV-OSM-R8419061",
+    "relation:13897575": "MV-OSM-R13897575",
+    "relation:13897576": "MV-OSM-R13897576",
+    "way:924572747": "MV-OSM-W924572747",
+    "way:966349608": "MV-OSM-W966349608",
+    "way:1064100585": "MV-OSM-W1064100585",
+    "way:1064105852": "MV-OSM-W1064105852"
+  },
+  "naming": {
+    "requireLatin": true,
+    "administrative": [
+      "name:en",
+      "int_name",
+      "name",
+      "official_name:en",
+      "name:latin",
+      "alt_name:en"
+    ],
+    "settlement": [
+      "name:en",
+      "int_name",
+      "name",
+      "official_name:en",
+      "name:latin",
+      "alt_name:en"
+    ]
+  },
+  "release": {
+    "repository": "actionanand/localtell-data",
+    "tag": "country-mv-v1",
+    "manifestName": "manifest-MV.json"
+  },
+  "packs": [
+    {
+      "id": "MV-07",
+      "name": "North Thiladhunmathi",
+      "boundaryCode": "MV-07",
+      "districtCodes": [],
+      "displayOrder": 1,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-23",
+      "name": "South Thiladhunmathi",
+      "boundaryCode": "MV-23",
+      "districtCodes": [],
+      "displayOrder": 2,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-25",
+      "name": "South Miladhunmadulu",
+      "boundaryCode": "MV-25",
+      "districtCodes": [],
+      "displayOrder": 3,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-24",
+      "name": "North Miladhunmadulu",
+      "boundaryCode": "MV-24",
+      "districtCodes": [],
+      "displayOrder": 4,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-03",
+      "name": "Faadhippolhu Atoll",
+      "boundaryCode": "MV-03",
+      "districtCodes": [],
+      "displayOrder": 5,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-13",
+      "name": "North Maalhosmadulu Atoll",
+      "boundaryCode": "MV-13",
+      "districtCodes": [],
+      "displayOrder": 6,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-20",
+      "name": "South Maalhosmadulu Atoll",
+      "boundaryCode": "MV-20",
+      "districtCodes": [],
+      "displayOrder": 7,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-MLE",
+      "name": "Malé",
+      "boundaryCode": "MV-MLE",
+      "districtCodes": [
+        "MV-OSM-R13897575",
+        "MV-OSM-R13897576",
+        "MV-OSM-W1064105852"
+      ],
+      "displayOrder": 8,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-02",
+      "name": "North Ari Atoll",
+      "boundaryCode": "MV-02",
+      "districtCodes": [
+        "MV-OSM-R8419061",
+        "MV-OSM-W924572747"
+      ],
+      "displayOrder": 9,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-00",
+      "name": "South Ari Atoll",
+      "boundaryCode": "MV-00",
+      "districtCodes": [
+        "MV-OSM-W1064100585"
+      ],
+      "displayOrder": 10,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-12",
+      "name": "Mulaku Atoll",
+      "boundaryCode": "MV-12",
+      "districtCodes": [],
+      "displayOrder": 11,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-17",
+      "name": "South Nilandhe Atoll",
+      "boundaryCode": "MV-17",
+      "districtCodes": [],
+      "displayOrder": 12,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-14",
+      "name": "North Nilandhe Atoll",
+      "boundaryCode": "MV-14",
+      "districtCodes": [],
+      "displayOrder": 13,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-08",
+      "name": "Kolhumadulu Atoll",
+      "boundaryCode": "MV-08",
+      "districtCodes": [],
+      "displayOrder": 14,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-05",
+      "name": "Hadhdhunmathi Atoll",
+      "boundaryCode": "MV-05",
+      "districtCodes": [],
+      "displayOrder": 15,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-27",
+      "name": "North Huvadhu Atoll",
+      "boundaryCode": "MV-27",
+      "districtCodes": [],
+      "displayOrder": 16,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-28",
+      "name": "South Huvadhu Atoll",
+      "boundaryCode": "MV-28",
+      "districtCodes": [],
+      "displayOrder": 17,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-29",
+      "name": "Fuvahmulah Atoll",
+      "boundaryCode": "MV-29",
+      "districtCodes": [],
+      "displayOrder": 18,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-01",
+      "name": "Addu Atoll",
+      "boundaryCode": "MV-01",
+      "districtCodes": [
+        "MV-OSM-W966349608"
+      ],
+      "displayOrder": 19,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-26",
+      "name": "Malé Atoll",
+      "boundaryCode": "MV-26",
+      "districtCodes": [],
+      "displayOrder": 20,
+      "packVersion": 1,
+      "enabled": true
+    },
+    {
+      "id": "MV-04",
+      "name": "Felidhu Atoll",
+      "boundaryCode": "MV-04",
+      "districtCodes": [],
+      "displayOrder": 21,
+      "packVersion": 1,
+      "enabled": true
+    }
+  ],
+  "reviewedIslandLocalities": {
+    "node:13980100064": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Valla",
+      "boundaryCode": "MV-17"
+    },
+    "node:4016221893": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Savaaheli",
+      "boundaryCode": "MV-01"
+    },
+    "node:4016221894": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Boduhajaraa",
+      "boundaryCode": "MV-01"
+    },
+    "node:4016221913": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Kaohera",
+      "boundaryCode": "MV-01"
+    },
+    "node:4016221919": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kan’dihera gan’du",
+      "boundaryCode": "MV-01"
+    },
+    "node:4016221920": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kodadhihera gan’du",
+      "boundaryCode": "MV-01"
+    },
+    "node:4016221951": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kafathalhaa Hera",
+      "boundaryCode": "MV-01"
+    },
+    "node:4016221952": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vashahéra",
+      "boundaryCode": "MV-01"
+    },
+    "node:4016298479": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "12 Blues",
+      "boundaryCode": "MV-13"
+    },
+    "node:4017016287": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kashidhuffarufinolhu",
+      "boundaryCode": "MV-20"
+    },
+    "node:4017107705": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hanifaruhuraa",
+      "boundaryCode": "MV-20"
+    },
+    "node:4017684517": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ethigan'du jehihuraa",
+      "boundaryCode": "MV-13"
+    },
+    "node:8518250416": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Van'gaaru",
+      "boundaryCode": "MV-24"
+    },
+    "relation:14391899": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Malé",
+      "boundaryCode": "MV-MLE"
+    },
+    "relation:21599329": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Rahkairifinolhu",
+      "boundaryCode": "MV-20"
+    },
+    "relation:21720307": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Mantafushi Island",
+      "boundaryCode": "MV-26"
+    },
+    "relation:6615241": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Hulhulé",
+      "boundaryCode": "MV-MLE"
+    },
+    "relation:6615242": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Hulhumalé",
+      "boundaryCode": "MV-MLE"
+    },
+    "relation:7121493": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Havodda",
+      "boundaryCode": "MV-28"
+    },
+    "relation:9328389": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Maafushi",
+      "boundaryCode": "MV-26"
+    },
+    "relation:9637303": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Eh`mafushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:1061975009": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "OBLU SELECT LOBIGILI",
+      "boundaryCode": "MV-26"
+    },
+    "way:1061977111": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "OBLU XPERIENCE AILAFUSHI",
+      "boundaryCode": "MV-26"
+    },
+    "way:1067643669": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Gulhifalhu",
+      "boundaryCode": "MV-MLE"
+    },
+    "way:108498573": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mulikado",
+      "boundaryCode": "MV-01"
+    },
+    "way:115591830": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Nalaguraidhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:116704220": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Baros",
+      "boundaryCode": "MV-26"
+    },
+    "way:122946807": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kumundhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:1301697249": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kodhipparu Falhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:1312946812": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Joy Island",
+      "boundaryCode": "MV-26"
+    },
+    "way:1319728540": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Maamigili",
+      "boundaryCode": "MV-00"
+    },
+    "way:1327249492": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Giraavaru Falhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:137185225": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Feridhoo",
+      "boundaryCode": "MV-02"
+    },
+    "way:1421713938": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Raafushi",
+      "boundaryCode": "MV-25"
+    },
+    "way:145235579": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Meedhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:1487121005": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Baby Island",
+      "boundaryCode": "MV-13"
+    },
+    "way:150621883": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thunburi",
+      "boundaryCode": "MV-05"
+    },
+    "way:150621884": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhiyandhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:150750958": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Mahibadhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:150919986": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dheerondi",
+      "boundaryCode": "MV-01"
+    },
+    "way:150919991": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudamaahera",
+      "boundaryCode": "MV-01"
+    },
+    "way:150919997": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maahera",
+      "boundaryCode": "MV-01"
+    },
+    "way:151261633": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Huraagandu",
+      "boundaryCode": "MV-26"
+    },
+    "way:151520487": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fathikedehera gan’du",
+      "boundaryCode": "MV-01"
+    },
+    "way:152023075": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hermit Crab Island",
+      "boundaryCode": "MV-26"
+    },
+    "way:1566874079": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mathifaruhuraa",
+      "boundaryCode": "MV-20"
+    },
+    "way:171141666": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Thinadhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:171141710": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Hulhumeedhoo",
+      "boundaryCode": "MV-01"
+    },
+    "way:171141739": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ismehela Hera",
+      "boundaryCode": "MV-01"
+    },
+    "way:171141750": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hikihera",
+      "boundaryCode": "MV-01"
+    },
+    "way:171141754": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Herathera",
+      "boundaryCode": "MV-01"
+    },
+    "way:176651325": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Fehendhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:176651328": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Fulhadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:176651337": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Goidhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:180478177": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Veligandu",
+      "boundaryCode": "MV-02"
+    },
+    "way:190323824": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Filitheyo",
+      "boundaryCode": "MV-14"
+    },
+    "way:19879238": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kanufushi",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879239": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kihaadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879247": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maamaduvvari",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879248": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Ungoofaaru",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879249": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vakkaru",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879253": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Innamaadhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879255": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Vaikaramuraidhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879259": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hirundhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879262": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Inguraidhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879264": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Madivaru",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879267": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Loafaru",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879270": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Nolhivaram",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879272": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudafushi",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879274": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Vavvaru",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879276": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bodu",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879278": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Thakandhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879280": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hiboodhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879282": {
+      "sourceType": "islet",
+      "sourceTag": "alt_name:en",
+      "name": "Inter Continental Maldives Maamunagau",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879283": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kamadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879285": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Maafaru",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879286": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Ifuru",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879287": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Raiyruhhuraa",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879288": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maarikilu",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879292": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maanenfushi",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879294": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Dhidhdhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879295": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Nelifunadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879300": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ugulufinolhu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879301": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mudhdhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879303": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Boduhuraa",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879306": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Faridhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879308": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Holhudhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879310": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Govvaafushi",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879311": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ufuligiri",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879312": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kanifushi",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879320": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Velidhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879323": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Felivaru",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879325": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ookolhufinolhu",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879327": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maakurathu",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879328": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kinolhas",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879329": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maabinhuraa",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879333": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Meedhaahuraa",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879334": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Keyodhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879335": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhigali",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879338": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kuredhivaru",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879339": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Magoodhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879340": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Huvahandhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879343": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hathifushi",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879344": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Neykurendhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879346": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maalhos",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879348": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Narudhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879350": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kanufusheegaathufinolhu",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879351": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kurendhoo",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879353": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Veyvah",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879354": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vagaru",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879355": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhonakulhi",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879358": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Medhufinolhu",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879360": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Medhufaru",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879361": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Lhaimagu",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879363": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhumeedhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879364": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "JOALI Maldives",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879365": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Makunudhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879366": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Matheerah",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879367": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kan'doogan'du",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879369": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Funadhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879371": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kurinbi",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879373": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kihaadhuffaru",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879379": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Hirinaidhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879383": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Angolhitheemu",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879386": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Hoarafushi",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879388": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Rasmaadhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879389": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maduvvaree",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879391": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Arilundhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879395": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Madulu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879396": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gemendhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879397": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kothaifaru",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879401": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maamin'gili",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879402": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maaungoodhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879406": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Vashafaru",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879407": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Foddhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879408": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kunfunadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879411": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kukulhudhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879412": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hondaafushi",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879413": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Olhuvelifushi",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879414": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fenfushi",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879415": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Utheemu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879420": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Maakandoodhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879421": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Randheli",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879423": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Vaikaradhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879424": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Miladhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879426": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Landhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879427": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Komandoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879428": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gaamathikulhudhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879431": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhonfanu",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879433": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Goidhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879434": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Foakaidhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879435": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Velifinolhu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879436": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Muraidhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879440": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bodutaru Island",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879442": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Huruvalhi",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879443": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maafilaafushi",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879445": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maakurandhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879447": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Aidhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879449": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maroshi",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879454": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gaaun'dhoodhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879456": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Lhohi",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879457": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hanifaru",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879461": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudakurathu",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879462": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Noomaraa",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879463": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Hithaadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879464": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Eydhafushi",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879468": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Naagoashi",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879473": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kudafari",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879474": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kendhikulhudhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879480": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Berinmadhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879481": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Migoodhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879482": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudafinolhu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879484": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hunadu",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879485": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kandoodhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879486": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Funadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879491": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Lhohi",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879492": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Iru Fushi Maldives",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879495": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Adaaran Select Meedhupparu",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879496": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dheburidheythereyvaadhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879499": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kunburudhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879500": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kendhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879501": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mendhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879506": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Finey",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879510": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Dhigurah",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879512": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fushifaru",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879514": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Mulidhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879515": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Beenaafushi",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879516": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kuda-funafaru",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879517": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ungulu",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879518": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Innafinolhu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879519": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Filladhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879522": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ufulandhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879524": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lun'dhufushi",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879527": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Neyo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879531": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Uligan",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879536": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kanditheemu",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879540": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Keylakunu",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879541": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhudhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879542": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Voavah",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879544": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Milandhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879545": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Manafur",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879546": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Undoodhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879548": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lun'boakandhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879551": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Manadhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879555": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Lhossalafushi",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879556": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Henbadhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879559": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Aligaa",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879561": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Bileffahi",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879563": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kotafuri",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879564": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kanbaalifaru",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879565": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bodufen maaen'budhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879567": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hirimaradhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879572": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kudarikilu",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879573": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mahafai",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879575": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maaddoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879577": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Naavaidhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879578": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Thilamaafushi",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879579": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Komandoo",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879580": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Fainu",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879582": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Faarufushi",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879583": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Goiymaru",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879584": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Medhafushi",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879586": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fushivelavaru",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879587": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Didhdhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879589": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Neyo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879596": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Orivaru",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879598": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Firun'baidhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879599": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Filaidhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879604": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kuredhdhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879605": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Fainuaadhamhuraa",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879606": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kattalafushi",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879607": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhudhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879610": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Varihuraa",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879611": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Medhukuburudhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879612": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maalhendhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879614": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Hanimaadhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879619": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Madhirivaadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879622": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Veyvah",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879623": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Nibiligaa",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879624": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Faadhoo",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879626": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maafinolhu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879627": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhandhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879629": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Milaidhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879630": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhigudhefaru",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879633": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Feevah",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879635": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Uthurumaafaru",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879636": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Coco Palm Dhuni Kolhu",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879639": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Than'burudhoo",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879640": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhuvaafaru",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879642": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Nolhivaranfaru",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879647": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gaagandufaruhuraa",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879648": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kihavah huravalhi",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879650": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Aarah",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879656": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Finolhas",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879657": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudafen maaen'boodhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879658": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Naifaru",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879659": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vinaneiyfaruhuraa",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879662": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Farukolhu",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879663": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gallandhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879666": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhigufaru",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879669": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vattaru",
+      "boundaryCode": "MV-25"
+    },
+    "way:19879670": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hirubadhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879671": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kulhudhuffushi",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879672": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maavaidhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879673": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Anhenunfushi",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879674": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thiladhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879681": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Keekimini",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879682": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thuraakunu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879684": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kashidhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879685": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hirinaidhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879687": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fasmendhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879688": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gaakoshinbi",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879689": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fuggiri",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879690": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Thulhaadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879691": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Horubadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879695": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fonimagoodhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879700": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kandholhudhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879701": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Umarehfinolhu",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879703": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kanamana",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879704": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Vaadhoo",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879705": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Feydhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879707": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Rasgetheemu",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879714": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fares",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879719": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vilin'gili",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879720": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kuredu Island",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879723": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Miriandhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879724": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hibalhidoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879725": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vangaaru",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879727": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Landaa Giraavaru",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879728": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Ihavandhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879729": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maarandhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879730": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dharavandhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879732": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Alifushi",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879733": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Medhafushi",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879734": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhakandhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879737": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhigufaruvinagandu",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879738": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Madhiriguraidhoo",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879739": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Theefaridhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879740": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Furaveri",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879744": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kakaaeriyadhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:19879748": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Veyofushi",
+      "boundaryCode": "MV-20"
+    },
+    "way:19879749": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Nellaidhoo",
+      "boundaryCode": "MV-23"
+    },
+    "way:19879750": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Hulhudhuffaaru",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879751": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Joali being Bodufushi",
+      "boundaryCode": "MV-13"
+    },
+    "way:19879752": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Mulhadhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:19879755": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Innahura",
+      "boundaryCode": "MV-03"
+    },
+    "way:19879757": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Baarah",
+      "boundaryCode": "MV-07"
+    },
+    "way:19881889": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Meedhuffushi",
+      "boundaryCode": "MV-17"
+    },
+    "way:19881890": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhiggiri",
+      "boundaryCode": "MV-04"
+    },
+    "way:19881897": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Rangali Finolhu",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881898": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bulhaaholhi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881900": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Huraa",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881901": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Akirifushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881902": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Minimasgali",
+      "boundaryCode": "MV-14"
+    },
+    "way:19881903": {
+      "sourceType": "islet",
+      "sourceTag": "alt_name:en",
+      "name": "Kandooma Fushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881906": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Omadhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881907": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Didhdhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881912": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Velidhu",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881913": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Madoogali",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881914": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vabbinfaru",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881915": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fihalhohi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881916": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maagaa",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881918": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Bileddhoo",
+      "boundaryCode": "MV-14"
+    },
+    "way:19881922": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bodufinolhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881923": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhangethi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881924": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Bodufolhudhoo",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881926": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Cocoa Island",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881927": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Olhahali",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881928": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Rah Gili Maldives",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881929": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhinnolhu Finolhu",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881931": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Naladhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881932": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudhiboli",
+      "boundaryCode": "MV-04"
+    },
+    "way:19881935": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thulhagiri",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881936": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudahithi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881938": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Dhiffushi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881939": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maafushi",
+      "boundaryCode": "MV-14"
+    },
+    "way:19881942": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Theluveligaa",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881943": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Rangali",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881944": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Embudhu Finolhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881945": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Anbaraa",
+      "boundaryCode": "MV-04"
+    },
+    "way:19881946": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Makunudu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881951": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mathiveri Finolhu",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881954": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gangehi",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881957": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhiffushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881958": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Tholhifushi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881959": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudarah",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881961": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Ellaidhoo",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881962": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Himandhoo",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881963": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Buri",
+      "boundaryCode": "MV-04"
+    },
+    "way:19881965": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Aarah",
+      "boundaryCode": "MV-04"
+    },
+    "way:19881966": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Athuruga",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881971": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Rakeedhoo",
+      "boundaryCode": "MV-04"
+    },
+    "way:19881973": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudadhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881975": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Himmafushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881976": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lankanfinolhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881978": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Adaaran Prestige Vadoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881979": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maadhoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881980": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Boduhuthi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881982": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maayafushi",
+      "boundaryCode": "MV-02"
+    },
+    "way:19881984": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Hangnaameedhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881986": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kodhipparu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881987": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Veliganduhuraa",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881988": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhigu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881990": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hembadhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881991": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mandhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19881992": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gasfinolhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881993": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vihamanaafushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881994": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Helengeli Island",
+      "boundaryCode": "MV-26"
+    },
+    "way:19881996": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mirihi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882001": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kandolhudhoo",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882002": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Fulidhoo",
+      "boundaryCode": "MV-04"
+    },
+    "way:19882003": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Madivaru Finolhu",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882004": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kaashidhoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882007": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Asdhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882008": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Etheremadivaru",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882009": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhoonidhoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882010": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Raimmandhoo",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882018": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Villivaru",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882019": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Magoodhoo",
+      "boundaryCode": "MV-14"
+    },
+    "way:19882022": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Gaafaru",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882023": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Enboodhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882024": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kandu Oiy Giri",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882025": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Girifushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882027": {
+      "sourceType": "islet",
+      "sourceTag": "alt_name:en",
+      "name": "Meerufenfushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882029": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lonubo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882030": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Villinglivaru",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882032": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ziyaraifushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882034": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thumbafushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882038": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hukurudhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882039": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bolifushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882043": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lhosfushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882044": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maniya Fushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882048": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maduvvaree",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882049": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bathala",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882051": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Nakachcchaafushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882054": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ukulhas Fushi",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882055": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Madivaru",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882058": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Guraidhoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882060": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ihuru",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882061": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Alikoirah",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882064": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhigurah",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882065": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vakarufalhi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882070": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Rahddhigaa",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882072": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maafushivaru",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882077": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thudufushi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882079": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Fenfushi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882080": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kanuhuraa",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882086": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Ukulhas",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882087": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Makunueri",
+      "boundaryCode": "MV-14"
+    },
+    "way:19882093": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vashugiri",
+      "boundaryCode": "MV-04"
+    },
+    "way:19882094": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Foththeyobodufushi",
+      "boundaryCode": "MV-04"
+    },
+    "way:19882095": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Halaveli",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882098": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Thinadhoo",
+      "boundaryCode": "MV-04"
+    },
+    "way:19882099": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Mathiveri",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882104": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Haru Haru",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882106": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ranfinolhu",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882107": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vabboahuraa",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882109": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Felidhoo",
+      "boundaryCode": "MV-04"
+    },
+    "way:19882110": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dharanboodhoo",
+      "boundaryCode": "MV-14"
+    },
+    "way:19882113": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Aarah",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882115": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kuda Bandos",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882116": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gaathu Fushi",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882118": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Reethi Rah",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882126": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hurasdhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882132": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Moofushi",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882136": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kunburudhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882137": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Nilandhoo",
+      "boundaryCode": "MV-14"
+    },
+    "way:19882138": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Madivaru",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882139": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882140": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Alimatha",
+      "boundaryCode": "MV-04"
+    },
+    "way:19882143": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Furanafushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882144": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Thoddoo",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882147": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kanifinolhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882148": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Giraavaru Falhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882150": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Velifaru",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882151": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Innafushi",
+      "boundaryCode": "MV-20"
+    },
+    "way:19882152": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Villingilimathidhahuraa",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882153": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Huruelhi Island",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882157": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Fenfushi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882164": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Nika Island",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882166": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lankanfushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882169": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vaagali",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882170": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ruhhurihuraa",
+      "boundaryCode": "MV-04"
+    },
+    "way:19882171": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kuda Huraa",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882174": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Machchafushi",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882178": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Didhoofinolhu",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882180": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ariadhoo",
+      "boundaryCode": "MV-00"
+    },
+    "way:19882181": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Rasdhoo",
+      "boundaryCode": "MV-02"
+    },
+    "way:19882184": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thanburudhoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882185": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Feeali",
+      "boundaryCode": "MV-14"
+    },
+    "way:19882189": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Feydoofinolu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882190": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Vilimale'",
+      "boundaryCode": "MV-MLE"
+    },
+    "way:19882191": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Medhufinolhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882192": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Thulusdhoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882195": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Keyodhoo",
+      "boundaryCode": "MV-04"
+    },
+    "way:19882199": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Velassaru",
+      "boundaryCode": "MV-26"
+    },
+    "way:19882748": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Naibukaloabodufushi",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882754": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhoores",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882756": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Rinbudhoo",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882758": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Aloofushi",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882760": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kanneiyfaru",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882761": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Holhurahaa",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882764": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Bandidhoo",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882771": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Thimarafushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882773": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Meedhoo",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882779": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gaathurehaa",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882782": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Hulhudheli",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882790": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Isdhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882804": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhiyanfushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882811": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Gaadhiffushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882816": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Elaa",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882819": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Faés",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882822": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mandoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882824": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vadinolhu",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882832": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bokaifushi",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882835": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Mulah",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882836": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Munyafushi",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882842": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fenboahuraa",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882844": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maaenboodhoo",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882845": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kalaidhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882848": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Gan",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882864": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Gaadhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882866": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Usfushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882874": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kiraidhoo",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882877": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhebaidhoo",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882878": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vommuli",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882882": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhimendhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882891": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vaanee",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882893": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Vallalhohi",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882905": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kinbidhoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882909": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Minimasgali",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882910": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lhohi",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882911": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kurali",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882914": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thilabolhufushi",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882918": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thinhuraa",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882919": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hikandhirahaa",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882920": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kolhufushi",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882929": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kunahandhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882933": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Medhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882941": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Naraka",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882951": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Veyvah",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882955": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Uvadhevifushi",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882958": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Boduhuraa",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882961": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maamendhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882965": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fushi",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882967": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Niyama Maldives",
+      "boundaryCode": "MV-17"
+    },
+    "way:19882969": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Medhufushi",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882970": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kani",
+      "boundaryCode": "MV-08"
+    },
+    "way:19882971": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Dhanbidhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882973": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Thuvaru",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882975": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Berasdhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882977": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudafushi",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882979": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Naalaafushi",
+      "boundaryCode": "MV-12"
+    },
+    "way:19882996": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kandaru",
+      "boundaryCode": "MV-05"
+    },
+    "way:19882999": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Olhutholhu",
+      "boundaryCode": "MV-05"
+    },
+    "way:19883008": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Veymandoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883010": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kolafushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883011": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maalhaveli",
+      "boundaryCode": "MV-12"
+    },
+    "way:19883039": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kakaahuraa",
+      "boundaryCode": "MV-12"
+    },
+    "way:19883043": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lhavaddoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883045": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Olhuveli",
+      "boundaryCode": "MV-05"
+    },
+    "way:19883047": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fonidhaani",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883049": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kalhudheyfushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883054": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Rihaamaafushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883061": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Vandhoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883064": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fenfushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883070": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maavah",
+      "boundaryCode": "MV-05"
+    },
+    "way:19883075": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hathifushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883076": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Guraidhoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883080": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fonaddoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883082": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hakuraahuraa",
+      "boundaryCode": "MV-12"
+    },
+    "way:19883085": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Omadhoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883089": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kandoodhoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883092": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maalefushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883101": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fenmeerufushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883103": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883105": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kakolhas",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883110": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bodurehaa",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883111": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Enboodhoofushi",
+      "boundaryCode": "MV-17"
+    },
+    "way:19883119": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kaaddoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883123": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudakaaddoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883124": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mahakanfushi",
+      "boundaryCode": "MV-05"
+    },
+    "way:19883133": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Olhudhiyafushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883140": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Hirilandhoo",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883142": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kudahuvadhoo",
+      "boundaryCode": "MV-17"
+    },
+    "way:19883145": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gaalee",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883148": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kurandhuvaru",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883150": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Burunee",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883154": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ekuruffushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883157": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Gasfinolhu",
+      "boundaryCode": "MV-05"
+    },
+    "way:19883161": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Hithadhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19883164": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Velavaru",
+      "boundaryCode": "MV-17"
+    },
+    "way:19883171": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Weligandu",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883179": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Fahala",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883183": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Muli",
+      "boundaryCode": "MV-12"
+    },
+    "way:19883185": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Maabaidhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:19883186": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhiyamigili",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883193": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Madifushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883199": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Uddhoo",
+      "boundaryCode": "MV-17"
+    },
+    "way:19883206": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hikandhilohi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883209": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maagulhi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883211": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhonhanfushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883216": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Vilufushi",
+      "boundaryCode": "MV-08"
+    },
+    "way:19883219": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Olhugiri",
+      "boundaryCode": "MV-08"
+    },
+    "way:19932236": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Nadellaa",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932249": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Fiyoaree",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932270": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maamutaa",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932281": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Gan",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932283": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Hoandedhdhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932287": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Gemanafushi",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932290": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhimendhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932304": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Vaadhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932305": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maguhdhuvaa",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932321": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maavarulu",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932350": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kunata",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932356": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Rathafandhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932369": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhevvadhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932412": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Falhumaafush",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932414": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Nilandhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932420": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kolamaafushi",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932422": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Fares Maathodaa",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932429": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maarandhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932432": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Gadhdhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932437": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mahaddhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932454": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Amari Havodda Maldives",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932472": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Funamadua",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932486": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudhehulhahddu",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932506": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Faruhulhudhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932513": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhiyadhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932525": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kondey",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932529": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Rahadhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932532": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Kaadedhdhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932541": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Menthandhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932545": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Kanduhulhudhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932554": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Madaveli",
+      "boundaryCode": "MV-28"
+    },
+    "way:19932560": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Villingili",
+      "boundaryCode": "MV-27"
+    },
+    "way:19932566": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Havoddaa",
+      "boundaryCode": "MV-28"
+    },
+    "way:20108239": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kaadedhdhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:210861934": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maakaulhuveli",
+      "boundaryCode": "MV-05"
+    },
+    "way:210861935": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bodufenrahaa",
+      "boundaryCode": "MV-05"
+    },
+    "way:210861936": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bodumaabulhali",
+      "boundaryCode": "MV-05"
+    },
+    "way:210861946": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bileitheyrahaa",
+      "boundaryCode": "MV-05"
+    },
+    "way:223971265": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Fuvahmulah",
+      "boundaryCode": "MV-29"
+    },
+    "way:234993294": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Bandos",
+      "boundaryCode": "MV-26"
+    },
+    "way:249673003": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "B.Kudadhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:274218294": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kooddoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:276956323": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dream Island",
+      "boundaryCode": "MV-26"
+    },
+    "way:28011957": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kanuhuraa",
+      "boundaryCode": "MV-03"
+    },
+    "way:283121819": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Fonadhoo",
+      "boundaryCode": "MV-05"
+    },
+    "way:302137566": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Funadhoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:306538688": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhiggaru",
+      "boundaryCode": "MV-12"
+    },
+    "way:312084926": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Lankanfinolhu",
+      "boundaryCode": "MV-26"
+    },
+    "way:315866968": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Haadhoo",
+      "boundaryCode": "MV-28"
+    },
+    "way:315866971": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Dhinmana",
+      "boundaryCode": "MV-28"
+    },
+    "way:315866972": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kannigilla",
+      "boundaryCode": "MV-28"
+    },
+    "way:31786869": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Gan",
+      "boundaryCode": "MV-01"
+    },
+    "way:31786925": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Hithadhoo",
+      "boundaryCode": "MV-01"
+    },
+    "way:31786936": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Villingili",
+      "boundaryCode": "MV-01"
+    },
+    "way:318417231": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudafares",
+      "boundaryCode": "MV-05"
+    },
+    "way:368010066": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hadahaa Island",
+      "boundaryCode": "MV-27"
+    },
+    "way:368011102": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kandahalagala",
+      "boundaryCode": "MV-28"
+    },
+    "way:382002846": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Gulhi",
+      "boundaryCode": "MV-26"
+    },
+    "way:386350138": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hiyafushi",
+      "boundaryCode": "MV-00"
+    },
+    "way:388502775": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dhaandhoo",
+      "boundaryCode": "MV-27"
+    },
+    "way:389904773": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Mushimasgali",
+      "boundaryCode": "MV-02"
+    },
+    "way:398963562": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhudhoo",
+      "boundaryCode": "MV-20"
+    },
+    "way:3990127": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Embudu",
+      "boundaryCode": "MV-26"
+    },
+    "way:399029147": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Maamunagaufinolhu",
+      "boundaryCode": "MV-13"
+    },
+    "way:441740978": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Musleygihuraa",
+      "boundaryCode": "MV-03"
+    },
+    "way:441740979": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Dream Island",
+      "boundaryCode": "MV-03"
+    },
+    "way:441740981": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kudadhoo",
+      "boundaryCode": "MV-03"
+    },
+    "way:441740983": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Medhadhihuraa",
+      "boundaryCode": "MV-03"
+    },
+    "way:441740986": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Huruvalhi",
+      "boundaryCode": "MV-03"
+    },
+    "way:441740987": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Gaavelifaru",
+      "boundaryCode": "MV-03"
+    },
+    "way:441740990": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Hinnavaru",
+      "boundaryCode": "MV-03"
+    },
+    "way:446492342": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Alidhoo",
+      "boundaryCode": "MV-07"
+    },
+    "way:446654458": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hulhidhoo",
+      "boundaryCode": "MV-04"
+    },
+    "way:478206064": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Medhudheli",
+      "boundaryCode": "MV-25"
+    },
+    "way:478206176": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fahudheli",
+      "boundaryCode": "MV-25"
+    },
+    "way:483093186": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ekasdhoo",
+      "boundaryCode": "MV-24"
+    },
+    "way:483481808": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Himithi",
+      "boundaryCode": "MV-14"
+    },
+    "way:485114123": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Kelaa",
+      "boundaryCode": "MV-07"
+    },
+    "way:49020124": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Rannalhi",
+      "boundaryCode": "MV-26"
+    },
+    "way:549367377": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fesdhoo",
+      "boundaryCode": "MV-02"
+    },
+    "way:602730308": {
+      "sourceType": "island",
+      "sourceTag": "name:en",
+      "name": "Thilafushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:615236743": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Hudhuranfushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:693469837": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "The Marina at Crossroads Maldives",
+      "boundaryCode": "MV-26"
+    },
+    "way:81459760": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maalhos",
+      "boundaryCode": "MV-02"
+    },
+    "way:82311861": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Biyadhoo",
+      "boundaryCode": "MV-26"
+    },
+    "way:864147607": {
+      "sourceType": "island",
+      "sourceTag": "name",
+      "name": "Maafushi Island",
+      "boundaryCode": "MV-26"
+    },
+    "way:892318079": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Fari Campus",
+      "boundaryCode": "MV-26"
+    },
+    "way:892462425": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Capella Maldives",
+      "boundaryCode": "MV-26"
+    },
+    "way:901003947": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "SAii Lagoon Maldives, Curio Collection by Hilton",
+      "boundaryCode": "MV-26"
+    },
+    "way:917619448": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Ithaafushi",
+      "boundaryCode": "MV-26"
+    },
+    "way:966316409": {
+      "sourceType": "islet",
+      "sourceTag": "name",
+      "name": "Kottefaru",
+      "boundaryCode": "MV-13"
+    },
+    "way:976103999": {
+      "sourceType": "islet",
+      "sourceTag": "name:en",
+      "name": "Maamendhoo",
+      "boundaryCode": "MV-27"
+    }
+  },
+  "coordinateTests": [
+    {
+      "label": "Dhidhdhoo",
+      "lat": 6.889046,
+      "lon": 73.1133538,
+      "expectedPackId": "MV-07",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Kulhudhuffushi",
+      "lat": 6.6229329,
+      "lon": 73.0709428,
+      "expectedPackId": "MV-23",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Manadhoo",
+      "lat": 5.7666661,
+      "lon": 73.4123826,
+      "expectedPackId": "MV-25",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Funadhoo",
+      "lat": 6.1488286,
+      "lon": 73.2903689,
+      "expectedPackId": "MV-24",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Naifaru",
+      "lat": 5.4447776,
+      "lon": 73.3652404,
+      "expectedPackId": "MV-03",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Ungoofaaru",
+      "lat": 5.6680631,
+      "lon": 73.0301724,
+      "expectedPackId": "MV-13",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Eydhafushi",
+      "lat": 5.1033363,
+      "lon": 73.0703652,
+      "expectedPackId": "MV-20",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Hulhumalé",
+      "lat": 4.2139376,
+      "lon": 73.5385131,
+      "expectedPackId": "MV-MLE",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Rasdhoo",
+      "lat": 4.2628232,
+      "lon": 72.9919981,
+      "expectedPackId": "MV-02",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Mahibadhoo",
+      "lat": 3.7572007,
+      "lon": 72.9696123,
+      "expectedPackId": "MV-00",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Muli",
+      "lat": 2.9221163,
+      "lon": 73.5814986,
+      "expectedPackId": "MV-12",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Kudahuvadhoo",
+      "lat": 2.6712087,
+      "lon": 72.8938459,
+      "expectedPackId": "MV-17",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Nilandhoo",
+      "lat": 3.0561219,
+      "lon": 72.889895,
+      "expectedPackId": "MV-14",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Madifushi",
+      "lat": 2.3566697,
+      "lon": 73.3545971,
+      "expectedPackId": "MV-08",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Fonadhoo",
+      "lat": 1.8333203,
+      "lon": 73.5025558,
+      "expectedPackId": "MV-05",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Villingili",
+      "lat": 0.7551045,
+      "lon": 73.4338993,
+      "expectedPackId": "MV-27",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Thinadhoo",
+      "lat": 0.530351,
+      "lon": 72.9965866,
+      "expectedPackId": "MV-28",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Fuvahmulah",
+      "lat": -0.3005253,
+      "lon": 73.4254986,
+      "expectedPackId": "MV-29",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Hithadhoo",
+      "lat": -0.6061889,
+      "lon": 73.0879612,
+      "expectedPackId": "MV-01",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Thulusdhoo",
+      "lat": 4.3748502,
+      "lon": 73.6519073,
+      "expectedPackId": "MV-26",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Felidhoo",
+      "lat": 3.4719776,
+      "lon": 73.5473728,
+      "expectedPackId": "MV-04",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Malé capital inside excluded atoll area",
+      "lat": 4.1779879,
+      "lon": 73.5107387,
+      "expectedPackId": "MV-MLE",
+      "maxDistanceMetres": 100
+    },
+    {
+      "label": "Outside all Maldives packs (Sri Lanka)",
+      "lat": 6.9271,
+      "lon": 79.8612,
+      "expectedPackId": null
+    }
+  ]
+}

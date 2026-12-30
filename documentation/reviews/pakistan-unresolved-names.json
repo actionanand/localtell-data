@@ -1,0 +1,5697 @@
+{
+  "sourceSha256": "e2f81be71ad5300838dbebbf85e1ea86804eb91be18b31f0610b30980e03195c",
+  "note": "Preliminary point membership in usable candidate extents, not publication scope.",
+  "records": [
+    {
+      "pack": "PK-BA",
+      "identity": "node:348079305",
+      "name": "گنز",
+      "point": [
+        25.0973206,
+        61.8695418
+      ],
+      "sourceNames": {
+        "name": "گنز"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:861237710",
+      "name": "پیر پیائی",
+      "point": [
+        33.9950499,
+        71.9031043
+      ],
+      "sourceNames": {
+        "name": "پیر پیائی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:868965609",
+      "name": "پنڈی سرہال",
+      "point": [
+        33.5808959,
+        72.1698316
+      ],
+      "sourceNames": {
+        "name": "پنڈی سرہال"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:868965627",
+      "name": "Garsheen غرشین",
+      "point": [
+        33.7974256,
+        72.5346871
+      ],
+      "sourceNames": {
+        "name": "Garsheen غرشین"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2457800782",
+      "name": "نئی آبادی محمود آباد",
+      "point": [
+        32.628304,
+        74.2373795
+      ],
+      "sourceNames": {
+        "name": "نئی آبادی محمود آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2457836714",
+      "name": "میونوال",
+      "point": [
+        32.6457257,
+        74.2435026
+      ],
+      "sourceNames": {
+        "name": "میونوال"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:2546905013",
+      "name": "Konjh Gidarr (کونج گیدڑ)",
+      "point": [
+        33.6613204,
+        71.5305709
+      ],
+      "sourceNames": {
+        "name": "Konjh Gidarr (کونج گیدڑ)"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:2546936990",
+      "name": "ڈکٹر  سلیم کلۓ - Giddarr",
+      "point": [
+        33.660653,
+        71.5429984
+      ],
+      "sourceNames": {
+        "name": "ڈکٹر  سلیم کلۓ - Giddarr"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2548742815",
+      "name": "ملک پور",
+      "point": [
+        32.6442024,
+        74.04541
+      ],
+      "sourceNames": {
+        "name": "ملک پور"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:2553894508",
+      "name": "طور سپر",
+      "point": [
+        33.6789443,
+        71.630087
+      ],
+      "sourceNames": {
+        "name": "طور سپر"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:2562506697",
+      "name": "ھنگو پہاٹک",
+      "point": [
+        33.5928464,
+        71.418299
+      ],
+      "sourceNames": {
+        "name": "ھنگو پہاٹک"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:2562521333",
+      "name": "ملآن کلاۓ",
+      "point": [
+        33.6606848,
+        71.5421778
+      ],
+      "sourceNames": {
+        "name": "ملآن کلاۓ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:2562521812",
+      "name": "ہیرو میلآ",
+      "point": [
+        33.6592699,
+        71.5408448
+      ],
+      "sourceNames": {
+        "name": "ہیرو میلآ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2627507849",
+      "name": "نور دولال",
+      "point": [
+        33.3848046,
+        73.3040798
+      ],
+      "sourceNames": {
+        "name": "نور دولال"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2792535634",
+      "name": "سابو",
+      "point": [
+        32.6063848,
+        74.0652591
+      ],
+      "sourceNames": {
+        "name": "سابو"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2818803801",
+      "name": "چک مرتضی",
+      "point": [
+        32.6487596,
+        73.9987952
+      ],
+      "sourceNames": {
+        "name": "چک مرتضی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2828534033",
+      "name": "ٹپیالہ",
+      "point": [
+        32.5703554,
+        73.8440824
+      ],
+      "sourceNames": {
+        "name": "ٹپیالہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2831394348",
+      "name": "لوہارا چک",
+      "point": [
+        32.8733578,
+        74.041122
+      ],
+      "sourceNames": {
+        "name": "لوہارا چک"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:2866297708",
+      "name": "Mardora Poyya /  مردورا پويآ",
+      "point": [
+        33.6068021,
+        71.7398295
+      ],
+      "sourceNames": {
+        "name": "Mardora Poyya /  مردورا پويآ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:2866340101",
+      "name": "Pastaswani پاستاؤنے",
+      "point": [
+        33.7002615,
+        71.7497529
+      ],
+      "sourceNames": {
+        "name": "Pastaswani پاستاؤنے"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:2946310494",
+      "name": "جنگولیہ",
+      "point": [
+        33.2803508,
+        73.1288675
+      ],
+      "sourceNames": {
+        "name": "جنگولیہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:3100986031",
+      "name": "Islamkot (اسلام کوٹ)",
+      "point": [
+        34.228304,
+        73.2384586
+      ],
+      "sourceNames": {
+        "name": "Islamkot (اسلام کوٹ)"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:3110139225",
+      "name": "Chand Chowk, Gurussar  گروسر",
+      "point": [
+        31.2609622,
+        72.9335273
+      ],
+      "sourceNames": {
+        "name": "Chand Chowk, Gurussar  گروسر"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:3620865196",
+      "name": "مالم جبہ",
+      "point": [
+        34.8024846,
+        72.569328
+      ],
+      "sourceNames": {
+        "name": "مالم جبہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:3695301145",
+      "name": "DOBURJI ARAIAN  دوبرجی آرائیاں",
+      "point": [
+        32.4762566,
+        74.5539673
+      ],
+      "sourceNames": {
+        "name": "DOBURJI ARAIAN  دوبرجی آرائیاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:4294617592",
+      "name": "Chak 25 ML چک ۲۵ م-ل",
+      "point": [
+        32.107027,
+        71.4841299
+      ],
+      "sourceNames": {
+        "name": "Chak 25 ML چک ۲۵ م-ل"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:4315886804",
+      "name": "Paharr Khel Pakka (پہاڑ خیل)",
+      "point": [
+        32.4898907,
+        70.6187456
+      ],
+      "sourceNames": {
+        "name": "Paharr Khel Pakka (پہاڑ خیل)"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:4317999919",
+      "name": "اُچھالہ",
+      "point": [
+        32.6047386,
+        72.2177967
+      ],
+      "sourceNames": {
+        "name": "اُچھالہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:4584935395",
+      "name": "کھوکر بالا",
+      "point": [
+        32.7732837,
+        72.8149542
+      ],
+      "sourceNames": {
+        "name": "کھوکر بالا"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:5646711054",
+      "name": "گچک‎",
+      "point": [
+        27.0418089,
+        64.9164487
+      ],
+      "sourceNames": {
+        "name": "گچک‎"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:5744541321",
+      "name": "چک 29",
+      "point": [
+        32.4038075,
+        73.1546736
+      ],
+      "sourceNames": {
+        "name": "چک 29"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:6246164546",
+      "name": "چک 18",
+      "point": [
+        30.8436155,
+        73.6149411
+      ],
+      "sourceNames": {
+        "name": "چک 18"
+      }
+    },
+    {
+      "pack": "PK-JK",
+      "identity": "node:7603081922",
+      "name": "تھب",
+      "point": [
+        32.973579,
+        74.2795389
+      ],
+      "sourceNames": {
+        "name": "تھب"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:7935025075",
+      "name": "مادھوپور ژھوق",
+      "point": [
+        35.0868071,
+        76.0007958
+      ],
+      "sourceNames": {
+        "name": "مادھوپور ژھوق"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:8303024810",
+      "name": "کرمین",
+      "point": [
+        25.3666369,
+        61.7868975
+      ],
+      "sourceNames": {
+        "name": "کرمین"
+      }
+    },
+    {
+      "pack": "PK-IS",
+      "identity": "node:8363177002",
+      "name": "جی-12",
+      "point": [
+        33.6595404,
+        72.9809818
+      ],
+      "sourceNames": {
+        "name": "جی-12"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8379184656",
+      "name": "DOBURJI ARAIAN  دوبرجی آرائیں",
+      "point": [
+        32.4743022,
+        74.5571501
+      ],
+      "sourceNames": {
+        "name": "DOBURJI ARAIAN  دوبرجی آرائیں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8658688870",
+      "name": "بستی سردار خاں گدوکی",
+      "point": [
+        31.205182,
+        74.4911886
+      ],
+      "sourceNames": {
+        "name": "بستی سردار خاں گدوکی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8720078116",
+      "name": "وانڈھا بھڈاں والا",
+      "point": [
+        32.6547826,
+        71.2501343
+      ],
+      "sourceNames": {
+        "name": "وانڈھا بھڈاں والا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8828293566",
+      "name": "44 ڈی",
+      "point": [
+        30.6850045,
+        73.5403399
+      ],
+      "sourceNames": {
+        "name": "44 ڈی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8828293567",
+      "name": "43 ڈی",
+      "point": [
+        30.6995568,
+        73.5321052
+      ],
+      "sourceNames": {
+        "name": "43 ڈی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8830550015",
+      "name": "کلر والہ کھوہ",
+      "point": [
+        30.4623918,
+        73.2393323
+      ],
+      "sourceNames": {
+        "name": "کلر والہ کھوہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8851307800",
+      "name": "شریف پور خورد",
+      "point": [
+        31.7582444,
+        74.4727322
+      ],
+      "sourceNames": {
+        "name": "شریف پور خورد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8851614789",
+      "name": "کالر",
+      "point": [
+        31.6817496,
+        74.2295916
+      ],
+      "sourceNames": {
+        "name": "کالر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8851614810",
+      "name": "چک 33",
+      "point": [
+        31.764149,
+        74.1936414
+      ],
+      "sourceNames": {
+        "name": "چک 33"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8856272617",
+      "name": "حضرت میاں کلے",
+      "point": [
+        34.1447438,
+        71.8092357
+      ],
+      "sourceNames": {
+        "name": "حضرت میاں کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8856369133",
+      "name": "کہلا ڈنڈ بالا",
+      "point": [
+        34.2573915,
+        71.7636962
+      ],
+      "sourceNames": {
+        "name": "کہلا ڈنڈ بالا"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8856369159",
+      "name": "میر ولی گاؤں",
+      "point": [
+        34.2925042,
+        71.6746299
+      ],
+      "sourceNames": {
+        "name": "میر ولی گاؤں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8856369162",
+      "name": "غریب آ باد",
+      "point": [
+        34.3124108,
+        71.6250785
+      ],
+      "sourceNames": {
+        "name": "غریب آ باد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8856369163",
+      "name": "سلگرے",
+      "point": [
+        34.3118783,
+        71.6176368
+      ],
+      "sourceNames": {
+        "name": "سلگرے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8857985313",
+      "name": "تقویٰ گھڑی",
+      "point": [
+        34.1082863,
+        71.4674295
+      ],
+      "sourceNames": {
+        "name": "تقویٰ گھڑی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8870572324",
+      "name": "زیریں",
+      "point": [
+        32.5476588,
+        73.1484848
+      ],
+      "sourceNames": {
+        "name": "زیریں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8878429712",
+      "name": "جلالپور",
+      "point": [
+        32.4111456,
+        74.5081449
+      ],
+      "sourceNames": {
+        "name": "جلالپور"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8878443870",
+      "name": "نوالووالا کھوہ",
+      "point": [
+        32.3356162,
+        74.4287307
+      ],
+      "sourceNames": {
+        "name": "نوالووالا کھوہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8878487361",
+      "name": "پھانبڑہ شریف",
+      "point": [
+        32.7179196,
+        74.2358388
+      ],
+      "sourceNames": {
+        "name": "پھانبڑہ شریف"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8878487368",
+      "name": "ڈیرہ نواب خان",
+      "point": [
+        32.6709264,
+        74.232092
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ نواب خان"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8884062693",
+      "name": "غانی شیخ کلے",
+      "point": [
+        34.2668966,
+        72.0356451
+      ],
+      "sourceNames": {
+        "name": "غانی شیخ کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8884062715",
+      "name": "چیل بانڈہ",
+      "point": [
+        34.2344068,
+        71.9910201
+      ],
+      "sourceNames": {
+        "name": "چیل بانڈہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8884062716",
+      "name": "میرامان کلے",
+      "point": [
+        34.23796,
+        71.9812195
+      ],
+      "sourceNames": {
+        "name": "میرامان کلے"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8891982822",
+      "name": "خرپا",
+      "point": [
+        32.3251962,
+        74.6680116
+      ],
+      "sourceNames": {
+        "name": "خرپا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8896125304",
+      "name": "بدھائی چیمہ",
+      "point": [
+        31.9800346,
+        74.7576685
+      ],
+      "sourceNames": {
+        "name": "بدھائی چیمہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8896214401",
+      "name": "سراج آڈا",
+      "point": [
+        32.0976881,
+        74.7747077
+      ],
+      "sourceNames": {
+        "name": "سراج آڈا"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8909319058",
+      "name": "چولی بالا",
+      "point": [
+        34.0802636,
+        71.5182538
+      ],
+      "sourceNames": {
+        "name": "چولی بالا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8923597076",
+      "name": "شریف پورہ",
+      "point": [
+        32.3506166,
+        75.1512636
+      ],
+      "sourceNames": {
+        "name": "شریف پورہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8940522949",
+      "name": "شیخ شہزاد ٹاؤن",
+      "point": [
+        34.1910281,
+        71.9490333
+      ],
+      "sourceNames": {
+        "name": "شیخ شہزاد ٹاؤن"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:8940522955",
+      "name": "توت کلے",
+      "point": [
+        34.200118,
+        71.8389658
+      ],
+      "sourceNames": {
+        "name": "توت کلے",
+        "alt_name": "عابد جان کور"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8952636156",
+      "name": "اسلام خان",
+      "point": [
+        31.5795565,
+        74.3084469
+      ],
+      "sourceNames": {
+        "name": "اسلام خان"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:8991598625",
+      "name": "ڈگر",
+      "point": [
+        31.9427288,
+        71.1490911
+      ],
+      "sourceNames": {
+        "name": "ڈگر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9021554628",
+      "name": "دیالپور",
+      "point": [
+        32.1980047,
+        75.1194368
+      ],
+      "sourceNames": {
+        "name": "دیالپور"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9199954530",
+      "name": "بِجلۍ کورونه",
+      "point": [
+        34.3084038,
+        71.6115425
+      ],
+      "sourceNames": {
+        "name": "بِجلۍ کورونه"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9212264867",
+      "name": "گیگیاں",
+      "point": [
+        32.5983211,
+        74.1059632
+      ],
+      "sourceNames": {
+        "name": "گیگیاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9244497901",
+      "name": "ڈیرہ ملک مزمل نیک دودھی",
+      "point": [
+        31.27405,
+        73.9849655
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ ملک مزمل نیک دودھی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9247058885",
+      "name": "چوک پیر علی",
+      "point": [
+        31.0455057,
+        73.4113721
+      ],
+      "sourceNames": {
+        "name": "چوک پیر علی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9247058985",
+      "name": "عباس پورہ",
+      "point": [
+        31.0875857,
+        73.5860498
+      ],
+      "sourceNames": {
+        "name": "عباس پورہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9247059043",
+      "name": "پیر کوٹ ممتاز",
+      "point": [
+        31.0593289,
+        73.588799
+      ],
+      "sourceNames": {
+        "name": "پیر کوٹ ممتاز"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9247113798",
+      "name": "چھبر ہٹھاٹھ",
+      "point": [
+        30.978338,
+        74.3749045
+      ],
+      "sourceNames": {
+        "name": "چھبر ہٹھاٹھ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9247132002",
+      "name": "جگیاں کلاں",
+      "point": [
+        30.9828411,
+        74.3169219
+      ],
+      "sourceNames": {
+        "name": "جگیاں کلاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9247132003",
+      "name": "جگیاں خورد",
+      "point": [
+        30.9895328,
+        74.3139839
+      ],
+      "sourceNames": {
+        "name": "جگیاں خورد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9247165750",
+      "name": "کوٹ جنڈیاں والا",
+      "point": [
+        30.9686249,
+        74.0638782
+      ],
+      "sourceNames": {
+        "name": "کوٹ جنڈیاں والا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249023063",
+      "name": "مریم آباد",
+      "point": [
+        32.2529054,
+        73.9389461
+      ],
+      "sourceNames": {
+        "name": "مریم آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249062259",
+      "name": "فتح والی",
+      "point": [
+        32.4120939,
+        74.1840935
+      ],
+      "sourceNames": {
+        "name": "فتح والی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249107243",
+      "name": "جھاڑیاں والا",
+      "point": [
+        32.4775201,
+        74.3046395
+      ],
+      "sourceNames": {
+        "name": "جھاڑیاں والا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249107255",
+      "name": "کوٹلی میانی",
+      "point": [
+        32.4590439,
+        74.2999355
+      ],
+      "sourceNames": {
+        "name": "کوٹلی میانی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249107269",
+      "name": "‎ٹهکرامہے",
+      "point": [
+        32.3881888,
+        74.3221354
+      ],
+      "sourceNames": {
+        "name": "‎ٹهکرامہے",
+        "alt_name": "Mahey Thakrai"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249107274",
+      "name": "واجدآباد",
+      "point": [
+        32.3837411,
+        74.3802213
+      ],
+      "sourceNames": {
+        "name": "واجدآباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249113316",
+      "name": "چناب کالونی",
+      "point": [
+        32.1875482,
+        74.2885786
+      ],
+      "sourceNames": {
+        "name": "چناب کالونی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249146321",
+      "name": "کوٹ ورثہ",
+      "point": [
+        32.2464729,
+        74.3045928
+      ],
+      "sourceNames": {
+        "name": "کوٹ ورثہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9249146325",
+      "name": "تلونڈی کلاں",
+      "point": [
+        32.1766938,
+        74.2781033
+      ],
+      "sourceNames": {
+        "name": "تلونڈی کلاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9313211945",
+      "name": "تاج پُورہ",
+      "point": [
+        31.5613435,
+        74.4080504
+      ],
+      "sourceNames": {
+        "name": "تاج پُورہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9314681414",
+      "name": "بھگوان پورہ",
+      "point": [
+        31.5655949,
+        74.4668701
+      ],
+      "sourceNames": {
+        "name": "بھگوان پورہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9331227595",
+      "name": "ڈیرہ چوریڑہ",
+      "point": [
+        32.1359424,
+        73.7397593
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ چوریڑہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9331261455",
+      "name": "بگا",
+      "point": [
+        32.0359494,
+        73.8182723
+      ],
+      "sourceNames": {
+        "name": "بگا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9331261459",
+      "name": "فتح کی",
+      "point": [
+        32.0259612,
+        73.8565579
+      ],
+      "sourceNames": {
+        "name": "فتح کی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9347799779",
+      "name": "سکھن والا",
+      "point": [
+        31.8385529,
+        73.9412503
+      ],
+      "sourceNames": {
+        "name": "سکھن والا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9347900116",
+      "name": "تتلے حکیم حیدر",
+      "point": [
+        31.8235556,
+        74.0654938
+      ],
+      "sourceNames": {
+        "name": "تتلے حکیم حیدر"
+      }
+    },
+    {
+      "pack": "PK-IS",
+      "identity": "node:9349088312",
+      "name": "ایچ-12",
+      "point": [
+        33.643728,
+        72.991979
+      ],
+      "sourceNames": {
+        "name": "ایچ-12"
+      }
+    },
+    {
+      "pack": "PK-IS",
+      "identity": "node:9349088313",
+      "name": "ایچ-13",
+      "point": [
+        33.6366772,
+        72.9754502
+      ],
+      "sourceNames": {
+        "name": "ایچ-13"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9350061583",
+      "name": "کلیاں ڈیرہ",
+      "point": [
+        32.0049862,
+        74.0247911
+      ],
+      "sourceNames": {
+        "name": "کلیاں ڈیرہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9350070438",
+      "name": "لونکے",
+      "point": [
+        32.0284685,
+        74.0651368
+      ],
+      "sourceNames": {
+        "name": "لونکے"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073150",
+      "name": "نرگس بلاک",
+      "point": [
+        31.5162255,
+        74.2818926
+      ],
+      "sourceNames": {
+        "name": "نرگس بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073151",
+      "name": "رچنا بلاک",
+      "point": [
+        31.5148078,
+        74.2844994
+      ],
+      "sourceNames": {
+        "name": "رچنا بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073152",
+      "name": "کشمیر بلاک",
+      "point": [
+        31.5180822,
+        74.2875583
+      ],
+      "sourceNames": {
+        "name": "کشمیر بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073153",
+      "name": "زینت بلاک",
+      "point": [
+        31.5208337,
+        74.2825581
+      ],
+      "sourceNames": {
+        "name": "زینت بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073154",
+      "name": "ہما بلاک",
+      "point": [
+        31.522484,
+        74.2858041
+      ],
+      "sourceNames": {
+        "name": "ہما بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073155",
+      "name": "ہُنزہ بلاک",
+      "point": [
+        31.5138329,
+        74.2960612
+      ],
+      "sourceNames": {
+        "name": "ہُنزہ بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073156",
+      "name": "نجف کالونی",
+      "point": [
+        31.5122358,
+        74.2949969
+      ],
+      "sourceNames": {
+        "name": "نجف کالونی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073157",
+      "name": "کالج بلاک",
+      "point": [
+        31.5105362,
+        74.2984899
+      ],
+      "sourceNames": {
+        "name": "کالج بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073158",
+      "name": "عُمر بلاک",
+      "point": [
+        31.509337,
+        74.2837512
+      ],
+      "sourceNames": {
+        "name": "عُمر بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073159",
+      "name": "رضا بلاک",
+      "point": [
+        31.5055563,
+        74.2855993
+      ],
+      "sourceNames": {
+        "name": "رضا بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073160",
+      "name": "راوی بلاک",
+      "point": [
+        31.511969,
+        74.2780625
+      ],
+      "sourceNames": {
+        "name": "راوی بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073161",
+      "name": "بدر بلاک",
+      "point": [
+        31.5169957,
+        74.278891
+      ],
+      "sourceNames": {
+        "name": "بدر بلاک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9355073162",
+      "name": "سعید پُور",
+      "point": [
+        31.5199045,
+        74.2768691
+      ],
+      "sourceNames": {
+        "name": "سعید پُور"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9357710312",
+      "name": "کوچہ ماشکیاں",
+      "point": [
+        31.5795682,
+        74.3209058
+      ],
+      "sourceNames": {
+        "name": "کوچہ ماشکیاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9366307405",
+      "name": "ڈیرھ سہیل ڈوگر نواں کوٹ",
+      "point": [
+        31.0466113,
+        74.0656266
+      ],
+      "sourceNames": {
+        "name": "ڈیرھ سہیل ڈوگر نواں کوٹ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9366403584",
+      "name": "چھوٹے خاں نعیمی آباد",
+      "point": [
+        31.2064535,
+        74.0556781
+      ],
+      "sourceNames": {
+        "name": "چھوٹے خاں نعیمی آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9366407183",
+      "name": "اپڑ والی",
+      "point": [
+        31.1791866,
+        74.1835584
+      ],
+      "sourceNames": {
+        "name": "اپڑ والی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9366407185",
+      "name": "مندوپر والی",
+      "point": [
+        31.1783023,
+        74.1784401
+      ],
+      "sourceNames": {
+        "name": "مندوپر والی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9366407186",
+      "name": "ٹھگ والی",
+      "point": [
+        31.177419,
+        74.1739695
+      ],
+      "sourceNames": {
+        "name": "ٹھگ والی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9366407222",
+      "name": "حویلی کملے خاں",
+      "point": [
+        31.1426493,
+        74.2769917
+      ],
+      "sourceNames": {
+        "name": "حویلی کملے خاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9366407262",
+      "name": "کوٹ آسسا سنگھ",
+      "point": [
+        31.0932966,
+        74.2256069
+      ],
+      "sourceNames": {
+        "name": "کوٹ آسسا سنگھ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9369123627",
+      "name": "جھلاں آرائیاں",
+      "point": [
+        30.1390128,
+        73.3945123
+      ],
+      "sourceNames": {
+        "name": "جھلاں آرائیاں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9382850232",
+      "name": "چونتری",
+      "point": [
+        34.0403561,
+        72.2971663
+      ],
+      "sourceNames": {
+        "name": "چونتری"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393925162",
+      "name": "چک 19",
+      "point": [
+        31.5983323,
+        74.0947522
+      ],
+      "sourceNames": {
+        "name": "چک 19"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393925165",
+      "name": "چک 18",
+      "point": [
+        31.616695,
+        74.0907883
+      ],
+      "sourceNames": {
+        "name": "چک 18"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393925169",
+      "name": "چک 17",
+      "point": [
+        31.5928993,
+        74.0768999
+      ],
+      "sourceNames": {
+        "name": "چک 17"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393925173",
+      "name": "چک 16",
+      "point": [
+        31.5575633,
+        74.0650944
+      ],
+      "sourceNames": {
+        "name": "چک 16"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393925176",
+      "name": "چک 22",
+      "point": [
+        31.5379104,
+        74.0836616
+      ],
+      "sourceNames": {
+        "name": "چک 22"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393925177",
+      "name": "چک 20",
+      "point": [
+        31.5573667,
+        74.0978651
+      ],
+      "sourceNames": {
+        "name": "چک 20"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393925178",
+      "name": "چک 21",
+      "point": [
+        31.557421,
+        74.1092986
+      ],
+      "sourceNames": {
+        "name": "چک 21"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393925179",
+      "name": "چک 23",
+      "point": [
+        31.5299552,
+        74.1191362
+      ],
+      "sourceNames": {
+        "name": "چک 23"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9393947505",
+      "name": "علی آباد",
+      "point": [
+        31.5562063,
+        74.1686684
+      ],
+      "sourceNames": {
+        "name": "علی آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9394035231",
+      "name": "ٹھٹھہ برامکا",
+      "point": [
+        31.4381122,
+        74.0362935
+      ],
+      "sourceNames": {
+        "name": "ٹھٹھہ برامکا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9395619672",
+      "name": "چوھدری حیات دا ڈیرہ",
+      "point": [
+        31.3487727,
+        73.9806699
+      ],
+      "sourceNames": {
+        "name": "چوھدری حیات دا ڈیرہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9395728583",
+      "name": "13 UCC چک",
+      "point": [
+        31.5277533,
+        74.0088026
+      ],
+      "sourceNames": {
+        "name": "13 UCC چک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9395728584",
+      "name": "5 UCC چک",
+      "point": [
+        31.5273702,
+        73.9702005
+      ],
+      "sourceNames": {
+        "name": "5 UCC چک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9395814540",
+      "name": "لنگووال",
+      "point": [
+        31.6581428,
+        73.8945358
+      ],
+      "sourceNames": {
+        "name": "لنگووال"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9395860659",
+      "name": "جاتری جھنڈا",
+      "point": [
+        31.6997649,
+        73.7067631
+      ],
+      "sourceNames": {
+        "name": "جاتری جھنڈا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397445412",
+      "name": "چوہدری پرویز حیدر ملہی ڈیرہ",
+      "point": [
+        32.06099,
+        74.6248459
+      ],
+      "sourceNames": {
+        "name": "چوہدری پرویز حیدر ملہی ڈیرہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397536954",
+      "name": "چک 48",
+      "point": [
+        31.7904832,
+        74.3151594
+      ],
+      "sourceNames": {
+        "name": "چک 48"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397536955",
+      "name": "چک 47",
+      "point": [
+        31.7775604,
+        74.317866
+      ],
+      "sourceNames": {
+        "name": "چک 47"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397536956",
+      "name": "چک 46",
+      "point": [
+        31.7552799,
+        74.2997364
+      ],
+      "sourceNames": {
+        "name": "چک 46"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397536957",
+      "name": "چک 45",
+      "point": [
+        31.7377415,
+        74.2819095
+      ],
+      "sourceNames": {
+        "name": "چک 45"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397536958",
+      "name": "چک 44",
+      "point": [
+        31.733705,
+        74.2782464
+      ],
+      "sourceNames": {
+        "name": "چک 44"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397536960",
+      "name": "چک 43",
+      "point": [
+        31.7288647,
+        74.3001395
+      ],
+      "sourceNames": {
+        "name": "چک 43"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397536961",
+      "name": "چک 42",
+      "point": [
+        31.7070873,
+        74.3071632
+      ],
+      "sourceNames": {
+        "name": "چک 42"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397536962",
+      "name": "چک 41",
+      "point": [
+        31.7191246,
+        74.3275337
+      ],
+      "sourceNames": {
+        "name": "چک 41"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397687942",
+      "name": "باجوہ کالونی",
+      "point": [
+        32.1737684,
+        74.4829152
+      ],
+      "sourceNames": {
+        "name": "باجوہ کالونی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397747179",
+      "name": "کوٹلی رام داس",
+      "point": [
+        32.2520182,
+        74.5806022
+      ],
+      "sourceNames": {
+        "name": "کوٹلی رام داس"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9397747185",
+      "name": "بن باجوہ",
+      "point": [
+        32.2946059,
+        74.5365188
+      ],
+      "sourceNames": {
+        "name": "بن باجوہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9398111423",
+      "name": "لونی",
+      "point": [
+        32.8036563,
+        74.6662547
+      ],
+      "sourceNames": {
+        "name": "لونی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9398111452",
+      "name": "ڈیرا روڑ",
+      "point": [
+        32.645737,
+        74.6012938
+      ],
+      "sourceNames": {
+        "name": "ڈیرا روڑ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9400847530",
+      "name": "عنه",
+      "point": [
+        32.5734505,
+        74.2960721
+      ],
+      "sourceNames": {
+        "name": "عنه"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9408651935",
+      "name": "بھتو کالونی",
+      "point": [
+        32.6164508,
+        73.6370088
+      ],
+      "sourceNames": {
+        "name": "بھتو کالونی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9408688539",
+      "name": "چک 35",
+      "point": [
+        32.635427,
+        73.6744951
+      ],
+      "sourceNames": {
+        "name": "چک 35"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9408688541",
+      "name": "لوکڑی بارہ دری",
+      "point": [
+        32.5807227,
+        73.5665105
+      ],
+      "sourceNames": {
+        "name": "لوکڑی بارہ دری"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9411284536",
+      "name": "دھنگوال",
+      "point": [
+        32.6225972,
+        73.2020141
+      ],
+      "sourceNames": {
+        "name": "دھنگوال"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9411290876",
+      "name": "میرزا پور",
+      "point": [
+        32.6390135,
+        73.2379948
+      ],
+      "sourceNames": {
+        "name": "میرزا پور"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9411290877",
+      "name": "کریم پور",
+      "point": [
+        32.6365079,
+        73.2422863
+      ],
+      "sourceNames": {
+        "name": "کریم پور"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9411290964",
+      "name": "برج احمد خان",
+      "point": [
+        32.6293426,
+        73.2713018
+      ],
+      "sourceNames": {
+        "name": "برج احمد خان"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9411290999",
+      "name": "ڈیرہ راجہ فروق",
+      "point": [
+        32.6430104,
+        73.3008912
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ راجہ فروق"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9411457802",
+      "name": "ڈھوک پیرآباد",
+      "point": [
+        32.7302622,
+        72.8590991
+      ],
+      "sourceNames": {
+        "name": "ڈھوک پیرآباد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9417456706",
+      "name": "غلجی کنڈر خیل",
+      "point": [
+        34.1159444,
+        71.4691842
+      ],
+      "sourceNames": {
+        "name": "غلجی کنڈر خیل"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9417456711",
+      "name": "ماگل کورونہ",
+      "point": [
+        34.135985,
+        71.4396474
+      ],
+      "sourceNames": {
+        "name": "ماگل کورونہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9417558930",
+      "name": "یرغجی",
+      "point": [
+        34.1166728,
+        71.489494
+      ],
+      "sourceNames": {
+        "name": "یرغجی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9417558941",
+      "name": "بانڈہ عنایت خان",
+      "point": [
+        34.0727369,
+        71.5840601
+      ],
+      "sourceNames": {
+        "name": "بانڈہ عنایت خان"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9417558945",
+      "name": "بالا تخت آباد اول",
+      "point": [
+        34.1169384,
+        71.5576743
+      ],
+      "sourceNames": {
+        "name": "بالا تخت آباد اول"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9417566851",
+      "name": "ستار کورونہ",
+      "point": [
+        34.0987321,
+        71.4076216
+      ],
+      "sourceNames": {
+        "name": "ستار کورونہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9419936829",
+      "name": "روپڑ کلاں",
+      "point": [
+        33.2679797,
+        72.8764151
+      ],
+      "sourceNames": {
+        "name": "روپڑ کلاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9426114259",
+      "name": "MOHALLA HAJI KHUDA BUKSH  محلہ حاجی خدا بخش",
+      "point": [
+        32.4741212,
+        74.556116
+      ],
+      "sourceNames": {
+        "name": "MOHALLA HAJI KHUDA BUKSH  محلہ حاجی خدا بخش"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9429643841",
+      "name": "MEHAR TOWN  مہر ٹاؤن",
+      "point": [
+        32.4663096,
+        74.5586366
+      ],
+      "sourceNames": {
+        "name": "MEHAR TOWN  مہر ٹاؤن"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9461694267",
+      "name": "نیو آ بادی",
+      "point": [
+        33.7919596,
+        72.4815894
+      ],
+      "sourceNames": {
+        "name": "نیو آ بادی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9461705705",
+      "name": "فقیر آباد",
+      "point": [
+        33.8893894,
+        72.619161
+      ],
+      "sourceNames": {
+        "name": "فقیر آباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:9488268774",
+      "name": "سیندک",
+      "point": [
+        29.2378303,
+        61.5873805
+      ],
+      "sourceNames": {
+        "name": "سیندک"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9509393128",
+      "name": "چاکرہ",
+      "point": [
+        33.5942783,
+        72.9748455
+      ],
+      "sourceNames": {
+        "name": "چاکرہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9509393129",
+      "name": "تاج ریزیڈنسیا",
+      "point": [
+        33.5873815,
+        72.9643937
+      ],
+      "sourceNames": {
+        "name": "تاج ریزیڈنسیا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9509393130",
+      "name": "نذیر اپارٹمنٹس",
+      "point": [
+        33.5917529,
+        73.0468088
+      ],
+      "sourceNames": {
+        "name": "نذیر اپارٹمنٹس"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9520867569",
+      "name": "وجھواں شریف",
+      "point": [
+        31.9496873,
+        73.3995261
+      ],
+      "sourceNames": {
+        "name": "وجھواں شریف"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9524514732",
+      "name": "تاکال",
+      "point": [
+        34.0107257,
+        71.5164331
+      ],
+      "sourceNames": {
+        "name": "تاکال"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9524514747",
+      "name": "راحت آباد",
+      "point": [
+        34.0191762,
+        71.4927379
+      ],
+      "sourceNames": {
+        "name": "راحت آباد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9524623969",
+      "name": "چغل پورہ",
+      "point": [
+        34.0175632,
+        71.6278895
+      ],
+      "sourceNames": {
+        "name": "چغل پورہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9524623973",
+      "name": "اکبر ٹاؤن",
+      "point": [
+        33.9944147,
+        71.4731999
+      ],
+      "sourceNames": {
+        "name": "اکبر ٹاؤن"
+      }
+    },
+    {
+      "pack": "PK-JK",
+      "identity": "node:9525840878",
+      "name": "پٹھیاراں",
+      "point": [
+        33.1402296,
+        73.9912753
+      ],
+      "sourceNames": {
+        "name": "پٹھیاراں"
+      }
+    },
+    {
+      "pack": "PK-JK",
+      "identity": "node:9525938464",
+      "name": "ڈیرہ بھاٹیاں",
+      "point": [
+        32.7882172,
+        74.3383359
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ بھاٹیاں"
+      }
+    },
+    {
+      "pack": "PK-JK",
+      "identity": "node:9525979756",
+      "name": "پیرووالہ",
+      "point": [
+        32.8942852,
+        74.2199516
+      ],
+      "sourceNames": {
+        "name": "پیرووالہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9526449293",
+      "name": "سید پور ہنجلی",
+      "point": [
+        32.3346166,
+        74.8522617
+      ],
+      "sourceNames": {
+        "name": "سید پور ہنجلی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9529677215",
+      "name": "باقر وکیل دا ڈیرہ",
+      "point": [
+        31.0073742,
+        73.9747292
+      ],
+      "sourceNames": {
+        "name": "باقر وکیل دا ڈیرہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9533975650",
+      "name": "چھنّی گجراں",
+      "point": [
+        33.061171,
+        73.6109484
+      ],
+      "sourceNames": {
+        "name": "چھنّی گجراں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9534020511",
+      "name": "بیرکھرانہ;آدم چوہان",
+      "point": [
+        32.8676207,
+        74.0818662
+      ],
+      "sourceNames": {
+        "name:en": "Birkhrana;Adam Chohan",
+        "name": "بیرکھرانہ;آدم چوہان"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9546262422",
+      "name": "زروالی خان کورونہ",
+      "point": [
+        34.0601257,
+        72.0606363
+      ],
+      "sourceNames": {
+        "name": "زروالی خان کورونہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9552510496",
+      "name": "باجکٹہ",
+      "point": [
+        34.4662877,
+        72.560737
+      ],
+      "sourceNames": {
+        "name": "باجکٹہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9552574717",
+      "name": "ثواب کورونہ",
+      "point": [
+        34.2769702,
+        72.0544527
+      ],
+      "sourceNames": {
+        "name": "ثواب کورونہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9552967598",
+      "name": "بھوجے والی",
+      "point": [
+        29.8818909,
+        73.0595413
+      ],
+      "sourceNames": {
+        "name": "بھوجے والی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9553010363",
+      "name": "قاسمکی",
+      "point": [
+        29.877249,
+        73.0782313
+      ],
+      "sourceNames": {
+        "name": "قاسمکی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9556849363",
+      "name": "لطیفے کالونی",
+      "point": [
+        34.4524223,
+        71.9577655
+      ],
+      "sourceNames": {
+        "name": "لطیفے کالونی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9556881515",
+      "name": "مليانو کلے",
+      "point": [
+        34.220917,
+        71.6106341
+      ],
+      "sourceNames": {
+        "name": "مليانو کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9556884861",
+      "name": "ڈھیرۍ کلے",
+      "point": [
+        34.303088,
+        71.6190373
+      ],
+      "sourceNames": {
+        "name": "ڈھیرۍ کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9556884867",
+      "name": "پیر بابا کورونه",
+      "point": [
+        34.3233463,
+        71.5997798
+      ],
+      "sourceNames": {
+        "name": "پیر بابا کورونه"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9556884869",
+      "name": "بانڈہ سیداں",
+      "point": [
+        34.3234012,
+        71.5874816
+      ],
+      "sourceNames": {
+        "name": "بانڈہ سیداں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9556884870",
+      "name": "انور آباد",
+      "point": [
+        34.3188066,
+        71.5971668
+      ],
+      "sourceNames": {
+        "name": "انور آباد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9559339861",
+      "name": "قدرمند",
+      "point": [
+        34.128325,
+        72.1228685
+      ],
+      "sourceNames": {
+        "name": "قدرمند"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9559894028",
+      "name": "ملان",
+      "point": [
+        33.6787898,
+        71.5455294
+      ],
+      "sourceNames": {
+        "name": "ملان"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9566800526",
+      "name": "بسم الله كالوني",
+      "point": [
+        34.2701748,
+        71.9258412
+      ],
+      "sourceNames": {
+        "name": "بسم الله كالوني"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9592981545",
+      "name": "ولیج ناتھیں بھلوال",
+      "point": [
+        32.3792315,
+        72.7315674
+      ],
+      "sourceNames": {
+        "name": "ولیج ناتھیں بھلوال"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:9666732913",
+      "name": "سکرو ڈھیری",
+      "point": [
+        34.2574741,
+        71.7756003
+      ],
+      "sourceNames": {
+        "name": "سکرو ڈھیری"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9884398890",
+      "name": "احاطہ کشن کشور",
+      "point": [
+        31.5699098,
+        74.3191046
+      ],
+      "sourceNames": {
+        "name": "احاطہ کشن کشور"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9907129140",
+      "name": "بستی عبدلغفور میو",
+      "point": [
+        31.973745,
+        74.6791979
+      ],
+      "sourceNames": {
+        "name": "بستی عبدلغفور میو"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9910696067",
+      "name": "بستی پیڑے والی",
+      "point": [
+        31.4781467,
+        73.6397338
+      ],
+      "sourceNames": {
+        "name": "بستی پیڑے والی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9915773690",
+      "name": "چک 563 گ ب شرقی",
+      "point": [
+        31.41597,
+        73.6335166
+      ],
+      "sourceNames": {
+        "name": "چک 563 گ ب شرقی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:9915986268",
+      "name": "گجر والا",
+      "point": [
+        31.2697849,
+        73.8212818
+      ],
+      "sourceNames": {
+        "name": "گجر والا"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:10580222141",
+      "name": "بنیال",
+      "point": [
+        34.6255358,
+        75.7830212
+      ],
+      "sourceNames": {
+        "name": "بنیال",
+        "alt_name:en": "Buniyol;Bunyal",
+        "alt_name": "Buniyal"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:10608755497",
+      "name": "کھمے داس",
+      "point": [
+        35.6233813,
+        74.9941608
+      ],
+      "sourceNames": {
+        "name": "کھمے داس"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10751907767",
+      "name": "گھلوانوالہ",
+      "point": [
+        31.7017703,
+        71.3550938
+      ],
+      "sourceNames": {
+        "name": "گھلوانوالہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10773983457",
+      "name": "ہیرو",
+      "point": [
+        32.374926,
+        72.1616036
+      ],
+      "sourceNames": {
+        "name": "ہیرو"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10774103396",
+      "name": "ڈیرہ بھرانوالا",
+      "point": [
+        32.7417841,
+        71.4609597
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ بھرانوالا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10780885792",
+      "name": "اڈا مالی سنگھ",
+      "point": [
+        30.6918795,
+        73.7985568
+      ],
+      "sourceNames": {
+        "name": "اڈا مالی سنگھ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10809734192",
+      "name": "چرنجی میںؤوالی",
+      "point": [
+        30.8226513,
+        74.1667072
+      ],
+      "sourceNames": {
+        "name": "چرنجی میںؤوالی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10809792096",
+      "name": "دھرنگا",
+      "point": [
+        30.4158725,
+        73.8344673
+      ],
+      "sourceNames": {
+        "name": "دھرنگا",
+        "alt_name": "Dharanga",
+        "loc_name": "Dharanga"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080332",
+      "name": "چک 90/5 ر",
+      "point": [
+        29.5533024,
+        73.1954125
+      ],
+      "sourceNames": {
+        "name": "چک 90/5 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080333",
+      "name": "چک 93/6 ر",
+      "point": [
+        29.5277455,
+        73.1662515
+      ],
+      "sourceNames": {
+        "name": "چک 93/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080334",
+      "name": "چک 96/6 ر",
+      "point": [
+        29.524509,
+        73.1146918
+      ],
+      "sourceNames": {
+        "name": "چک 96/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080335",
+      "name": "چک 94/6 ر",
+      "point": [
+        29.5387063,
+        73.1049803
+      ],
+      "sourceNames": {
+        "name": "چک 94/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080336",
+      "name": "چک 85/5 ر",
+      "point": [
+        29.5522477,
+        73.0944801
+      ],
+      "sourceNames": {
+        "name": "چک 85/5 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080350",
+      "name": "چک 95/6 ر",
+      "point": [
+        29.5250134,
+        73.0869195
+      ],
+      "sourceNames": {
+        "name": "چک 95/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080351",
+      "name": "چک 99/6 ر",
+      "point": [
+        29.5039132,
+        73.1122122
+      ],
+      "sourceNames": {
+        "name": "چک 99/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080352",
+      "name": "چک 98/6 ر",
+      "point": [
+        29.5011801,
+        73.1360538
+      ],
+      "sourceNames": {
+        "name": "چک 98/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080353",
+      "name": "چک 147/6 ر",
+      "point": [
+        29.4784471,
+        73.1380703
+      ],
+      "sourceNames": {
+        "name": "چک 147/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080354",
+      "name": "چک 146/6 ر",
+      "point": [
+        29.4776402,
+        73.117434
+      ],
+      "sourceNames": {
+        "name": "چک 146/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080355",
+      "name": "چک 145/6 ر",
+      "point": [
+        29.4875777,
+        73.1040179
+      ],
+      "sourceNames": {
+        "name": "چک 145/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838080356",
+      "name": "چک 122/6 ر",
+      "point": [
+        29.4839963,
+        73.0867153
+      ],
+      "sourceNames": {
+        "name": "چک 122/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091211",
+      "name": "چک 119/6 ر",
+      "point": [
+        29.4795002,
+        73.0209867
+      ],
+      "sourceNames": {
+        "name": "چک 119/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091212",
+      "name": "چک 113/6 ر",
+      "point": [
+        29.4870851,
+        73.0167595
+      ],
+      "sourceNames": {
+        "name": "چک 113/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091213",
+      "name": "چک 120/6 ر",
+      "point": [
+        29.4926666,
+        73.0448124
+      ],
+      "sourceNames": {
+        "name": "چک 120/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091214",
+      "name": "چک 112/6 ر",
+      "point": [
+        29.5013036,
+        73.024463
+      ],
+      "sourceNames": {
+        "name": "چک 112/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091215",
+      "name": "چک 111/6 ر",
+      "point": [
+        29.5040208,
+        73.0006001
+      ],
+      "sourceNames": {
+        "name": "چک 111/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091221",
+      "name": "چک 110/6 ر",
+      "point": [
+        29.5044096,
+        72.9759538
+      ],
+      "sourceNames": {
+        "name": "چک 110/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091222",
+      "name": "چک 109/6 ر",
+      "point": [
+        29.5126356,
+        72.9520248
+      ],
+      "sourceNames": {
+        "name": "چک 109/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091223",
+      "name": "چک 115/6 ر",
+      "point": [
+        29.4880207,
+        72.9481954
+      ],
+      "sourceNames": {
+        "name": "چک 115/6 ر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:10838091225",
+      "name": "چک 118/6 ر",
+      "point": [
+        29.4714176,
+        72.9825022
+      ],
+      "sourceNames": {
+        "name": "چک 118/6 ر"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:10857739745",
+      "name": "کٹکوٹ",
+      "point": [
+        34.830639,
+        71.3276142
+      ],
+      "sourceNames": {
+        "name": "کٹکوٹ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:10971939988",
+      "name": "شکر تنگی",
+      "point": [
+        34.3349483,
+        72.1038399
+      ],
+      "sourceNames": {
+        "name": "شکر تنگی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11090587076",
+      "name": "17/D چک",
+      "point": [
+        30.8144585,
+        73.8111514
+      ],
+      "sourceNames": {
+        "name": "17/D چک"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:11200951442",
+      "name": "بال",
+      "point": [
+        25.8312682,
+        62.2599205
+      ],
+      "sourceNames": {
+        "name": "بال"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11204087899",
+      "name": "جنڈوالا",
+      "point": [
+        31.6401658,
+        72.8120271
+      ],
+      "sourceNames": {
+        "name": "جنڈوالا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11204136547",
+      "name": "موضع ٹھٹھہ فتح علی",
+      "point": [
+        31.5818308,
+        72.7210848
+      ],
+      "sourceNames": {
+        "name": "موضع ٹھٹھہ فتح علی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:11235242824",
+      "name": "Mengal Kot مینگل کوٹ",
+      "point": [
+        28.4900795,
+        68.2605512
+      ],
+      "sourceNames": {
+        "name": "Mengal Kot مینگل کوٹ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:11253963085",
+      "name": "ستار سروبی",
+      "point": [
+        32.8806545,
+        70.0623149
+      ],
+      "sourceNames": {
+        "name": "ستار سروبی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:11329897073",
+      "name": "آباد",
+      "point": [
+        28.4138026,
+        67.6581295
+      ],
+      "sourceNames": {
+        "name": "آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11442658708",
+      "name": "کرم آباد",
+      "point": [
+        32.1672819,
+        73.8853395
+      ],
+      "sourceNames": {
+        "name": "کرم آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11546962131",
+      "name": "نابوراڑہ",
+      "point": [
+        32.0024072,
+        73.375846
+      ],
+      "sourceNames": {
+        "name": "نابوراڑہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11671742369",
+      "name": "چھٹاکی وٹہ",
+      "point": [
+        33.5890601,
+        72.1989713
+      ],
+      "sourceNames": {
+        "name": "چھٹاکی وٹہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11674256820",
+      "name": "ڈھوک منا",
+      "point": [
+        33.4289626,
+        72.0609546
+      ],
+      "sourceNames": {
+        "name": "ڈھوک منا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11674256821",
+      "name": "ڈھوک لڑی",
+      "point": [
+        33.4270077,
+        72.1083971
+      ],
+      "sourceNames": {
+        "name": "ڈھوک لڑی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11685784881",
+      "name": "ممنیالہ",
+      "point": [
+        33.2462707,
+        73.0928785
+      ],
+      "sourceNames": {
+        "name": "ممنیالہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11705736737",
+      "name": "بھٹہ خشت اڈہ",
+      "point": [
+        31.429009,
+        72.4421307
+      ],
+      "sourceNames": {
+        "name": "بھٹہ خشت اڈہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11705736770",
+      "name": "پاتوآنہ",
+      "point": [
+        31.3246404,
+        72.2925176
+      ],
+      "sourceNames": {
+        "name": "پاتوآنہ"
+      }
+    },
+    {
+      "pack": "PK-JK",
+      "identity": "node:11810586112",
+      "name": "درکٹ",
+      "point": [
+        33.3158121,
+        74.0403313
+      ],
+      "sourceNames": {
+        "name": "درکٹ"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11850473102",
+      "name": "تھنگرٹ",
+      "point": [
+        35.5896208,
+        75.1851833
+      ],
+      "sourceNames": {
+        "name": "تھنگرٹ"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11850473105",
+      "name": "تلو",
+      "point": [
+        35.6037013,
+        75.0669193
+      ],
+      "sourceNames": {
+        "name": "تلو"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11850473106",
+      "name": "اسکور داس",
+      "point": [
+        35.6334877,
+        75.0558847
+      ],
+      "sourceNames": {
+        "name": "اسکور داس"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11850473107",
+      "name": "استک",
+      "point": [
+        35.6935784,
+        75.031085
+      ],
+      "sourceNames": {
+        "name": "استک"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11850473108",
+      "name": "پالوئی گونڈ",
+      "point": [
+        35.6444197,
+        74.9434251
+      ],
+      "sourceNames": {
+        "name": "پالوئی گونڈ"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11850473109",
+      "name": "سلبو",
+      "point": [
+        35.632038,
+        74.9585152
+      ],
+      "sourceNames": {
+        "name": "سلبو"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11850473110",
+      "name": "سبسر",
+      "point": [
+        35.6539138,
+        74.9259049
+      ],
+      "sourceNames": {
+        "name": "سبسر"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11850473111",
+      "name": "جوچی",
+      "point": [
+        35.6681835,
+        74.9164259
+      ],
+      "sourceNames": {
+        "name": "جوچی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11873124897",
+      "name": "لمبڑاں دا ڈیرا",
+      "point": [
+        31.6090547,
+        73.4059007
+      ],
+      "sourceNames": {
+        "name": "لمبڑاں دا ڈیرا"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11917778754",
+      "name": "اوڈوبا",
+      "point": [
+        35.2358375,
+        75.9397679
+      ],
+      "sourceNames": {
+        "name": "اوڈوبا"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11917778755",
+      "name": "سومالسہ",
+      "point": [
+        35.2344013,
+        75.9409017
+      ],
+      "sourceNames": {
+        "name": "سومالسہ"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:11917778756",
+      "name": "یلجگ",
+      "point": [
+        35.2365217,
+        75.934915
+      ],
+      "sourceNames": {
+        "name": "یلجگ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11946330807",
+      "name": "رنگ شاہ",
+      "point": [
+        31.5565913,
+        72.6356636
+      ],
+      "sourceNames": {
+        "name": "رنگ شاہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:11946330837",
+      "name": "نٹھر کے",
+      "point": [
+        31.5390035,
+        72.6254983
+      ],
+      "sourceNames": {
+        "name": "نٹھر کے"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12001785262",
+      "name": "چک 456",
+      "point": [
+        31.2469004,
+        72.4338382
+      ],
+      "sourceNames": {
+        "name": "چک 456"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12001785267",
+      "name": "چک 445",
+      "point": [
+        31.2216644,
+        72.4635918
+      ],
+      "sourceNames": {
+        "name": "چک 445"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12009091165",
+      "name": "نسکو پٹے",
+      "point": [
+        35.0197389,
+        71.9870262
+      ],
+      "sourceNames": {
+        "name": "نسکو پٹے"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12009245207",
+      "name": "کوٹ  بھاگڑیاں",
+      "point": [
+        32.5297429,
+        74.6456583
+      ],
+      "sourceNames": {
+        "name": "کوٹ  بھاگڑیاں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12011397903",
+      "name": "پیسال",
+      "point": [
+        35.0210112,
+        72.4926467
+      ],
+      "sourceNames": {
+        "name": "پیسال"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12014261958",
+      "name": "رحيم آباد",
+      "point": [
+        35.100547,
+        72.4709766
+      ],
+      "sourceNames": {
+        "name": "رحيم آباد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12014298131",
+      "name": "شگہ",
+      "point": [
+        34.9087779,
+        72.5388032
+      ],
+      "sourceNames": {
+        "name": "شگہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12019735148",
+      "name": "شالیمار ٹاؤن ساہیوال",
+      "point": [
+        30.6282241,
+        73.0888039
+      ],
+      "sourceNames": {
+        "name": "شالیمار ٹاؤن ساہیوال"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12025141870",
+      "name": "شیخآن کلاۓ",
+      "point": [
+        33.6008114,
+        71.7177294
+      ],
+      "sourceNames": {
+        "name": "شیخآن کلاۓ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12025141871",
+      "name": "لانڈیؤال کلااۓ",
+      "point": [
+        33.5957748,
+        71.7140108
+      ],
+      "sourceNames": {
+        "name": "لانڈیؤال کلااۓ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12036982358",
+      "name": "سر توۓ",
+      "point": [
+        33.7426231,
+        71.9831445
+      ],
+      "sourceNames": {
+        "name": "سر توۓ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12041191429",
+      "name": "سرڈال خیل",
+      "point": [
+        32.9684592,
+        70.9071277
+      ],
+      "sourceNames": {
+        "name": "سرڈال خیل"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12076200467",
+      "name": "چلندریاں",
+      "point": [
+        34.3950887,
+        73.0377393
+      ],
+      "sourceNames": {
+        "name": "چلندریاں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12076200469",
+      "name": "راہمڑا آباد",
+      "point": [
+        34.4086398,
+        73.02309
+      ],
+      "sourceNames": {
+        "name": "راہمڑا آباد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12076201023",
+      "name": "گکھڑ",
+      "point": [
+        34.4148893,
+        72.9830122
+      ],
+      "sourceNames": {
+        "name": "گکھڑ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12076201044",
+      "name": "سبحانی کھماڑیاں",
+      "point": [
+        34.4529292,
+        72.9788057
+      ],
+      "sourceNames": {
+        "name": "سبحانی کھماڑیاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12265543385",
+      "name": "چاہ شیر والا",
+      "point": [
+        30.8870557,
+        72.0800092
+      ],
+      "sourceNames": {
+        "name": "چاہ شیر والا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12277801876",
+      "name": "سرجا",
+      "point": [
+        31.0980983,
+        72.7165244
+      ],
+      "sourceNames": {
+        "name": "سرجا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12277819662",
+      "name": "ہادو رواح",
+      "point": [
+        31.0625087,
+        72.8412226
+      ],
+      "sourceNames": {
+        "name": "ہادو رواح"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12433797868",
+      "name": "اڈہ شفیع نگر",
+      "point": [
+        30.3913289,
+        73.8301737
+      ],
+      "sourceNames": {
+        "name": "اڈہ شفیع نگر",
+        "alt_name": "Ada Shafi Nagar"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12433842053",
+      "name": "جمپ والی پلی",
+      "point": [
+        30.3943247,
+        73.8245032
+      ],
+      "sourceNames": {
+        "name": "جمپ والی پلی",
+        "alt_name": "Jump wali puli"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12511041952",
+      "name": "حاجی خیل میاں گانو ڈھیری",
+      "point": [
+        34.9444909,
+        71.8340881
+      ],
+      "sourceNames": {
+        "name": "حاجی خیل میاں گانو ڈھیری"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12511041983",
+      "name": "میاں گانو ڈھیری پایاں",
+      "point": [
+        34.9391217,
+        71.8445908
+      ],
+      "sourceNames": {
+        "name": "میاں گانو ڈھیری پایاں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12556034852",
+      "name": "ساڈوکی",
+      "point": [
+        34.9596047,
+        71.5544542
+      ],
+      "sourceNames": {
+        "name": "ساڈوکی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12556034854",
+      "name": "ڈھل پاین",
+      "point": [
+        34.9767165,
+        71.5566413
+      ],
+      "sourceNames": {
+        "name": "ڈھل پاین"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:12556034855",
+      "name": "ساڈوکی",
+      "point": [
+        34.9798795,
+        71.5542229
+      ],
+      "sourceNames": {
+        "name": "ساڈوکی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12570691100",
+      "name": "Toheed Abad توحید آباد",
+      "point": [
+        28.4012013,
+        67.8989481
+      ],
+      "sourceNames": {
+        "name": "Toheed Abad توحید آباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12570697881",
+      "name": "40  چالیس",
+      "point": [
+        28.4355554,
+        67.9223764
+      ],
+      "sourceNames": {
+        "name": "40  چالیس"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12613363610",
+      "name": "حبیب کوٹ بیرون",
+      "point": [
+        28.1641522,
+        67.8309149
+      ],
+      "sourceNames": {
+        "name": "حبیب کوٹ بیرون"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12615249913",
+      "name": "Saif Abad سیف آباد",
+      "point": [
+        28.117068,
+        67.6481426
+      ],
+      "sourceNames": {
+        "name": "Saif Abad سیف آباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12615278891",
+      "name": "Goth Dhani Bux Magsi گوٹھ دھنی بخش مگسی",
+      "point": [
+        28.1955677,
+        67.5023872
+      ],
+      "sourceNames": {
+        "name": "Goth Dhani Bux Magsi گوٹھ دھنی بخش مگسی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12627044717",
+      "name": "کرتا بولان",
+      "point": [
+        29.6072987,
+        67.4877007
+      ],
+      "sourceNames": {
+        "name": "کرتا بولان"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12627044718",
+      "name": "نمرہ",
+      "point": [
+        29.4848112,
+        67.5335888
+      ],
+      "sourceNames": {
+        "name": "نمرہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12631658094",
+      "name": "بستی کلاچی",
+      "point": [
+        29.4126599,
+        67.8339634
+      ],
+      "sourceNames": {
+        "name": "بستی کلاچی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12634843270",
+      "name": "محلہ ڈنڈائی",
+      "point": [
+        29.4844096,
+        67.6441957
+      ],
+      "sourceNames": {
+        "name": "محلہ ڈنڈائی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12650401125",
+      "name": "کِلی کشمیر آباد",
+      "point": [
+        30.1632031,
+        66.9775092
+      ],
+      "sourceNames": {
+        "name": "کِلی کشمیر آباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12677521692",
+      "name": "Saleem Colony سلیم کالونی",
+      "point": [
+        28.1825158,
+        68.0506618
+      ],
+      "sourceNames": {
+        "name": "Saleem Colony سلیم کالونی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12685837937",
+      "name": "گوٹھ محمد حسَن پندرانی",
+      "point": [
+        28.4290823,
+        67.7600922
+      ],
+      "sourceNames": {
+        "name": "گوٹھ محمد حسَن پندرانی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12695293275",
+      "name": "Marri Mohalla مری محلہ",
+      "point": [
+        28.1761,
+        68.0405426
+      ],
+      "sourceNames": {
+        "name": "Marri Mohalla مری محلہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12697644133",
+      "name": "Seerwah سیرواہ",
+      "point": [
+        28.0063337,
+        67.8638232
+      ],
+      "sourceNames": {
+        "name": "Seerwah سیرواہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12699189928",
+      "name": "Killi Khaliq Abad کِلی خالقآباد",
+      "point": [
+        30.1797629,
+        67.0045629
+      ],
+      "sourceNames": {
+        "name": "Killi Khaliq Abad کِلی خالقآباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12702997044",
+      "name": "ابڑو محلہ",
+      "point": [
+        28.3761223,
+        68.3507684
+      ],
+      "sourceNames": {
+        "name": "ابڑو محلہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12703000666",
+      "name": "Bhangar Mohallah بھنگر محلہ",
+      "point": [
+        28.3815391,
+        68.3452473
+      ],
+      "sourceNames": {
+        "name": "Bhangar Mohallah بھنگر محلہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12703560423",
+      "name": "Jamali Mohalla جمالی محلہ",
+      "point": [
+        28.5199005,
+        68.5405761
+      ],
+      "sourceNames": {
+        "name": "Jamali Mohalla جمالی محلہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12717385195",
+      "name": "Jam Colony  جام کالونی",
+      "point": [
+        25.0433618,
+        66.8755471
+      ],
+      "sourceNames": {
+        "name": "Jam Colony  جام کالونی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12717385676",
+      "name": "حاجی یعقوب بنگلزئی محلہ",
+      "point": [
+        28.171819,
+        68.0387856
+      ],
+      "sourceNames": {
+        "name": "حاجی یعقوب بنگلزئی محلہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12717399411",
+      "name": "Qadir Shah Mohalla قادر شاہ محلہ",
+      "point": [
+        28.1763745,
+        68.0415509
+      ],
+      "sourceNames": {
+        "name": "Qadir Shah Mohalla قادر شاہ محلہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12717411315",
+      "name": "Jan Colony جان کالونی",
+      "point": [
+        28.1764548,
+        68.0348076
+      ],
+      "sourceNames": {
+        "name": "Jan Colony جان کالونی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12717415421",
+      "name": "Soomra Mohalla سومرہ محلہ",
+      "point": [
+        28.1762565,
+        68.0427506
+      ],
+      "sourceNames": {
+        "name": "Soomra Mohalla سومرہ محلہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12717701634",
+      "name": "گوٹھ حاجی سفر نیچاری",
+      "point": [
+        28.3905632,
+        67.8875959
+      ],
+      "sourceNames": {
+        "name": "گوٹھ حاجی سفر نیچاری"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12719024441",
+      "name": "عبد الصمد خلجی ٹاؤن",
+      "point": [
+        30.217052,
+        66.971001
+      ],
+      "sourceNames": {
+        "name": "عبد الصمد خلجی ٹاؤن"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12723722733",
+      "name": "Pashtoonabad پشتون آباد",
+      "point": [
+        30.169783,
+        67.0122537
+      ],
+      "sourceNames": {
+        "name": "Pashtoonabad پشتون آباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12735799649",
+      "name": "گوٹھ علی اکبر مینگل",
+      "point": [
+        28.4089614,
+        67.9143664
+      ],
+      "sourceNames": {
+        "name": "گوٹھ علی اکبر مینگل"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12735804090",
+      "name": "Umrani Shaakh عمرانی شاخ",
+      "point": [
+        28.3584881,
+        67.9602472
+      ],
+      "sourceNames": {
+        "name": "Umrani Shaakh عمرانی شاخ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12736635129",
+      "name": "گوٹھ اسماعیل نیچاری",
+      "point": [
+        28.4295556,
+        67.8758404
+      ],
+      "sourceNames": {
+        "name": "گوٹھ اسماعیل نیچاری"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12738241766",
+      "name": "Dera Bhattian (رحمنکا)",
+      "point": [
+        31.7682145,
+        73.6202832
+      ],
+      "sourceNames": {
+        "name": "Dera Bhattian (رحمنکا)"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12741386087",
+      "name": "Alifo Village الِفو گوٹھ",
+      "point": [
+        28.3927875,
+        67.9151503
+      ],
+      "sourceNames": {
+        "name": "Alifo Village الِفو گوٹھ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12744776745",
+      "name": "Ahmedabad احمدآباد",
+      "point": [
+        28.134983,
+        67.8220288
+      ],
+      "sourceNames": {
+        "name": "Ahmedabad احمدآباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12750164086",
+      "name": "گوٹھ عبداللہ جتک",
+      "point": [
+        28.3413756,
+        67.9427933
+      ],
+      "sourceNames": {
+        "name": "گوٹھ عبداللہ جتک"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12751690999",
+      "name": "منجھو شوری",
+      "point": [
+        28.4553943,
+        68.0396443
+      ],
+      "sourceNames": {
+        "name": "منجھو شوری"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12757434616",
+      "name": "Killi Kamaloo کِلی کمالُو",
+      "point": [
+        30.104042,
+        66.9719693
+      ],
+      "sourceNames": {
+        "name": "Killi Kamaloo کِلی کمالُو"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12775625250",
+      "name": "Noshki Jadeed نوشکی جدید",
+      "point": [
+        28.0507998,
+        67.7358038
+      ],
+      "sourceNames": {
+        "name": "Noshki Jadeed نوشکی جدید"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12775626203",
+      "name": "Sibi Jadeed سبی جدید",
+      "point": [
+        28.0681996,
+        67.7947993
+      ],
+      "sourceNames": {
+        "name": "Sibi Jadeed سبی جدید"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12818249598",
+      "name": "قادر آباد",
+      "point": [
+        31.5881371,
+        73.6292039
+      ],
+      "sourceNames": {
+        "name": "قادر آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12824949569",
+      "name": "مونڈی بھٹیاں",
+      "point": [
+        31.4546994,
+        73.8347958
+      ],
+      "sourceNames": {
+        "name": "مونڈی بھٹیاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12832616418",
+      "name": "ڈیرہ دوست محمد بھٹی",
+      "point": [
+        31.8507908,
+        73.7285879
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ دوست محمد بھٹی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12832616468",
+      "name": "ڈیرہ بہادر کا",
+      "point": [
+        31.8932129,
+        73.7070385
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ بہادر کا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12832648334",
+      "name": "چیچڑ سیدھن",
+      "point": [
+        31.7754868,
+        73.0953166
+      ],
+      "sourceNames": {
+        "name": "چیچڑ سیدھن"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12832698468",
+      "name": "بالام آباد",
+      "point": [
+        31.7220462,
+        73.1539111
+      ],
+      "sourceNames": {
+        "name": "بالام آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12832698547",
+      "name": "چک 13 ج ب",
+      "point": [
+        31.7416997,
+        73.1393082
+      ],
+      "sourceNames": {
+        "name": "چک 13 ج ب"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12832698548",
+      "name": "چک 12 ج ب",
+      "point": [
+        31.7549074,
+        73.1388325
+      ],
+      "sourceNames": {
+        "name": "چک 12 ج ب"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12834505276",
+      "name": "Hudda ھُدہ",
+      "point": [
+        30.2094093,
+        66.9972077
+      ],
+      "sourceNames": {
+        "name": "Hudda ھُدہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:12841127634",
+      "name": "مستوئی محلہ",
+      "point": [
+        28.175157,
+        68.0400412
+      ],
+      "sourceNames": {
+        "name": "مستوئی محلہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12878607758",
+      "name": "کھچی جاگیر",
+      "point": [
+        32.2075746,
+        72.3450336
+      ],
+      "sourceNames": {
+        "name": "کھچی جاگیر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12878668722",
+      "name": "شیخ جلیل",
+      "point": [
+        31.8547235,
+        72.2870519
+      ],
+      "sourceNames": {
+        "name": "شیخ جلیل"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12926848320",
+      "name": "جھگڑے قریشاں",
+      "point": [
+        32.122568,
+        72.4098337
+      ],
+      "sourceNames": {
+        "name": "جھگڑے قریشاں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12926899414",
+      "name": "لکسیاں کالونی",
+      "point": [
+        31.9746829,
+        73.0886187
+      ],
+      "sourceNames": {
+        "name": "لکسیاں کالونی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12968973582",
+      "name": "اعوان آبا",
+      "point": [
+        32.6522644,
+        72.4457026
+      ],
+      "sourceNames": {
+        "name": "اعوان آبا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:12972940821",
+      "name": "کیڑی افغاناں",
+      "point": [
+        32.9999387,
+        73.7541141
+      ],
+      "sourceNames": {
+        "name": "کیڑی افغاناں"
+      }
+    },
+    {
+      "pack": "PK-JK",
+      "identity": "node:12985321769",
+      "name": "پنج پیر",
+      "point": [
+        32.959753,
+        74.2600049
+      ],
+      "sourceNames": {
+        "name": "پنج پیر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13046824923",
+      "name": "دارالنصر شرقی",
+      "point": [
+        31.7499184,
+        72.9367314
+      ],
+      "sourceNames": {
+        "name": "دارالنصر شرقی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13046824924",
+      "name": "دارالنصر وسطی",
+      "point": [
+        31.7509621,
+        72.931803
+      ],
+      "sourceNames": {
+        "name": "دارالنصر وسطی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13046824925",
+      "name": "دارالنصر غربی",
+      "point": [
+        31.749762,
+        72.9277025
+      ],
+      "sourceNames": {
+        "name": "دارالنصر غربی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:13078430343",
+      "name": "Chakki Shahwani چکی شاھوانی",
+      "point": [
+        30.1501486,
+        66.9836302
+      ],
+      "sourceNames": {
+        "name": "Chakki Shahwani چکی شاھوانی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:13078471836",
+      "name": "Faizabad Saryab فیض آباد سریاب",
+      "point": [
+        30.1264355,
+        66.9775959
+      ],
+      "sourceNames": {
+        "name": "Faizabad Saryab فیض آباد سریاب"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:13100556315",
+      "name": "Bibi Naani بی بی نانی",
+      "point": [
+        29.6984255,
+        67.3869804
+      ],
+      "sourceNames": {
+        "name": "Bibi Naani بی بی نانی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13102756054",
+      "name": "چکوڑہ",
+      "point": [
+        32.7750188,
+        74.024605
+      ],
+      "sourceNames": {
+        "name": "چکوڑہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13135132068",
+      "name": "ڈیرہ گنڈے کا(گلیانہ)چھموں",
+      "point": [
+        32.5632169,
+        73.3919352
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ گنڈے کا(گلیانہ)چھموں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13154273293",
+      "name": "رڑی ڈھنڈیلہ سیداں",
+      "point": [
+        34.3860027,
+        72.8605481
+      ],
+      "sourceNames": {
+        "name": "رڑی ڈھنڈیلہ سیداں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13154298450",
+      "name": "تیربٹ شنڈگراں",
+      "point": [
+        34.361665,
+        72.8396721
+      ],
+      "sourceNames": {
+        "name": "تیربٹ شنڈگراں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13157641750",
+      "name": "موہار خورد",
+      "point": [
+        34.1483991,
+        73.2943384
+      ],
+      "sourceNames": {
+        "name": "موہار خورد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13157641752",
+      "name": "کراٹی",
+      "point": [
+        34.1396489,
+        73.3034449
+      ],
+      "sourceNames": {
+        "name": "کراٹی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13159430043",
+      "name": "فضل آباد",
+      "point": [
+        34.5571346,
+        73.0273342
+      ],
+      "sourceNames": {
+        "name": "فضل آباد"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:13199466541",
+      "name": "طورغن بالا",
+      "point": [
+        34.8234533,
+        76.1076749
+      ],
+      "sourceNames": {
+        "name": "طورغن بالا"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13250551100",
+      "name": "برکلان",
+      "point": [
+        34.8014993,
+        71.3544041
+      ],
+      "sourceNames": {
+        "name": "برکلان"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13250589901",
+      "name": "غریب آباد",
+      "point": [
+        34.8060331,
+        71.3691759
+      ],
+      "sourceNames": {
+        "name": "غریب آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13342060611",
+      "name": "ڈیرہ حافظ گجر دا",
+      "point": [
+        31.9552426,
+        73.8695523
+      ],
+      "sourceNames": {
+        "name": "ڈیرہ حافظ گجر دا"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13343659979",
+      "name": "کالج کورونه نهر ساېیڈ",
+      "point": [
+        34.3113999,
+        71.6475646
+      ],
+      "sourceNames": {
+        "name": "کالج کورونه نهر ساېیڈ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13343659980",
+      "name": "کالج کورونه روڈ سايیڈ",
+      "point": [
+        34.3116287,
+        71.651244
+      ],
+      "sourceNames": {
+        "name": "کالج کورونه روڈ سايیڈ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13346810334",
+      "name": "پومبوشاہ کلے",
+      "point": [
+        34.3944081,
+        71.7618061
+      ],
+      "sourceNames": {
+        "name": "پومبوشاہ کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13346810337",
+      "name": "حاجی سنگین کورونه",
+      "point": [
+        34.4034356,
+        71.7647407
+      ],
+      "sourceNames": {
+        "name": "حاجی سنگین کورونه"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13346810356",
+      "name": "نعمت اباد",
+      "point": [
+        34.3836107,
+        71.76276
+      ],
+      "sourceNames": {
+        "name": "نعمت اباد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13346811344",
+      "name": "عنہ عمر کلے",
+      "point": [
+        34.3672134,
+        71.762162
+      ],
+      "sourceNames": {
+        "name": "عنہ عمر کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13346811345",
+      "name": "کوہ مرے",
+      "point": [
+        34.3624214,
+        71.7620663
+      ],
+      "sourceNames": {
+        "name": "کوہ مرے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13348625083",
+      "name": "مہمندانوں کلے",
+      "point": [
+        34.3193626,
+        71.7665519
+      ],
+      "sourceNames": {
+        "name": "مہمندانوں کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13348625085",
+      "name": "غازبیکو کلے",
+      "point": [
+        34.3334283,
+        71.7810627
+      ],
+      "sourceNames": {
+        "name": "غازبیکو کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13348625089",
+      "name": "طماش خان کورونہ",
+      "point": [
+        34.317546,
+        71.7983093
+      ],
+      "sourceNames": {
+        "name": "طماش خان کورونہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13365969134",
+      "name": "دارالعلوم جنوبی بشیر",
+      "point": [
+        31.7448546,
+        72.9230541
+      ],
+      "sourceNames": {
+        "name": "دارالعلوم جنوبی بشیر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13365969147",
+      "name": "دارالعلوم شرقی",
+      "point": [
+        31.7458358,
+        72.9274293
+      ],
+      "sourceNames": {
+        "name": "دارالعلوم شرقی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13365969148",
+      "name": "دارالعلوم شرقی نور",
+      "point": [
+        31.7467869,
+        72.9270902
+      ],
+      "sourceNames": {
+        "name": "دارالعلوم شرقی نور"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13365969150",
+      "name": "دارالیمن وسطی حمد",
+      "point": [
+        31.7550732,
+        72.9310695
+      ],
+      "sourceNames": {
+        "name": "دارالیمن وسطی حمد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13365969151",
+      "name": "دارالیمن غربی",
+      "point": [
+        31.7565783,
+        72.9275986
+      ],
+      "sourceNames": {
+        "name": "دارالیمن غربی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13365969152",
+      "name": "دارالیمن شرقی",
+      "point": [
+        31.7549889,
+        72.9363467
+      ],
+      "sourceNames": {
+        "name": "دارالیمن شرقی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13365969153",
+      "name": "باب الابواب",
+      "point": [
+        31.7546684,
+        72.9218367
+      ],
+      "sourceNames": {
+        "name": "باب الابواب"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13382501001",
+      "name": "ٹبی گنڈا",
+      "point": [
+        32.5438916,
+        73.908866
+      ],
+      "sourceNames": {
+        "name": "ٹبی گنڈا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13382841812",
+      "name": "ڈيرہ چوپالیاں دا",
+      "point": [
+        32.5446375,
+        73.773875
+      ],
+      "sourceNames": {
+        "name": "ڈيرہ چوپالیاں دا"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13424628489",
+      "name": "سوئی کلے",
+      "point": [
+        33.7689694,
+        71.0881309
+      ],
+      "sourceNames": {
+        "name": "سوئی کلے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13424640024",
+      "name": "ٹانڈہ اتمان خیل",
+      "point": [
+        33.7822879,
+        71.0088743
+      ],
+      "sourceNames": {
+        "name": "ٹانڈہ اتمان خیل"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13463608196",
+      "name": "عمر آباد",
+      "point": [
+        34.9303585,
+        71.9219965
+      ],
+      "sourceNames": {
+        "name": "عمر آباد"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13502645132",
+      "name": "اینگرو قلع",
+      "point": [
+        34.7224292,
+        71.3748355
+      ],
+      "sourceNames": {
+        "name": "اینگرو قلع"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13508254191",
+      "name": "کسکی",
+      "point": [
+        33.8946482,
+        71.2763831
+      ],
+      "sourceNames": {
+        "name": "کسکی"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:13522939318",
+      "name": "گونگمیار",
+      "point": [
+        35.2394876,
+        76.1836161
+      ],
+      "sourceNames": {
+        "name": "گونگمیار"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13588788028",
+      "name": "النور سٹی",
+      "point": [
+        31.542803,
+        74.5302094
+      ],
+      "sourceNames": {
+        "name": "النور سٹی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13604509420",
+      "name": "محله منزي",
+      "point": [
+        34.8768539,
+        71.7702012
+      ],
+      "sourceNames": {
+        "name": "محله منزي"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13608832588",
+      "name": "گلاخیل",
+      "point": [
+        32.6225028,
+        69.8331527
+      ],
+      "sourceNames": {
+        "name": "گلاخیل"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "node:13619723863",
+      "name": "کلي اسماعيل نيدا  کہول",
+      "point": [
+        30.7831595,
+        66.4778912
+      ],
+      "sourceNames": {
+        "name": "کلي اسماعيل نيدا  کہول",
+        "loc_name": "کلي اسماعيل نيدا  کہول"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13625955815",
+      "name": "ناصر آباد جنوبی",
+      "point": [
+        31.7525112,
+        72.9043154
+      ],
+      "sourceNames": {
+        "name": "ناصر آباد جنوبی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13626784379",
+      "name": "دارالصدر شرقی",
+      "point": [
+        31.7585404,
+        72.9179684
+      ],
+      "sourceNames": {
+        "name": "دارالصدر شرقی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13653654547",
+      "name": "دم حان زیڑغوژہ",
+      "point": [
+        32.2540438,
+        69.4664808
+      ],
+      "sourceNames": {
+        "name": "دم حان زیڑغوژہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13653654552",
+      "name": "شیر علی غونڈئ",
+      "point": [
+        32.2717417,
+        69.4128162
+      ],
+      "sourceNames": {
+        "name": "شیر علی غونڈئ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13653654553",
+      "name": "تور خیل",
+      "point": [
+        32.2782363,
+        69.4343688
+      ],
+      "sourceNames": {
+        "name": "تور خیل"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "node:13653686924",
+      "name": "کرب کوٹ",
+      "point": [
+        32.2514755,
+        69.6515114
+      ],
+      "sourceNames": {
+        "name": "کرب کوٹ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13699640991",
+      "name": "کوٹ کرم خان",
+      "point": [
+        28.5866281,
+        70.1467234
+      ],
+      "sourceNames": {
+        "name": "کوٹ کرم خان"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13838773989",
+      "name": "چک 184 جے بی ویسٹ",
+      "point": [
+        31.466682,
+        72.8411673
+      ],
+      "sourceNames": {
+        "name": "چک 184 جے بی ویسٹ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13898056586",
+      "name": "ڈیراقلندراں",
+      "point": [
+        33.4557265,
+        73.3222095
+      ],
+      "sourceNames": {
+        "name": "ڈیراقلندراں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:13931198938",
+      "name": "تارگڑھ",
+      "point": [
+        31.6102905,
+        74.282692
+      ],
+      "sourceNames": {
+        "name": "تارگڑھ"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "node:14322239625",
+      "name": "اپو کھر",
+      "point": [
+        34.9291892,
+        76.6123153
+      ],
+      "sourceNames": {
+        "name": "اپو کھر"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:14410861634",
+      "name": "کلیکہ شریف",
+      "point": [
+        32.347545,
+        72.7568933
+      ],
+      "sourceNames": {
+        "name": "کلیکہ شریف"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:14505100116",
+      "name": "پھگّاں والی",
+      "point": [
+        31.6311301,
+        74.5147985
+      ],
+      "sourceNames": {
+        "name": "پھگّاں والی"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "node:14505100126",
+      "name": "محلہ لوہاراں",
+      "point": [
+        31.6395206,
+        74.5020505
+      ],
+      "sourceNames": {
+        "name": "محلہ لوہاراں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:253000126",
+      "name": "سر توۓ",
+      "point": [
+        33.74186191459117,
+        71.98217825359984
+      ],
+      "sourceNames": {
+        "name": "سر توۓ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:253007576",
+      "name": "SHADIPUR / شادی پور",
+      "point": [
+        33.659187111004115,
+        71.97321285539577
+      ],
+      "sourceNames": {
+        "name": "SHADIPUR / شادی پور"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:253017964",
+      "name": "سـیـوی",
+      "point": [
+        33.80953433234944,
+        72.156348853897
+      ],
+      "sourceNames": {
+        "name": "سـیـوی"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:253023782",
+      "name": "نظام پور",
+      "point": [
+        33.798107398606255,
+        72.01459768609371
+      ],
+      "sourceNames": {
+        "name": "نظام پور"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:309918423",
+      "name": "گاوں",
+      "point": [
+        28.493457699733263,
+        65.46593574945095
+      ],
+      "sourceNames": {
+        "name": "گاوں"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:309918452",
+      "name": "گاوں",
+      "point": [
+        28.4813666,
+        65.44968499563106
+      ],
+      "sourceNames": {
+        "name": "گاوں"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:363451505",
+      "name": "Darmalak Kalay / درملک",
+      "point": [
+        33.411924375334216,
+        71.2547468128103
+      ],
+      "sourceNames": {
+        "name": "Darmalak Kalay / درملک"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:364765759",
+      "name": "گاآؤں",
+      "point": [
+        27.88357932848806,
+        66.47277096473309
+      ],
+      "sourceNames": {
+        "name": "گاآؤں"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:364766087",
+      "name": "گاآؤں",
+      "point": [
+        27.87609800263742,
+        66.48384885587124
+      ],
+      "sourceNames": {
+        "name": "گاآؤں"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:375641250",
+      "name": "Qazi Imam Shah قاضی امام شاہ",
+      "point": [
+        32.722123640390635,
+        73.95878557427412
+      ],
+      "sourceNames": {
+        "name": "Qazi Imam Shah قاضی امام شاہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:439376920",
+      "name": "ghazi abad multan (غازی آباد ملتان)",
+      "point": [
+        30.218253563967984,
+        71.4810173760939
+      ],
+      "sourceNames": {
+        "name": "ghazi abad multan (غازی آباد ملتان)"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:516901006",
+      "name": "Saroba سروبہ",
+      "point": [
+        32.5734937838123,
+        72.86464791637151
+      ],
+      "sourceNames": {
+        "name": "Saroba سروبہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:696083123",
+      "name": "Bagh - باغ",
+      "point": [
+        34.29500394893182,
+        72.47350912208702
+      ],
+      "sourceNames": {
+        "name": "Bagh - باغ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:993996885",
+      "name": "سیدان",
+      "point": [
+        34.31828095691055,
+        71.5919456860916
+      ],
+      "sourceNames": {
+        "name": "سیدان"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:993996886",
+      "name": "مانگان",
+      "point": [
+        34.31875799551074,
+        71.59476069813121
+      ],
+      "sourceNames": {
+        "name": "مانگان"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:993996887",
+      "name": "میاگانو قلعہ",
+      "point": [
+        34.31767827326409,
+        71.59319528273109
+      ],
+      "sourceNames": {
+        "name": "میاگانو قلعہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:993996890",
+      "name": "سرو کورونه",
+      "point": [
+        34.33160607901672,
+        71.59869573412993
+      ],
+      "sourceNames": {
+        "name": "سرو کورونه"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:993996891",
+      "name": "عمر خیل",
+      "point": [
+        34.3330067913373,
+        71.602416423209
+      ],
+      "sourceNames": {
+        "name": "عمر خیل"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:996853689",
+      "name": "ترکے",
+      "point": [
+        34.336771772194396,
+        71.574756706066
+      ],
+      "sourceNames": {
+        "name": "ترکے"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:996853690",
+      "name": "ورانه قلعه",
+      "point": [
+        34.33230680210847,
+        71.57445648972039
+      ],
+      "sourceNames": {
+        "name": "ورانه قلعه"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:996855155",
+      "name": "خٹو کمر",
+      "point": [
+        34.338659499761825,
+        71.58326839591997
+      ],
+      "sourceNames": {
+        "name": "خٹو کمر"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:996855156",
+      "name": "لنڈی خوڑ کورونہ",
+      "point": [
+        34.33048839617315,
+        71.57983352143275
+      ],
+      "sourceNames": {
+        "name": "لنڈی خوڑ کورونہ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:996855157",
+      "name": "گنڈیان",
+      "point": [
+        34.33460338322107,
+        71.58130332703377
+      ],
+      "sourceNames": {
+        "name": "گنڈیان"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:996855158",
+      "name": "سپین خٹ",
+      "point": [
+        34.33766368644976,
+        71.56854927652115
+      ],
+      "sourceNames": {
+        "name": "سپین خٹ"
+      }
+    },
+    {
+      "pack": "PK-KP",
+      "identity": "way:996855159",
+      "name": "علی کنڈے",
+      "point": [
+        34.33590052681754,
+        71.57743911158748
+      ],
+      "sourceNames": {
+        "name": "علی کنڈے"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1018220878",
+      "name": "کٹرہ رحمان شاہ",
+      "point": [
+        31.582479854187884,
+        74.32051698986722
+      ],
+      "sourceNames": {
+        "name:en": "کٹرہ رحمان شاہ",
+        "name": "کٹرہ رحمان شاہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1021754924",
+      "name": "MEHAR TOWN  مہر ٹاؤن",
+      "point": [
+        32.46710028117424,
+        74.56019661152408
+      ],
+      "sourceNames": {
+        "name": "MEHAR TOWN  مہر ٹاؤن"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1021761852",
+      "name": "MOHALLA HAJI KHUDA BUKHSH  محلہ حاجی خدا بخش",
+      "point": [
+        32.47374512617197,
+        74.55665246973577
+      ],
+      "sourceNames": {
+        "name": "MOHALLA HAJI KHUDA BUKHSH  محلہ حاجی خدا بخش"
+      }
+    },
+    {
+      "pack": "PK-GB",
+      "identity": "way:1119952058",
+      "name": "Kafir Khun (کافر کھن)",
+      "point": [
+        36.881726458660104,
+        75.16551567056963
+      ],
+      "sourceNames": {
+        "name": "Kafir Khun (کافر کھن)"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1131935228",
+      "name": "گوٹھ محمد علی جتک عمرانی شاخ",
+      "point": [
+        28.358517470819898,
+        67.94172414693682
+      ],
+      "sourceNames": {
+        "name": "گوٹھ محمد علی جتک عمرانی شاخ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1131949972",
+      "name": "گوٹھ محمد علی نیچاری",
+      "point": [
+        28.40934441843548,
+        67.88382560870113
+      ],
+      "sourceNames": {
+        "name": "گوٹھ محمد علی نیچاری"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1293048413",
+      "name": "بستی جمیل آباد",
+      "point": [
+        29.5454086470643,
+        72.82562295166578
+      ],
+      "sourceNames": {
+        "name": "بستی جمیل آباد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1293054944",
+      "name": "المدینہ ٹاؤن",
+      "point": [
+        29.61695128260498,
+        72.83898623202649
+      ],
+      "sourceNames": {
+        "name": "المدینہ ٹاؤن"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1348559662",
+      "name": "Bhand بھنڈ",
+      "point": [
+        28.458415209426054,
+        68.46174037099185
+      ],
+      "sourceNames": {
+        "name": "Bhand بھنڈ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1351532451",
+      "name": "فیض کوٹ",
+      "point": [
+        30.426584287197027,
+        73.81556288662564
+      ],
+      "sourceNames": {
+        "name": "فیض کوٹ",
+        "alt_name": "Faiz Kot  Dharanga",
+        "short_name": "Faiz wala"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1359249313",
+      "name": "Habib Kot حبیب کوٹ",
+      "point": [
+        28.188663222118606,
+        68.05591453364012
+      ],
+      "sourceNames": {
+        "name": "Habib Kot حبیب کوٹ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1364582629",
+      "name": "Rehmat Colony رحمت کالونی",
+      "point": [
+        30.176448925491908,
+        67.00926809816967
+      ],
+      "sourceNames": {
+        "name": "Rehmat Colony رحمت کالونی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1365854104",
+      "name": "Shahbaz Town شھباز ٹاؤن",
+      "point": [
+        30.2099507645107,
+        67.00154188654359
+      ],
+      "sourceNames": {
+        "name": "Shahbaz Town شھباز ٹاؤن"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1366617343",
+      "name": "Ghous Abad غوث آباد",
+      "point": [
+        30.155747877143003,
+        66.99676708364083
+      ],
+      "sourceNames": {
+        "name": "Ghous Abad غوث آباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1366691915",
+      "name": "عیسیٰ نگری",
+      "point": [
+        30.18760557618802,
+        66.97829063253259
+      ],
+      "sourceNames": {
+        "name": "عیسیٰ نگری"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1368762827",
+      "name": "Kechi Beig کیچی بیگ",
+      "point": [
+        30.134477712393807,
+        66.97729919702778
+      ],
+      "sourceNames": {
+        "name": "Kechi Beig کیچی بیگ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1368838154",
+      "name": "Hussainabad حُسین آباد",
+      "point": [
+        28.169956556229014,
+        68.04263801474052
+      ],
+      "sourceNames": {
+        "name": "Hussainabad حُسین آباد"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1369370213",
+      "name": "Shaldra شالدرہ",
+      "point": [
+        30.17861684608972,
+        67.01975260505601
+      ],
+      "sourceNames": {
+        "name": "Shaldra شالدرہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1371905955",
+      "name": "Dirgi ڈرگی",
+      "point": [
+        28.48245440850139,
+        68.4965282277213
+      ],
+      "sourceNames": {
+        "name": "Dirgi ڈرگی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1373552813",
+      "name": "حاجی نور محمد کالونی وانڈھ",
+      "point": [
+        28.184488612137564,
+        68.05454586584281
+      ],
+      "sourceNames": {
+        "name": "حاجی نور محمد کالونی وانڈھ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1373554105",
+      "name": "Kasi Killa کاسی قلعہ",
+      "point": [
+        30.187370500459632,
+        67.02088944139848
+      ],
+      "sourceNames": {
+        "name": "Kasi Killa کاسی قلعہ"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1373588385",
+      "name": "گوٹھ پہلوان خان جلبانی",
+      "point": [
+        28.415135691839257,
+        67.92092164086829
+      ],
+      "sourceNames": {
+        "name": "گوٹھ پہلوان خان جلبانی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1376537834",
+      "name": "Panjpaai jadeed پنجپائی جدید",
+      "point": [
+        28.105462505893833,
+        67.80653526832258
+      ],
+      "sourceNames": {
+        "name": "Panjpaai jadeed پنجپائی جدید",
+        "loc_name": "Panjpaai Jadeed"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1377346268",
+      "name": "Khangarh Jamali خانگڑھ جمالی",
+      "point": [
+        28.365481771557956,
+        68.33630886968895
+      ],
+      "sourceNames": {
+        "name": "Khangarh Jamali خانگڑھ جمالی"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1378429233",
+      "name": "ہیرونک",
+      "point": [
+        26.012970965977097,
+        63.591604974385575
+      ],
+      "sourceNames": {
+        "name": "ہیرونک"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1378429234",
+      "name": "ہیرونک",
+      "point": [
+        26.012938857761984,
+        63.585262202514606
+      ],
+      "sourceNames": {
+        "name": "ہیرونک"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1380268027",
+      "name": "گوٹھ سُہراب جتک",
+      "point": [
+        28.17733204789057,
+        68.00785189377582
+      ],
+      "sourceNames": {
+        "name": "گوٹھ سُہراب جتک"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1383212279",
+      "name": "نوشکی جدید، ضلع اوستا محمد",
+      "point": [
+        28.05047200498039,
+        67.73606149563265
+      ],
+      "sourceNames": {
+        "name": "نوشکی جدید، ضلع اوستا محمد"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1388182894",
+      "name": "Basti Raan  بستی راں",
+      "point": [
+        31.14350127444249,
+        70.86824688802291
+      ],
+      "sourceNames": {
+        "name": "Basti Raan  بستی راں",
+        "official_name": "بستی راں"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1422707588",
+      "name": "Killi Ismail کلی اسماعیل",
+      "point": [
+        30.21502721183793,
+        66.9989364245568
+      ],
+      "sourceNames": {
+        "name": "Killi Ismail کلی اسماعیل"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1433997322",
+      "name": "Qaidi Shaakh قیدی شاخ",
+      "point": [
+        28.350897680951345,
+        68.30653343922297
+      ],
+      "sourceNames": {
+        "name": "Qaidi Shaakh قیدی شاخ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1462944026",
+      "name": "MOHALLA GHOUS PURA  محلہ غوث پورہ",
+      "point": [
+        32.47169056451599,
+        74.5568488307673
+      ],
+      "sourceNames": {
+        "name": "MOHALLA GHOUS PURA  محلہ غوث پورہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1462944915",
+      "name": "MOHALLA KARIM PURA  محلہ کریم پورہ",
+      "point": [
+        32.47419898686147,
+        74.55938458782168
+      ],
+      "sourceNames": {
+        "name": "MOHALLA KARIM PURA  محلہ کریم پورہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1462946515",
+      "name": "MOHALLA LALA CHIRAG DA KHOO  محلہ لالہ چراغ دا کھو",
+      "point": [
+        32.47879260644943,
+        74.55280073023174
+      ],
+      "sourceNames": {
+        "name": "MOHALLA LALA CHIRAG DA KHOO  محلہ لالہ چراغ دا کھو"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1462947611",
+      "name": "MOHALLA TILLAN WALA  محلہ  تیللاں والا",
+      "point": [
+        32.47843073599469,
+        74.55551680140049
+      ],
+      "sourceNames": {
+        "name": "MOHALLA TILLAN WALA  محلہ  تیللاں والا"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1462948348",
+      "name": "MOHALLA KULLI GAMMI DA KHOO  محلہ کلّی گامی دا کھوہ",
+      "point": [
+        32.47619534045776,
+        74.55742242887644
+      ],
+      "sourceNames": {
+        "name": "MOHALLA KULLI GAMMI DA KHOO  محلہ کلّی گامی دا کھوہ"
+      }
+    },
+    {
+      "pack": "PK-PB",
+      "identity": "way:1463447051",
+      "name": "MOHALLA JATALA محلہ جتالا",
+      "point": [
+        32.47535203015202,
+        74.55460821899938
+      ],
+      "sourceNames": {
+        "name": "MOHALLA JATALA محلہ جتالا"
+      }
+    },
+    {
+      "pack": "PK-BA",
+      "identity": "way:1485618234",
+      "name": "کلي اسماعيل نيدا  کہول",
+      "point": [
+        30.776173640665444,
+        66.4910662368579
+      ],
+      "sourceNames": {
+        "name": "کلي اسماعيل نيدا  کہول"
+      }
+    }
+  ]
+}

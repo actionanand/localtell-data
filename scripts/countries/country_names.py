@@ -180,6 +180,11 @@ def write_report(output, pack, config, features, excluded=()):
     report = {"packId": pack["id"], "sourceSha256": config["sourceSha256"],
               "namingPolicy": policy_hash(config), "total": len(features),
               "counts": dict(sorted(counts.items())), "unresolved": unresolved, "bilingual": bilingual, "excludedNonNames": list(excluded)}
+    if config.get("reviewedIslandLocalities"):
+        report["reviewedIslandLocalities"] = [
+            {"osmType": f["osm_type"], "osmId": f["osm_id"], "sourceType": f["source_place_type"],
+             "name": f["name"], "source": f["name_source"], "coordinates": f["point"]}
+            for f in features if f.get("source_place_type")]
     path = output.parent / f"naming-review-{pack['id']}.json"
     path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Naming {pack['id']}: {dict(counts)}; report={path}", flush=True)

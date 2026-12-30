@@ -1,0 +1,54 @@
+{
+  "sourceSha256": "0222e6adabbc5d5e5c50989816b6173fb4a5e987051f9081eb2fa77749f28cb5",
+  "note": "Preliminary point membership in usable candidate extents, not publication scope.",
+  "records": [
+    {
+      "pack": "BT-11",
+      "identity": "node:6160456182",
+      "name": "ལུང་གཉིས་Kyichu",
+      "point": [
+        27.4393548,
+        89.3798219
+      ],
+      "sourceNames": {
+        "name": "ལུང་གཉིས་Kyichu"
+      }
+    },
+    {
+      "pack": "BT-44",
+      "identity": "node:6610015648",
+      "name": "扎西朗木宗",
+      "point": [
+        27.8548871,
+        90.9552147
+      ],
+      "sourceNames": {
+        "name": "扎西朗木宗"
+      }
+    },
+    {
+      "pack": "BT-44",
+      "identity": "node:13197008032",
+      "name": "松卡尔",
+      "point": [
+        27.8423245,
+        91.1222702
+      ],
+      "sourceNames": {
+        "name": "松卡尔"
+      }
+    },
+    {
+      "pack": "BT-32",
+      "identity": "way:969628578",
+      "name": "ཁྲིལ་སི་སྦིས།",
+      "point": [
+        27.364332124595375,
+        90.5729457278929
+      ],
+      "sourceNames": {
+        "name": "ཁྲིལ་སི་སྦིས།"
+      }
+    }
+  ]
+}

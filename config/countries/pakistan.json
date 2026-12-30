@@ -1,0 +1,56 @@
+{
+  "countryCode": "PK",
+  "countryName": "Pakistan",
+  "packType": "province",
+  "status": "draft",
+  "strictGeometry": true,
+  "requiredPackIds": [],
+  "packs": [],
+  "workspace": "~/localtell-osm-work/countries/pakistan",
+  "source": {
+    "url": "https://download.geofabrik.de/asia/pakistan-latest.osm.pbf",
+    "checksumUrl": "https://download.geofabrik.de/asia/pakistan-latest.osm.pbf.md5",
+    "fileName": "pakistan-latest.osm.pbf",
+    "checksumFileName": "pakistan-latest.osm.pbf.md5"
+  },
+  "sourceSha256": "e2f81be71ad5300838dbebbf85e1ea86804eb91be18b31f0610b30980e03195c",
+  "hierarchy": {
+    "packBoundaryAdminLevel": "4",
+    "districtAdminLevel": "6",
+    "subDistrictAdminLevel": null
+  },
+  "discoveryAdminLevels": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "naming": {
+    "requireLatin": true,
+    "administrative": [
+      "name:en",
+      "int_name",
+      "name",
+      "official_name:en",
+      "name:latin",
+      "alt_name:en"
+    ],
+    "settlement": [
+      "name:en",
+      "int_name",
+      "name",
+      "official_name:en",
+      "name:latin",
+      "alt_name:en"
+    ]
+  },
+  "release": {
+    "repository": "actionanand/localtell-data",
+    "tag": "country-pk-v1",
+    "manifestName": "manifest-PK.json"
+  }
+}

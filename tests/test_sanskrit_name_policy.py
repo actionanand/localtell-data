@@ -1,130 +1,157 @@
+from contextlib import closing
+import csv
+import gzip
 from pathlib import Path
+import sqlite3
 import sys
 import tempfile
-import sqlite3
 import unittest
-from unittest.mock import patch
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import audit_india_sanskrit as audit
 import sanskrit_name_policy as policy
-import stage_sanskrit_names_revision as revision
-from stage_tamil_pilot import SCHEMA, gzip_file, meta_for, sha256, write_json, read_json
-from west_india_transliteration import render, validate
+from sanskrit_transliteration import decide, render_regional
+from stage_tamil_pilot import SCHEMA, gzip_file, meta_for, read_json, sha256, write_json
+from west_india_transliteration import render as render_west
 
 
 class SanskritPolicyTest(unittest.TestCase):
-    def test_explicit_halant_and_sanskrit_names(self):
-        for raw,old,expected in [
-            ("Gujarat","गुजरात","गुजरात्"),
-            ("Surat","सूरत","सूरत्"),("Rajkot","राजकोट","राजकोट्"),
-            ("Ahmedabad","अहमदाबाद","अहमदाबाद्"),("Pune","पुणे","पुणे"),
-            ("Maharashtra","महाराष्ट्रम्","महाराष्ट्रम्"),
-            ("Nagpur","नागपुर","नागपुरम्"),("Gandhinagar","गांधीनगर","गान्धीनगरम्"),
-            ("Tamil Nadu","तमिळ् नाडु","तमिळ् नाडु"),
-            ("Karnataka","कर्णाटकम्","कर्णाटकम्"),
-            ("Anand","आणंद","आणन्द्"),
-            ("Gandhi Nagar","गन्धि नगर","गान्धीनगरम्"),
-        ]:
-            self.assertEqual(policy.apply(raw,old,"GJ"),expected)
-            self.assertEqual(render(raw,"GJ","sa")[0],expected)
+    def test_internal_and_terminal_halants_with_two_spellings(self):
+        decision = decide("લખપત (Lakhpat)", "GJ")
+        self.assertEqual(decision.name, "लख्पत्")
+        self.assertEqual(decision.classification, policy.GENERATED)
+        result = decide("अमरकानन (Amarkanan)", "MP")
+        self.assertTrue(result.name.endswith("न्"))
+        # The canonical native label leaves these schwas implicit.
+        undecided = decide("चित्रोड", "MP", previous="चित्रोड")
+        self.assertEqual((undecided.name, undecided.classification), ("चित्रोड", policy.MANUAL))
 
-    def test_role_vocabulary_and_numbers(self):
-        for raw,old,expected in [
-            ("Jalgaon Taluka","जलगांव तालुका","जलगाव् उपजनपदः"),
-            ("Karaikal Taluk","कारैक्काल् तालुक","कारैक्काल् उपजनपदः"),
-            ("Central","मध्य","मध्यभागः"),("A Block","ए ब्लॉक्","ए खण्डः"),
-            ("1st Block","1स्त् ब्लॉक्","1तम खण्डः"),
-            ("Roadside","रोड्सैड्","रोड्सैड्"),
-            ("Nagar","नगर","नगरम्"),("Mandal","मण्डलम्","मण्डलम्"),
-            ("15882","संख्या 15882","संख्या 15882"),
-            ("Shanti Colony","शान्ति कॉलोनी","शान्ति आवासक्षेत्रम्"),
-        ]:
-            self.assertEqual(policy.apply(raw,old,"TN"),expected)
-            self.assertEqual(validate(expected,"sa"),expected)
+    def test_preserve_native_vowels_and_explicit_final_consonants(self):
+        for code, native, expected in (
+            ("KA", "ಕರ್ನಾಟಕ", "कर्नाटक"),
+            ("KA", "ಮೈಸೂರು", "मैसूरु"),
+            ("AP", "చెన్న", "चेन्न"),
+            ("KL", "തൊട്ടിനാട്ട് (Thottinatt)", "तोट्टिनाट्ट्"),
+            ("KL", "കൊല്ലം", "कोल्लम्"),
+            ("TN", "நகர் (Nagar)", "नगर्"),
+            ("KA", "ಬೆಂಗಳೂರು (Bengaluru)", "बेङ्गळूरु"),
+        ):
+            with self.subTest(native=native):
+                self.assertEqual(decide(native, code).name, expected)
 
-    def test_native_terminal_and_sanskrit_phonemes(self):
-        self.assertEqual(policy.apply("ચિત્રોડ","चित्रोड","GJ",native_terminal=True),"चित्रोड्")
-        self.assertEqual(policy.apply("చెన్న","चेन्न","AP",native_terminal=True),"चेन्न")
-        self.assertEqual(policy.apply("Tamil name","विऴुप्पुरम्","TN"),"विळुप्पुरम्")
-        self.assertEqual(policy.apply("Fazal","फ़ज़ल्","MH"),"फजल्")
+    def test_attestation_is_exact_and_not_inherited_by_boundaries(self):
+        city = {"place_type": "city", "district": "Ujjain"}
+        self.assertEqual(render_regional("Ujjain", "MP", row=city)[:2],
+                         ("उज्जयिनी", "verified_name"))
+        district = {"place_type": "administrative_boundary", "admin_level": "5", "district": "Ujjain"}
+        self.assertEqual(render_regional("Ujjain", "MP", row=district)[:2],
+                         ("उज्जैन्", "reviewed_transliteration"))
+        self.assertEqual(decide("Kerala", "KL", field="state").classification, policy.ATTESTED)
+        self.assertNotEqual(decide("Ujjain", "UK", row=city).classification, policy.ATTESTED)
 
-    def test_tamil_unchanged(self):
-        self.assertEqual(render("Gujarat","GJ","ta")[0],"குஜராத்")
-        self.assertEqual(render("Nagpur","MH","ta")[0],"நாக்பூர்")
-        self.assertEqual(render("Sundar Taluka","GJ","ta")[0].split()[-1],"வட்டம்")
+    def test_unverified_sanskrit_roots_are_phonetic(self):
+        for label in ("Ganeshpur", "Ramnagar", "Guru Nagar"):
+            decision = decide(label, "MP")
+            self.assertTrue(decision.name.endswith("र्"))
+            self.assertNotEqual(decision.classification, policy.ATTESTED)
+        self.assertEqual(decide("Kottayam", "KL").name[-2:], "म्")
+        example = decide("অমরকানন (Amarkanan)", "WB")
+        self.assertEqual(example.name, "अमर्कानन्")
+        self.assertEqual(example.classification, policy.REVIEWED)
 
-    def test_revision_preserves_verified_and_exact_field_identity(self):
-        rows={1:{"name":"Karaikal","sub_district":"Karaikal Taluk",
-                 "district":"Karaikal","state":"Puducherry"}}
-        before=[(1,"district","कारैक्काल्","reviewed_transliteration"),
-                (1,"name","कारैक्काल्","verified_name"),
-                (1,"state","पुदुच्चेरी","reviewed_transliteration"),
-                (1,"sub_district","कारैक्काल् तालुक","generated_transliteration")]
-        corrected,changes=revision.revision("PY",rows,before)
-        self.assertEqual(corrected[1],before[1])
-        self.assertEqual(len(changes),1)
-        self.assertEqual(corrected[-1][2],"कारैक्काल् उपजनपदः")
-        with self.assertRaises(ValueError):
-            revision.revision("PY",rows,before[:-1])
-        with self.assertRaises(ValueError):
-            revision.revision("PY",rows,before+[before[0]])
+    def test_single_display_keeps_real_qualifier(self):
+        self.assertEqual(decide("Bengaluru (Bengaluru)", "KA").name, decide("Bengaluru", "KA").name)
+        self.assertEqual(decide("ಬೆಂಗಳೂರು (Bengaluru)", "KA").name, "बेङ्गळूरु")
+        self.assertTrue(decide("Nallur (001)", "TN").name.endswith("(001)"))
+        state = decide("Chhattisgarh", "CG", field="state", previous="छत्तीसगढप्रदेशः (छत्तीस्गढ्)")
+        self.assertEqual(state.name, "छत्तीसगढ़ः")
+        qualified = "ફુલાય (Fulay (Bhuj))"
+        prior = "फुलाय (फुलाय् (भुज्))"
+        self.assertEqual(decide(qualified, "GJ", previous=prior).name, prior)
+        new = decide(qualified, "GJ")
+        self.assertEqual(new.name, "फुलाय (भुज्)")
+        self.assertEqual(new.classification, policy.MANUAL)
 
-    def test_staged_revision_keeps_tamil_and_bumps_only_changed_names(self):
+    def test_admin_role_depends_on_context(self):
+        result = decide("Karaikal Taluk", "PY", field="sub_district", previous="कारैक्काल् तालुक")
+        self.assertEqual(result.name, "कारैक्काल् उपजनपदः")
+        self.assertEqual(result.classification, policy.MANUAL)
+        self.assertEqual(decide("Mandal", "GJ").name, "मन्दल्")
+        self.assertEqual(decide("Nagar", "GJ").name, "नगर्")
+        self.assertEqual(decide("11/2", "KL").name, "संख्या 11/2")
+
+    def test_tamil_outputs(self):
+        self.assertEqual(render_west("Gujarat", "GJ", "ta")[0], "குஜராத்")
+        self.assertEqual(render_west("Nagpur", "MH", "ta")[0], "நாக்பூர்")
+        self.assertEqual(render_west("Sundar Taluka", "GJ", "ta")[0].split()[-1], "வட்டம்")
+
+    def test_stage_discovers_offers_verifies_and_only_versions_changed_pack(self):
         with tempfile.TemporaryDirectory() as folder:
-            root=Path(folder)
-            base_dir=root/"base";base_dir.mkdir()
-            old_dir=root/"old";old_dir.mkdir()
-            bases=[];offers=[];packs={}
-            for code in revision.PACKS:
-                db=root/(code+".db")
-                with sqlite3.connect(db) as conn:
-                    conn.executescript("""
+            root = Path(folder)
+            inputs = root / "inputs"
+            inputs.mkdir()
+            bases, offers = [], []
+            for code, state, old in (
+                ("CG", "Chhattisgarh", "छत्तीसगढप्रदेशः (छत्तीस्गढ्)"),
+                ("KA", "Unmapped state", "अन्मप्पेद् स्ताते"),
+            ):
+                db = root / f"{code}.db"
+                with closing(sqlite3.connect(db)) as con, con:
+                    con.executescript("""
                         CREATE TABLE pack_meta(key TEXT PRIMARY KEY,value TEXT NOT NULL);
-                        CREATE TABLE place(id INTEGER PRIMARY KEY,name TEXT,
-                            sub_district TEXT,district TEXT,state TEXT,state_code TEXT);
+                        CREATE TABLE place(id INTEGER PRIMARY KEY,name TEXT, sub_district TEXT,
+                            district TEXT,state TEXT,state_code TEXT,place_type TEXT,admin_level TEXT,
+                            latitude REAL,longitude REAL);
                     """)
-                    conn.executemany("INSERT INTO pack_meta VALUES (?,?)",
-                        (("schema_version","3"),("pack_id",code),("pack_version","1")))
-                    conn.execute("INSERT INTO place VALUES (1,?,?,?,?,?)",
-                                 ("Test","Test Taluk","Test","Test","IN-"+code))
-                archive=base_dir/(code+".db.gz");gzip_file(db,archive)
-                base={"id":code,"version":1,"sha256":sha256(archive),
-                      "compressedBytes":archive.stat().st_size,"uncompressedBytes":db.stat().st_size}
-                bases.append(base);packs[code]=(1,1,4)
-                for lang in ("ta","sa"):
-                    e={"packId":code,"language":lang,"version":1,"basePackVersion":1,
-                       "basePackSha256":base["sha256"],"downloadUrl":
-                       f"https://github.com/actionanand/localtell-data/releases/download/localized-names-in-v1/{code}-{lang}-base-v1-names-v1.db.gz"}
-                    q=root/(code+"-"+lang+".db")
-                    name="டெஸ்ட்" if lang=="ta" else "टेस्ट्"
-                    sub=("டெஸ்ட் வட்டம்" if lang=="ta" else
-                         "टेस्ट् उपजनपदः" if code=="LD" else "टेस्ट् तालुक")
-                    with sqlite3.connect(q) as conn:
-                        conn.executescript(SCHEMA)
-                        conn.executemany("INSERT INTO pack_meta VALUES (?,?)",meta_for(e).items())
-                        conn.executemany("INSERT INTO localized_place_name VALUES (?,?,?,?)",
-                            [(1,f,sub if f=="sub_district" else name,"generated_transliteration")
-                             for f in ("name","sub_district","district","state")])
-                    arc=old_dir/revision.filename(e);gzip_file(q,arc)
-                    e.update(sha256=sha256(arc),compressedBytes=arc.stat().st_size,uncompressedBytes=q.stat().st_size)
-                    offers.append(e)
-            write_json(base_dir/"manifest.json",{"schemaVersion":3,"packs":bases})
-            prior={"schemaVersion":1,"countryCode":"IN","packs":offers}
-            write_json(base_dir/"IN.json",prior)
-            with patch.multiple(revision,PACKS=packs,BASE_SHA=sha256(base_dir/"manifest.json"),
-                                PRIOR_SHA=sha256(base_dir/"IN.json")):
-                out=root/"candidate"
-                revision.stage(base_dir,old_dir,out)
-                report=revision.verify(base_dir,old_dir,out)
-                self.assertEqual(report["changedFields"],6)
-                new=read_json(out/"IN.json")["packs"]
-                self.assertEqual([e for e in new if e["language"]=="ta"],
-                                 [e for e in offers if e["language"]=="ta"])
-                self.assertEqual(next(e["version"] for e in new if e["packId"]=="LD" and e["language"]=="sa"),1)
-                self.assertEqual(len(list(out.glob("*.db.gz"))),6)
-                damaged=old_dir/revision.filename(next(e for e in offers if e["language"]=="sa"))
-                damaged.write_bytes(damaged.read_bytes()+b"damage")
-                with self.assertRaises(ValueError):revision.verify(base_dir,old_dir,out)
+                    con.executemany("INSERT INTO pack_meta VALUES (?,?)", (
+                        ("schema_version", "3"), ("pack_id", code), ("pack_version", "1")))
+                    con.execute("INSERT INTO place VALUES (1,?,?,?,?,?,?,?,?,?)",
+                                ("Test", None, "", state, "IN-" + code, "town", None, 1.0, 1.0))
+                base = inputs / (db.name + ".gz")
+                gzip_file(db, base)
+                bases.append({"id": code, "version": 1, "sha256": sha256(base),
+                              "compressedBytes": base.stat().st_size, "uncompressedBytes": db.stat().st_size})
+                for lang in ("ta", "sa"):
+                    entry = {"packId": code, "language": lang, "version": 1, "basePackVersion": 1,
+                             "basePackSha256": sha256(base)}
+                    filename = f"{code}-{lang}-base-v1-names-v1.db.gz"
+                    entry["downloadUrl"] = ("https://github.com/actionanand/localtell-data/releases/download/"
+                                            "localized-names-in-v1/" + filename)
+                    sidecar = root / f"{code}-{lang}.db"
+                    with closing(sqlite3.connect(sidecar)) as out, out:
+                        out.executescript(SCHEMA)
+                        out.executemany("INSERT INTO pack_meta VALUES (?,?)", meta_for(entry).items())
+                        out.executemany("INSERT INTO localized_place_name VALUES (?,?,?,?)", (
+                            (1, "name", "टेस्ट्" if lang == "sa" else "டெஸ்ட்", "generated_transliteration"),
+                            (1, "state", old if lang == "sa" else "தமிழ்", "generated_transliteration")))
+                    archive = inputs / filename
+                    gzip_file(sidecar, archive)
+                    entry.update(sha256=sha256(archive), compressedBytes=archive.stat().st_size,
+                                 uncompressedBytes=sidecar.stat().st_size)
+                    offers.append(entry)
+            write_json(inputs / "manifest.json", {"packs": bases})
+            write_json(inputs / "IN.json", {"schemaVersion": 1, "countryCode": "IN", "packs": offers})
+            candidate = root / "candidate"
+            audit.run(inputs, candidate, "localized-names-in-v7")
+            report = audit.run(inputs, candidate, "localized-names-in-v7", verify=True)
+            self.assertEqual(report["fieldsReviewed"], 4)
+            self.assertEqual(report["changedFields"], 1)
+            self.assertEqual(report["unchangedTamilEntries"], 2)
+            new = read_json(candidate / "IN.json")["packs"]
+            self.assertEqual([e for e in new if e["language"] == "ta"],
+                             [e for e in offers if e["language"] == "ta"])
+            self.assertEqual({e["packId"]: e["version"] for e in new if e["language"] == "sa"},
+                             {"CG": 2, "KA": 1})
+            with gzip.open(candidate / "CG-sa-audit.tsv.gz", "rt", encoding="utf-8") as stream:
+                reviewed = list(csv.DictReader(stream, delimiter="\t"))
+            self.assertEqual(reviewed[1]["previous_sanskrit"], "छत्तीसगढप्रदेशः (छत्तीस्गढ्)")
+            self.assertEqual(reviewed[1]["proposed_sanskrit"], "छत्तीसगढ़ः")
+            self.assertIn("duplicate_alias", reviewed[1]["corrections"])
+            with (candidate / "CG-sa-base-v1-names-v2.db.gz").open("ab") as stream:
+                stream.write(b"corrupt")
+            with self.assertRaisesRegex(ValueError, "size/digest"):
+                audit.run(inputs, candidate, "localized-names-in-v7", verify=True)
 
 
-if __name__=="__main__":unittest.main()
+if __name__ == "__main__":
+    unittest.main()

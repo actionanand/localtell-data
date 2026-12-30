@@ -1,5 +1,6 @@
 """Regression tests for the western India/Andaman sidecar staging contract."""
 from pathlib import Path
+from contextlib import closing
 import sqlite3
 import sys
 import tempfile
@@ -13,33 +14,27 @@ from west_india_transliteration import render, validate
 
 class WestLanguagesTest(unittest.TestCase):
     def test_reviewed_names(self):
-        examples = [
-            ("MH", "Mumbai", "மும்பை", "मुम्बई"),
-            ("MH", "Pune", "புனே", "पुणे"),
-            ("MH", "Pimpalgaon", "பிம்பல்காவ்", "पिम्पलगाव्"),
-            ("GJ", "Ahmedabad", "அகமதாபாத்", "अहमदाबाद्"),
-            ("GA", "Goa", "கோவா", "गोवा"),
-            ("DH", "Daman", "டாமன்", "दमन्"),
-            ("AN", "Sri Vijaya Puram", "ஸ்ரீ விஜயபுரம்", "श्रीविजयपुरम्"),
-        ]
-        for code, original, ta, sa in examples:
-            for lang, expected in (("ta", ta), ("sa", sa)):
-                self.assertEqual(render(original, code, lang),
-                                 (expected, "reviewed_transliteration", "reviewed_display_spelling"))
+        for code, original, expected in (
+            ("MH", "Mumbai", "மும்பை"), ("MH", "Pune", "புனே"),
+            ("MH", "Pimpalgaon", "பிம்பல்காவ்"), ("GJ", "Ahmedabad", "அகமதாபாத்"),
+            ("GA", "Goa", "கோவா"), ("DH", "Daman", "டாமன்"),
+            ("AN", "Sri Vijaya Puram", "ஸ்ரீ விஜயபுரம்"),
+        ):
+            self.assertEqual(render(original, code, "ta"),
+                             (expected, "reviewed_transliteration", "reviewed_display_spelling"))
+        self.assertEqual(render("Goa", "GA", "sa", field="state")[0], "गोवा")
+        self.assertEqual(render("Sri Vijaya Puram", "AN", "sa")[0], "श्री विजय पुरम्")
+        self.assertEqual(render("Gandhinagar", "GJ", "sa", field="district")[0], "गान्धीनगर्")
 
     def test_native_source_and_nested_aliases(self):
-        for lang in stage.LANGUAGES:
-            out, kind, reason = render("અંબાર (અમારા ) (Ambara (Amara))", "GJ", lang)
-            self.assertEqual((kind, reason), ("generated_transliteration", "source_native_script"))
-            self.assertEqual(out, render("અંબાર (અમારા )", "GJ", lang)[0])
-            self.assertEqual(validate(out, lang), out)
-            qualified = render("ફુલાય (Fulay (Bhuj))", "GJ", lang)[0]
-            self.assertIn(render("Bhuj", "GJ", lang)[0], qualified)
-            out, kind, reason = render("शेवगाव (Shevgaon)", "MH", lang)
-            self.assertEqual(reason, "source_native_script")
-            self.assertEqual(out, render("शेवगाव", "MH", lang)[0])
-            self.assertEqual(validate(out, lang), out)
-        self.assertEqual(render("ચિત્રોડ", "GJ", "sa")[0], "चित्रोड्")
+        out, kind, reason = render("અંબાર (અમારા ) (Ambara (Amara))", "GJ", "ta")
+        self.assertEqual((kind, reason), ("generated_transliteration", "source_native_script"))
+        self.assertEqual(out, render("અંબાર (અમારા )", "GJ", "ta")[0])
+        self.assertEqual(validate(out, "ta"), out)
+        qualified = render("ફુલાય (Fulay (Bhuj))", "GJ", "ta")[0]
+        self.assertIn(render("Bhuj", "GJ", "ta")[0], qualified)
+        self.assertEqual(render("લખપત (Lakhpat)", "GJ", "sa")[0], "लख्पत्")
+        self.assertTrue(render("ચિત્રોડ", "GJ", "sa")[2].startswith("Requires manual review."))
 
     def test_numeric_short_and_mixed_labels(self):
         self.assertEqual(render("15882", "GJ", "ta")[0], "எண் 15882")
@@ -74,7 +69,7 @@ class WestLanguagesTest(unittest.TestCase):
             entry = stage.offer({"id": "MH", "version": 6, "sha256": "a"*64}, lang)
             with tempfile.TemporaryDirectory() as tmp:
                 db = Path(tmp) / "names.db"
-                with sqlite3.connect(db) as con:
+                with closing(sqlite3.connect(db)) as con, con:
                     con.executescript(SCHEMA)
                     con.executemany("INSERT INTO pack_meta VALUES (?,?)", meta_for(entry).items())
                     con.executemany("INSERT INTO localized_place_name VALUES (?,?,?,?)", expected)

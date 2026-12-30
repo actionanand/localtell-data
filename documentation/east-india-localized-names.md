@@ -13,30 +13,23 @@ versions remain unchanged.
 | WB | 6 | 5,264 | 20,935 |
 | Total | | 28,159 | 112,507 |
 
-All 115 district labels have reviewed display spellings. The 25 distinct
-mixed/native-script labels in the source (Devanagari, Bengali, Odia and Urdu)
-have individually reviewed display forms based on the source script and
-its supplied Roman alias. The canonical source remains untouched.
-
-State display decisions:
+The existing Tamil spellings and reviewed Tamil source matches carry forward.
+Sanskrit staging uses the [current India naming policy](india-sanskrit-naming-policy.md)
+with the base feature type and administrative field supplied for each decision.
 
 | State | Tamil | Sanskrit |
-|---|---|---|
-| Bihar | பீகார் | बिहारप्रदेशः (बिहार्) |
+| --- | --- | --- |
+| Bihar | பீகார் | बिहारः |
 | Jharkhand | ஜார்க்கண்ட் | झारखण्डः |
-| Odisha | ஒடிசா | ओडिशाराज्यम् |
-| West Bengal | மேற்கு வங்காளம் | पश्चिमवङ्गः |
+| Odisha | ஒடிசா | ओडिशा |
+| West Bengal | மேற்கு வங்காளம் | पश्चिमी-बंगालः |
 
-These are editorial Sanskrit-informed display choices, not claims of official
-or independently attested Sanskrit state names. Do not substitute historic
-regions for modern geographic identities. Use Sanskrit lexical forms where
-appropriate, for example वैशाली, भुवनेश्वरः, जगत्सिंहपुरम् and जनपदः. Other
-local names use script transliteration, with explicit virama for consonants
-without an inherent vowel. The shared central and western phonetic rules
-and Sanskrit orthographic policy remain unchanged. Generated names are not
-certified translations; local pronunciation may require future review.
-Missing or unsupported source script data fails staging rather than being
-silently omitted.
+The state names come from the 2025 Sanskrit political map. Sanskrit is displayed
+once per field. For example, the Bangla and Roman source pair for Amarkanan
+renders as अमर्कानन्. For generated results, the review retains the original
+label and records whether pronunciation or the purpose of a qualifier needs
+further evidence. [Survey of India political map](https://surveyofindia.gov.in/UserFiles/files/Polmap-sanskrit-21-03-2025%281%29.pdf#page=1).
+[Bankura district](https://bankura.gov.in/public-utility/amarkanan-rh/).
 
 ## Reproduce
 

@@ -6,14 +6,14 @@ import sqlite3
 import tempfile
 from collections import Counter
 from contextlib import closing
-from functools import lru_cache
 from pathlib import Path
 
 from stage_tamil_pilot import (
     FIELDS, SCHEMA, gzip_file, meta_for, open_base, read_json, require,
     rows_and_rings, sha256, validate_sidecar, verify_archive, write_json,
 )
-from sanskrit_transliteration import render, valid_name
+from sanskrit_transliteration import decide, valid_name
+import sanskrit_name_policy as policy
 from validate_runtime_catalog import validate_localized_names_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,7 +77,6 @@ def complete(code, rows, rings, evidence):
     """Return one valid name for each nonblank field and a review reason per field."""
     verified = exact_source_names(code, rows, rings, evidence)
     localized, reasons = [], {}
-    cached = lru_cache(maxsize=None)(lambda value: render(value, code))
     required = set()
     for i, row in rows.items():
         require(isinstance(row["name"], str) and bool(row["name"].strip()),
@@ -87,13 +86,14 @@ def complete(code, rows, rings, evidence):
             if raw is None or not raw.strip():
                 continue
             required.add((i, f))
+            decision = decide(raw, code, field=f, row=row)
+            name = decision.name
+            reason = decision.classification + ". " + decision.reason
+            if decision.source not in ("", "Canonical base field"):
+                reason += " " + decision.source
+            kind = policy.SOURCE_KIND[decision.classification]
             if f == "name" and i in verified:
-                name, reason = verified[i]
-                kind = "verified_name"
-            else:
-                name, reason = cached(raw)
-                kind = ("reviewed_transliteration" if reason == "reviewed_regional_spelling"
-                        else "generated_transliteration")
+                reason += " Compared legacy evidence: " + verified[i][1]
             require(valid_name(name) == name, f"{code}/{i}/{f}: invalid Sanskrit name")
             localized.append((i, f, name, kind))
             reasons[(i, f)] = reason
@@ -152,7 +152,10 @@ def inventory(code, rows, localized, entry, review_sha):
 
 
 def report(base_dir, tamil_path, candidate, packs, snapshot):
-    return {"baseManifestSha256": sha256(base_dir / "manifest.json"),
+    return {"sanskritEvidenceSha256": sha256(policy.EVIDENCE),
+            "sanskritPolicySha256": sha256(Path(policy.__file__)),
+            "sanskritTransliterationSha256": sha256(Path(__file__).with_name("sanskrit_transliteration.py")),
+            "baseManifestSha256": sha256(base_dir / "manifest.json"),
             "priorTamilCatalogSha256": sha256(tamil_path),
             "sourceEvidenceSha256": EVIDENCE_SHA,
             "candidateCatalogSha256": sha256(candidate / "IN.json"),

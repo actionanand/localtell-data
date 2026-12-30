@@ -8,7 +8,6 @@ import argparse
 import csv
 from collections import Counter
 from contextlib import closing
-from functools import lru_cache
 from pathlib import Path
 import sqlite3
 import tempfile
@@ -20,6 +19,7 @@ from stage_tamil_pilot import (
 from stage_west_india_languages import BASE_SHA, PRIOR_SHA, required_rows, filename
 from validate_runtime_catalog import validate_localized_names_manifest
 from west_india_transliteration import validate
+from sanskrit_transliteration import decide
 import sanskrit_name_policy as policy
 
 PACKS = {
@@ -47,7 +47,7 @@ def inputs(base_dir):
 
 def rows_for(conn, code):
     rows = {}
-    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code FROM place ORDER BY id"):
+    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code,place_type,admin_level FROM place ORDER BY id"):
         require(r["state_code"] == "IN-" + code and isinstance(r["name"], str) and r["name"].strip(),
                 "Unexpected base identity or missing primary name")
         rows[r["id"]] = dict(r)
@@ -59,18 +59,18 @@ def revision(code, rows, before):
     actual = {(i,f) for i,f,_,_ in before}
     require(len(actual) == len(before) and actual == required_rows(rows),
             "Prior Sanskrit archive does not exactly cover all required fields")
-    cached = lru_cache(maxsize=None)(lambda raw,n: policy.apply(raw,n,code))
     corrected, changes = [], []
     for i,f,old,kind in before:
         require(kind in {"verified_name","reviewed_transliteration","generated_transliteration"},
                 "Unsupported prior provenance")
-        # An independently matched source name:sa must not be overwritten
-        # automatically; retain it even if its spelling convention differs.
-        new = old if kind=="verified_name" else cached(rows[i][f],old)
+        decision = decide(rows[i][f], code, field=f, row=rows[i], previous=old)
+        new = decision.name
+        new_kind = (kind if decision.classification == policy.MANUAL and new == old
+                    and kind != "verified_name" else policy.SOURCE_KIND[decision.classification])
         require(validate(new,"sa") == new, f"{code}/{i}/{f}: invalid Sanskrit script")
-        corrected.append((i,f,new,kind))
-        if new != old:
-            changes.append((i,f,rows[i][f],old,new,kind))
+        corrected.append((i,f,new,new_kind))
+        if (new, new_kind) != (old, kind):
+            changes.append((i,f,rows[i][f],old,new,new_kind))
     require(len(corrected) == len(before), "Revision coverage changed")
     return corrected, changes
 
@@ -107,7 +107,7 @@ def summary(code, rows, before, changes, old, entry, review):
     return {"packId":code,"baseVersion":old["basePackVersion"],"places":len(rows),
             "fields":len(before),"changedFields":len(changes),
             "changedPlaces":len({r[0] for r in changes}),"fieldChanges":dict(Counter(r[1] for r in changes)),
-            "retainedVerifiedNames":sum(r[3]=="verified_name" for r in before),
+            "priorVerifiedNames":sum(r[3]=="verified_name" for r in before),
             "previousNamesVersion":old["version"],"candidateNamesVersion":entry["version"],
             "previousNamesSha256":old["sha256"],"candidateNamesSha256":entry["sha256"],
             "changesSha256":sha256(review)}

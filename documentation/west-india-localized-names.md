@@ -1,5 +1,7 @@
 # West India and Andaman localized names (review-only)
 
+This records the original release. The [current India Sanskrit naming policy and live audit workflow](india-sanskrit-naming-policy.md) governs later Sanskrit candidates. Reproduce the original release from its original revision.
+
 This stage adds Tamil and Sanskrit-script names for five geographic packs. All
 canonical place records, coordinates, geometries, versions and original
 English labels remain untouched. The 14 existing South Indian language offers

@@ -1,5 +1,7 @@
 # Southern India Sanskrit names
 
+This records the original release. The [current India Sanskrit naming policy and live audit workflow](india-sanskrit-naming-policy.md) governs later Sanskrit candidates. Reproduce the original release from its original revision.
+
 Sanskrit names use the existing schema-1 localized names contract and schema-3 geographic bases. Target language `sa`, names version 1, immutable release tag `localized-names-in-v2`. No change to geographic version, coordinates, place IDs, base or Tamil archives, app, or country catalog pointer is required. The combined India names manifest has 14 offers (7 existing Tamil, 7 new Sanskrit).
 
 ## Coverage and evidence

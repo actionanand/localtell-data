@@ -53,7 +53,7 @@ def inputs(base_dir, prior_catalog):
 
 def source_rows(conn, code):
     rows = {}
-    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code FROM place ORDER BY id"):
+    for r in conn.execute("SELECT id,name,sub_district,district,state,state_code,place_type,admin_level FROM place ORDER BY id"):
         require(r["state_code"] == "IN-" + code, "Unexpected state identity")
         require(isinstance(r["name"], str) and bool(r["name"].strip()), "Missing primary name")
         rows[r["id"]] = dict(r)
@@ -74,7 +74,8 @@ def coverage(rows, localized, lang):
     require({i for i, f, _, _ in localized if f == "name"} == set(rows),
             "A primary locality label is missing")
     require(all(validate(n, lang) == n and kind in
-                {"reviewed_transliteration", "generated_transliteration"} for _, _, n, kind in localized),
+                ({"reviewed_transliteration", "generated_transliteration", "verified_name"} if lang == "sa"
+                 else {"reviewed_transliteration", "generated_transliteration"}) for _, _, n, kind in localized),
             "Invalid name script or unsupported provenance")
 
 
@@ -82,7 +83,10 @@ def complete(code, rows, lang):
     cached = lru_cache(maxsize=None)(lambda value: render(value, code, lang))
     localized, reasons = [], {}
     for i, f in sorted(required_rows(rows)):
-        name, kind, reason = cached(rows[i][f])
+        if lang == "sa":
+            name, kind, reason = render(rows[i][f], code, lang, field=f, row=rows[i])
+        else:
+            name, kind, reason = cached(rows[i][f])
         localized.append((i, f, name, kind))
         reasons[(i, f)] = reason
     coverage(rows, localized, lang)
@@ -125,6 +129,8 @@ def report(candidate, inventories, prior_catalog):
             "transliterationRulesSha256": sha256(Path(__file__).with_name("east_india_transliteration.py")),
             "centralPhoneticRulesSha256": sha256(Path(__file__).with_name("central_india_transliteration.py")),
             "sanskritPolicySha256": sha256(Path(policy.__file__)),
+            "sanskritEvidenceSha256": sha256(policy.EVIDENCE),
+            "sanskritTransliterationSha256": sha256(Path(__file__).with_name("sanskrit_transliteration.py")),
             "sharedPhoneticRulesSha256": sha256(Path(__file__).with_name("west_india_transliteration.py")),
             "releaseTag": RELEASE_TAG, "packs": inventories,
             "totalPlacesPerLanguage": sum(v[1] for v in PACKS.values()),

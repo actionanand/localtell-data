@@ -9,7 +9,7 @@ import re
 import unicodedata as ud
 
 import west_india_transliteration as phonetics
-import sanskrit_name_policy as sanskrit
+from sanskrit_transliteration import render_regional, roman_word as sanskrit_roman_word
 
 REVIEWED_TEXT = """
 Madhya Pradesh|மத்தியப் பிரதேசம்|मध्यप्रदेशः
@@ -358,19 +358,14 @@ def reviewed(raw):
 
 
 def roman_word(raw, lang):
+    if lang == "sa":
+        return sanskrit_roman_word(raw, "MP")
     idx = 0 if lang == "ta" else 1
     k = key(raw)
     if (name := reviewed(k)) is not None:
         return name[idx]
     if k in TERMS:
         return TERMS[k][idx]
-    if lang == "sa":
-        # Apply a Sanskrit-informed lexical form where available.
-        if (value := sanskrit.word_override(k)) is not None:
-            return value
-        for suffix, ending in COMPOUNDS.items():
-            if k.endswith(suffix) and k[:-len(suffix)] in ROOTS:
-                return ROOTS[k[:-len(suffix)]] + ending
     if raw.isascii() and raw.isalpha() and (len(raw) == 1 or raw.isupper() and len(raw) <= 5
             and (not set(raw) & set("AEIOU") or raw in {"FRH","RLY","ITI","NH","NTPC","PV","RF","GP"})):
         return ".".join(phonetics.INITIALS[idx][ord(c)-65] for c in raw.upper())
@@ -378,10 +373,10 @@ def roman_word(raw, lang):
     # only after the region-specific choices above; no old policy is mutated.
     if k in phonetics.REVIEWED:
         result = phonetics.REVIEWED[k][idx]
-        return sanskrit.apply(raw, result, "MP") if lang == "sa" else result
+        return result
     if k in phonetics.TERMS:
         result = phonetics.TERMS[k][idx]
-        return sanskrit.apply(raw, result, "MP") if lang == "sa" else result
+        return result
     if lang == "ta":
         for suffix, ending in (("garh","கர்"),("ganj","கஞ்ச்"),("pur","பூர்")):
             if k.endswith(suffix) and len(k) > len(suffix) + 1:
@@ -437,16 +432,14 @@ def roman_word(raw, lang):
     return "".join(out)
 
 
-def render(raw, code, lang):
+def render(raw, code, lang, *, field="name", row=None):
+    if lang == "sa":
+        return render_regional(raw, code, field=field, row=row)
     if code not in {"MP","CG","UP","UK"} or lang not in {"ta","sa"}:
         raise ValueError("Unsupported Central India pack/language")
     idx = 0 if lang == "ta" else 1
     if (name := reviewed(raw)) is not None:
         value = name[idx]
-        # Reviewed decisions deliberately preserve explicit virama and do not
-        # pass through the Hindi-oriented legacy spelling map.
-        if lang == "sa":
-            value = sanskrit.orthography(value)
         if validate(value, lang) != value:
             raise ValueError(f"Invalid reviewed label: {raw!r} -> {value!r}")
         return value, "reviewed_transliteration", "reviewed_display_spelling"
@@ -478,11 +471,6 @@ def render(raw, code, lang):
                 raise ValueError(f"Unsupported character {ch!r}: {raw!r}")
     flush()
     result = ud.normalize("NFC", " ".join("".join(chunks).split()).strip(" ./-"))
-    if lang == "sa":
-        # Single reviewed / generated tokens already reflect Sanskrit grammar
-        # and explicit virama; do not reapply a generic policy that can undo
-        # regional compound choices or introduce vowels.
-        result = sanskrit.orthography(result)
     if validate(result, lang) != result:
         raise ValueError(f"Invalid {lang} label: {raw!r} -> {result!r}")
     return result, "generated_transliteration", "romanized_source"

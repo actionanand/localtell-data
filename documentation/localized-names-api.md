@@ -106,6 +106,12 @@ value was added before any localized assets were published; the table shape and
 schema version remain unchanged. The Android reader must accept all three
 values before these assets are advertised.
 
+For India Sanskrit sidecars, the authoring audit distinguishes exact-entity
+Sanskrit attestations from reviewed and generated phonetic renderings. The
+field-level report also records manual review decisions. The runtime still reads
+one localized label and the three schema-1 provenance values.
+[India Sanskrit naming policy](india-sanskrit-naming-policy.md).
+
 Missing rows remain valid for other catalogs and older clients use existing
 base names. The full Tamil Nadu/Puducherry pilot requires a Tamil-script row
 for every nonblank base display field, so it never falls back to a populated

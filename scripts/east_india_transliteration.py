@@ -3,7 +3,7 @@ import re
 import unicodedata as ud
 
 import central_india_transliteration as shared
-import sanskrit_name_policy as sanskrit
+from sanskrit_transliteration import render_regional
 
 # Reviewed display decisions for current district and state identities.
 # Historic region names are not substituted for modern boundaries.
@@ -192,13 +192,13 @@ def reviewed(raw):
     return None
 
 
-def render(raw, code, lang):
+def render(raw, code, lang, *, field="name", row=None):
+    if lang == "sa":
+        return render_regional(raw, code, field=field, row=row)
     if code not in PACKS or lang not in {"ta", "sa"}:
         raise ValueError("Unsupported Eastern pack/language")
     if (name := reviewed(raw)) is not None:
         result = name[0 if lang == "ta" else 1]
-        if lang == "sa":
-            result = sanskrit.orthography(result)
         if validate(result, lang) != result:
             raise ValueError(f"Invalid reviewed label: {raw!r}")
         return result, "reviewed_transliteration", "reviewed_eastern_display_spelling"

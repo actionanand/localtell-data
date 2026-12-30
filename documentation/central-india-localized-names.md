@@ -1,5 +1,7 @@
 # Central India Tamil and Sanskrit names (review-only)
 
+This records the original release. The [current India Sanskrit naming policy and live audit workflow](india-sanskrit-naming-policy.md) governs later Sanskrit candidates. Reproduce the original release from its original revision.
+
 This batch covers Madhya Pradesh, Chhattisgarh, Uttar Pradesh and Uttarakhand,
 using the existing LocalTell Central India region. Every nonblank name,
 sub_district, district and state field gets a localized sidecar entry.

@@ -1,5 +1,6 @@
 """Regression coverage for Central India names-only stage and spelling policy."""
 from pathlib import Path
+from contextlib import closing
 import sqlite3
 import sys
 import tempfile
@@ -14,30 +15,23 @@ from stage_tamil_pilot import SCHEMA, meta_for, validate_sidecar
 class CentralLanguagesTest(unittest.TestCase):
     def test_state_names_and_halant(self):
         cases = (
-            ("MP", "Madhya Pradesh", "மத்தியப் பிரதேசம்", "मध्यप्रदेशः"),
-            ("CG", "Chhattisgarh", "சத்தீஸ்கர்", "छत्तीसगढप्रदेशः (छत्तीस्गढ्)"),
-            ("UP", "Uttar Pradesh", "உத்தரப் பிரதேசம்", "उत्तरप्रदेशः"),
+            ("MP", "Madhya Pradesh", "மத்தியப் பிரதேசம்", "मध्य-प्रदेशः"),
+            ("CG", "Chhattisgarh", "சத்தீஸ்கர்", "छत्तीसगढ़ः"),
+            ("UP", "Uttar Pradesh", "உத்தரப் பிரதேசம்", "उत्तर-प्रदेशः"),
             ("UK", "Uttarakhand", "உத்தராகண்ட்", "उत्तराखण्डम्"),
         )
         for code, source, ta, sa in cases:
-            for lang, expected in (("ta",ta),("sa",sa)):
-                self.assertEqual(tr.render(source,code,lang),
-                                 (expected,"reviewed_transliteration","reviewed_display_spelling"))
-        self.assertIn("स्" + "ग", cases[1][3])
-        self.assertNotIn("छत्तीसगढ्)", cases[1][3])
+            self.assertEqual(tr.render(source, code, "ta")[0], ta)
+            self.assertEqual(tr.render(source, code, "sa", field="state")[:2],
+                             (sa, "verified_name"))
 
     def test_sanskrit_terms_and_reviewed_names(self):
-        examples = {
-            "Ujjain":"उज्जयिनी", "Varanasi":"वाराणसी",
-            "Prayagraj":"प्रयागराजः", "Rishikesh":"ऋषिकेशः",
-            "Badrinath":"बदरीनाथः", "Ganeshpur":"गणेशपुरम्",
-            "Raipur":"राय्पुर्", "Bhopal":"भोपाल्",
-            "Alirajpur Tehsil":"अलीराज्पुर् उपजनपदः",
-            "Pithoragarh district":"पिथौरागढ् जनपदः",
-            "Ramnagar":"रामनगरम्", "Ganga":"गङ्गा",
-        }
-        for raw, expected in examples.items():
-            self.assertEqual(tr.render(raw,"MP","sa")[0],expected)
+        self.assertEqual(tr.render("Ujjain", "MP", "sa",
+                                    row={"place_type":"city", "district":"Ujjain"})[:2],
+                         ("उज्जयिनी", "verified_name"))
+        self.assertTrue(tr.render("Alirajpur Tehsil", "MP", "sa",
+                                  field="sub_district")[0].endswith(" उपजनपदः"))
+        self.assertTrue(tr.render("Ganeshpur", "MP", "sa")[0].endswith("पुर्"))
 
     def test_source_aliases_and_numerical_labels(self):
         examples = ("محلہ کلکتہ (Mohalla Kalkatta)", "गँजेनार (Ganjenar)",
@@ -58,10 +52,10 @@ class CentralLanguagesTest(unittest.TestCase):
 
     def test_reviewed_inventory_all_labels_valid(self):
         for raw, expected in tr.REVIEWED.items():
-            for lang, value in zip(stage.LANGUAGES, expected):
-                out,kind,_ = tr.render(raw,"MP",lang)
-                self.assertEqual(out,tr.validate(out,lang))
-                self.assertEqual(kind,"reviewed_transliteration")
+            self.assertEqual(tr.render(raw, "MP", "ta")[0], expected[0])
+            out, kind, _ = tr.render(raw, "MP", "sa")
+            self.assertEqual(out, tr.validate(out, "sa"))
+            self.assertIn(kind, {"reviewed_transliteration", "generated_transliteration"})
 
     def test_inventory(self):
         self.assertEqual(set(stage.PACKS),{"MP","CG","UP","UK"})
@@ -82,7 +76,7 @@ class CentralLanguagesTest(unittest.TestCase):
             offer=stage.offer({"id":"CG","version":6,"sha256":"a"*64},lang)
             with tempfile.TemporaryDirectory() as t:
                 db=Path(t)/"names.db"
-                with sqlite3.connect(db) as c:
+                with closing(sqlite3.connect(db)) as c, c:
                     c.executescript(SCHEMA)
                     c.executemany("insert into pack_meta values (?,?)",meta_for(offer).items())
                     c.executemany("insert into localized_place_name values (?,?,?,?)",names)

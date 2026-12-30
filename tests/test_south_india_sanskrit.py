@@ -1,4 +1,5 @@
 import sys
+from contextlib import closing
 import sqlite3
 import tempfile
 from pathlib import Path
@@ -22,14 +23,15 @@ def row(i, name, sub=None):
 
 class SanskritCoverageTests(unittest.TestCase):
     def test_reviewed_examples(self):
-        for c, raw, expected in (
-            ("TN", "Swamyvilai", "स्वामिविळै"), ("TN", "Nainaputhoor", "नैनापुदूर्"),
-            ("TN", "Osaravilai", "ओसरविळै"), ("TN", "Kanyakumari", "कन्याकुमारी"),
-            ("TN", "Chennai", "चेन्नै"), ("KL", "Guruvayur", "गुरुवायूर्"),
-            ("KA", "Bengaluru", "बेङ्गळूरु"), ("TS", "Hyderabad", "हैदराबाद्"),
-            ("AP", "Visakhapatnam", "विशाखापट्टणम्"), ("LD", "Lakshadweep", "लक्षद्वीपः"),
+        for code, raw, field, expected in (
+            ("TN", "Chennai", "name", "चेन्नै"),
+            ("TN", "Tamil Nadu", "state", "तमिल-नाडुः"),
+            ("KL", "Kerala", "state", "केरलम्"),
+            ("KA", "Karnataka", "state", "कर्णाटकम्"),
+            ("AP", "Visakhapatnam", "district", "विशाखपट्नम्"),
+            ("LD", "Lakshadweep", "state", "लक्षद्वीपम्"),
         ):
-            self.assertEqual(tr.render(raw, c)[0], expected)
+            self.assertEqual(tr.decide(raw, code, field=field).name, expected)
 
     def test_native_bilingual_numeric_and_opaque_labels(self):
         for code, raw in (
@@ -40,7 +42,7 @@ class SanskritCoverageTests(unittest.TestCase):
             value, _ = tr.render(raw, code)
             self.assertEqual(tr.valid_name(value), value)
         self.assertEqual(tr.render("11/2", "KL")[0], "संख्या 11/2")
-        self.assertIn("(", tr.render("ಬೆಂಗಳೂರು (Bengaluru)", "KA")[0])
+        self.assertEqual(tr.render("ಬೆಂಗಳೂರು (Bengaluru)", "KA")[0], "बेङ्गळूरु")
         self.assertIsNone(tr.valid_name("தமிழ்"))
         self.assertIsNone(tr.valid_name("चेन्नै Chennai"))
         self.assertIsNone(tr.valid_name("54"))
@@ -66,9 +68,13 @@ class SanskritCoverageTests(unittest.TestCase):
         for item in evidence:
             code, i = item["packId"], item["placeId"]
             rows = {i: item["base"]}
-            names, _ = sa.complete(code, rows, {}, [item])
-            self.assertIn((i, "name", item["sourceSanskrit"], "verified_name"), names)
-            self.assertEqual(sum(x[-1] == "verified_name" for x in names), 1)
+            names, reasons = sa.complete(code, rows, {}, [item])
+            expected = {("KL", 3): ("कोल्लम्", "verified_name"),
+                        ("KL", 850): ("गुरुवायूर्", "reviewed_transliteration"),
+                        ("PY", 1): ("पुदुच्चेरिः", "verified_name"),
+                        ("KA", 12485): ("बेंगलूरु", "verified_name")}
+            self.assertIn((i, "name", *expected[code, i]), names)
+            self.assertIn("Compared legacy evidence", reasons[i, "name"])
             with self.assertRaises(ValueError):
                 sa.complete(code, {i:{**item["base"],"latitude":0}}, {}, [item])
             with self.assertRaises(ValueError):
@@ -80,14 +86,14 @@ class SanskritCoverageTests(unittest.TestCase):
         entry = sa.sidecar_entry({"id":"TN", "version":8, "sha256":"a"*64})
         with tempfile.TemporaryDirectory() as tmp:
             db = Path(tmp) / "names.db"
-            with sqlite3.connect(db) as out:
+            with closing(sqlite3.connect(db)) as out, out:
                 out.executescript(pilot.SCHEMA)
                 out.executemany("INSERT INTO pack_meta VALUES (?,?)", pilot.meta_for(entry).items())
                 out.executemany("INSERT INTO localized_place_name VALUES (?,?,?,?)", names)
             pilot.validate_sidecar(db, entry, names, rows, name_validator=tr.valid_name)
             with self.assertRaises(ValueError):
                 pilot.validate_sidecar(db, {**entry,"basePackSha256":"b"*64}, names, rows, name_validator=tr.valid_name)
-            with sqlite3.connect(db) as out:
+            with closing(sqlite3.connect(db)) as out, out:
                 out.execute("DELETE FROM localized_place_name WHERE field='name'")
             with self.assertRaises(ValueError):
                 pilot.validate_sidecar(db, entry, names, rows, name_validator=tr.valid_name)

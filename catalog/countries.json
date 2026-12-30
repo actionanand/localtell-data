@@ -34,6 +34,14 @@
       "layout": "flat",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mv-v1/manifest-MV.json",
       "enabled": true
+    },
+    {
+      "countryCode": "BD",
+      "countryName": "Bangladesh",
+      "packType": "division",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-bd-v1/manifest-BD.json",
+      "enabled": true
     }
   ]
 }

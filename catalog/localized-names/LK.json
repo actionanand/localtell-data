@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "LK",
+  "packs": [
+    {
+      "packId": "LK-1",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "13aa2116c727aef72bff06db538065bb8286fd61fcfb6e76de8c95a6e3b2442b",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-1-ta-base-v1-names-v1.db.gz",
+      "sha256": "de056b933958af9c00d83bff223c8395af27902175a2976e5c416b2c1082a101",
+      "compressedBytes": 57584,
+      "uncompressedBytes": 299008
+    },
+    {
+      "packId": "LK-1",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "13aa2116c727aef72bff06db538065bb8286fd61fcfb6e76de8c95a6e3b2442b",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-1-sa-base-v1-names-v1.db.gz",
+      "sha256": "19a21d80c24b0d2c710ca118214224abda64dfa14a65d9324d61b8ecf0974169",
+      "compressedBytes": 57397,
+      "uncompressedBytes": 323584
+    },
+    {
+      "packId": "LK-2",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "020d7318275aec8b1ec95cb4fb411c155ce6c73417bc987bf06338eedaf4eec4",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-2-ta-base-v1-names-v1.db.gz",
+      "sha256": "c3959f19f6c7c99ba7856222f92f3f10129db234bd96c781d59faa5067f6ecba",
+      "compressedBytes": 79502,
+      "uncompressedBytes": 421888
+    },
+    {
+      "packId": "LK-2",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "020d7318275aec8b1ec95cb4fb411c155ce6c73417bc987bf06338eedaf4eec4",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-2-sa-base-v1-names-v1.db.gz",
+      "sha256": "6f34e3b5deb19f8f22c37eb8b7f3fd72ea7763bb7f92a4b54d8ba83369af7b18",
+      "compressedBytes": 79612,
+      "uncompressedBytes": 434176
+    },
+    {
+      "packId": "LK-3",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "0e22ba7885c23b1d4587130f3d689e91b96a077e45cbda3a208c956c4e8c6611",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-3-ta-base-v1-names-v1.db.gz",
+      "sha256": "ed200f56b2b5e92c6d2e295929a9fb32b4429ae029db2882b6f54eee772f1f52",
+      "compressedBytes": 37098,
+      "uncompressedBytes": 192512
+    },
+    {
+      "packId": "LK-3",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "0e22ba7885c23b1d4587130f3d689e91b96a077e45cbda3a208c956c4e8c6611",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-3-sa-base-v1-names-v1.db.gz",
+      "sha256": "0d6d62caff562bcf4ce10b950d8b0f46027e2b9fef518a95174cff6fb0df2f5b",
+      "compressedBytes": 36995,
+      "uncompressedBytes": 204800
+    },
+    {
+      "packId": "LK-4",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "76a3bcb25c3b8f5ca4eaa3926167f23feeba46982d26b98bc095e33c5c1f5041",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-4-ta-base-v1-names-v1.db.gz",
+      "sha256": "640b701c5d8b9087909fe35c5d3bd33e4a44cfb46046aa07a191c657d6a37c5f",
+      "compressedBytes": 44362,
+      "uncompressedBytes": 225280
+    },
+    {
+      "packId": "LK-4",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "76a3bcb25c3b8f5ca4eaa3926167f23feeba46982d26b98bc095e33c5c1f5041",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-4-sa-base-v1-names-v1.db.gz",
+      "sha256": "ae1ba655e812b1d5564c3dc69969a0a19e06732d110a0af47e19c7b3dc2eec49",
+      "compressedBytes": 43976,
+      "uncompressedBytes": 249856
+    },
+    {
+      "packId": "LK-5",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "2d198a07bdc6e86dcd87341dcea2d45a0821953ac5958af4eccfa580d09a4398",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-5-ta-base-v1-names-v1.db.gz",
+      "sha256": "ec95a570402db41a263f88aaa1b1181471505d66b54ad5a1d01051c3c56d7aa6",
+      "compressedBytes": 18958,
+      "uncompressedBytes": 102400
+    },
+    {
+      "packId": "LK-5",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "2d198a07bdc6e86dcd87341dcea2d45a0821953ac5958af4eccfa580d09a4398",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-5-sa-base-v1-names-v1.db.gz",
+      "sha256": "3ebb5d63100b07e3f5f3eccf82d330d19c5650c0e55619d5fa3cd94208960393",
+      "compressedBytes": 18924,
+      "uncompressedBytes": 106496
+    },
+    {
+      "packId": "LK-6",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "73c1b01c0a9aaa829fe30623dde47bf900f65f71fb8ab41d83bf2a0422741582",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-6-ta-base-v1-names-v1.db.gz",
+      "sha256": "4acddb049c0b328ca3c826c05c100f55e9f120dedac54c621d80f59481c46319",
+      "compressedBytes": 33919,
+      "uncompressedBytes": 188416
+    },
+    {
+      "packId": "LK-6",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "73c1b01c0a9aaa829fe30623dde47bf900f65f71fb8ab41d83bf2a0422741582",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-6-sa-base-v1-names-v1.db.gz",
+      "sha256": "d20baa61ce05debbd4e8ea419a55b05d2b7728efa6d946cd4b6c0af43a4e3759",
+      "compressedBytes": 34165,
+      "uncompressedBytes": 204800
+    },
+    {
+      "packId": "LK-7",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "8cd0b5ed17dda88d48ec6f1dd68ea16f5224d6cc03984513ea7e2497906ecb3d",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-7-ta-base-v1-names-v1.db.gz",
+      "sha256": "8a12468491a870cb1fa8ebfc98ebfdeb89fe38dfac15cdce45b00d1b8bbb4414",
+      "compressedBytes": 20975,
+      "uncompressedBytes": 114688
+    },
+    {
+      "packId": "LK-7",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "8cd0b5ed17dda88d48ec6f1dd68ea16f5224d6cc03984513ea7e2497906ecb3d",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-7-sa-base-v1-names-v1.db.gz",
+      "sha256": "df442a20e8d345bd072dec55690aa369da295015f071a53fff6ae3d360895bfb",
+      "compressedBytes": 20833,
+      "uncompressedBytes": 118784
+    },
+    {
+      "packId": "LK-8",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "e23d3b4af6e70a77f38a16cdff3c8b219ff16f2a80db4546a6362a57ebca59ac",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-8-ta-base-v1-names-v1.db.gz",
+      "sha256": "0f9b0110b8833d3c2a5163f9de6be451c9e54b816177e4a820be2dde19ccf028",
+      "compressedBytes": 54733,
+      "uncompressedBytes": 274432
+    },
+    {
+      "packId": "LK-8",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "e23d3b4af6e70a77f38a16cdff3c8b219ff16f2a80db4546a6362a57ebca59ac",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-8-sa-base-v1-names-v1.db.gz",
+      "sha256": "4180da6159132c4e92fff312d4ed7ff16c2e793121e9e421768e2977362cb55a",
+      "compressedBytes": 54470,
+      "uncompressedBytes": 290816
+    },
+    {
+      "packId": "LK-9",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "039ae0b64c77d5e60fdfbe7b9066d3c2412e82b81febafa2139fe95de4696846",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-9-ta-base-v1-names-v1.db.gz",
+      "sha256": "4457c1df7d690f6ec03c1b62111241c6772af0324dddc33a2f2bfd4d014d9b89",
+      "compressedBytes": 50672,
+      "uncompressedBytes": 274432
+    },
+    {
+      "packId": "LK-9",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "039ae0b64c77d5e60fdfbe7b9066d3c2412e82b81febafa2139fe95de4696846",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-lk-v1/LK-9-sa-base-v1-names-v1.db.gz",
+      "sha256": "55bae49483ad3510488a961c331f7d71dbf6f2bf514de77d3e812e0ee625a81d",
+      "compressedBytes": 50923,
+      "uncompressedBytes": 290816
+    }
+  ]
+}

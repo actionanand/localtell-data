@@ -16,7 +16,8 @@
       "packType": "province",
       "layout": "flat",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-lk-v1/manifest-LK.json",
-      "enabled": true
+      "enabled": true,
+      "localizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/LK.json"
     },
     {
       "countryCode": "NP",

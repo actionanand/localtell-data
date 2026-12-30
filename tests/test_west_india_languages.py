@@ -16,11 +16,11 @@ class WestLanguagesTest(unittest.TestCase):
         examples = [
             ("MH", "Mumbai", "மும்பை", "मुम्बई"),
             ("MH", "Pune", "புனே", "पुणे"),
-            ("MH", "Pimpalgaon", "பிம்பல்காவ்", "पिंपलगांव"),
-            ("GJ", "Ahmedabad", "அகமதாபாத்", "अहमदाबाद"),
+            ("MH", "Pimpalgaon", "பிம்பல்காவ்", "पिम्पलगाव्"),
+            ("GJ", "Ahmedabad", "அகமதாபாத்", "अहमदाबाद्"),
             ("GA", "Goa", "கோவா", "गोवा"),
-            ("DH", "Daman", "டாமன்", "दमन"),
-            ("AN", "Sri Vijaya Puram", "ஸ்ரீ விஜயபுரம்", "श्री विजयपुरम्"),
+            ("DH", "Daman", "டாமன்", "दमन्"),
+            ("AN", "Sri Vijaya Puram", "ஸ்ரீ விஜயபுரம்", "श्रीविजयपुरम्"),
         ]
         for code, original, ta, sa in examples:
             for lang, expected in (("ta", ta), ("sa", sa)):
@@ -39,7 +39,7 @@ class WestLanguagesTest(unittest.TestCase):
             self.assertEqual(reason, "source_native_script")
             self.assertEqual(out, render("शेवगाव", "MH", lang)[0])
             self.assertEqual(validate(out, lang), out)
-        self.assertEqual(render("ચિત્રોડ", "GJ", "sa")[0], "चित्रोड")
+        self.assertEqual(render("ચિત્રોડ", "GJ", "sa")[0], "चित्रोड्")
 
     def test_numeric_short_and_mixed_labels(self):
         self.assertEqual(render("15882", "GJ", "ta")[0], "எண் 15882")

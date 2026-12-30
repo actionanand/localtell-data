@@ -7,6 +7,8 @@ names, including ambiguous numeric labels, are never edited.
 import re
 import unicodedata as ud
 
+import sanskrit_name_policy as sanskrit
+
 # Exact reviewed display spellings for administrative names and familiar places.
 # These are spelling decisions, not independently certified official names.
 REVIEWED_TEXT = """
@@ -313,6 +315,7 @@ def validate(value, lang):
 def roman_word(raw,code,lang):
     idx=0 if lang=="ta" else 1
     k=key(raw)
+    if lang=="sa" and (override:=sanskrit.word_override(k)) is not None: return override
     if k in REVIEWED: return REVIEWED[k][idx]
     if k in TERMS: return TERMS[k][idx]
     if raw.isascii() and raw.isalpha() and (len(raw)==1 or raw.isupper() and len(raw)<=5 and
@@ -394,7 +397,10 @@ def script(c):
 def render(raw,code,lang):
     value=ud.normalize("NFC",raw.strip())
     idx=0 if lang=="ta" else 1
-    if key(value) in REVIEWED:return REVIEWED[key(value)][idx],"reviewed_transliteration","reviewed_display_spelling"
+    if key(value) in REVIEWED:
+        name=REVIEWED[key(value)][idx]
+        if lang=="sa":name=sanskrit.apply(raw,name,code)
+        return name,"reviewed_transliteration","reviewed_display_spelling"
     if re.fullmatch(r"[0-9]+(?:/[0-9]+)*",value):
         return ("எண் " if lang=="ta" else "संख्या ")+value,"generated_transliteration","numeric_label_preserved"
     # An intact native spelling with a Roman parenthetical is preferred.
@@ -436,5 +442,9 @@ def render(raw,code,lang):
     result=ud.normalize("NFC"," ".join("".join(chunks).split()).strip(" ./-"))
     result=re.sub(r"\s+\)",")",result)
     if not validate(result,lang):raise ValueError(f"Invalid {lang} result {result!r} for {raw!r}")
-    reason="source_native_script" if any(script(c)=="native" for c in value) else "romanized_source"
+    native=any(script(c)=="native" for c in value)
+    if lang=="sa":
+        result=sanskrit.apply(raw,result,code,native_terminal=native)
+        if not validate(result,lang):raise ValueError(f"Invalid Sanskrit policy result {result!r} for {raw!r}")
+    reason="source_native_script" if native else "romanized_source"
     return result,"generated_transliteration",reason

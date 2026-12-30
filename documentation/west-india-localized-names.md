@@ -54,3 +54,32 @@ decisions, and independently checks every required ID/field pair. No live
 catalog changes are made. Publish only after reviewing the results and
 rechecking live base and names manifest identities; upload and verify the ten
 assets before making the new catalog available to clients.
+
+## Sanskrit-first spelling review
+
+The shared `scripts/sanskrit_name_policy.py` applies only to Sanskrit names.
+Examples: Gujarat → गुजरात्; Surat → सूरत्; Maharashtra → महाराष्ट्रम्;
+Gandhinagar → गान्धीनगरम्. It explicitly distinguishes a retained terminal
+consonant (virama) from an actual final vowel or a Sanskrit nominal ending.
+The Sanskrit terms for district and subdistrict are जनपदः and उपजनपदः.
+Other standalone descriptive terms use Sanskrit vocabulary, not Hindi
+loan-word spellings. Regional source phonemes outside the Sanskrit inventory
+are approximated; the unchanged canonical label is always retained.
+
+For the spelling principle, see *Cambridge Introduction to Sanskrit*, chapter 1
+(https://www.cambridge-sanskrit.org/wp-content/uploads/2017/03/CIS-Chapters-1-and-2.pdf)
+and Unicode's Devanagari virama description
+(https://unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/).
+The Maharashtra Sanskrit form is attested in the National Sanskrit
+Institution prospectus, p. 60
+(https://sanskrit.nic.in/Prospectus/Prospectus_2018_2019.pdf).
+These references explain the orthographic convention and specific attested
+forms; they do not certify every generated proper name.
+
+The separate `scripts/stage_sanskrit_names_revision.py` reviews the seven
+published southern Sanskrit packs against their exact v1 names assets and
+base archives. It refuses reconstructed snapshots or stale manifests.
+Only changed names archives get version 2; unchanged assets and all Tamil
+offers retain their current versions. Existing independently verified
+Sanskrit-source names are preserved. The revision is additive, auditable and
+does not deploy its proposed manifest.

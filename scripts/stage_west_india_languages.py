@@ -15,6 +15,7 @@ from stage_tamil_pilot import (
 )
 from validate_runtime_catalog import validate_localized_names_manifest
 from west_india_transliteration import render, validate
+import sanskrit_name_policy as policy
 
 BASE_SHA = "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173"
 PRIOR_SHA = "b7b978f6e8ac9bdd8b8b45f6c2065e33c05d6d206c914cc05c4b0d05536dbf3a"
@@ -118,6 +119,7 @@ def report(candidate, inventories):
     return {"baseManifestSha256": BASE_SHA, "priorNamesManifestSha256": PRIOR_SHA,
             "candidateNamesManifestSha256": sha256(candidate / "IN.json"),
             "transliterationRulesSha256": sha256(Path(__file__).with_name("west_india_transliteration.py")),
+            "sanskritPolicySha256": sha256(Path(policy.__file__)),
             "releaseTag": RELEASE_TAG, "packs": inventories,
             "totalPlacesPerLanguage": sum(v[1] for v in PACKS.values()),
             "totalFieldsPerLanguage": sum(v[2] for v in PACKS.values()),

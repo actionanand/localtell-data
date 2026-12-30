@@ -1,6 +1,6 @@
 # Bangladesh schema-v3 review-only candidate
 
-The eight Bangladesh lookup packs have been staged and independently checked.
+The eight Bangladesh lookup packs have been staged and independently checked. A subsequent [dedicated production-format release preparation](bangladesh-release-preparation.md) promotes only the verified dataset, not an unreviewed source rebuild.
 **Do not publish these databases yet.** They are review artifacts marked
 `review_only=true`. The Bangladesh production config is still draft with no
 enabled pack IDs. No production archive, release manifest, country catalog,

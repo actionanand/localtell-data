@@ -1,0 +1,164 @@
+{
+  "countryCode": "BD",
+  "sourceSha256": "da4296c71a81c0c950bc2cb2081dafc64b007bc37c826a2cef8c8cecb3510a74",
+  "indiaManifestSha256": "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173",
+  "nameDecisionsSha256": "52d152788350935c7bc38a007037c1725b7f6f108a6a9103ab729fffd6162164",
+  "boundaryIdentitiesSha256": "193d0d54a3be0ae7b2fda9906a77cecf877b9099a1691ac9f6e8407ba19d35df",
+  "coordinateTestsSha256": "7d7fae253f68a4093fb2b49ca0c2d52467c59756433ea22917ad174a07862d16",
+  "releaseTag": "country-bd-v1",
+  "logicalCoordinatePrecision": 7,
+  "packs": {
+    "BD-A": {
+      "name": "Barishal Division",
+      "districtCodes": [
+        "BD-02",
+        "BD-06",
+        "BD-07",
+        "BD-25",
+        "BD-50",
+        "BD-51"
+      ],
+      "settlements": 194,
+      "places": 201,
+      "geometryRows": 42,
+      "version": 1,
+      "displayOrder": 1,
+      "logicalSha256": "ea0b50785cea205ba06230de6a429f21ea2514654b9bc2013be832be35180552"
+    },
+    "BD-B": {
+      "name": "Chattogram Division",
+      "districtCodes": [
+        "BD-01",
+        "BD-04",
+        "BD-08",
+        "BD-09",
+        "BD-10",
+        "BD-11",
+        "BD-16",
+        "BD-29",
+        "BD-31",
+        "BD-47",
+        "BD-56"
+      ],
+      "settlements": 2247,
+      "places": 2259,
+      "geometryRows": 82,
+      "version": 1,
+      "displayOrder": 2,
+      "logicalSha256": "f1d3c6c8385e3e9085d5ac05b96270ad8fbf3e97716e9e54d5a31182c6b13249"
+    },
+    "BD-C": {
+      "name": "Dhaka Division",
+      "districtCodes": [
+        "BD-13",
+        "BD-15",
+        "BD-17",
+        "BD-18",
+        "BD-26",
+        "BD-33",
+        "BD-35",
+        "BD-36",
+        "BD-40",
+        "BD-42",
+        "BD-53",
+        "BD-62",
+        "BD-63"
+      ],
+      "settlements": 1105,
+      "places": 1119,
+      "geometryRows": 72,
+      "version": 1,
+      "displayOrder": 3,
+      "logicalSha256": "094fb7c656003e320f3bdc5acdd44611278671124f1ad1cbcca9407e4a89aab0"
+    },
+    "BD-D": {
+      "name": "Khulna Division",
+      "districtCodes": [
+        "BD-05",
+        "BD-12",
+        "BD-22",
+        "BD-23",
+        "BD-27",
+        "BD-30",
+        "BD-37",
+        "BD-39",
+        "BD-43",
+        "BD-58"
+      ],
+      "settlements": 471,
+      "places": 482,
+      "geometryRows": 22,
+      "version": 1,
+      "displayOrder": 4,
+      "logicalSha256": "3270bb6d5efa335328fb83dc4034afe9bfc5299f7c61f2f93b1dfa914f23a6b7"
+    },
+    "BD-E": {
+      "name": "Rajshahi Division",
+      "districtCodes": [
+        "BD-03",
+        "BD-24",
+        "BD-44",
+        "BD-45",
+        "BD-48",
+        "BD-49",
+        "BD-54",
+        "BD-59"
+      ],
+      "settlements": 557,
+      "places": 566,
+      "geometryRows": 50,
+      "version": 1,
+      "displayOrder": 5,
+      "logicalSha256": "d0c3b2e3e41374188e3764cf6823249792a26c36355c4033a4f71b101f7e8129"
+    },
+    "BD-F": {
+      "name": "Rangpur Division",
+      "districtCodes": [
+        "BD-14",
+        "BD-19",
+        "BD-28",
+        "BD-32",
+        "BD-46",
+        "BD-52",
+        "BD-55",
+        "BD-64"
+      ],
+      "settlements": 644,
+      "places": 653,
+      "geometryRows": 36,
+      "version": 1,
+      "displayOrder": 6,
+      "logicalSha256": "0cc062831ad139a11bf29a047164b3d0bdc2dd71607eea3008c4863ca6a89a43"
+    },
+    "BD-G": {
+      "name": "Sylhet Division",
+      "districtCodes": [
+        "BD-20",
+        "BD-38",
+        "BD-60",
+        "BD-61"
+      ],
+      "settlements": 234,
+      "places": 239,
+      "geometryRows": 33,
+      "version": 1,
+      "displayOrder": 7,
+      "logicalSha256": "f464f7f127c6bca11c28ebf3e403f30e8430fb2b05af66909ea111553edfcafe"
+    },
+    "BD-H": {
+      "name": "Mymensingh Division",
+      "districtCodes": [
+        "BD-21",
+        "BD-34",
+        "BD-41",
+        "BD-57"
+      ],
+      "settlements": 437,
+      "places": 442,
+      "geometryRows": 13,
+      "version": 1,
+      "displayOrder": 8,
+      "logicalSha256": "265b8858a441c84aaa3b0951425ebb0b7040db59c3b4dc39789ff3484cdd61be"
+    }
+  }
+}

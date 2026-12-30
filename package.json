@@ -39,6 +39,10 @@
     "data:mv:manifest": "python scripts/countries/generate_country_manifest.py --config config/countries/maldives.json",
     "data:bt:discover": "python scripts/countries/discover_country_boundaries.py --config config/countries/bhutan.json",
     "data:pk:discover": "python scripts/countries/discover_country_boundaries.py --config config/countries/pakistan.json",
-    "data:bd:discover": "python scripts/countries/discover_country_boundaries.py --config config/countries/bangladesh.json"
+    "data:bd:discover": "python scripts/countries/discover_country_boundaries.py --config config/countries/bangladesh.json",
+    "data:bd:stage": "python scripts/countries/stage_bangladesh_candidate.py",
+    "data:bd:verify-candidate": "python scripts/countries/verify_bangladesh_candidate.py",
+    "data:bd:prepare": "python scripts/countries/prepare_bangladesh_release.py",
+    "data:bd:verify-release": "python scripts/countries/prepare_bangladesh_release.py"
   }
 }

@@ -26,6 +26,14 @@
       "layout": "flat",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v1/manifest-NP.json",
       "enabled": true
+    },
+    {
+      "countryCode": "MV",
+      "countryName": "Maldives",
+      "packType": "atoll",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mv-v1/manifest-MV.json",
+      "enabled": true
     }
   ]
 }

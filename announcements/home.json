@@ -22,24 +22,24 @@
       "action": "offline_data"
     },
     {
-      "id": "nepal-support-2026-12",
+      "id": "india-localized-names-2026-12",
       "enabled": true,
       "type": "feature",
       "revision": 1,
       "repeatPolicy": "every_launch",
-      "priority": 101,
+      "priority": 102,
       "title": {
-        "en": "Nepal is now supported",
-        "ta": "நேபாள ஆதரவு இப்போது கிடைக்கிறது",
-        "sa": "नेपालस्य समर्थनम् अधुना उपलब्धम्"
+        "en": "Tamil & Sanskrit maps for India",
+        "ta": "இந்தியாவுக்கான தமிழ், சமஸ்கிருத வரைபடங்கள்",
+        "sa": "भारतस्य स्थाननामानि तमिऴ्-संस्कृतभाषयोः"
       },
       "message": {
-        "en": "Offline locality data is now available for all 7 provinces and 77 districts of Nepal.",
-        "ta": "நேபாளத்தின் 7 மாகாணங்களுக்கும் 77 மாவட்டங்களுக்கும் இணையமில்லா பகுதி தரவு இப்போது கிடைக்கிறது.",
-        "sa": "नेपालस्य सर्वेषां ७ प्रदेशानां ७७ जनपदानां च कृते अन्तर्जालरहिताः स्थानीयस्थानदत्तांशाः अधुना उपलब्धाः सन्ति।"
+        "en": "Tamil and Sanskrit place names are now available for all 28 states and 8 union territories of India. Download the language packs in Offline Data.",
+        "ta": "இந்தியாவின் 28 மாநிலங்கள் மற்றும் 8 ஒன்றியப் பிரதேசங்களுக்கும் தமிழ், சமஸ்கிருத இடப்பெயர்கள் இப்போது கிடைக்கின்றன. இணையமில்லா தரவுப் பகுதியில் மொழித் தொகுப்புகளைப் பதிவிறக்குங்கள்.",
+        "sa": "भारतस्य सर्वेषां २८ राज्यानां तथा ८ केन्द्रशासितप्रदेशानां स्थाननामानि तमिऴ्-संस्कृतभाषयोः अधुना उपलब्धानि सन्ति। अन्तर्जालरहितदत्तांशविभागे भाषासञ्चयान् अवरोहयन्तु।"
       },
       "action": "offline_data",
-      "publishedAt": "2026-12-25T00:00:00Z",
+      "publishedAt": "2026-12-31T00:00:00Z",
       "minVersionCode": 50,
       "expiresAt": "2027-03-25T00:00:00Z"
     }

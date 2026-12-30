@@ -12,7 +12,8 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts/countries"))
 
 from prepare_bangladesh_release import (load_spec,expected_metadata,logical_payload,validate_db,
-    promote_db,canonical_sha,REVIEW_META,PRODUCTION_META,validate_reference)
+    promote_db,canonical_sha,REVIEW_META,PRODUCTION_META,validate_reference,
+    load_romanizations,verify_display_names,bilingual_name)
 from country_tools import sha256,load_country
 
 
@@ -37,7 +38,13 @@ class BangladeshReleaseTests(unittest.TestCase):
             """)
             db.executemany("INSERT INTO pack_meta VALUES (?,?)",expected_metadata("BD-A",self.pack,True).items())
             db.commit()
-            self.pack["logicalSha256"]=canonical_sha(logical_payload(db))
+            payload=logical_payload(db)
+            self.pack["logicalSha256"]=canonical_sha(payload)
+            self.rows=[{"identity":"node:1","placeId":1,"packId":"BD-A",
+                        "bengaliName":"মাইজবাগ","romanizedName":"Maijbag",
+                        "district":"Test District","placeType":"village","point":[1.5,1.5]}]
+            payload["places"][0][1]=bilingual_name(self.rows[0])
+            self.pack["productionLogicalSha256"]=canonical_sha(payload)
 
     def tearDown(self):
         self.temp.cleanup()
@@ -53,20 +60,60 @@ class BangladeshReleaseTests(unittest.TestCase):
         self.assertEqual(5889,sum(p["settlements"] for p in spec["packs"].values()))
         self.assertEqual(5961,sum(p["places"] for p in spec["packs"].values()))
         self.assertEqual(350,sum(p["geometryRows"] for p in spec["packs"].values()))
+        self.assertEqual(289,sum(p["romanizedNames"] for p in spec["packs"].values()))
 
-    def test_promotion_changes_metadata_only(self):
+    def test_romanizations_cover_all_fallback_names_and_preserve_qualifiers(self):
+        rows=[row for group in load_romanizations().values() for row in group]
+        self.assertEqual(289,len(rows))
+        expected={"node:2815723777":"Maijbag (মাইজবাগ)",
+                  "way:1427478214":"Loknahar Kharipara (লকনাহাড় খাড়িপাড়া)"}
+        for identity,name in expected.items():
+            self.assertEqual(name,bilingual_name(next(r for r in rows if r["identity"]==identity)))
+        self.assertIn("2 No. Fulhara (২ নং ফুলহারা)",[bilingual_name(r) for r in rows])
+        self.assertIn("Dakshin Bedkashi (দক্ষিণ বেদকাশী)",[bilingual_name(r) for r in rows])
+        self.assertIn("Uttar Bedkashi (উত্তর বেদকাশী)",[bilingual_name(r) for r in rows])
+
+    def test_promotion_changes_only_approved_name_and_metadata(self):
         before=sha256(self.source)
         target=self.root/"production.db"
-        promote_db(self.source,target,"BD-A",self.pack)
+        promote_db(self.source,target,"BD-A",self.pack,self.rows)
         self.assertEqual(before,sha256(self.source))
         validate_db(target,"BD-A",self.pack,review=False)
         with closing(sqlite3.connect(target)) as db:
-            self.assertEqual(self.pack["logicalSha256"],canonical_sha(logical_payload(db)))
+            self.assertEqual(self.pack["productionLogicalSha256"],canonical_sha(logical_payload(db)))
+            verify_display_names(db,"BD-A",self.rows,review=False)
+            with closing(sqlite3.connect(self.source)) as src:
+                original=logical_payload(src)
+                changed=logical_payload(db)
+                self.assertEqual("Maijbag (মাইজবাগ)",changed["places"][0][1])
+                changed["places"][0][1]="মাইজবাগ"
+                self.assertEqual(original,changed)
+                self.assertEqual(src.execute("SELECT * FROM place_geometry_rtree").fetchall(),
+                                 db.execute("SELECT * FROM place_geometry_rtree").fetchall())
             meta=dict(db.execute("SELECT * FROM pack_meta"))
             self.assertNotIn("review_only",meta)
             self.assertEqual(PRODUCTION_META["release_policy"],meta["release_policy"])
         with self.assertRaisesRegex(ValueError,"wrong or incomplete"):
             validate_db(target,"BD-A",self.pack,review=True)
+
+
+    def test_reject_missing_or_wrong_romanization_identity(self):
+        for rows in ([],[{**self.rows[0],"placeId":2}],[{**self.rows[0],"district":"Other"}]):
+            with closing(sqlite3.connect(self.source)) as db:
+                with self.assertRaises(ValueError):
+                    verify_display_names(db,"BD-A",rows,review=True)
+
+    def test_reject_production_name_without_original_or_wrong_romanization(self):
+        target=self.root/"production.db"
+        promote_db(self.source,target,"BD-A",self.pack,self.rows)
+        for name in ("Maijbag","মাইজবাগ","Wrong (মাইজবাগ)"):
+            with closing(sqlite3.connect(target)) as db:
+                db.execute("UPDATE place SET name=?",(name,))
+                db.commit()
+                with self.assertRaises(ValueError):
+                    verify_display_names(db,"BD-A",self.rows,review=False)
+            with self.assertRaisesRegex(ValueError,"logical contents differ"):
+                validate_db(target,"BD-A",self.pack,review=False)
 
     def test_reject_changed_native_name(self):
         self.mutate("UPDATE place SET name='Invented'")

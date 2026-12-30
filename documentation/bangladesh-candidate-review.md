@@ -1,5 +1,10 @@
 # Bangladesh schema-v3 review-only candidate
 
+> Follow-up: this historical review candidate is kept unchanged. The [production
+> preparation](bangladesh-release-preparation.md) adds readable Romanization
+> to the 289 Bengali fallback labels while retaining the original Bengali.
+> Do not publish the earlier Romanization-free production bundle.
+
 The eight Bangladesh lookup packs have been staged and independently checked. A subsequent [dedicated production-format release preparation](bangladesh-release-preparation.md) promotes only the verified dataset, not an unreviewed source rebuild.
 **Do not publish these databases yet.** They are review artifacts marked
 `review_only=true`. The Bangladesh production config is still draft with no

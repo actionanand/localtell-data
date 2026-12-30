@@ -1,11 +1,42 @@
 # Bangladesh production-format release preparation
 
-**Status: production-format bundle validated locally; not published or activated.**
+**Status: revised Romanized production-format bundle; not published or activated.**
 The maintainer's WSL2 run at `8af5c25` independently reproduced the eight
 review databases, 5,889 settlement points, 112 outside points, three point-only
 exceptions, exact district coverage and 26 reference lookups. The
 [review candidate](bangladesh-candidate-review.md) is the input to the
 dedicated, checksum-pinned promotion pipeline.
+
+## Romanized display labels (maintainer-approved follow-up)
+
+The original Bengali fallback review remains immutable. At production
+promotion, the 289 Bengali-only display names (288 original names and one
+complete Bengali fragment) receive a readable, plain Latin-script prefix
+while preserving their full original Bengali text in the same name field.
+For example:
+
+| Original | Production display |
+|---|---|
+| মাইজবাগ | Maijbag (মাইজবাগ) |
+| লকনাহাড় খাড়িপাড়া | Loknahar Kharipara (লকনাহাড় খাড়িপাড়া) |
+| দক্ষিণ বেদকাশী | Dakshin Bedkashi (দক্ষিণ বেদকাশী) |
+| ২ নং ফুলহারা | 2 No. Fulhara (২ নং ফুলহারা) |
+
+These are generated, pronunciation-oriented Romanizations, not independently
+attested English or official spellings. The source-backed Latin labels have
+priority and remain unchanged; the exact source numeric label `32` is also
+unchanged. The separately pinned
+[Romanized name evidence](reviews/bangladesh-romanized-names.json)
+binds each generated name to the source identity, pack, stable place ID and
+exact Bengali name. The original decision evidence retains the full source
+tag, type, location and district. No schema change, extra column, new pack,
+or app upgrade is required for the data format; on-device presentation still
+requires testing. This is the canonical display name, not a new localized
+language sidecar.
+
+The earlier Romanization-free `release-test/country-bd-v1` bundle must
+**not** be published. Build the revised bundle into
+`release-test/country-bd-v1-romanized` using the same reviewed candidate.
 
 ## Why this is separate from the generic country builder
 
@@ -28,10 +59,12 @@ The dedicated script `scripts/countries/prepare_bangladesh_release.py`:
    SQLite physical bytes can differ by environment; the original stored
    coordinates are not changed, and RTree bounds and integrity are checked
    separately.
-3. Copies each review DB using SQLite backup. Only its review metadata is
-   replaced with production metadata carrying the pinned policy, source and
-   review evidence digests. Place rows, geometry and spatial index are not
-   edited; the input review DBs are read-only.
+3. Copies each review DB using SQLite backup. Replaces review metadata with
+   pinned production provenance and updates only the 289 exact approved
+   display names. All other place fields, IDs, coordinates, districts,
+   geometries and spatial indexes remain untouched. The input review DBs
+   are read-only. Each pack has a separately pinned expected production
+   logical digest, distinct from its review digest where names changed.
 4. Generates eight gzip archives, a schema-v1 country manifest, a source and
    review provenance document, and a local `SHA256SUMS` inventory.
 5. Decompresses the **actual output archives**, checks SQLite and RTree
@@ -47,7 +80,7 @@ The dedicated script `scripts/countries/prepare_bangladesh_release.py`:
 flowchart TD
     A[Locally verified Bangladesh review DBs] --> B[Pinned logical IDs, names and geometry]
     I[Published India manifest and five packs: read-only] --> B
-    B --> C[Copy DB; metadata-only promotion]
+    B --> C[Copy DB; pinned bilingual name updates and metadata]
     C --> D[8 gzip archives + manifest + provenance]
     D --> E[Decompress, validate contents and reference lookup]
     E -->|Pass| R[Local production-format release bundle]
@@ -66,18 +99,19 @@ flowchart TD
 | Total place rows | 5,961 |
 | Encoded geometry rows | 350 |
 | Source-backed Latin settlement labels | 5,599 |
-| Original complete Bengali labels | 289 |
+| Generated Romanized labels with original Bengali retained | 289 |
+| Bengali-only display names | 0 |
 | Exact source numeric label | 1 |
 | Production gzip archives | 8 |
-| Total uncompressed SQLite bytes in test environment | 5,873,664 |
-| Total compressed bytes in test environment | 1,846,084 |
 | Production-format lookup tests including 11 India witness coordinates | 26/26 |
-| Bangladesh-focused tests | 24/24 |
-| Full suite | 269 passed, 1 known Sri Lanka fixture error |
+| Bangladesh-focused tests | 27/27 |
+| Full suite | 272 passed, 1 pre-existing Sri Lanka fixture error |
+| Exact non-name place fields, geometry and RTree comparison | 8/8 |
 
 The source and boundary policy are unchanged from the approved candidate. All
-308 identity-bound naming choices are checked; they are source-backed choices,
-not official-spelling or full manual linguistic certification. The narrow
+308 identity-bound naming choices and the 289 generated Romanizations are checked
+for exact identity and preservation of source text; they are not official-spelling
+or full manual linguistic certification. The narrow
 lookup clearance and three named point-only records remain intentional.
 No existing India, Sri Lanka, Nepal or Maldives map is rebuilt or changed.
 
@@ -109,12 +143,13 @@ do not replace the pinned India manifest with a different one.
   cd /mnt/c/AR_Files/code/localtell-data
 
   CAND="$HOME/localtell-osm-work/countries/bangladesh/inspection/candidate-v1"
-  OUT="$HOME/localtell-osm-work/countries/bangladesh/release-test/country-bd-v1"
+  OUT="$HOME/localtell-osm-work/countries/bangladesh/release-test/country-bd-v1-romanized"
   REF=""
 
   for d in "$HOME"/localtell-bd-india-ref.*; do
     if [ -f "$d/manifest.json" ] &&
-       [ "$(sha256sum "$d/manifest.json" | cut -d' ' -f1)" =          "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173" ] &&
+       [ "$(sha256sum "$d/manifest.json" | cut -d' ' -f1)" = \
+         "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173" ] &&
        [ -f "$d/AS.db.gz" ] && [ -f "$d/ML.db.gz" ] &&
        [ -f "$d/MZ.db.gz" ] && [ -f "$d/TR.db.gz" ] &&
        [ -f "$d/WB.db.gz" ]; then
@@ -127,7 +162,11 @@ do not replace the pinned India manifest with a different one.
   test -d "$CAND"
   test ! -e "$OUT"
 
-  python scripts/countries/prepare_bangladesh_release.py     --candidate "$CAND"     --india-manifest "$REF/manifest.json"     --india-assets "$REF"     --output "$OUT"
+  python scripts/countries/prepare_bangladesh_release.py \
+    --candidate "$CAND" \
+    --india-manifest "$REF/manifest.json" \
+    --india-assets "$REF" \
+    --output "$OUT"
 
   (cd "$OUT" && sha256sum -c SHA256SUMS --quiet)
   ls -lh "$OUT"
@@ -138,7 +177,10 @@ The script independently verifies its own final decompressed artifacts. To
 repeat release verification without rebuilding:
 
 ```bash
-python scripts/countries/prepare_bangladesh_release.py   --verify-release "$OUT"   --india-manifest "$REF/manifest.json"   --india-assets "$REF"
+python scripts/countries/prepare_bangladesh_release.py \
+  --verify-release "$OUT" \
+  --india-manifest "$REF/manifest.json" \
+  --india-assets "$REF"
 ```
 
 Set the same `REF` and `OUT` variables if running in a different shell. If

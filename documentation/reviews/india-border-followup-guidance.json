@@ -1,0 +1,695 @@
+{
+  "sourceSha256": "4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b",
+  "primaryIndex": {
+    "format": "LTG1",
+    "countryCodes": [
+      "IN"
+    ],
+    "indiaAdminCodes": [
+      "IN-AN",
+      "IN-AP",
+      "IN-AR",
+      "IN-AS",
+      "IN-BR",
+      "IN-CG",
+      "IN-CH",
+      "IN-DH",
+      "IN-DL",
+      "IN-GA",
+      "IN-GJ",
+      "IN-HP",
+      "IN-HR",
+      "IN-JH",
+      "IN-JK",
+      "IN-KA",
+      "IN-KL",
+      "IN-LA",
+      "IN-LD",
+      "IN-MH",
+      "IN-ML",
+      "IN-MN",
+      "IN-MP",
+      "IN-MZ",
+      "IN-NL",
+      "IN-OD",
+      "IN-PB",
+      "IN-PY",
+      "IN-RJ",
+      "IN-SK",
+      "IN-TN",
+      "IN-TR",
+      "IN-TS",
+      "IN-UK",
+      "IN-UP",
+      "IN-WB"
+    ],
+    "vertices": 483267,
+    "polygons": 1590,
+    "bytes": 1828176,
+    "sha256": "8d23704a2c04757364b7093ec365ee184b406ae8771775ed02ffc3e78b33d63c"
+  },
+  "guardIndex": {
+    "format": "LTG1",
+    "vertices": 109364,
+    "polygons": 855,
+    "bytes": 423214,
+    "sha256": "249e29fe8ec03f78a4a15ca9e9cd26aa871478531d0b3e405be5c753ee513d6b"
+  },
+  "capitalWitnesses": [
+    {
+      "pack": "PB",
+      "name": "Amritsar",
+      "coordinate": [
+        31.634,
+        74.8723
+      ],
+      "recommendation": [
+        "IN",
+        "IN-PB"
+      ]
+    },
+    {
+      "pack": "PB",
+      "name": "Ludhiana",
+      "coordinate": [
+        30.901,
+        75.8573
+      ],
+      "recommendation": [
+        "IN",
+        "IN-PB"
+      ]
+    },
+    {
+      "pack": "RJ",
+      "name": "Jaipur",
+      "coordinate": [
+        26.9124,
+        75.7873
+      ],
+      "recommendation": [
+        "IN",
+        "IN-RJ"
+      ]
+    },
+    {
+      "pack": "RJ",
+      "name": "Jaisalmer",
+      "coordinate": [
+        26.9157,
+        70.9083
+      ],
+      "recommendation": [
+        "IN",
+        "IN-RJ"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "name": "Gandhinagar",
+      "coordinate": [
+        23.2156,
+        72.6369
+      ],
+      "recommendation": [
+        "IN",
+        "IN-GJ"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "name": "Bhuj",
+      "coordinate": [
+        23.242,
+        69.6669
+      ],
+      "recommendation": [
+        "IN",
+        "IN-GJ"
+      ]
+    },
+    {
+      "pack": "HP",
+      "name": "Shimla",
+      "coordinate": [
+        31.1048,
+        77.1734
+      ],
+      "recommendation": [
+        "IN",
+        "IN-HP"
+      ]
+    },
+    {
+      "pack": "HP",
+      "name": "Dharamshala",
+      "coordinate": [
+        32.219,
+        76.3234
+      ],
+      "recommendation": [
+        "IN",
+        "IN-HP"
+      ]
+    },
+    {
+      "pack": "UK",
+      "name": "Dehradun",
+      "coordinate": [
+        30.3165,
+        78.0322
+      ],
+      "recommendation": [
+        "IN",
+        "IN-UK"
+      ]
+    },
+    {
+      "pack": "UK",
+      "name": "Pithoragarh",
+      "coordinate": [
+        29.5829,
+        80.2182
+      ],
+      "recommendation": [
+        "IN",
+        "IN-UK"
+      ]
+    },
+    {
+      "pack": "SK",
+      "name": "Gangtok",
+      "coordinate": [
+        27.3389,
+        88.6065
+      ],
+      "recommendation": [
+        "IN",
+        "IN-SK"
+      ]
+    },
+    {
+      "pack": "SK",
+      "name": "Namchi",
+      "coordinate": [
+        27.1667,
+        88.3635
+      ],
+      "recommendation": [
+        "IN",
+        "IN-SK"
+      ]
+    },
+    {
+      "pack": "AR",
+      "name": "Itanagar",
+      "coordinate": [
+        27.0844,
+        93.6053
+      ],
+      "recommendation": [
+        "IN",
+        "IN-AR"
+      ]
+    },
+    {
+      "pack": "AR",
+      "name": "Tawang",
+      "coordinate": [
+        27.586,
+        91.866
+      ],
+      "recommendation": [
+        "IN",
+        "IN-AR"
+      ]
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "pack": "PB",
+      "placeId": 3004,
+      "name": "Garhi Nazir",
+      "type": "village",
+      "latitude": 30.1295393,
+      "longitude": 76.2034034,
+      "referenceOwners": [
+        "HR"
+      ],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        "IN-PB"
+      ],
+      "combinedIndex": [
+        "IN",
+        "IN-HR"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 296,
+      "name": "મુન્દ્રા પોર્ટ (Mundra Port)",
+      "type": "suburb",
+      "latitude": 22.7422789,
+      "longitude": 69.7053769,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 312,
+      "name": "જખૌ પોર્ટ (Jakhau Port)",
+      "type": "suburb",
+      "latitude": 23.2382028,
+      "longitude": 68.6084644,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        "IN-GJ"
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 418,
+      "name": "Suvali Beach",
+      "type": "locality",
+      "latitude": 21.1644912,
+      "longitude": 72.6199695,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 962,
+      "name": "Dadra",
+      "type": "town",
+      "latitude": 20.3228008,
+      "longitude": 72.9652007,
+      "referenceOwners": [
+        "DH"
+      ],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        "IN-MH"
+      ],
+      "combinedIndex": [
+        "IN",
+        "IN-DH"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 1084,
+      "name": "ટુના પોર્ટ (Tuna Port)",
+      "type": "locality",
+      "latitude": 22.9309816,
+      "longitude": 70.1029335,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3171,
+      "name": "Tuna Fishing Harbour",
+      "type": "locality",
+      "latitude": 22.9685189,
+      "longitude": 70.1037651,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3388,
+      "name": "Padmatirth",
+      "type": "hamlet",
+      "latitude": 22.4613827,
+      "longitude": 69.0939679,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3402,
+      "name": "Fansa",
+      "type": "village",
+      "latitude": 20.3461917,
+      "longitude": 72.787241,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        "IN-GJ"
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3403,
+      "name": "Maroli",
+      "type": "village",
+      "latitude": 20.3006223,
+      "longitude": 72.7711463,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        "IN-GJ"
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3451,
+      "name": "Bhadu Camp Sight Poshitra",
+      "type": "hamlet",
+      "latitude": 22.3893199,
+      "longitude": 69.197078,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3875,
+      "name": "Okhamandal Taluka",
+      "type": "administrative_boundary",
+      "latitude": 22.516830773399747,
+      "longitude": 69.34028366175282,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3979,
+      "name": "Ankleshwar Taluka",
+      "type": "administrative_boundary",
+      "latitude": 21.67547452454601,
+      "longitude": 72.8776111023959,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        "IN-GJ"
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "HP",
+      "placeId": 574,
+      "name": "Kaurik",
+      "type": "village",
+      "latitude": 32.0958129,
+      "longitude": 78.6734898,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "CN",
+        null
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "HP",
+      "placeId": 700,
+      "name": "Tipra",
+      "type": "village",
+      "latitude": 30.8268892,
+      "longitude": 76.9484747,
+      "referenceOwners": [
+        "HR"
+      ],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        null
+      ],
+      "combinedIndex": [
+        "IN",
+        null
+      ]
+    },
+    {
+      "pack": "HP",
+      "placeId": 14330,
+      "name": "Lepcha",
+      "type": "locality",
+      "latitude": 32.1006242,
+      "longitude": 78.6899826,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "CN",
+        null
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "HP",
+      "placeId": 14570,
+      "name": "Nalagarh",
+      "type": "administrative_boundary",
+      "latitude": 30.968018999999998,
+      "longitude": 76.67649419241025,
+      "referenceOwners": [
+        "PB"
+      ],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        null
+      ],
+      "combinedIndex": [
+        "IN",
+        null
+      ]
+    },
+    {
+      "pack": "UK",
+      "placeId": 766,
+      "name": "Neelang",
+      "type": "village",
+      "latitude": 31.1126554,
+      "longitude": 79.0053748,
+      "referenceOwners": [
+        "HP"
+      ],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": [
+        "IN",
+        null
+      ]
+    },
+    {
+      "pack": "UK",
+      "placeId": 1034,
+      "name": "Phadej",
+      "type": "village",
+      "latitude": 30.85098,
+      "longitude": 77.74338,
+      "referenceOwners": [
+        "HP"
+      ],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "IN",
+        "IN-HP"
+      ],
+      "combinedIndex": [
+        "IN",
+        null
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 195,
+      "name": "Likabali",
+      "type": "village",
+      "latitude": 27.6588306,
+      "longitude": 94.6977781,
+      "referenceOwners": [
+        "AS"
+      ],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": [
+        "IN",
+        "IN-AS"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 251,
+      "name": "Lamang",
+      "type": "hamlet",
+      "latitude": 28.7563232,
+      "longitude": 93.9594228,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 356,
+      "name": "Chumi Gyatse (N)",
+      "type": "locality",
+      "latitude": 27.7762466,
+      "longitude": 91.9828562,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 635,
+      "name": "Ishneya",
+      "type": "village",
+      "latitude": 28.4397601,
+      "longitude": 93.1851781,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 642,
+      "name": "Juga",
+      "type": "hamlet",
+      "latitude": 28.4467134,
+      "longitude": 93.1498404,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "CN",
+        null
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 797,
+      "name": "Administrative area: Taksing Circle",
+      "type": "locality",
+      "latitude": 28.4385439,
+      "longitude": 93.1699375,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 817,
+      "name": "Drakshung",
+      "type": "locality",
+      "latitude": 28.5667421,
+      "longitude": 96.5735734,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "CN",
+        null
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 819,
+      "name": "Taklung",
+      "type": "locality",
+      "latitude": 28.4631117,
+      "longitude": 96.5630739,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 1460,
+      "name": "Yangtse sector",
+      "type": "locality",
+      "latitude": 27.769815,
+      "longitude": 92.0240021,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 1462,
+      "name": "Chumi Gyatse (S)",
+      "type": "locality",
+      "latitude": 27.7754227,
+      "longitude": 91.983663,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 1620,
+      "name": "Ahu Cheko",
+      "type": "locality",
+      "latitude": 28.7371152,
+      "longitude": 96.6028925,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": null,
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 2077,
+      "name": "Administrative area: Etalin Circle",
+      "type": "locality",
+      "latitude": 29.0691062,
+      "longitude": 96.26637,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "CN",
+        null
+      ],
+      "combinedIndex": null
+    },
+    {
+      "pack": "AR",
+      "placeId": 2078,
+      "name": "Administrative area: Etalin Circle",
+      "type": "locality",
+      "latitude": 29.0843093,
+      "longitude": 96.3087553,
+      "referenceOwners": [],
+      "disposition": "unresolved-source-conflict; preserve source row; activation blocked",
+      "worldIndex": [
+        "CN",
+        null
+      ],
+      "combinedIndex": null
+    }
+  ],
+  "testKind": "Independent Python mirror of bundled asset reader; Android runtime verification remains required"
+}

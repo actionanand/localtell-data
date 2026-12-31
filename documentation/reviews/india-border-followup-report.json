@@ -1,0 +1,816 @@
+{
+  "reviewOnly": true,
+  "publicationBlocked": true,
+  "published": false,
+  "sourceSha256": "4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b",
+  "referenceArchiveSha256": "34c88f9a8d142975fff0fc0a640e85ad4851c8a26e367098fc4fed1c8ecd8a30",
+  "baseManifestSha256": "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173",
+  "namesCatalogSha256": "cddea759c764b772cb86b4f7f6ce509e2a1cdcb642b1265437b87722bd262ddc",
+  "candidates": {
+    "PB": {
+      "unchangedPlaceRows": 8058,
+      "originalGateRings": 3,
+      "statePlaceId": 7944,
+      "stateGeometryIds": [
+        264,
+        383
+      ],
+      "correctedGateRings": 2,
+      "oldGateKm2": 50334.31755862379,
+      "correctedGateKm2": 50371.36618952311,
+      "coverageAddedKm2": 73.40754159015661,
+      "coverageRemovedKm2": 36.36016048957241,
+      "newlyOutsideExistingRepresentatives": [
+        {
+          "placeId": 3004,
+          "name": "Garhi Nazir",
+          "type": "village",
+          "latitude": 30.1295393,
+          "longitude": 76.2034034,
+          "referenceOwners": [
+            "HR"
+          ],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        }
+      ],
+      "witnesses": {
+        "Amritsar": {
+          "latitude": 31.634,
+          "longitude": 74.8723,
+          "territorial": true,
+          "originalLocalityGate": true
+        },
+        "Ludhiana": {
+          "latitude": 30.901,
+          "longitude": 75.8573,
+          "territorial": true,
+          "originalLocalityGate": true
+        }
+      },
+      "archive": {
+        "id": "PB",
+        "version": 7,
+        "file": "PB-review-v7.db.gz",
+        "sha256": "16b92fd1169a37828c2cb2cb305fd2c31268d33a17f18aec99d1d46edb4ebf5d",
+        "compressedBytes": 1065632,
+        "uncompressedBytes": 3121152
+      }
+    },
+    "RJ": {
+      "unchangedPlaceRows": 36802,
+      "originalGateRings": 10,
+      "statePlaceId": 36427,
+      "stateGeometryIds": [
+        127,
+        128,
+        129,
+        544,
+        545,
+        546,
+        547,
+        548,
+        551,
+        552,
+        557,
+        558,
+        559,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565
+      ],
+      "correctedGateRings": 19,
+      "oldGateKm2": 342217.25273784867,
+      "correctedGateKm2": 342200.49161862175,
+      "coverageAddedKm2": 67.79250702060655,
+      "coverageRemovedKm2": 84.34176940479718,
+      "newlyOutsideExistingRepresentatives": [],
+      "witnesses": {
+        "Jaipur": {
+          "latitude": 26.9124,
+          "longitude": 75.7873,
+          "territorial": true,
+          "originalLocalityGate": true
+        },
+        "Jaisalmer": {
+          "latitude": 26.9157,
+          "longitude": 70.9083,
+          "territorial": true,
+          "originalLocalityGate": true
+        }
+      },
+      "archive": {
+        "id": "RJ",
+        "version": 7,
+        "file": "RJ-review-v7.db.gz",
+        "sha256": "3397ea64068458ff50facde2ede96bb61badf4d361aec4699a6d2dac54986b38",
+        "compressedBytes": 3423719,
+        "uncompressedBytes": 10084352
+      }
+    },
+    "GJ": {
+      "unchangedPlaceRows": 4060,
+      "originalGateRings": 81,
+      "statePlaceId": 3756,
+      "stateGeometryIds": [
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326
+      ],
+      "correctedGateRings": 55,
+      "oldGateKm2": 186376.7138349336,
+      "correctedGateKm2": 183734.94164247814,
+      "coverageAddedKm2": 944.2368519969389,
+      "coverageRemovedKm2": 3585.6653039675025,
+      "newlyOutsideExistingRepresentatives": [
+        {
+          "placeId": 296,
+          "name": "મુન્દ્રા પોર્ટ (Mundra Port)",
+          "type": "suburb",
+          "latitude": 22.7422789,
+          "longitude": 69.7053769,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 312,
+          "name": "જખૌ પોર્ટ (Jakhau Port)",
+          "type": "suburb",
+          "latitude": 23.2382028,
+          "longitude": 68.6084644,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 418,
+          "name": "Suvali Beach",
+          "type": "locality",
+          "latitude": 21.1644912,
+          "longitude": 72.6199695,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 962,
+          "name": "Dadra",
+          "type": "town",
+          "latitude": 20.3228008,
+          "longitude": 72.9652007,
+          "referenceOwners": [
+            "DH"
+          ],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 1084,
+          "name": "ટુના પોર્ટ (Tuna Port)",
+          "type": "locality",
+          "latitude": 22.9309816,
+          "longitude": 70.1029335,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 3171,
+          "name": "Tuna Fishing Harbour",
+          "type": "locality",
+          "latitude": 22.9685189,
+          "longitude": 70.1037651,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 3388,
+          "name": "Padmatirth",
+          "type": "hamlet",
+          "latitude": 22.4613827,
+          "longitude": 69.0939679,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 3402,
+          "name": "Fansa",
+          "type": "village",
+          "latitude": 20.3461917,
+          "longitude": 72.787241,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 3403,
+          "name": "Maroli",
+          "type": "village",
+          "latitude": 20.3006223,
+          "longitude": 72.7711463,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 3451,
+          "name": "Bhadu Camp Sight Poshitra",
+          "type": "hamlet",
+          "latitude": 22.3893199,
+          "longitude": 69.197078,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 3875,
+          "name": "Okhamandal Taluka",
+          "type": "administrative_boundary",
+          "latitude": 22.516830773399747,
+          "longitude": 69.34028366175282,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 3979,
+          "name": "Ankleshwar Taluka",
+          "type": "administrative_boundary",
+          "latitude": 21.67547452454601,
+          "longitude": 72.8776111023959,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        }
+      ],
+      "witnesses": {
+        "Gandhinagar": {
+          "latitude": 23.2156,
+          "longitude": 72.6369,
+          "territorial": true,
+          "originalLocalityGate": true
+        },
+        "Bhuj": {
+          "latitude": 23.242,
+          "longitude": 69.6669,
+          "territorial": true,
+          "originalLocalityGate": true
+        }
+      },
+      "archive": {
+        "id": "GJ",
+        "version": 8,
+        "file": "GJ-review-v8.db.gz",
+        "sha256": "c6bef6e2dafcca0ce4c7447681bb901ba953336af7c5508f54704a718cbe864b",
+        "compressedBytes": 2189297,
+        "uncompressedBytes": 6475776
+      }
+    },
+    "HP": {
+      "unchangedPlaceRows": 14585,
+      "originalGateRings": 1,
+      "statePlaceId": 14480,
+      "stateGeometryIds": [
+        112,
+        232
+      ],
+      "correctedGateRings": 2,
+      "oldGateKm2": 55678.89097826056,
+      "correctedGateKm2": 55862.80992257121,
+      "coverageAddedKm2": 307.9760546550592,
+      "coverageRemovedKm2": 124.0582717740497,
+      "newlyOutsideExistingRepresentatives": [
+        {
+          "placeId": 574,
+          "name": "Kaurik",
+          "type": "village",
+          "latitude": 32.0958129,
+          "longitude": 78.6734898,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 700,
+          "name": "Tipra",
+          "type": "village",
+          "latitude": 30.8268892,
+          "longitude": 76.9484747,
+          "referenceOwners": [
+            "HR"
+          ],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 14330,
+          "name": "Lepcha",
+          "type": "locality",
+          "latitude": 32.1006242,
+          "longitude": 78.6899826,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 14570,
+          "name": "Nalagarh",
+          "type": "administrative_boundary",
+          "latitude": 30.968018999999998,
+          "longitude": 76.67649419241025,
+          "referenceOwners": [
+            "PB"
+          ],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        }
+      ],
+      "witnesses": {
+        "Shimla": {
+          "latitude": 31.1048,
+          "longitude": 77.1734,
+          "territorial": true,
+          "originalLocalityGate": true
+        },
+        "Dharamshala": {
+          "latitude": 32.219,
+          "longitude": 76.3234,
+          "territorial": true,
+          "originalLocalityGate": true
+        }
+      },
+      "archive": {
+        "id": "HP",
+        "version": 7,
+        "file": "HP-review-v7.db.gz",
+        "sha256": "7cd00dbbd7794009ed18ae9c7661e9963cbc1bda3cf6a67888334df15c13bf87",
+        "compressedBytes": 992790,
+        "uncompressedBytes": 3018752
+      }
+    },
+    "UK": {
+      "unchangedPlaceRows": 14508,
+      "originalGateRings": 1,
+      "statePlaceId": 14449,
+      "stateGeometryIds": [
+        146,
+        212,
+        213
+      ],
+      "correctedGateRings": 3,
+      "oldGateKm2": 53422.2410238302,
+      "correctedGateKm2": 53413.28202260313,
+      "coverageAddedKm2": 141.48022560167954,
+      "coverageRemovedKm2": 150.4405964042131,
+      "newlyOutsideExistingRepresentatives": [
+        {
+          "placeId": 766,
+          "name": "Neelang",
+          "type": "village",
+          "latitude": 31.1126554,
+          "longitude": 79.0053748,
+          "referenceOwners": [
+            "HP"
+          ],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 1034,
+          "name": "Phadej",
+          "type": "village",
+          "latitude": 30.85098,
+          "longitude": 77.74338,
+          "referenceOwners": [
+            "HP"
+          ],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        }
+      ],
+      "witnesses": {
+        "Dehradun": {
+          "latitude": 30.3165,
+          "longitude": 78.0322,
+          "territorial": true,
+          "originalLocalityGate": true
+        },
+        "Pithoragarh": {
+          "latitude": 29.5829,
+          "longitude": 80.2182,
+          "territorial": true,
+          "originalLocalityGate": true
+        }
+      },
+      "archive": {
+        "id": "UK",
+        "version": 5,
+        "file": "UK-review-v5.db.gz",
+        "sha256": "536de341da2c00e675d65d6cbc9bd106020dd831fe55a77ceb12a09c8661fe1a",
+        "compressedBytes": 1041979,
+        "uncompressedBytes": 3063808
+      }
+    },
+    "SK": {
+      "unchangedPlaceRows": 134,
+      "originalGateRings": 1,
+      "statePlaceId": 122,
+      "stateGeometryIds": [
+        6
+      ],
+      "correctedGateRings": 1,
+      "oldGateKm2": 7105.579704008403,
+      "correctedGateKm2": 7100.2613150309635,
+      "coverageAddedKm2": 9.911482695582256,
+      "coverageRemovedKm2": 15.229973365754722,
+      "newlyOutsideExistingRepresentatives": [],
+      "witnesses": {
+        "Gangtok": {
+          "latitude": 27.3389,
+          "longitude": 88.6065,
+          "territorial": true,
+          "originalLocalityGate": true
+        },
+        "Namchi": {
+          "latitude": 27.1667,
+          "longitude": 88.3635,
+          "territorial": true,
+          "originalLocalityGate": true
+        }
+      },
+      "archive": {
+        "id": "SK",
+        "version": 5,
+        "file": "SK-review-v5.db.gz",
+        "sha256": "37fb54f6b1b3e0e36bb564190dcd0f3ead8b88869a27082384862fbe3c1ab9cb",
+        "compressedBytes": 140702,
+        "uncompressedBytes": 438272
+      }
+    },
+    "AR": {
+      "unchangedPlaceRows": 2779,
+      "originalGateRings": 1,
+      "statePlaceId": 2344,
+      "stateGeometryIds": [
+        163
+      ],
+      "correctedGateRings": 1,
+      "oldGateKm2": 83119.63300494669,
+      "correctedGateKm2": 82100.18390936809,
+      "coverageAddedKm2": 1473.9867270089367,
+      "coverageRemovedKm2": 2493.4785948568615,
+      "newlyOutsideExistingRepresentatives": [
+        {
+          "placeId": 195,
+          "name": "Likabali",
+          "type": "village",
+          "latitude": 27.6588306,
+          "longitude": 94.6977781,
+          "referenceOwners": [
+            "AS"
+          ],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 251,
+          "name": "Lamang",
+          "type": "hamlet",
+          "latitude": 28.7563232,
+          "longitude": 93.9594228,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 356,
+          "name": "Chumi Gyatse (N)",
+          "type": "locality",
+          "latitude": 27.7762466,
+          "longitude": 91.9828562,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 635,
+          "name": "Ishneya",
+          "type": "village",
+          "latitude": 28.4397601,
+          "longitude": 93.1851781,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 642,
+          "name": "Juga",
+          "type": "hamlet",
+          "latitude": 28.4467134,
+          "longitude": 93.1498404,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 797,
+          "name": "Administrative area: Taksing Circle",
+          "type": "locality",
+          "latitude": 28.4385439,
+          "longitude": 93.1699375,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 817,
+          "name": "Drakshung",
+          "type": "locality",
+          "latitude": 28.5667421,
+          "longitude": 96.5735734,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 819,
+          "name": "Taklung",
+          "type": "locality",
+          "latitude": 28.4631117,
+          "longitude": 96.5630739,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 1460,
+          "name": "Yangtse sector",
+          "type": "locality",
+          "latitude": 27.769815,
+          "longitude": 92.0240021,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 1462,
+          "name": "Chumi Gyatse (S)",
+          "type": "locality",
+          "latitude": 27.7754227,
+          "longitude": 91.983663,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 1620,
+          "name": "Ahu Cheko",
+          "type": "locality",
+          "latitude": 28.7371152,
+          "longitude": 96.6028925,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 2077,
+          "name": "Administrative area: Etalin Circle",
+          "type": "locality",
+          "latitude": 29.0691062,
+          "longitude": 96.26637,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        },
+        {
+          "placeId": 2078,
+          "name": "Administrative area: Etalin Circle",
+          "type": "locality",
+          "latitude": 29.0843093,
+          "longitude": 96.3087553,
+          "referenceOwners": [],
+          "disposition": "unresolved-source-conflict; preserve source row; activation blocked"
+        }
+      ],
+      "witnesses": {
+        "Itanagar": {
+          "latitude": 27.0844,
+          "longitude": 93.6053,
+          "territorial": true,
+          "originalLocalityGate": true
+        },
+        "Tawang": {
+          "latitude": 27.586,
+          "longitude": 91.866,
+          "territorial": true,
+          "originalLocalityGate": true
+        }
+      },
+      "archive": {
+        "id": "AR",
+        "version": 8,
+        "file": "AR-review-v8.db.gz",
+        "sha256": "d82a5355effd2414ef96db1faab175fdb20b81b9453435555b9441b65fde15e3",
+        "compressedBytes": 547170,
+        "uncompressedBytes": 1683456
+      }
+    }
+  },
+  "sidecars": [
+    {
+      "packId": "PB",
+      "language": "ta",
+      "version": 2,
+      "basePackVersion": 7,
+      "basePackSha256": "16b92fd1169a37828c2cb2cb305fd2c31268d33a17f18aec99d1d46edb4ebf5d",
+      "file": "PB-ta-review-base-v7-names-v2.db.gz",
+      "sha256": "65fe46f9319ba724fb30e089f2a39c77640d054eb2d6bb5f8efe520710af7c86",
+      "compressedBytes": 530036,
+      "uncompressedBytes": 2953216,
+      "unchangedLocalizedRows": 32232
+    },
+    {
+      "packId": "PB",
+      "language": "sa",
+      "version": 2,
+      "basePackVersion": 7,
+      "basePackSha256": "16b92fd1169a37828c2cb2cb305fd2c31268d33a17f18aec99d1d46edb4ebf5d",
+      "file": "PB-sa-review-base-v7-names-v2.db.gz",
+      "sha256": "13f3c02ad9b3d2101bc157139358b2e31816bf669915355ea348a94a7fea594c",
+      "compressedBytes": 532990,
+      "uncompressedBytes": 2924544,
+      "unchangedLocalizedRows": 32232
+    },
+    {
+      "packId": "RJ",
+      "language": "ta",
+      "version": 2,
+      "basePackVersion": 7,
+      "basePackSha256": "3397ea64068458ff50facde2ede96bb61badf4d361aec4699a6d2dac54986b38",
+      "file": "RJ-ta-review-base-v7-names-v2.db.gz",
+      "sha256": "8f136a253599760530c4a436b2643dd187d4745ff5510de3ac1d62836a3b4aa0",
+      "compressedBytes": 2345339,
+      "uncompressedBytes": 13332480,
+      "unchangedLocalizedRows": 147208
+    },
+    {
+      "packId": "RJ",
+      "language": "sa",
+      "version": 2,
+      "basePackVersion": 7,
+      "basePackSha256": "3397ea64068458ff50facde2ede96bb61badf4d361aec4699a6d2dac54986b38",
+      "file": "RJ-sa-review-base-v7-names-v2.db.gz",
+      "sha256": "2e567fa8741cb275a96dc01254c3fbb95e610333a15c8d7858008badbcfbe00e",
+      "compressedBytes": 2363095,
+      "uncompressedBytes": 13471744,
+      "unchangedLocalizedRows": 147208
+    },
+    {
+      "packId": "GJ",
+      "language": "ta",
+      "version": 3,
+      "basePackVersion": 8,
+      "basePackSha256": "c6bef6e2dafcca0ce4c7447681bb901ba953336af7c5508f54704a718cbe864b",
+      "file": "GJ-ta-review-base-v8-names-v3.db.gz",
+      "sha256": "8451b73d33fa4f9ed5619a2327a87d186121d322bb19ddbb70c7a5453f3879b4",
+      "compressedBytes": 284269,
+      "uncompressedBytes": 1474560,
+      "unchangedLocalizedRows": 16207
+    },
+    {
+      "packId": "GJ",
+      "language": "sa",
+      "version": 3,
+      "basePackVersion": 8,
+      "basePackSha256": "c6bef6e2dafcca0ce4c7447681bb901ba953336af7c5508f54704a718cbe864b",
+      "file": "GJ-sa-review-base-v8-names-v3.db.gz",
+      "sha256": "2d68fd687d3926f35930e1779fc4c16bd948693b7aa69edb45cf7da420d2fbe3",
+      "compressedBytes": 289044,
+      "uncompressedBytes": 1429504,
+      "unchangedLocalizedRows": 16207
+    },
+    {
+      "packId": "HP",
+      "language": "ta",
+      "version": 2,
+      "basePackVersion": 7,
+      "basePackSha256": "7cd00dbbd7794009ed18ae9c7661e9963cbc1bda3cf6a67888334df15c13bf87",
+      "file": "HP-ta-review-base-v7-names-v2.db.gz",
+      "sha256": "aacce341d1562de7bbdf5ab11dc938016ec0f4c1700fa948373ee4b5f2d3255c",
+      "compressedBytes": 896365,
+      "uncompressedBytes": 5074944,
+      "unchangedLocalizedRows": 58340
+    },
+    {
+      "packId": "HP",
+      "language": "sa",
+      "version": 2,
+      "basePackVersion": 7,
+      "basePackSha256": "7cd00dbbd7794009ed18ae9c7661e9963cbc1bda3cf6a67888334df15c13bf87",
+      "file": "HP-sa-review-base-v7-names-v2.db.gz",
+      "sha256": "97de8992f9409ac0f8de4ba3a48eeecd9b9dec1649d2baf2ebe2669dada1affd",
+      "compressedBytes": 898254,
+      "uncompressedBytes": 4980736,
+      "unchangedLocalizedRows": 58340
+    },
+    {
+      "packId": "UK",
+      "language": "ta",
+      "version": 3,
+      "basePackVersion": 5,
+      "basePackSha256": "536de341da2c00e675d65d6cbc9bd106020dd831fe55a77ceb12a09c8661fe1a",
+      "file": "UK-ta-review-base-v5-names-v3.db.gz",
+      "sha256": "af1af66741db6b56fba631c7488993bd7863fb5069131a668948f6f4c436d928",
+      "compressedBytes": 916479,
+      "uncompressedBytes": 5312512,
+      "unchangedLocalizedRows": 58032
+    },
+    {
+      "packId": "UK",
+      "language": "sa",
+      "version": 3,
+      "basePackVersion": 5,
+      "basePackSha256": "536de341da2c00e675d65d6cbc9bd106020dd831fe55a77ceb12a09c8661fe1a",
+      "file": "UK-sa-review-base-v5-names-v3.db.gz",
+      "sha256": "2d026a77c18eb0844af1011dd4221dbb7a9412836965b9fc8dc1b395ebc4c31b",
+      "compressedBytes": 923324,
+      "uncompressedBytes": 5120000,
+      "unchangedLocalizedRows": 58032
+    },
+    {
+      "packId": "SK",
+      "language": "ta",
+      "version": 2,
+      "basePackVersion": 5,
+      "basePackSha256": "37fb54f6b1b3e0e36bb564190dcd0f3ead8b88869a27082384862fbe3c1ab9cb",
+      "file": "SK-ta-review-base-v5-names-v2.db.gz",
+      "sha256": "052292c9db8bc37fcda178efc2ca0d33b0c651f2199533bd534db316d6789a72",
+      "compressedBytes": 12772,
+      "uncompressedBytes": 69632,
+      "unchangedLocalizedRows": 536
+    },
+    {
+      "packId": "SK",
+      "language": "sa",
+      "version": 2,
+      "basePackVersion": 5,
+      "basePackSha256": "37fb54f6b1b3e0e36bb564190dcd0f3ead8b88869a27082384862fbe3c1ab9cb",
+      "file": "SK-sa-review-base-v5-names-v2.db.gz",
+      "sha256": "950398515f80069fef26e6bbfd6ad42d226237c92f66db0bf8a46dd2f64bd8e7",
+      "compressedBytes": 12804,
+      "uncompressedBytes": 69632,
+      "unchangedLocalizedRows": 536
+    },
+    {
+      "packId": "AR",
+      "language": "ta",
+      "version": 2,
+      "basePackVersion": 8,
+      "basePackSha256": "d82a5355effd2414ef96db1faab175fdb20b81b9453435555b9441b65fde15e3",
+      "file": "AR-ta-review-base-v8-names-v2.db.gz",
+      "sha256": "becff29c403ebf52e76bbd9187031c2b65075cec500367c7803300c1b59fa509",
+      "compressedBytes": 196376,
+      "uncompressedBytes": 1126400,
+      "unchangedLocalizedRows": 11111
+    },
+    {
+      "packId": "AR",
+      "language": "sa",
+      "version": 2,
+      "basePackVersion": 8,
+      "basePackSha256": "d82a5355effd2414ef96db1faab175fdb20b81b9453435555b9441b65fde15e3",
+      "file": "AR-sa-review-base-v8-names-v2.db.gz",
+      "sha256": "4269b09323b04b27c0b115d74c770f13586a3ad34002ad23289a6b768e035a7d",
+      "compressedBytes": 196382,
+      "uncompressedBytes": 1081344,
+      "unchangedLocalizedRows": 11111
+    }
+  ]
+}

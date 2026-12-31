@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from validate_runtime_catalog import (
     LOCALIZED_MANIFEST_ROOT,
+    TERRITORIAL_BASE_URL, TERRITORIAL_NAMES_URL, TERRITORIAL_FIELDS,
     validate_catalog,
     validate_catalog_language_manifests,
     validate_localized_names_manifest,
@@ -40,6 +41,10 @@ def example(country="IN", pack_id="TN", language="ta"):
 class LocalizedNamesCatalogTests(unittest.TestCase):
     def setUp(self):
         self.catalog = json.loads((ROOT / "catalog/countries.json").read_text(encoding="utf-8"))
+        # Legacy fixtures exercise the original contract, even after optional activation.
+        for item in self.catalog["countries"]:
+            for field in TERRITORIAL_FIELDS:
+                item.pop(field, None)
 
     def test_empty_manifest_and_legacy_projection(self):
         legacy = copy.deepcopy(self.catalog)
@@ -60,6 +65,36 @@ class LocalizedNamesCatalogTests(unittest.TestCase):
                 (folder / f"{code}.json").write_text(
                     json.dumps({"schemaVersion": 1, "countryCode": code, "packs": []}), encoding="utf-8")
             self.assertEqual(dict.fromkeys(referenced, 0), validate_catalog_language_manifests(self.catalog, root))
+
+    def test_territorial_pair_is_strict_and_india_only(self):
+        catalog = copy.deepcopy(self.catalog)
+        india = catalog["countries"][0]
+        india[TERRITORIAL_FIELDS[0]] = TERRITORIAL_BASE_URL
+        india[TERRITORIAL_FIELDS[1]] = TERRITORIAL_NAMES_URL
+        self.assertEqual(validate_catalog(self.catalog), validate_catalog(catalog))
+        for key in TERRITORIAL_FIELDS:
+            bad = copy.deepcopy(catalog)
+            bad["countries"][0].pop(key)
+            with self.assertRaises(ValueError):
+                validate_catalog(bad)
+        bad = copy.deepcopy(catalog)
+        for key in TERRITORIAL_FIELDS:
+            bad["countries"][1][key] = bad["countries"][0].pop(key)
+        with self.assertRaises(ValueError):
+            validate_catalog(bad)
+        doc, base = example()
+        row = doc["packs"][0]
+        row["downloadUrl"] = row["downloadUrl"].replace("localized-names-in-v1", "cell-data-v3-territorial-v1").replace("-base-v", "-territorial-base-v")
+        self.assertEqual(1, validate_localized_names_manifest(doc, "IN", base))
+        for suffix in ("?x=1", "#x", "/"):
+            bad = copy.deepcopy(doc)
+            bad["packs"][0]["downloadUrl"] += suffix
+            with self.assertRaises(ValueError):
+                validate_localized_names_manifest(bad, "IN", base)
+        doc["countryCode"] = "LK"
+        base["countryCode"] = "LK"
+        with self.assertRaises(ValueError):
+            validate_localized_names_manifest(doc, "LK", base)
 
     def test_country_pointer_exactly_bound_to_country(self):
         for wrong in (None, "", LOCALIZED_MANIFEST_ROOT + "LK.json",

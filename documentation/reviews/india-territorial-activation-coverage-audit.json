@@ -1,0 +1,218 @@
+[
+  {
+    "pack": "MP",
+    "witnessCovered": true,
+    "referenceMissingKm2": 43.227012,
+    "baseOutsideReferenceKm2": 86.808421
+  },
+  {
+    "pack": "CG",
+    "witnessCovered": true,
+    "referenceMissingKm2": 92.877672,
+    "baseOutsideReferenceKm2": 62.448797
+  },
+  {
+    "pack": "UP",
+    "witnessCovered": true,
+    "referenceMissingKm2": 77.672039,
+    "baseOutsideReferenceKm2": 98.107098
+  },
+  {
+    "pack": "UK",
+    "witnessCovered": true,
+    "referenceMissingKm2": 6e-06,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "BR",
+    "witnessCovered": true,
+    "referenceMissingKm2": 66.841894,
+    "baseOutsideReferenceKm2": 66.824567
+  },
+  {
+    "pack": "JH",
+    "witnessCovered": true,
+    "referenceMissingKm2": 67.324873,
+    "baseOutsideReferenceKm2": 85.814344
+  },
+  {
+    "pack": "OD",
+    "witnessCovered": true,
+    "referenceMissingKm2": 177.666827,
+    "baseOutsideReferenceKm2": 147.801413
+  },
+  {
+    "pack": "WB",
+    "witnessCovered": true,
+    "referenceMissingKm2": 686.554984,
+    "baseOutsideReferenceKm2": 554.827012
+  },
+  {
+    "pack": "RJ",
+    "witnessCovered": true,
+    "referenceMissingKm2": 2e-06,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "PB",
+    "witnessCovered": true,
+    "referenceMissingKm2": 0.0,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "HR",
+    "witnessCovered": true,
+    "referenceMissingKm2": 72.236752,
+    "baseOutsideReferenceKm2": 89.650466
+  },
+  {
+    "pack": "HP",
+    "witnessCovered": true,
+    "referenceMissingKm2": 0.0,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "CH",
+    "witnessCovered": true,
+    "referenceMissingKm2": 1.311734,
+    "baseOutsideReferenceKm2": 3.014897
+  },
+  {
+    "pack": "DL",
+    "witnessCovered": true,
+    "referenceMissingKm2": 7.074491,
+    "baseOutsideReferenceKm2": 3.643319
+  },
+  {
+    "pack": "JK",
+    "witnessCovered": true,
+    "referenceMissingKm2": 0.0,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "LA",
+    "witnessCovered": true,
+    "referenceMissingKm2": 0.0,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "AS",
+    "witnessCovered": true,
+    "referenceMissingKm2": 110.400505,
+    "baseOutsideReferenceKm2": 196.150421
+  },
+  {
+    "pack": "AR",
+    "witnessCovered": true,
+    "referenceMissingKm2": 0.0,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "MN",
+    "witnessCovered": true,
+    "referenceMissingKm2": 77.794838,
+    "baseOutsideReferenceKm2": 84.996258
+  },
+  {
+    "pack": "ML",
+    "witnessCovered": true,
+    "referenceMissingKm2": 60.537996,
+    "baseOutsideReferenceKm2": 32.672104
+  },
+  {
+    "pack": "MZ",
+    "witnessCovered": true,
+    "referenceMissingKm2": 56.737599,
+    "baseOutsideReferenceKm2": 41.051323
+  },
+  {
+    "pack": "NL",
+    "witnessCovered": true,
+    "referenceMissingKm2": 60.302427,
+    "baseOutsideReferenceKm2": 33.849026
+  },
+  {
+    "pack": "SK",
+    "witnessCovered": true,
+    "referenceMissingKm2": 0.0,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "TR",
+    "witnessCovered": true,
+    "referenceMissingKm2": 121.384543,
+    "baseOutsideReferenceKm2": 26.356145
+  },
+  {
+    "pack": "TN",
+    "witnessCovered": true,
+    "referenceMissingKm2": 65.39236,
+    "baseOutsideReferenceKm2": 159.912616
+  },
+  {
+    "pack": "KL",
+    "witnessCovered": true,
+    "referenceMissingKm2": 42.423569,
+    "baseOutsideReferenceKm2": 31.050606
+  },
+  {
+    "pack": "KA",
+    "witnessCovered": true,
+    "referenceMissingKm2": 117.72479,
+    "baseOutsideReferenceKm2": 141.464282
+  },
+  {
+    "pack": "AP",
+    "witnessCovered": true,
+    "referenceMissingKm2": 147.153948,
+    "baseOutsideReferenceKm2": 267.942048
+  },
+  {
+    "pack": "TS",
+    "witnessCovered": true,
+    "referenceMissingKm2": 149.235081,
+    "baseOutsideReferenceKm2": 113.143537
+  },
+  {
+    "pack": "PY",
+    "witnessCovered": true,
+    "referenceMissingKm2": 30.945811,
+    "baseOutsideReferenceKm2": 28.52165
+  },
+  {
+    "pack": "AN",
+    "witnessCovered": true,
+    "referenceMissingKm2": 634.629124,
+    "baseOutsideReferenceKm2": 291.585881
+  },
+  {
+    "pack": "LD",
+    "witnessCovered": true,
+    "referenceMissingKm2": 0.0,
+    "baseOutsideReferenceKm2": 73182.466139
+  },
+  {
+    "pack": "MH",
+    "witnessCovered": true,
+    "referenceMissingKm2": 404.203649,
+    "baseOutsideReferenceKm2": 197.156481
+  },
+  {
+    "pack": "GJ",
+    "witnessCovered": true,
+    "referenceMissingKm2": 7e-06,
+    "baseOutsideReferenceKm2": 0.0
+  },
+  {
+    "pack": "GA",
+    "witnessCovered": true,
+    "referenceMissingKm2": 73.866034,
+    "baseOutsideReferenceKm2": 11.996408
+  },
+  {
+    "pack": "DH",
+    "witnessCovered": true,
+    "referenceMissingKm2": 35.243067,
+    "baseOutsideReferenceKm2": 41.509376
+  }
+]

@@ -13,6 +13,10 @@ MAX_SIGNED_LONG = 2**63 - 1
 PACK_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}")
 SHA256 = re.compile(r"[0-9a-f]{64}")
 LOCALIZED_MANIFEST_ROOT = "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/"
+TERRITORIAL_BASE_URL = "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/manifest.json"
+TERRITORIAL_NAMES_URL = LOCALIZED_MANIFEST_ROOT + "IN-territorial-v1.json"
+TERRITORIAL_FIELDS = ("indiaTerritorialManifestUrl", "indiaTerritorialLocalizedNamesManifestUrl")
+
 
 
 def validate_catalog(doc):
@@ -26,7 +30,7 @@ def validate_catalog(doc):
         code, name, kind, layout, url, enabled = (
             item[key] for key in ("countryCode", "countryName", "packType", "layout", "manifestUrl", "enabled")
         )
-        if not re.fullmatch(r"[A-Z]{2}", code) or code in codes:
+        if (not re.fullmatch(r"[A-Z]{2}", code) and code != "IN-territorial-v1") or code in codes:
             raise ValueError(f"invalid or duplicate country: {code}")
         if not name.strip() or len(name.strip()) > 100 or any(ord(ch) < 32 or 127 <= ord(ch) <= 159 for ch in name):
             raise ValueError(f"invalid country name: {code}")
@@ -42,6 +46,11 @@ def validate_catalog(doc):
             expected = f"{LOCALIZED_MANIFEST_ROOT}{code}.json"
             if item["localizedNamesManifestUrl"] != expected:
                 raise ValueError(f"untrusted localized names manifest URL: {code}")
+        if any(field in item for field in TERRITORIAL_FIELDS):
+            if (code != "IN" or item.get(TERRITORIAL_FIELDS[0]) != TERRITORIAL_BASE_URL
+                    or item.get(TERRITORIAL_FIELDS[1]) != TERRITORIAL_NAMES_URL
+                    or "localizedNamesManifestUrl" not in item):
+                raise ValueError(f"invalid territorial manifest pair: {code}")
         if code == "IN":
             if not enabled or name.strip() != "India" or kind != "state_ut" or layout != "regions":
                 raise ValueError("India must remain enabled and regional")
@@ -115,7 +124,12 @@ def validate_localized_names_manifest(doc, country_code, base_manifest=None):
         pattern = (r"https://github\.com/actionanand/localtell-data/releases/download/"
                    + re.escape(f"localized-names-{country_code.lower()}-v")
                    + r"[1-9][0-9]{0,18}/" + re.escape(filename))
-        if not isinstance(url, str) or not re.fullmatch(pattern, url) or url in urls:
+        territorial_pattern = (r"https://github\.com/actionanand/localtell-data/releases/download/"
+                               + r"cell-data-v3-territorial-v[1-9][0-9]{0,18}/"
+                               + re.escape(f"{pack_id}-{language}-territorial-base-v{item['basePackVersion']}-names-v{item['version']}.db.gz"))
+        trusted = isinstance(url, str) and (re.fullmatch(pattern, url) or
+                   (country_code == "IN" and re.fullmatch(territorial_pattern, url)))
+        if not trusted or url in urls:
             raise ValueError(f"untrusted or duplicate localized names download URL: {identity}")
         urls.add(url)
     return len(packs)
@@ -135,6 +149,16 @@ def validate_catalog_language_manifests(doc, root, base_manifests=None):
             raise ValueError(f"missing or oversized localized names manifest: {code}")
         counts[code] = validate_localized_names_manifest(
             json.loads(path.read_text(encoding="utf-8")), code, base_manifests.get(code))
+    if any(TERRITORIAL_FIELDS[0] in item for item in doc["countries"]):
+        code = "IN-territorial-v1"
+        path = root / "catalog/localized-names" / f"{code}.json"
+        if not path.is_file() or path.stat().st_size > LOCALIZED_MANIFEST_LIMIT:
+            raise ValueError("missing or oversized territorial localized names manifest")
+        territorial_base = base_manifests.get(code)
+        count = validate_localized_names_manifest(json.loads(path.read_text(encoding="utf-8")), "IN", territorial_base)
+        if count != 72 or len(territorial_base["packs"]) != 36:
+            raise ValueError("territorial manifest requires exact 36 x 2 language coverage")
+        counts[code] = count
     return counts
 
 
@@ -186,7 +210,7 @@ def main():
     bases = {}
     for spec in args.base_manifest:
         code, sep, filename = spec.partition("=")
-        if not sep or not re.fullmatch(r"[A-Z]{2}", code) or code in bases or not filename:
+        if not sep or (not re.fullmatch(r"[A-Z]{2}", code) and code != "IN-territorial-v1") or code in bases or not filename:
             parser.error("use a unique --base-manifest CC=PATH for each country")
         bases[code] = json.loads(Path(filename).read_text(encoding="utf-8"))
     path = ROOT / "catalog/countries.json"

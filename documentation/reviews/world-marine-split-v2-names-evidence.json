@@ -1,0 +1,4050 @@
+[
+  {
+    "english": "Arctic Ocean",
+    "id": "NE-1159115017",
+    "languages": {
+      "sa": {
+        "label": "आर्क्टिक्-महासागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "ஆர்க்டிக் பெருங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Arctic Ocean",
+    "wikidata": "Q788"
+  },
+  {
+    "english": "Southern Ocean",
+    "id": "NE-1159115037",
+    "languages": {
+      "sa": {
+        "label": "दक्षिणध्रुवीयमहासागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "தென்முனைப் பெருங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "SOUTHERN OCEAN",
+    "wikidata": "Q7354"
+  },
+  {
+    "english": "North Atlantic Ocean",
+    "id": "NE-1159115057",
+    "languages": {
+      "sa": {
+        "label": "उत्तर-अटलाण्टिक्-महासागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "வட அத்திலாந்திக் பெருங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "North Atlantic Ocean",
+    "wikidata": "Q97"
+  },
+  {
+    "english": "North Pacific Ocean",
+    "id": "NE-1159115079",
+    "languages": {
+      "sa": {
+        "label": "उत्तरप्रशान्तमहासागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "வட பசிபிக் பெருங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "North Pacific Ocean",
+    "wikidata": "Q98"
+  },
+  {
+    "english": "South Pacific Ocean",
+    "id": "NE-1159115099",
+    "languages": {
+      "sa": {
+        "label": "दक्षिणप्रशान्तमहासागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "தென் பசிபிக் பெருங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "South Pacific Ocean",
+    "wikidata": "Q98"
+  },
+  {
+    "english": "Indian Ocean",
+    "id": "NE-1159115123",
+    "languages": {
+      "sa": {
+        "label": "भारतीयमहासागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "இந்தியப் பெருங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "INDIAN OCEAN",
+    "wikidata": "Q1239"
+  },
+  {
+    "english": "South Atlantic Ocean",
+    "id": "NE-1159115149",
+    "languages": {
+      "sa": {
+        "label": "दक्षिण-अटलाण्टिक्-महासागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "தென் அத்திலாந்திக் பெருங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "South Atlantic Ocean",
+    "wikidata": "Q97"
+  },
+  {
+    "english": "Black Sea",
+    "id": "NE-1159115171",
+    "languages": {
+      "sa": {
+        "label": "कृष्णसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "கருங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Black Sea",
+    "wikidata": "Q166"
+  },
+  {
+    "english": "Philippine Sea",
+    "id": "NE-1159115197",
+    "languages": {
+      "sa": {
+        "label": "फिलिप्पीन्-सागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "பிலிப்பைன் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Philippine Sea",
+    "wikidata": "Q159183"
+  },
+  {
+    "english": "Tasman Sea",
+    "id": "NE-1159115233",
+    "languages": {
+      "sa": {
+        "label": "टास्मन्-सागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "தாஸ்மான் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Tasman Sea",
+    "wikidata": "Q33254"
+  },
+  {
+    "english": "Bay of Bengal",
+    "id": "NE-1159115253",
+    "languages": {
+      "sa": {
+        "label": "वङ्गालस्य उपसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "வங்காள விரிகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Bay of Bengal",
+    "wikidata": "Q38684"
+  },
+  {
+    "english": "South China Sea",
+    "id": "NE-1159115273",
+    "languages": {
+      "sa": {
+        "label": "दक्षिणचीनसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "தென்சீனக் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "South China Sea",
+    "wikidata": "Q37660"
+  },
+  {
+    "english": "Arabian Sea",
+    "id": "NE-1159115343",
+    "languages": {
+      "sa": {
+        "label": "अरबसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "அரபிக்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Arabian Sea",
+    "wikidata": "Q58705"
+  },
+  {
+    "english": "Beaufort Sea",
+    "id": "NE-1159115359",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பியூஃபர்ட் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Beaufort Sea",
+    "wikidata": "Q131274"
+  },
+  {
+    "english": "Caribbean Sea",
+    "id": "NE-1159115379",
+    "languages": {
+      "sa": {
+        "label": "कैरिबियन्-सागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "கரிபியக் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Caribbean Sea",
+    "wikidata": "Q1247"
+  },
+  {
+    "english": "Gulf of Mexico",
+    "id": "NE-1159115399",
+    "languages": {
+      "sa": {
+        "label": "मेक्सिको-समुद्रकुक्षिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "மெக்சிகோ வளைகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Gulf of Mexico",
+    "wikidata": "Q12630"
+  },
+  {
+    "english": "Labrador Sea",
+    "id": "NE-1159115419",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "லாப்ரடார் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Labrador Sea",
+    "wikidata": "Q184189"
+  },
+  {
+    "english": "Hudson Bay",
+    "id": "NE-1159115441",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "அட்சன் விரிகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Hudson Bay",
+    "wikidata": "Q3040"
+  },
+  {
+    "english": "Baffin Bay",
+    "id": "NE-1159115483",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பாஃபின் விரிகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Baffin Bay",
+    "wikidata": "Q37040"
+  },
+  {
+    "english": "Gulf of Alaska",
+    "id": "NE-1159115503",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "அலாஸ்கா வளைகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Gulf of Alaska",
+    "wikidata": "Q180531"
+  },
+  {
+    "english": "Red Sea",
+    "id": "NE-1159115521",
+    "languages": {
+      "sa": {
+        "label": "रक्तसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "செங்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Red Sea",
+    "wikidata": "Q23406"
+  },
+  {
+    "english": "Sea of Okhotsk",
+    "id": "NE-1159115541",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ஒக்கோத்ஸ்க் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Sea of Okhotsk",
+    "wikidata": "Q41602"
+  },
+  {
+    "english": "Weddell Sea",
+    "id": "NE-1159115579",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "வெட்டல் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Weddell Sea",
+    "wikidata": "Q173343"
+  },
+  {
+    "english": "Persian Gulf",
+    "id": "NE-1159115597",
+    "languages": {
+      "sa": {
+        "label": "पारसीकसमुद्रकुक्षिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "பாரசீக வளைகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Persian Gulf",
+    "wikidata": "Q34675"
+  },
+  {
+    "english": "Celebes Sea",
+    "id": "NE-1159115635",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "செலேபெஸ் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Celebes Sea",
+    "wikidata": "Q19270"
+  },
+  {
+    "english": "Sulu Sea",
+    "id": "NE-1159115655",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "சுலு கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Sulu Sea",
+    "wikidata": "Q160194"
+  },
+  {
+    "english": "Norwegian Sea",
+    "id": "NE-1159115675",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "நோர்வீயக் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Norwegian Sea",
+    "wikidata": "Q47545"
+  },
+  {
+    "english": "Greenland Sea",
+    "id": "NE-1159115695",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "கிரீன்லாந்து கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Greenland Sea",
+    "wikidata": "Q132868"
+  },
+  {
+    "english": "Banda Sea",
+    "id": "NE-1159115717",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பண்டா கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Banda Sea",
+    "wikidata": "Q171510"
+  },
+  {
+    "english": "Bay of Biscay",
+    "id": "NE-1159115749",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பிஸ்கே விரிகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Bay of Biscay",
+    "wikidata": "Q41573"
+  },
+  {
+    "english": "Mozambique Channel",
+    "id": "NE-1159115771",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "மொசாம்பிக் கால்வாய்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Mozambique Channel",
+    "wikidata": "Q165100"
+  },
+  {
+    "english": "Gulf of Guinea",
+    "id": "NE-1159115791",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "கினி வளைகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Gulf of Guinea",
+    "wikidata": "Q41430"
+  },
+  {
+    "english": "Scotia Sea",
+    "id": "NE-1159115811",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ஸ்கோடியா கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Scotia Sea",
+    "wikidata": "Q204703"
+  },
+  {
+    "english": "Baltic Sea",
+    "id": "NE-1159115831",
+    "languages": {
+      "sa": {
+        "label": "बाल्टिक्-सागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "பால்டிக் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Baltic Sea",
+    "wikidata": "Q545"
+  },
+  {
+    "english": "Barents Sea",
+    "id": "NE-1159115861",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பேரன்ட்ஸ் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Barents Sea",
+    "wikidata": "Q45823"
+  },
+  {
+    "english": "North Sea",
+    "id": "NE-1159115879",
+    "languages": {
+      "sa": {
+        "label": "उत्तरसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "வடகடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "North Sea",
+    "wikidata": "Q1693"
+  },
+  {
+    "english": "Bristol Channel",
+    "id": "NE-1159115891",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bristol Channel",
+    "wikidata": "Q188203"
+  },
+  {
+    "english": "Sea of the Hebrides",
+    "id": "NE-1159115921",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Inner Seas",
+    "wikidata": "Q1971856"
+  },
+  {
+    "english": "Irish Sea",
+    "id": "NE-1159115935",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ஐரியக் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Irish Sea",
+    "wikidata": "Q41735"
+  },
+  {
+    "english": "Java Sea",
+    "id": "NE-1159115959",
+    "languages": {
+      "sa": {
+        "label": "जावा-सागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "ஜாவா கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Java Sea",
+    "wikidata": "Q49364"
+  },
+  {
+    "english": "Andaman Sea",
+    "id": "NE-1159115987",
+    "languages": {
+      "sa": {
+        "label": "अण्डमान्-सागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "அந்தமான் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Andaman Sea",
+    "wikidata": "Q47632"
+  },
+  {
+    "english": "Yellow Sea",
+    "id": "NE-1159115999",
+    "languages": {
+      "sa": {
+        "label": "पीतसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "மஞ்சள் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Yellow Sea",
+    "wikidata": "Q37960"
+  },
+  {
+    "english": "East China Sea",
+    "id": "NE-1159116027",
+    "languages": {
+      "sa": {
+        "label": "पूर्वचीनसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "கிழக்கு சீனக்கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "East China Sea",
+    "wikidata": "Q45341"
+  },
+  {
+    "english": "Chukchi Sea",
+    "id": "NE-1159116037",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "சுக்கி கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Chukchi Sea",
+    "wikidata": "Q159252"
+  },
+  {
+    "english": "Bay of Campeche",
+    "id": "NE-1159116059",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bahía de Campeche",
+    "wikidata": "Q61304"
+  },
+  {
+    "english": "Arafura Sea",
+    "id": "NE-1159116081",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "அரஃபூரா கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Arafura Sea",
+    "wikidata": "Q128880"
+  },
+  {
+    "english": "Timor Sea",
+    "id": "NE-1159116101",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "திமோர் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Timor Sea",
+    "wikidata": "Q131418"
+  },
+  {
+    "english": "Gulf of Thailand",
+    "id": "NE-1159116123",
+    "languages": {
+      "sa": {
+        "label": "थाइलैण्ड्-समुद्रकुक्षिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "தாய்லாந்து வளைகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Gulf of Thailand",
+    "wikidata": "Q131217"
+  },
+  {
+    "english": "Laccadive Sea",
+    "id": "NE-1159116143",
+    "languages": {
+      "sa": {
+        "label": "लक्षद्वीपसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "இலட்சத்தீவுக் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Laccadive Sea",
+    "wikidata": "Q544914"
+  },
+  {
+    "english": "Bellingshausen Sea",
+    "id": "NE-1159116169",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bellingshausen Sea",
+    "wikidata": "Q183455"
+  },
+  {
+    "english": "Amundsen Sea",
+    "id": "NE-1159116181",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "அமுண்ட்சென் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Amundsen Sea",
+    "wikidata": "Q72154"
+  },
+  {
+    "english": "Davis Strait",
+    "id": "NE-1159116205",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Davis Strait",
+    "wikidata": "Q189262"
+  },
+  {
+    "english": "Kara Sea",
+    "id": "NE-1159116231",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "காராக் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Kara Sea",
+    "wikidata": "Q33629"
+  },
+  {
+    "english": "Laptev Sea",
+    "id": "NE-1159116253",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "லாப்டேவ் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Laptev Sea",
+    "wikidata": "Q7988"
+  },
+  {
+    "english": "Great Australian Bight",
+    "id": "NE-1159116315",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பெரும் ஆஸ்திரேலிய விரிகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Great Australian Bight",
+    "wikidata": "Q186733"
+  },
+  {
+    "english": "Gulf of Aden",
+    "id": "NE-1159116333",
+    "languages": {
+      "sa": {
+        "label": "एडन्-समुद्रकुक्षिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "ஏடன் வளைகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Gulf of Aden",
+    "wikidata": "Q41837"
+  },
+  {
+    "english": "Gulf of Oman",
+    "id": "NE-1159116359",
+    "languages": {
+      "sa": {
+        "label": "ओमान्-समुद्रकुक्षिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "ஓமான் வளைகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Gulf of Oman",
+    "wikidata": "Q79948"
+  },
+  {
+    "english": "Tyrrhenian Sea",
+    "id": "NE-1159116377",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "திர்ரேனியக் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Tyrrhenian Sea",
+    "wikidata": "Q38882"
+  },
+  {
+    "english": "White Sea",
+    "id": "NE-1159116395",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "வெள்ளைக் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "White Sea",
+    "wikidata": "Q44133"
+  },
+  {
+    "english": "Sea of Azov",
+    "id": "NE-1159116409",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "அசோவ் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Sea of Azov",
+    "wikidata": "Q35000"
+  },
+  {
+    "english": "James Bay",
+    "id": "NE-1159116431",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "James Bay",
+    "wikidata": "Q223810"
+  },
+  {
+    "english": "Gulf of Carpentaria",
+    "id": "NE-1159116451",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "கார்பெண்டாரியா வளைகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Gulf of Carpentaria",
+    "wikidata": "Q180844"
+  },
+  {
+    "english": "Gulf of California",
+    "id": "NE-1159116479",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "கலிபோர்னியா வளைகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Golfo de California",
+    "wikidata": "Q132811"
+  },
+  {
+    "english": "Hudson Strait",
+    "id": "NE-1159116501",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Hudson Strait",
+    "wikidata": "Q207702"
+  },
+  {
+    "english": "Gulf of Finland",
+    "id": "NE-1159116517",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பின்லாந்து வளைகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Gulf of Finland",
+    "wikidata": "Q14686"
+  },
+  {
+    "english": "English Channel",
+    "id": "NE-1159116535",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ஆங்கிலக் கால்வாய்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "English Channel",
+    "wikidata": "Q34640"
+  },
+  {
+    "english": "Gulf of Honduras",
+    "id": "NE-1159116553",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Honduras",
+    "wikidata": "Q795608"
+  },
+  {
+    "english": "Gulf of Lion",
+    "id": "NE-1159116571",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfe du Lion",
+    "wikidata": "Q210118"
+  },
+  {
+    "english": "Gulf of Bothnia",
+    "id": "NE-1159116589",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பொத்னியாக் குடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Gulf of Bothnia",
+    "wikidata": "Q122574"
+  },
+  {
+    "english": "Adriatic Sea",
+    "id": "NE-1159116607",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ஏட்ரியாட்டிக் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Adriatic Sea",
+    "wikidata": "Q13924"
+  },
+  {
+    "english": "Florida Strait",
+    "id": "NE-1159116625",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "புளோரிடா நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Straits of Florida",
+    "wikidata": "Q232912"
+  },
+  {
+    "english": "Bay of Plenty",
+    "id": "NE-1159116643",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bay of Plenty",
+    "wikidata": "Q140290"
+  },
+  {
+    "english": "Northwest Passage",
+    "id": "NE-1159116661",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "வடமேற்குப் பெருவழி",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "The North Western Passages",
+    "wikidata": "Q81136"
+  },
+  {
+    "english": "Queen Charlotte Sound",
+    "id": "NE-1159116679",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Queen Charlotte Sound",
+    "wikidata": "Q2565098"
+  },
+  {
+    "english": "Ionian Sea",
+    "id": "NE-1159116697",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "அயோனியன் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Ionian Sea",
+    "wikidata": "Q37495"
+  },
+  {
+    "english": "Gulf of Saint Lawrence",
+    "id": "NE-1159116715",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "புனித லாரன்சு வளைகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Gulf of Saint Lawrence",
+    "wikidata": "Q169523"
+  },
+  {
+    "english": "Molucca Sea",
+    "id": "NE-1159116731",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "மொலக்கா கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Molucca Sea",
+    "wikidata": "Q185291"
+  },
+  {
+    "english": "Bismarck Sea",
+    "id": "NE-1159116735",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bismarck Sea",
+    "wikidata": "Q199436"
+  },
+  {
+    "english": "Solomon Sea",
+    "id": "NE-1159116767",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Solomon Sea",
+    "wikidata": "Q199479"
+  },
+  {
+    "english": "Gulf of Tonkin",
+    "id": "NE-1159116787",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "தொன்கின் வளைகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Gulf of Tonkin",
+    "wikidata": "Q212428"
+  },
+  {
+    "english": "Bay of Fundy",
+    "id": "NE-1159116797",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bay of Fundy",
+    "wikidata": "Q181857"
+  },
+  {
+    "english": "Strait of Malacca",
+    "id": "NE-1159116835",
+    "languages": {
+      "sa": {
+        "label": "मलक्का-जलसन्धिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "மலாக்கா நீரிணை",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Strait of Malacca",
+    "wikidata": "Q48359"
+  },
+  {
+    "english": "Strait of Singapore",
+    "id": "NE-1159116861",
+    "languages": {
+      "sa": {
+        "label": "सिङ्गापुर्-जलसन्धिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "சிங்கப்பூர் நீரிணை",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Strait of Singapore",
+    "wikidata": "Q205655"
+  },
+  {
+    "english": "Makassar Strait",
+    "id": "NE-1159116881",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "மாக்காசார் நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Makassar Strait",
+    "wikidata": "Q194477"
+  },
+  {
+    "english": "Ceram Sea",
+    "id": "NE-1159116897",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Ceram Sea",
+    "wikidata": "Q210855"
+  },
+  {
+    "english": "Seto Inland Sea",
+    "id": "NE-1159116927",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Inner Sea",
+    "wikidata": "Q231312"
+  },
+  {
+    "english": "Taiwan Strait",
+    "id": "NE-1159116947",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "தைவான் நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Taiwan Strait",
+    "wikidata": "Q127031"
+  },
+  {
+    "english": "Tikahtnu Inlet",
+    "id": "NE-1159116967",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Cook Inlet",
+    "wikidata": "Q1129590"
+  },
+  {
+    "english": "Bristol Bay",
+    "id": "NE-1159116991",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bristol Bay",
+    "wikidata": "Q917872"
+  },
+  {
+    "english": "Melville Bay",
+    "id": "NE-1159116999",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Melville Bay",
+    "wikidata": "Q2336534"
+  },
+  {
+    "english": "Gulf of Maine",
+    "id": "NE-1159117021",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Maine",
+    "wikidata": "Q876470"
+  },
+  {
+    "english": "Chesapeake Bay",
+    "id": "NE-1159117043",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Chesapeake Bay",
+    "wikidata": "Q216868"
+  },
+  {
+    "english": "San Jorge Gulf",
+    "id": "NE-1159117077",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfo San Jorge",
+    "wikidata": "Q1536292"
+  },
+  {
+    "english": "Balearic Sea",
+    "id": "NE-1159117105",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Balearic Sea",
+    "wikidata": "Q200712"
+  },
+  {
+    "english": "Aegean Sea",
+    "id": "NE-1159117123",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ஏஜியன் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Aegean Sea",
+    "wikidata": "Q34575"
+  },
+  {
+    "english": "Gulf of Mannar",
+    "id": "NE-1159117135",
+    "languages": {
+      "sa": {
+        "label": "मन्नार्-समुद्रकुक्षिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "மன்னார் வளைகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Gulf of Mannar",
+    "wikidata": "Q622811"
+  },
+  {
+    "english": "Shelikhov Gulf",
+    "id": "NE-1159117159",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Shelikhova Gulf",
+    "wikidata": "Q639399"
+  },
+  {
+    "english": "Bohai Sea",
+    "id": "NE-1159117171",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bo Hai",
+    "wikidata": "Q181969"
+  },
+  {
+    "english": "Gulf of Kutch",
+    "id": "NE-1159117185",
+    "languages": {
+      "sa": {
+        "label": "कच्छसमुद्रकुक्षिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "கட்சு வளைகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Gulf of Kutch",
+    "wikidata": "Q844917"
+  },
+  {
+    "english": "Gulf of Panama",
+    "id": "NE-1159117203",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfo de Panamá",
+    "wikidata": "Q645012"
+  },
+  {
+    "english": "Amundsen Gulf",
+    "id": "NE-1159117223",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Amundsen Gulf",
+    "wikidata": "Q1974744"
+  },
+  {
+    "english": "Viscount Melville Sound",
+    "id": "NE-1159117247",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Viscount Melville Sound",
+    "wikidata": "Q5605258"
+  },
+  {
+    "english": "Ungava Bay",
+    "id": "NE-1159117265",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Ungava Bay",
+    "wikidata": "Q1165951"
+  },
+  {
+    "english": "Bering Sea",
+    "id": "NE-1159117319",
+    "languages": {
+      "sa": {
+        "label": "बेरिङ्-सागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "பெரிங் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Bering Sea",
+    "wikidata": "Q44725"
+  },
+  {
+    "english": "East Siberian Sea",
+    "id": "NE-1159117337",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "கிழக்கு சைபீரியக் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "East Siberian Sea",
+    "wikidata": "Q163434"
+  },
+  {
+    "english": "Lincoln Sea",
+    "id": "NE-1159117355",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Lincoln Sea",
+    "wikidata": "Q243125"
+  },
+  {
+    "english": "Bass Strait",
+    "id": "NE-1159117373",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பாஸ் நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Bass Strait",
+    "wikidata": "Q171846"
+  },
+  {
+    "english": "Franklin Bay",
+    "id": "NE-1159117391",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Franklin Bay",
+    "wikidata": "Q5491299"
+  },
+  {
+    "english": "Dixon Entrance",
+    "id": "NE-1159117409",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Dixon Entrance",
+    "wikidata": "Q1231779"
+  },
+  {
+    "english": "M'Clure Strait",
+    "id": "NE-1159117427",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "M'Clure Strait",
+    "wikidata": "Q1135336"
+  },
+  {
+    "english": "San Matías Gulf",
+    "id": "NE-1159117475",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfo San Matías",
+    "wikidata": "Q1459954"
+  },
+  {
+    "english": "Gulf of Corcovado",
+    "id": "NE-1159117489",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfo Corcovado",
+    "wikidata": "Q2328243"
+  },
+  {
+    "english": "Wrigley Gulf",
+    "id": "NE-1159117505",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Wrigley Gulf",
+    "wikidata": "Q281638"
+  },
+  {
+    "english": "Sulzberger Bay",
+    "id": "NE-1159117531",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Sulzberger Bay",
+    "wikidata": "Q281737"
+  },
+  {
+    "english": "Ronne Entrance",
+    "id": "NE-1159117543",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Ronne Entrance",
+    "wikidata": "Q281730"
+  },
+  {
+    "english": "Bransfield Strait",
+    "id": "NE-1159117561",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bransfield Strait",
+    "wikidata": "Q898839"
+  },
+  {
+    "english": "McMurdo Sound",
+    "id": "NE-1159117579",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "McMurdo Sound",
+    "wikidata": "Q1056751"
+  },
+  {
+    "english": "Baía de São Marcos",
+    "id": "NE-1159117597",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Baía de São Marcos",
+    "wikidata": "Q2060432"
+  },
+  {
+    "english": "Cumberland Sound",
+    "id": "NE-1159117615",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Cumberland Sound",
+    "wikidata": "Q938327"
+  },
+  {
+    "english": "Frobisher Bay",
+    "id": "NE-1159117633",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Frobisher Bay",
+    "wikidata": "Q1004067"
+  },
+  {
+    "english": "Disko Bay",
+    "id": "NE-1159117651",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Disko Bay",
+    "wikidata": "Q1135227"
+  },
+  {
+    "english": "Hamilton Inlet",
+    "id": "NE-1159117665",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Hamilton Inlet",
+    "wikidata": ""
+  },
+  {
+    "english": "Storfjorden",
+    "id": "NE-1159117683",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Storfjorden",
+    "wikidata": "Q2097444"
+  },
+  {
+    "english": "Vestfjorden",
+    "id": "NE-1159117697",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Vestfjorden",
+    "wikidata": "Q1753121"
+  },
+  {
+    "english": "Skagerrak",
+    "id": "NE-1159117723",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ஸ்காகெராக்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Skagerrak",
+    "wikidata": "Q1695"
+  },
+  {
+    "english": "Vilkitsky Strait",
+    "id": "NE-1159117771",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Vil'kitskogo Strait",
+    "wikidata": ""
+  },
+  {
+    "english": "Sognefjord",
+    "id": "NE-1159117781",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Sognefjorden",
+    "wikidata": "Q208495"
+  },
+  {
+    "english": "Trondheimsfjord",
+    "id": "NE-1159117797",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Trondheimsfjorden",
+    "wikidata": "Q279579"
+  },
+  {
+    "english": "Kattegat",
+    "id": "NE-1159117819",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "கட்டேகாட்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Kattegat",
+    "wikidata": "Q131716"
+  },
+  {
+    "english": "Gulf of Khambhat",
+    "id": "NE-1159117827",
+    "languages": {
+      "sa": {
+        "label": "खम्भातसमुद्रकुक्षिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "கம்பாத் வளைகுடா",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Gulf of Khambhät",
+    "wikidata": "Q654010"
+  },
+  {
+    "english": "Palk Strait",
+    "id": "NE-1159117845",
+    "languages": {
+      "sa": {
+        "label": "पाल्क्-जलसन्धिः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "பாக்கு நீரிணை",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Palk Strait",
+    "wikidata": "Q186299"
+  },
+  {
+    "english": "Kronotsky Gulf",
+    "id": "NE-1159117867",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Kronotskiy Gulf",
+    "wikidata": "Q2326240"
+  },
+  {
+    "english": "Uda Gulf",
+    "id": "NE-1159117883",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Uda Bay",
+    "wikidata": "Q1141758"
+  },
+  {
+    "english": "Uchiura Bay",
+    "id": "NE-1159117901",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Uchiura Bay",
+    "wikidata": "Q1036267"
+  },
+  {
+    "english": "Tsugaru Strait",
+    "id": "NE-1159117919",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Tsugaru Strait",
+    "wikidata": "Q271521"
+  },
+  {
+    "english": "Strait of Tartary",
+    "id": "NE-1159117937",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Tatar Strait",
+    "wikidata": "Q110802"
+  },
+  {
+    "english": "Shark Bay",
+    "id": "NE-1159117955",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Shark Bay",
+    "wikidata": "Q217487"
+  },
+  {
+    "english": "Gulf of Gabès",
+    "id": "NE-1159117973",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Gabès",
+    "wikidata": "Q323760"
+  },
+  {
+    "english": "Mackenzie Bay",
+    "id": "NE-1159117989",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Mackenzie Bay",
+    "wikidata": "Q4275770"
+  },
+  {
+    "english": "Norton Sound",
+    "id": "NE-1159118005",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Norton Sound",
+    "wikidata": "Q1973692"
+  },
+  {
+    "english": "Kotzebue Sound",
+    "id": "NE-1159118029",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Kotzebue Sound",
+    "wikidata": "Q943234"
+  },
+  {
+    "english": "Gulf of Boothia",
+    "id": "NE-1159118085",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Boothia",
+    "wikidata": "Q919520"
+  },
+  {
+    "english": "Kane Basin",
+    "id": "NE-1159118099",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Kane Basin",
+    "wikidata": "Q1510928"
+  },
+  {
+    "english": "Foxe Basin",
+    "id": "NE-1159118111",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Foxe Basin",
+    "wikidata": "Q845217"
+  },
+  {
+    "english": "Gulf of Tehuantepec",
+    "id": "NE-1159118133",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfo de Tehuantepec",
+    "wikidata": "Q2272405"
+  },
+  {
+    "english": "Gulf of Guayaquil",
+    "id": "NE-1159118151",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfo de Guayaquil",
+    "wikidata": "Q1138929"
+  },
+  {
+    "english": "Gulf of Masirah",
+    "id": "NE-1159118175",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Masira",
+    "wikidata": ""
+  },
+  {
+    "english": "Yana Bay",
+    "id": "NE-1159118193",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Yana",
+    "wikidata": "Q2363133"
+  },
+  {
+    "english": "Dmitry Laptev Strait",
+    "id": "NE-1159118213",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Dmitriy Laptev Strait",
+    "wikidata": "Q1149827"
+  },
+  {
+    "english": "East Korea Bay",
+    "id": "NE-1159118247",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "East Korea Bay",
+    "wikidata": "Q52060"
+  },
+  {
+    "english": "Qiongzhou Strait",
+    "id": "NE-1159118261",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Qiongzhou Strait",
+    "wikidata": "Q1075679"
+  },
+  {
+    "english": "Cook Strait",
+    "id": "NE-1159118281",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "குக் நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Cook Strait",
+    "wikidata": "Q5023"
+  },
+  {
+    "english": "Torres Strait",
+    "id": "NE-1159118303",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "டொரெஸ் நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Torres Strait",
+    "wikidata": "Q179188"
+  },
+  {
+    "english": "Geographe Bay",
+    "id": "NE-1159118321",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Geographe Bay",
+    "wikidata": "Q1503116"
+  },
+  {
+    "english": "Gulf of Papua",
+    "id": "NE-1159118329",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Papua",
+    "wikidata": "Q1254743"
+  },
+  {
+    "english": "Olenyok Gulf",
+    "id": "NE-1159118351",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Olen‘k",
+    "wikidata": ""
+  },
+  {
+    "english": "Gulf of Riga",
+    "id": "NE-1159118365",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Riga",
+    "wikidata": "Q174731"
+  },
+  {
+    "english": "Gulf of Sidra",
+    "id": "NE-1159118407",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Sidra",
+    "wikidata": "Q187274"
+  },
+  {
+    "english": "Sea of Crete",
+    "id": "NE-1159118425",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "கிரீட் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Sea of Crete",
+    "wikidata": "Q193149"
+  },
+  {
+    "english": "Ligurian Sea",
+    "id": "NE-1159118439",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "லிகூரியன் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Ligurian Sea",
+    "wikidata": "Q42820"
+  },
+  {
+    "english": "Alboran Sea",
+    "id": "NE-1159118457",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Alboran Sea",
+    "wikidata": "Q199408"
+  },
+  {
+    "english": "Bight of Benin",
+    "id": "NE-1159118475",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bight of Benin",
+    "wikidata": "Q47530"
+  },
+  {
+    "english": "Bight of Biafra",
+    "id": "NE-1159118493",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bight of Biafra",
+    "wikidata": "Q999031"
+  },
+  {
+    "english": "Strait of Belle Isle",
+    "id": "NE-1159118511",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Strait of Belle Isle",
+    "wikidata": "Q815831"
+  },
+  {
+    "english": "Prince William Sound",
+    "id": "NE-1159118537",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Prince William Sound",
+    "wikidata": "Q631282"
+  },
+  {
+    "english": "Strait of Magellan",
+    "id": "NE-1159118553",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "மகெல்லன் நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Estrecho de Magellanes",
+    "wikidata": "Q48365"
+  },
+  {
+    "english": "Bahía Blanca",
+    "id": "NE-1159118573",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bahía Blanca",
+    "wikidata": ""
+  },
+  {
+    "english": "Gulf of Penas",
+    "id": "NE-1159118589",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfo de Penas",
+    "wikidata": "Q1536356"
+  },
+  {
+    "english": "Bahía Grande",
+    "id": "NE-1159118629",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bahía Grande",
+    "wikidata": ""
+  },
+  {
+    "english": "Marguerite Bay",
+    "id": "NE-1159118651",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Marguerite Bay",
+    "wikidata": "Q141727"
+  },
+  {
+    "english": "Prydz Bay",
+    "id": "NE-1159118669",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Prydz Bay",
+    "wikidata": "Q156116"
+  },
+  {
+    "english": "Vincennes Bay",
+    "id": "NE-1159118683",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Vincennes Bay",
+    "wikidata": "Q281808"
+  },
+  {
+    "english": "Porpoise Bay",
+    "id": "NE-1159118705",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Porpoise Bay",
+    "wikidata": "Q7230362"
+  },
+  {
+    "english": "Davis Sea",
+    "id": "NE-1159118715",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Davis Sea",
+    "wikidata": "Q509321"
+  },
+  {
+    "english": "Lützow-Holm Bay",
+    "id": "NE-1159118743",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Lützow-Holm Bay",
+    "wikidata": "Q156123"
+  },
+  {
+    "english": "Antongil Bay",
+    "id": "NE-1159118761",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Antongila Bay",
+    "wikidata": "Q803725"
+  },
+  {
+    "english": "Hangzhouwan",
+    "id": "NE-1159118783",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Hangzhou Bay",
+    "wikidata": "Q700024"
+  },
+  {
+    "english": "Karaginsky Gulf",
+    "id": "NE-1159118803",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Karaginskiy Gulf",
+    "wikidata": "Q2391874"
+  },
+  {
+    "english": "Kamchatka Gulf",
+    "id": "NE-1159118817",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Kamchatka",
+    "wikidata": "Q2450069"
+  },
+  {
+    "english": "Gulf St Vincent",
+    "id": "NE-1159118871",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf St. Vincent",
+    "wikidata": "Q1323629"
+  },
+  {
+    "english": "Gulf of Urabá",
+    "id": "NE-1159118877",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Golfo de Urabá",
+    "wikidata": "Q761784"
+  },
+  {
+    "english": "Boknafjord",
+    "id": "NE-1159118943",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Boknafjorden",
+    "wikidata": "Q225004"
+  },
+  {
+    "english": "Joseph Bonaparte Gulf",
+    "id": "NE-1159118959",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Joseph Bonaparte Gulf",
+    "wikidata": "Q1706655"
+  },
+  {
+    "english": "Gulf of Martaban",
+    "id": "NE-1159118975",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Martaban",
+    "wikidata": "Q138708"
+  },
+  {
+    "english": "Sakhalin Gulf",
+    "id": "NE-1159118989",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Sakhalin",
+    "wikidata": "Q715484"
+  },
+  {
+    "english": "Scoresby Sound",
+    "id": "NE-1159119013",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Kangertittivaq",
+    "wikidata": "Q426453"
+  },
+  {
+    "english": "Chaunskaya Bay",
+    "id": "NE-1159119047",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Chaun Bay",
+    "wikidata": "Q915250"
+  },
+  {
+    "english": "Khatanga Gulf",
+    "id": "NE-1159119075",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Khatanga Gulf",
+    "wikidata": "Q939905"
+  },
+  {
+    "english": "Gulf of Suez",
+    "id": "NE-1159119103",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Suez",
+    "wikidata": "Q168277"
+  },
+  {
+    "english": "Sea of Marmara",
+    "id": "NE-1159119181",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "மர்மரா கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Sea of Marmara",
+    "wikidata": "Q35367"
+  },
+  {
+    "english": "Gulf of Aqaba",
+    "id": "NE-1159119199",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "அக்காபா வளைகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Gulf of Aqaba",
+    "wikidata": "Q81611"
+  },
+  {
+    "english": "Denmark Strait",
+    "id": "NE-1159119235",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "டென்மார்க் நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Denmark Strait",
+    "wikidata": "Q152058"
+  },
+  {
+    "english": "Massachusetts Bay",
+    "id": "NE-1159119247",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "மாசச்சூசெட்சு விரிகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Massachusetts Bay",
+    "wikidata": "Q959127"
+  },
+  {
+    "english": "Delaware Bay",
+    "id": "NE-1159119271",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Delaware Bay",
+    "wikidata": "Q738808"
+  },
+  {
+    "english": "Long Island Sound",
+    "id": "NE-1159119293",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "நீள் தீவு இடைக்கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Long Island Sound",
+    "wikidata": "Q867460"
+  },
+  {
+    "english": "Smith Sound",
+    "id": "NE-1159119367",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Smith Sound",
+    "wikidata": "Q7545320"
+  },
+  {
+    "english": "Queen Charlotte Strait",
+    "id": "NE-1159119407",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Queen Charlotte Strait",
+    "wikidata": "Q1796011"
+  },
+  {
+    "english": "Baird Inlet",
+    "id": "NE-1159119417",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Baird Inlet",
+    "wikidata": "Q4848613"
+  },
+  {
+    "english": "Darnley Bay",
+    "id": "NE-1159119511",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Darnley Bay",
+    "wikidata": "Q1166530"
+  },
+  {
+    "english": "Prince of Wales Strait",
+    "id": "NE-1159119555",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Prince of Wales Strait",
+    "wikidata": "Q156271"
+  },
+  {
+    "english": "Minto Inlet",
+    "id": "NE-1159119565",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Minto Inlet",
+    "wikidata": ""
+  },
+  {
+    "english": "Richard Collinson Inlet",
+    "id": "NE-1159119583",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Richard Collinson Inlet",
+    "wikidata": "Q7324843"
+  },
+  {
+    "english": "Prince Albert Sound",
+    "id": "NE-1159119599",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Prince ALbert Sound",
+    "wikidata": "Q7243787"
+  },
+  {
+    "english": "Liddon Gulf",
+    "id": "NE-1159119625",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Liddon Gulf",
+    "wikidata": "Q6543624"
+  },
+  {
+    "english": "Wynniatt Bay",
+    "id": "NE-1159119635",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Wynniatt Bay",
+    "wikidata": "Q8040226"
+  },
+  {
+    "english": "Hadley Bay",
+    "id": "NE-1159119663",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Hadley Bay",
+    "wikidata": ""
+  },
+  {
+    "english": "Bathurst Inlet",
+    "id": "NE-1159119669",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bathurst Inlet",
+    "wikidata": "Q810805"
+  },
+  {
+    "english": "Goldsmith Channel",
+    "id": "NE-1159119707",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Goldsmith Channel",
+    "wikidata": "Q1550455"
+  },
+  {
+    "english": "Sherman Basin",
+    "id": "NE-1159119727",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Sherman Basin",
+    "wikidata": ""
+  },
+  {
+    "english": "Wager Bay",
+    "id": "NE-1159119745",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Wager Bay",
+    "wikidata": "Q2539134"
+  },
+  {
+    "english": "Fury and Hecla Strait",
+    "id": "NE-1159119761",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Fury and Hecla Strait",
+    "wikidata": "Q691945"
+  },
+  {
+    "english": "Jones Sound",
+    "id": "NE-1159119795",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Jones Sound",
+    "wikidata": "Q1703405"
+  },
+  {
+    "english": "Eclipse Sound",
+    "id": "NE-1159119813",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Eclipse Sound",
+    "wikidata": "Q5333028"
+  },
+  {
+    "english": "Hall Basin",
+    "id": "NE-1159119831",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Hall Basin",
+    "wikidata": "Q1457158"
+  },
+  {
+    "english": "Uummannaq fjord",
+    "id": "NE-1159119849",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Uummannaq Fjord",
+    "wikidata": "Q384323"
+  },
+  {
+    "english": "George VI Sound",
+    "id": "NE-1159119885",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "George VI Sound",
+    "wikidata": "Q2831049"
+  },
+  {
+    "english": "Inútil Bay",
+    "id": "NE-1159119925",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bay Inútil",
+    "wikidata": "Q750763"
+  },
+  {
+    "english": "Guba Gusinaya",
+    "id": "NE-1159120055",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Guba Gusinaya",
+    "wikidata": ""
+  },
+  {
+    "english": "Bali Sea",
+    "id": "NE-1159120073",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பாலி கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Bali Sea",
+    "wikidata": "Q277014"
+  },
+  {
+    "english": "Davao Gulf",
+    "id": "NE-1159120091",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Davao Gulf",
+    "wikidata": "Q1536317"
+  },
+  {
+    "english": "Halmahera Sea",
+    "id": "NE-1159120109",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "அல்மகிரா கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Halmahera Sea",
+    "wikidata": "Q212083"
+  },
+  {
+    "english": "Bali Strait",
+    "id": "NE-1159120135",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "பாலி நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Selat Bali",
+    "wikidata": "Q604492"
+  },
+  {
+    "english": "Gulf of Tomini",
+    "id": "NE-1159120147",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Tomini",
+    "wikidata": "Q1507546"
+  },
+  {
+    "english": "Flores Sea",
+    "id": "NE-1159120167",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "புளோரஸ் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Flores Sea",
+    "wikidata": "Q150370"
+  },
+  {
+    "english": "Sibuyan Sea",
+    "id": "NE-1159120183",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Sibuyan Sea",
+    "wikidata": "Q594834"
+  },
+  {
+    "english": "Dampier Strait",
+    "id": "NE-1159120201",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Selat Dampier",
+    "wikidata": "Q3233971"
+  },
+  {
+    "english": "Buli Bay",
+    "id": "NE-1159120217",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Buli",
+    "wikidata": ""
+  },
+  {
+    "english": "Kao Bay",
+    "id": "NE-1159120235",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Kau",
+    "wikidata": ""
+  },
+  {
+    "english": "Bohol Sea",
+    "id": "NE-1159120253",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Bohol Sea",
+    "wikidata": "Q242326"
+  },
+  {
+    "english": "Surigao Strait",
+    "id": "NE-1159120289",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Surigao Strait",
+    "wikidata": "Q1632248"
+  },
+  {
+    "english": "Ragay Gulf",
+    "id": "NE-1159120315",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Ragay Gulf",
+    "wikidata": ""
+  },
+  {
+    "english": "Samar Sea",
+    "id": "NE-1159120335",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Samar Sea",
+    "wikidata": "Q392623"
+  },
+  {
+    "english": "Tayabas Bay",
+    "id": "NE-1159120353",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Tayabas Bay",
+    "wikidata": "Q999060"
+  },
+  {
+    "english": "Leyte Gulf",
+    "id": "NE-1159120375",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Leyte Gulf",
+    "wikidata": "Q240753"
+  },
+  {
+    "english": "Visayan Sea",
+    "id": "NE-1159120401",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Visayan Sea",
+    "wikidata": "Q474708"
+  },
+  {
+    "english": "Savu Sea",
+    "id": "NE-1159120417",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Savu Sea",
+    "wikidata": "Q193465"
+  },
+  {
+    "english": "Hecate Strait",
+    "id": "NE-1159120441",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Hecate Strait",
+    "wikidata": "Q1592911"
+  },
+  {
+    "english": "Cordova Bay",
+    "id": "NE-1159120451",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Cordova Bay",
+    "wikidata": "Q5170043"
+  },
+  {
+    "english": "Murchison Sound",
+    "id": "NE-1159120493",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Murchison Sound",
+    "wikidata": ""
+  },
+  {
+    "english": "Robeson Channel",
+    "id": "NE-1159120501",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Robeson Channel",
+    "wikidata": "Q1152327"
+  },
+  {
+    "english": "Kennedy Channel",
+    "id": "NE-1159120519",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Kennedy Channel",
+    "wikidata": "Q908591"
+  },
+  {
+    "english": "Øresund",
+    "id": "NE-1159120609",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ஒரிசவுண்ட்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Øresund",
+    "wikidata": "Q104662"
+  },
+  {
+    "english": "Bay of Mecklenburg",
+    "id": "NE-1159120643",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Mecklenburger Bucht",
+    "wikidata": "Q317006"
+  },
+  {
+    "english": "Sargasso Sea",
+    "id": "NE-1159120667",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "சர்காசோக் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Sargasso Sea",
+    "wikidata": "Q169274"
+  },
+  {
+    "english": "San Francisco Bay",
+    "id": "NE-1159120685",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "சான் பிரான்சிஸ்கோ விரிகுடா",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "San Francisco Bay",
+    "wikidata": "Q232264"
+  },
+  {
+    "english": "Monterey Bay",
+    "id": "NE-1159120705",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Monterey Bay",
+    "wikidata": "Q584588"
+  },
+  {
+    "english": "Salish Sea",
+    "id": "NE-1159120759",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Salish Sea",
+    "wikidata": "Q2097617"
+  },
+  {
+    "english": "Gulf of Anadyr",
+    "id": "NE-1159120779",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      }
+    },
+    "sourceName": "Gulf of Anadyr'",
+    "wikidata": "Q483824"
+  },
+  {
+    "english": "Mediterranean Sea",
+    "id": "NE-1159115321",
+    "languages": {
+      "sa": {
+        "label": "भूमध्यसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "நடுநிலக் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Mediterranean Sea",
+    "wikidata": "Q4918"
+  },
+  {
+    "english": "Ross Sea",
+    "id": "NE-1159115615",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "ரோஸ் கடல்",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Ross Sea",
+    "wikidata": "Q164466"
+  },
+  {
+    "english": "Coral Sea",
+    "id": "NE-1159115219",
+    "languages": {
+      "sa": {
+        "label": "प्रवालसागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "பவளக் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Coral Sea",
+    "wikidata": "Q82931"
+  },
+  {
+    "english": "Sea of Japan",
+    "id": "NE-1159115305",
+    "languages": {
+      "sa": {
+        "label": "जपान्-सागरः",
+        "status": "priority linguistic draft (not independent attestation)"
+      },
+      "ta": {
+        "label": "ஜப்பான் கடல்",
+        "status": "priority linguistic draft (not independent attestation)"
+      }
+    },
+    "sourceName": "Sea of Japan",
+    "wikidata": "Q27092"
+  },
+  {
+    "english": "Korea Strait",
+    "id": "NE-1159116907",
+    "languages": {
+      "sa": {
+        "label": null,
+        "status": "withheld; missing or invalid-script evidence"
+      },
+      "ta": {
+        "label": "கொரியா நீரிணை",
+        "status": "Wikidata source-backed candidate; manual review pending"
+      }
+    },
+    "sourceName": "Korea Strait",
+    "wikidata": "Q52052"
+  }
+]

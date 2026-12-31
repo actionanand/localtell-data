@@ -1,0 +1,383 @@
+[
+  {
+    "actual": "Arabian Sea",
+    "detected": true,
+    "expect": "Arabian Sea",
+    "latitude": 15.35,
+    "longitude": 65.35,
+    "name": "Arabian Sea offshore",
+    "sanskrit": "अरबसागरः",
+    "tamil": "அரபிக்கடல்"
+  },
+  {
+    "actual": "Bay of Bengal",
+    "detected": true,
+    "expect": "Bay of Bengal",
+    "latitude": 14.35,
+    "longitude": 88.35,
+    "name": "Bay of Bengal offshore",
+    "sanskrit": "वङ्गालस्य उपसागरः",
+    "tamil": "வங்காள விரிகுடா"
+  },
+  {
+    "actual": "Indian Ocean",
+    "detected": true,
+    "expect": "Indian Ocean",
+    "latitude": -19.35,
+    "longitude": 76.35,
+    "name": "Indian Ocean offshore",
+    "sanskrit": "भारतीयमहासागरः",
+    "tamil": "இந்தியப் பெருங்கடல்"
+  },
+  {
+    "actual": "Andaman Sea",
+    "detected": true,
+    "expect": "Andaman Sea",
+    "latitude": 10.35,
+    "longitude": 96.35,
+    "name": "Andaman Sea offshore",
+    "sanskrit": "अण्डमान्-सागरः",
+    "tamil": "அந்தமான் கடல்"
+  },
+  {
+    "actual": "Laccadive Sea",
+    "detected": true,
+    "expect": "Laccadive Sea",
+    "latitude": 7.35,
+    "longitude": 76.35,
+    "name": "Laccadive Sea offshore",
+    "sanskrit": "लक्षद्वीपसागरः",
+    "tamil": "இலட்சத்தீவுக் கடல்"
+  },
+  {
+    "actual": "Gulf of Mannar",
+    "detected": true,
+    "expect": "Gulf of Mannar",
+    "latitude": 8.75,
+    "longitude": 78.75,
+    "name": "Gulf of Mannar offshore",
+    "sanskrit": "मन्नार्-समुद्रकुक्षिः",
+    "tamil": "மன்னார் வளைகுடா"
+  },
+  {
+    "actual": "Palk Strait",
+    "detected": true,
+    "expect": "Palk Strait",
+    "latitude": 9.65,
+    "longitude": 79.45,
+    "name": "Palk Strait offshore",
+    "sanskrit": "पाल्क्-जलसन्धिः",
+    "tamil": "பாக்கு நீரிணை"
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 13.051,
+    "longitude": 80.282,
+    "name": "Chennai Marina Beach",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 18.922,
+    "longitude": 72.8347,
+    "name": "Mumbai Gateway of India",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 8.079,
+    "longitude": 77.55,
+    "name": "Kanyakumari shore",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 6.927,
+    "longitude": 79.861,
+    "name": "Colombo",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 4.175,
+    "longitude": 73.509,
+    "name": "Male Maldives",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": -0.694,
+    "longitude": 73.155,
+    "name": "Gan Maldives",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 8.281,
+    "longitude": 73.051,
+    "name": "Minicoy island",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 11.624,
+    "longitude": 92.73,
+    "name": "Port Blair",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 19.72,
+    "longitude": 85.31,
+    "name": "Chilika Lake",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 13.52,
+    "longitude": 80.15,
+    "name": "Pulicat Lake",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 9.66,
+    "longitude": 76.39,
+    "name": "Vembanad Lake",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 16.67,
+    "longitude": 81.22,
+    "name": "Kolleru Lake",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 24.55,
+    "longitude": 93.8,
+    "name": "Loktak Lake",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 34.11,
+    "longitude": 74.87,
+    "name": "Dal Lake",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 34.34,
+    "longitude": 74.58,
+    "name": "Wular Lake",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 33.75,
+    "longitude": 78.75,
+    "name": "Pangong Lake",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 25.3,
+    "longitude": 83.013,
+    "name": "Ganga Varanasi",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 22.57,
+    "longitude": 88.32,
+    "name": "Hooghly Kolkata",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 26.19,
+    "longitude": 91.73,
+    "name": "Brahmaputra Guwahati",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 10.83,
+    "longitude": 78.81,
+    "name": "Cauvery Kallanai",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 42.35,
+    "longitude": 50.35,
+    "name": "Caspian Sea interior",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 47.65,
+    "longitude": -87.45,
+    "name": "Lake Superior",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": -1.35,
+    "longitude": 33.35,
+    "name": "Lake Victoria",
+    "sanskrit": null,
+    "tamil": null
+  },
+  {
+    "actual": "Mediterranean Sea",
+    "detected": true,
+    "expect": "marine",
+    "latitude": 35.35,
+    "longitude": 17.35,
+    "name": "Mediterranean offshore",
+    "sanskrit": "भूमध्यसागरः",
+    "tamil": "நடுநிலக் கடல்"
+  },
+  {
+    "actual": "North Atlantic Ocean",
+    "detected": true,
+    "expect": "North Atlantic Ocean",
+    "latitude": 25.35,
+    "longitude": -45.35,
+    "name": "North Atlantic",
+    "sanskrit": "उत्तर-अटलाण्टिक्-महासागरः",
+    "tamil": "வட அத்திலாந்திக் பெருங்கடல்"
+  },
+  {
+    "actual": "South Atlantic Ocean",
+    "detected": true,
+    "expect": "South Atlantic Ocean",
+    "latitude": -25.35,
+    "longitude": -20.35,
+    "name": "South Atlantic",
+    "sanskrit": "दक्षिण-अटलाण्टिक्-महासागरः",
+    "tamil": "தென் அத்திலாந்திக் பெருங்கடல்"
+  },
+  {
+    "actual": "North Pacific Ocean",
+    "detected": true,
+    "expect": "North Pacific Ocean",
+    "latitude": 25.35,
+    "longitude": -150.35,
+    "name": "North Pacific",
+    "sanskrit": "उत्तरप्रशान्तमहासागरः",
+    "tamil": "வட பசிபிக் பெருங்கடல்"
+  },
+  {
+    "actual": "South Pacific Ocean",
+    "detected": true,
+    "expect": "South Pacific Ocean",
+    "latitude": -25.35,
+    "longitude": -130.35,
+    "name": "South Pacific",
+    "sanskrit": "दक्षिणप्रशान्तमहासागरः",
+    "tamil": "தென் பசிபிக் பெருங்கடல்"
+  },
+  {
+    "actual": "Greenland Sea",
+    "detected": true,
+    "expect": "marine",
+    "latitude": 82.35,
+    "longitude": -15.35,
+    "name": "Arctic offshore",
+    "sanskrit": null,
+    "tamil": "கிரீன்லாந்து கடல்"
+  },
+  {
+    "actual": "Southern Ocean",
+    "detected": true,
+    "expect": "marine",
+    "latitude": -65.35,
+    "longitude": -110.35,
+    "name": "Southern offshore",
+    "sanskrit": "दक्षिणध्रुवीयमहासागरः",
+    "tamil": "தென்முனைப் பெருங்கடல்"
+  },
+  {
+    "accuracy": 300,
+    "actual": null,
+    "detected": false,
+    "expect": "land",
+    "latitude": 14.35,
+    "longitude": 88.35,
+    "name": "Uncertain GPS at offshore Bay of Bengal",
+    "sanskrit": null,
+    "tamil": null
+  }
+]

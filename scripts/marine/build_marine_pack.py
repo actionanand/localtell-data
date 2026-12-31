@@ -129,7 +129,8 @@ def polygons_from_raster(data,x,y):
                 if not g.is_empty and g.area>0:yield f.GetField("label"),g
             elif hasattr(g,"geoms"):pending.extend(g.geoms)
 
-def encode_polygons(raster_labels, label_info, path):
+def encode_polygons(raster_labels, label_info, path, *, magic=b"LTW1"):
+    if magic not in (b"LTW1", b"LTW2"):raise ValueError("Unsupported marine format")
     features=[]; total_vertices=0; grid=defaultdict(list); types=Counter()
     def write_text(out,value):
         bs=value.encode("utf-8"); out.write(struct.pack(">H",len(bs)));out.write(bs)
@@ -167,7 +168,7 @@ def encode_polygons(raster_labels, label_info, path):
     if len(features)>MAX_FEATURES or total_vertices>MAX_VERTICES:
         raise ValueError(f"Android limits exceeded: {len(features)} features; {total_vertices} vertices")
     with path.open("wb") as raw, gzip.GzipFile(filename="",fileobj=raw,mode="wb",mtime=0,compresslevel=9) as out:
-        out.write(b"LTW1"+struct.pack(">i",len(features)))
+        out.write(magic+struct.pack(">i",len(features)))
         for code,names,bounds,rings in features:
             out.write(b"\x00");write_text(out,code);write_text(out,"\t".join(names or []))
             out.write(struct.pack(">i4ii",ERROR_METRES,*bounds,len(rings)))

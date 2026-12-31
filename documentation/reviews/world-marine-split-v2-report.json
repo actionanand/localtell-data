@@ -1,0 +1,39 @@
+{
+  "base": {
+    "bytes": 315622,
+    "features": 4705,
+    "sha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+    "vertices": 410037
+  },
+  "detector": {
+    "bytes": 271492,
+    "features": 3733,
+    "sha256": "7600474f629278d96e5a091a15266a44dbb16efe2f74d19940a9bd64aefa4250",
+    "vertices": 377102
+  },
+  "languageStatus": "Draft evidence; native-language sign-off pending; no automatic fabricated labels",
+  "names": {
+    "sa": {
+      "baseSha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+      "bytes": 2819,
+      "sha256": "b221098673c3f506efe8bf21397e783d7cb1e604bcace9c5868408a2f10658ef",
+      "url": "https://github.com/actionanand/localtell-data/releases/download/world-marine-v2/world-marine-sa-v1.json",
+      "version": 1
+    },
+    "ta": {
+      "baseSha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+      "bytes": 7057,
+      "sha256": "a22ad31f0a58efde2ff7e65c3ffd7b86efde5c80c5e0a57de558bae8d1b495ff",
+      "url": "https://github.com/actionanand/localtell-data/releases/download/world-marine-v2/world-marine-ta-v1.json",
+      "version": 1
+    }
+  },
+  "positiveCells": 16172489,
+  "priorBaseSha256": "3fac8a00f1c74e9e06c0b498b7346002cc358cf51db18177968a0f4a3a3683c4",
+  "representedEnglishAreas": 253,
+  "reviewOnly": true,
+  "sanskritCandidates": 37,
+  "sourceEligibleAreas": 266,
+  "tamilCandidates": 103,
+  "witnessCount": 38
+}

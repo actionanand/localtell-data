@@ -14,7 +14,8 @@ import shapely
 from build_marine_pack import raster, mem_layer, add, check_labels, MAX_FEATURES, MAX_VERTICES
 from build_water_mask import WIDTH, HEIGHT, SCALE, WEST, SOUTH
 
-def decode(path):
+def decode(path, *, magic=b"LTW1"):
+    if magic not in (b"LTW1", b"LTW2"):raise ValueError("Unsupported marine format")
     with gzip.open(path,"rb") as f:
         def read(n):
             b=f.read(n)
@@ -34,13 +35,18 @@ def decode(path):
                     if num>0xffffffff:raise ValueError("Delta overflow")
                     return (num>>1)^-(num&1)
             raise ValueError("Too-long delta")
-        if read(4)!=b"LTW1":raise ValueError("Wrong format")
+        if read(4)!=magic:raise ValueError("Wrong format")
         features=[];verts=0;expected=defaultdict(list)
         for i in range(count(MAX_FEATURES)):
             if read(1)!=b"\x00":raise ValueError("Non-marine kind")
             code=string(); raw=string();labels=raw.split("\t") if raw else []
             assert code in {"SEA","OCEAN"}
-            if labels:check_labels(labels)
+            if labels:
+                if magic==b"LTW1":check_labels(labels)
+                else:
+                    import re
+                    assert len(labels)==2 and re.fullmatch(r"NE-[0-9]{1,12}",labels[0])
+                    assert 0<len(labels[1])<=160 and labels[1]==labels[1].strip() and not any(ord(c)<32 or 127<=ord(c)<=159 for c in labels[1])
             error=count(10000);bounds=tuple(integer() for _ in range(4))
             rings=[]
             for _ in range(count(10000,1)):

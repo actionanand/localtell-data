@@ -30,7 +30,7 @@ def validate_catalog(doc):
         code, name, kind, layout, url, enabled = (
             item[key] for key in ("countryCode", "countryName", "packType", "layout", "manifestUrl", "enabled")
         )
-        if (not re.fullmatch(r"[A-Z]{2}", code) and code != "IN-territorial-v1") or code in codes:
+        if not re.fullmatch(r"[A-Z]{2}", code) or code in codes:
             raise ValueError(f"invalid or duplicate country: {code}")
         if not name.strip() or len(name.strip()) > 100 or any(ord(ch) < 32 or 127 <= ord(ch) <= 159 for ch in name):
             raise ValueError(f"invalid country name: {code}")

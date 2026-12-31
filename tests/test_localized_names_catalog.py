@@ -82,6 +82,15 @@ class LocalizedNamesCatalogTests(unittest.TestCase):
             bad["countries"][1][key] = bad["countries"][0].pop(key)
         with self.assertRaises(ValueError):
             validate_catalog(bad)
+        # IN-territorial-v1 is the CLI input key, never a country code.
+        bad = copy.deepcopy(self.catalog)
+        fake = copy.deepcopy(bad["countries"][0])
+        fake.update(countryCode="IN-territorial-v1", countryName="Invalid", layout="flat",
+                    manifestUrl=TERRITORIAL_BASE_URL.replace("manifest.json", "manifest-IN-territorial-v1.json"),
+                    localizedNamesManifestUrl=TERRITORIAL_NAMES_URL)
+        bad["countries"].append(fake)
+        with self.assertRaises(ValueError):
+            validate_catalog(bad)
         doc, base = example()
         row = doc["packs"][0]
         row["downloadUrl"] = row["downloadUrl"].replace("localized-names-in-v1", "cell-data-v3-territorial-v1").replace("-base-v", "-territorial-base-v")

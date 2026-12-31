@@ -1,0 +1,2973 @@
+{
+  "status": "review-only; publication blocked",
+  "sourceSha256": "4f61d437c5e2f94275c3d2aa573f34b1909ba2803e1927a2a54c922086df4d8d",
+  "inputsSha256": "ab1bcbd5c89d975c5a4039dbeccf583fbb63634559d100a6036c459017b61421",
+  "indiaManifestSha256": "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173",
+  "indiaReferences": {
+    "AR": {
+      "sha256": "e56b67271c65e7db0d8b8274d5265f56705980d685f88758c10b9c3148dcd1b6",
+      "version": 7
+    },
+    "AS": {
+      "sha256": "dc7102e81ff7730d63519f2443c789f5645d02c8df9ce8c39159bc9e8230a104",
+      "version": 6
+    },
+    "SK": {
+      "sha256": "5eead4670f8e1f252d1b4b677acdaf856c0db3f6acc59a8f5f2738b64a82b977",
+      "version": 4
+    },
+    "WB": {
+      "sha256": "1e14c8b26490e3299b0c6a730625427fea2b47347beedf4aeb1e2b47ebd2c4d5",
+      "version": 6
+    }
+  },
+  "districtCount": 20,
+  "settlements": 1194,
+  "sourceDistrictAreaKm2Approx": 37638.371998754104,
+  "sourceNationalAreaKm2Approx": 37827.8718308309,
+  "unassignedNationalAreaKm2Approx": 189.49977203975718,
+  "unassignedBoundsLonLat": [
+    89.0075004,
+    27.2282271,
+    89.179799,
+    27.4424921
+  ],
+  "rawIndiaOverlaps": [
+    {
+      "district": "BT-12",
+      "indiaPack": "WB",
+      "areaKm2": 0.06583632206736999
+    },
+    {
+      "district": "BT-22",
+      "indiaPack": "AS",
+      "areaKm2": 0.003089879948776686
+    },
+    {
+      "district": "BT-22",
+      "indiaPack": "WB",
+      "areaKm2": 0.0072375542623973445
+    },
+    {
+      "district": "BT-43",
+      "indiaPack": "AS",
+      "areaKm2": 0.03908212508578306
+    },
+    {
+      "district": "BT-45",
+      "indiaPack": "AR",
+      "areaKm2": 0.07258872349712255
+    },
+    {
+      "district": "BT-45",
+      "indiaPack": "AS",
+      "areaKm2": 0.08988158036686802
+    },
+    {
+      "district": "BT-14",
+      "indiaPack": "SK",
+      "areaKm2": 0.03473833523494007
+    },
+    {
+      "district": "BT-14",
+      "indiaPack": "WB",
+      "areaKm2": 0.12618062228564939
+    },
+    {
+      "district": "BT-31",
+      "indiaPack": "AS",
+      "areaKm2": 0.03339868034677698
+    },
+    {
+      "district": "BT-41",
+      "indiaPack": "AR",
+      "areaKm2": 0.13875277525971713
+    },
+    {
+      "district": "BT-TY",
+      "indiaPack": "AR",
+      "areaKm2": 0.12890379594730056
+    }
+  ],
+  "changes": {
+    "BT-11": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-12": {
+      "removedKm2": 0.06689446247485324,
+      "addedKm2": 7.264097297963654e-06
+    },
+    "BT-13": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-14": {
+      "removedKm2": 0.16314489480940433,
+      "addedKm2": 1.97620895517783e-05
+    },
+    "BT-15": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-21": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-22": {
+      "removedKm2": 0.010884947061232613,
+      "addedKm2": 2.6183228575749357e-06
+    },
+    "BT-23": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-24": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-31": {
+      "removedKm2": 0.03491568733058781,
+      "addedKm2": 4.032376789988541e-06
+    },
+    "BT-32": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-33": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-34": {
+      "removedKm2": 0.00024213702144517706,
+      "addedKm2": 1.0664923668013021e-05
+    },
+    "BT-41": {
+      "removedKm2": 0.1397409302043095,
+      "addedKm2": 1.9984220336125373e-05
+    },
+    "BT-42": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-43": {
+      "removedKm2": 0.03983192891392883,
+      "addedKm2": 7.232939074565661e-06
+    },
+    "BT-44": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-45": {
+      "removedKm2": 0.16438238057910548,
+      "addedKm2": 1.1790455013390161e-05
+    },
+    "BT-GA": {
+      "removedKm2": 0.0,
+      "addedKm2": 0.0
+    },
+    "BT-TY": {
+      "removedKm2": 0.12974794336777395,
+      "addedKm2": 1.3729593860411186e-05
+    }
+  },
+  "zeroStoredIndiaOverlap": true,
+  "zeroStoredDistrictOverlap": true,
+  "outsidePoints": [
+    {
+      "identity": "node:342098225",
+      "name": "Bhairab Kund",
+      "point": [
+        26.8836472,
+        92.1126169
+      ],
+      "sourceNames": {
+        "name": "Bhairab Kund"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:697274422",
+      "name": "Jaigaon",
+      "point": [
+        26.854859,
+        89.3767318
+      ],
+      "sourceNames": {
+        "name": "Jaigaon",
+        "alt_name": "Joygaon"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:3020675418",
+      "name": "Ximu",
+      "point": [
+        27.3153492,
+        88.9493407
+      ],
+      "sourceNames": {
+        "name:en": "Ximu",
+        "name": "细姆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:4242463139",
+      "name": "Mella Bazaar",
+      "point": [
+        26.7883438,
+        91.501421
+      ],
+      "sourceNames": {
+        "name": "Mella Bazaar"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:4242463140",
+      "name": "NK Darranga",
+      "point": [
+        26.7918108,
+        91.5073165
+      ],
+      "sourceNames": {
+        "name": "NK Darranga"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5030618229",
+      "name": "洞朗草场",
+      "point": [
+        27.2948636,
+        88.9346886
+      ],
+      "sourceNames": {
+        "name": "洞朗草场"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5045887175",
+      "name": "Sidi",
+      "point": [
+        27.4051948,
+        88.9671135
+      ],
+      "sourceNames": {
+        "name:en": "Sidi",
+        "name": "斯帝",
+        "alt_name:en": "Sidi"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5045888501",
+      "name": "Chongbianlong",
+      "point": [
+        27.4354509,
+        88.9778852
+      ],
+      "sourceNames": {
+        "name:en": "Chongbianlong",
+        "name": "钟边龙"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5045888502",
+      "name": "Bademza",
+      "point": [
+        27.4210048,
+        88.9816189
+      ],
+      "sourceNames": {
+        "name:en": "Bademza",
+        "name": "巴得姆扎"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5045890662",
+      "name": "Songka",
+      "point": [
+        27.5018004,
+        89.0323877
+      ],
+      "sourceNames": {
+        "name:en": "Songka",
+        "name": "松喀"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5045890663",
+      "name": "Sinchulung",
+      "point": [
+        27.4900239,
+        89.0382497
+      ],
+      "sourceNames": {
+        "name:en": "Sinchulung",
+        "name": "森穷隆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5045890802",
+      "name": "Tsonapu",
+      "point": [
+        27.5033897,
+        89.0584052
+      ],
+      "sourceNames": {
+        "name:en": "Tsonapu",
+        "name": "错那浦"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5045910101",
+      "name": "Bangga Qudeng",
+      "point": [
+        27.5045602,
+        89.010297
+      ],
+      "sourceNames": {
+        "name:en": "Bangga Qudeng",
+        "name": "邦嘎曲登"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058510144",
+      "name": "Doslinma",
+      "point": [
+        27.4324954,
+        89.0130123
+      ],
+      "sourceNames": {
+        "name:en": "Doslinma",
+        "name": "多斯林马"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058516073",
+      "name": "Bijansin",
+      "point": [
+        27.3696331,
+        89.0132904
+      ],
+      "sourceNames": {
+        "name:en": "Bijansin",
+        "name": "比战辛"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058516074",
+      "name": "Hare",
+      "point": [
+        27.3739015,
+        89.0120029
+      ],
+      "sourceNames": {
+        "name:en": "Hare",
+        "name": "哈热"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058516075",
+      "name": "Sedeng",
+      "point": [
+        27.3854101,
+        89.0071963
+      ],
+      "sourceNames": {
+        "name:en": "Sedeng",
+        "name": "色登"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058516076",
+      "name": "Duanmeni",
+      "point": [
+        27.4015182,
+        89.0136015
+      ],
+      "sourceNames": {
+        "name:en": "Duanmeni",
+        "name": "端美尼"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058516077",
+      "name": "Charen",
+      "point": [
+        27.4057568,
+        89.0343188
+      ],
+      "sourceNames": {
+        "name:en": "Charen",
+        "name": "加任"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058516078",
+      "name": "Chejong",
+      "point": [
+        27.4186335,
+        89.0360355
+      ],
+      "sourceNames": {
+        "name:en": "Chejong",
+        "name": "切琼"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058516079",
+      "name": "Charitang",
+      "point": [
+        27.4246635,
+        89.0305485
+      ],
+      "sourceNames": {
+        "name:en": "Charitang",
+        "name": "恰尔塘",
+        "alt_name": "切钦"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5058516080",
+      "name": "Surenjie",
+      "point": [
+        27.4318705,
+        89.0286112
+      ],
+      "sourceNames": {
+        "name:en": "Surenjie",
+        "name": "苏任结"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5086631278",
+      "name": "色德沃",
+      "point": [
+        27.9034947,
+        91.0682542
+      ],
+      "sourceNames": {
+        "name": "色德沃"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5086631279",
+      "name": "Jakarlung",
+      "point": [
+        27.9468223,
+        91.0305157
+      ],
+      "sourceNames": {
+        "name:en": "Jakarlung",
+        "name": "吉格弄"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5454171968",
+      "name": "Niyu",
+      "point": [
+        27.2938168,
+        88.9531875
+      ],
+      "sourceNames": {
+        "name:en": "Niyu",
+        "name": "尼鱼"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5454755023",
+      "name": "多卡甲",
+      "point": [
+        27.3050031,
+        88.9583445
+      ],
+      "sourceNames": {
+        "name": "多卡甲"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5457010104",
+      "name": "Pento",
+      "point": [
+        27.2902181,
+        88.9327815
+      ],
+      "sourceNames": {
+        "name:en": "Pento",
+        "name": "盆托"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5475067864",
+      "name": "Jhalong",
+      "point": [
+        27.0401327,
+        88.8732963
+      ],
+      "sourceNames": {
+        "name": "Jhalong"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5594190263",
+      "name": "Chumakang",
+      "point": [
+        27.4334083,
+        89.0620316
+      ],
+      "sourceNames": {
+        "name:en": "Chumakang",
+        "name": "仲马岗",
+        "alt_name:en": "Chumagang"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5594260518",
+      "name": "Lamas",
+      "point": [
+        27.3098393,
+        88.9363324
+      ],
+      "sourceNames": {
+        "name:en": "Lamas",
+        "name": "拉马斯"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5601702877",
+      "name": "Pangda",
+      "point": [
+        27.2893288,
+        88.969996
+      ],
+      "sourceNames": {
+        "name:en": "Pangda",
+        "name": "庞达"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5601755307",
+      "name": "Busu",
+      "point": [
+        27.4370125,
+        88.9707398
+      ],
+      "sourceNames": {
+        "name:en": "Busu",
+        "name": "布苏"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5601755308",
+      "name": "Kongbu",
+      "point": [
+        27.4528275,
+        88.9712119
+      ],
+      "sourceNames": {
+        "name:en": "Kongbu",
+        "name": "空布"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5601805129",
+      "name": "Shugang",
+      "point": [
+        27.3709765,
+        88.9601719
+      ],
+      "sourceNames": {
+        "name:en": "Shugang",
+        "name": "淑公"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5641137378",
+      "name": "查马浦村",
+      "point": [
+        27.5316876,
+        89.0287158
+      ],
+      "sourceNames": {
+        "name": "查马浦村",
+        "official_name": "查马浦村"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5641137383",
+      "name": "曲炯",
+      "point": [
+        27.54571,
+        89.0842616
+      ],
+      "sourceNames": {
+        "name": "曲炯"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5641137384",
+      "name": "Semu Zong",
+      "point": [
+        27.5567917,
+        89.0807533
+      ],
+      "sourceNames": {
+        "name:en": "Semu Zong",
+        "name": "色木炯"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5641137385",
+      "name": "Caitangga",
+      "point": [
+        27.5670448,
+        89.0818798
+      ],
+      "sourceNames": {
+        "name:en": "Caitangga",
+        "name": "彩淌嘎"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5641137386",
+      "name": "Jiwu Jiadeng",
+      "point": [
+        27.6023004,
+        89.0659207
+      ],
+      "sourceNames": {
+        "name:en": "Jiwu Jiadeng",
+        "name": "基伍甲登",
+        "alt_name:en": "Kivu Jiadent;Kivu Garden",
+        "alt_name": "甲登卡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5641137387",
+      "name": "Qule",
+      "point": [
+        27.6052116,
+        89.1043468
+      ],
+      "sourceNames": {
+        "name:en": "Qule",
+        "name": "曲勒"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5671277325",
+      "name": "Xiabu",
+      "point": [
+        27.5928541,
+        89.0772771
+      ],
+      "sourceNames": {
+        "name:en": "Xiabu",
+        "name": "夏布"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:5671292219",
+      "name": "Dolepchen",
+      "point": [
+        27.3882851,
+        88.9796393
+      ],
+      "sourceNames": {
+        "name:en": "Dolepchen",
+        "name": "丢勒岑",
+        "alt_name:en": "Dürzen;Duretzen;Hlari"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6129018733",
+      "name": "Chamurchi",
+      "point": [
+        26.8827274,
+        89.0903663
+      ],
+      "sourceNames": {
+        "name": "Chamurchi"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6482158108",
+      "name": "Naktang",
+      "point": [
+        27.3342,
+        88.9693298
+      ],
+      "sourceNames": {
+        "name:en": "Naktang",
+        "name": "那塘村",
+        "alt_name:en": "Natang"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6535361116",
+      "name": "Paren",
+      "point": [
+        27.0636736,
+        88.8734078
+      ],
+      "sourceNames": {
+        "name": "Paren"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6535361149",
+      "name": "Bindu",
+      "point": [
+        27.0986121,
+        88.8716429
+      ],
+      "sourceNames": {
+        "name": "Bindu"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6587512380",
+      "name": "Gambatang",
+      "point": [
+        27.980915,
+        90.8903574
+      ],
+      "sourceNames": {
+        "name:en": "Gambatang",
+        "name": "贡巴塘",
+        "alt_name": "岗巴塘"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6592211923",
+      "name": "Lunka",
+      "point": [
+        27.4731961,
+        89.0909284
+      ],
+      "sourceNames": {
+        "name:en": "Lunka",
+        "name": "伦卡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6592211924",
+      "name": "Kaseka",
+      "point": [
+        27.465764,
+        89.0719186
+      ],
+      "sourceNames": {
+        "name:en": "Kaseka",
+        "name": "卡色卡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593527009",
+      "name": "色布采尖",
+      "point": [
+        27.9811486,
+        90.8694665
+      ],
+      "sourceNames": {
+        "name": "色布采尖"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593527055",
+      "name": "达浦",
+      "point": [
+        27.9277694,
+        90.8310062
+      ],
+      "sourceNames": {
+        "name": "达浦"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593545531",
+      "name": "扎马隆",
+      "point": [
+        27.8934007,
+        90.8596465
+      ],
+      "sourceNames": {
+        "name": "扎马隆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593545563",
+      "name": "次久拉康",
+      "point": [
+        27.8904077,
+        90.9041784
+      ],
+      "sourceNames": {
+        "name": "次久拉康"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593545564",
+      "name": "Laron Lacan",
+      "point": [
+        27.8865356,
+        90.9082618
+      ],
+      "sourceNames": {
+        "name:en": "Laron Lacan",
+        "name": "拉龙拉康"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593553442",
+      "name": "米桑沃",
+      "point": [
+        27.9727683,
+        91.1547095
+      ],
+      "sourceNames": {
+        "name": "米桑沃"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593553456",
+      "name": "米桑贡",
+      "point": [
+        27.9876119,
+        91.1260072
+      ],
+      "sourceNames": {
+        "name": "米桑贡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593664154",
+      "name": "塘沃",
+      "point": [
+        27.9443049,
+        90.8481439
+      ],
+      "sourceNames": {
+        "name": "塘沃"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593664155",
+      "name": "Demarong",
+      "point": [
+        27.9645501,
+        91.0050679
+      ],
+      "sourceNames": {
+        "name:en": "Demarong",
+        "name": "德玛隆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6593664156",
+      "name": "曲杰隆",
+      "point": [
+        27.987315,
+        91.0052671
+      ],
+      "sourceNames": {
+        "name": "曲杰隆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6610015649",
+      "name": "基宾朗果",
+      "point": [
+        27.8967077,
+        90.8977627
+      ],
+      "sourceNames": {
+        "name": "基宾朗果"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6610121093",
+      "name": "色玛隆",
+      "point": [
+        27.9937549,
+        91.0073096
+      ],
+      "sourceNames": {
+        "name": "色玛隆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6777030586",
+      "name": "Lower Asam",
+      "point": [
+        27.2580657,
+        88.9532356
+      ],
+      "sourceNames": {
+        "name:en": "Lower Asam",
+        "name": "阿桑夏"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:6777030587",
+      "name": "Renganggong",
+      "point": [
+        27.2488429,
+        88.9551458
+      ],
+      "sourceNames": {
+        "name:en": "Renganggong",
+        "name": "仁岗贡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:7978112357",
+      "name": "Gyai'norpu",
+      "point": [
+        27.9807247,
+        90.8976249
+      ],
+      "sourceNames": {
+        "name:en": "Gyai'norpu",
+        "name": "杰罗布村",
+        "official_name:en": "Jieluobu",
+        "alt_name:en": "Gyalaphug;Jieluobu",
+        "official_name": "杰罗布村",
+        "alt_name": "杰罗布"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8042403174",
+      "name": "Daba",
+      "point": [
+        28.0135362,
+        90.955038
+      ],
+      "sourceNames": {
+        "name:en": "Daba",
+        "name": "达巴"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8048128405",
+      "name": "德久塘",
+      "point": [
+        27.9514575,
+        90.9720173
+      ],
+      "sourceNames": {
+        "name": "德久塘"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8138514813",
+      "name": "Pangda",
+      "point": [
+        27.307483,
+        89.0074939
+      ],
+      "sourceNames": {
+        "name:en": "Pangda",
+        "name": "庞达村 བང་མདའ་གྲོང་ཚོ།",
+        "alt_name:en": "Bangda"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8229132125",
+      "name": "Chailadong",
+      "point": [
+        27.5062331,
+        89.0240111
+      ],
+      "sourceNames": {
+        "name:en": "Chailadong",
+        "name": "猜拉烔"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8229132127",
+      "name": "Tonglong",
+      "point": [
+        27.5276428,
+        89.0321023
+      ],
+      "sourceNames": {
+        "name:en": "Tonglong",
+        "name": "烔隆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8229132128",
+      "name": "Jitang",
+      "point": [
+        27.5330616,
+        89.0338237
+      ],
+      "sourceNames": {
+        "name:en": "Jitang",
+        "name": "几塘"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8229132133",
+      "name": "Pengren",
+      "point": [
+        27.48145,
+        89.0489317
+      ],
+      "sourceNames": {
+        "name:en": "Pengren",
+        "name": "蓬仁浦"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8229132134",
+      "name": "Seji",
+      "point": [
+        27.4795751,
+        89.0418755
+      ],
+      "sourceNames": {
+        "name:en": "Seji",
+        "name": "色吉"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8229132179",
+      "name": "Tacai Leri",
+      "point": [
+        27.5297194,
+        89.0717593
+      ],
+      "sourceNames": {
+        "name:en": "Tacai Leri",
+        "name": "塔采勒日"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8229132184",
+      "name": "Nala Bangga",
+      "point": [
+        27.473247,
+        89.0479875
+      ],
+      "sourceNames": {
+        "name:en": "Nala Bangga",
+        "name": "那拉邦嘎"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8231863033",
+      "name": "Leripu",
+      "point": [
+        27.5371433,
+        89.0508362
+      ],
+      "sourceNames": {
+        "name:en": "Leripu",
+        "name": "勒日普"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8231863040",
+      "name": "Galinden",
+      "point": [
+        27.5463759,
+        89.0676249
+      ],
+      "sourceNames": {
+        "name:en": "Galinden",
+        "name": "嘎林登"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8280184584",
+      "name": "Lhare",
+      "point": [
+        27.4185267,
+        89.0097483
+      ],
+      "sourceNames": {
+        "name": "Lhare"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8294281442",
+      "name": "Takphu",
+      "point": [
+        27.4327913,
+        89.0752201
+      ],
+      "sourceNames": {
+        "name:en": "Takphu",
+        "name": "打浦"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:8300278537",
+      "name": "Qiang Dolong",
+      "point": [
+        27.5724529,
+        89.0439424
+      ],
+      "sourceNames": {
+        "name:en": "Qiang Dolong",
+        "name": "强朵隆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9177526950",
+      "name": "Mainqumang",
+      "point": [
+        28.0369995,
+        91.2673644
+      ],
+      "sourceNames": {
+        "name:en": "Mainqumang",
+        "name": "民玖玛社区",
+        "alt_name:en": "Minjiuma",
+        "official_name": "民玖玛社区",
+        "alt_name": "Minjiuma"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9177528826",
+      "name": "Demalong",
+      "point": [
+        27.970949,
+        91.0169177
+      ],
+      "sourceNames": {
+        "name:en": "Demalong",
+        "name": "德玛龙村",
+        "official_name": "德玛龙村",
+        "alt_name": "德玛隆，德马隆，德马龙"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9249565078",
+      "name": "Zhagabo",
+      "point": [
+        27.9845202,
+        90.9790367
+      ],
+      "sourceNames": {
+        "name:en": "Zhagabo",
+        "name": "扎嘎波村",
+        "alt_name": "扎嘎波"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9271043206",
+      "name": "Chamatang",
+      "point": [
+        27.5319375,
+        89.0370897
+      ],
+      "sourceNames": {
+        "name:en": "Chamatang",
+        "name": "查马淌"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9271043208",
+      "name": "Jialechi",
+      "point": [
+        27.6055256,
+        89.1027914
+      ],
+      "sourceNames": {
+        "name:en": "Jialechi",
+        "name": "加勒赤",
+        "alt_name:en": "Garrach"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9271043209",
+      "name": "Qulin",
+      "point": [
+        27.6041278,
+        89.1047266
+      ],
+      "sourceNames": {
+        "name:en": "Qulin",
+        "name": "曲林"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9289677024",
+      "name": "巴桑曲浈",
+      "point": [
+        27.92742,
+        90.865188
+      ],
+      "sourceNames": {
+        "name": "巴桑曲浈"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9289677028",
+      "name": "东巴次迁",
+      "point": [
+        28.0066399,
+        90.8840118
+      ],
+      "sourceNames": {
+        "name": "东巴次迁"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9289677056",
+      "name": "具尼塘",
+      "point": [
+        28.0230837,
+        91.2730435
+      ],
+      "sourceNames": {
+        "name": "具尼塘"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9436960618",
+      "name": "Phutegang",
+      "point": [
+        27.4278654,
+        89.0124396
+      ],
+      "sourceNames": {
+        "name:en": "Phutegang",
+        "name": "帕青果",
+        "alt_name:en": "Pachingo"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9436960619",
+      "name": "Langmarpo",
+      "point": [
+        27.4431573,
+        89.0514106
+      ],
+      "sourceNames": {
+        "name:en": "Langmarpo",
+        "name": "朗马普"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9436960620",
+      "name": "Phutegang",
+      "point": [
+        27.4265943,
+        89.0689337
+      ],
+      "sourceNames": {
+        "name:en": "Phutegang",
+        "name": "普珍岗"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9457247033",
+      "name": "俄东桥",
+      "point": [
+        27.9896867,
+        91.1642572
+      ],
+      "sourceNames": {
+        "name": "俄东桥"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9916059766",
+      "name": "Langmarpo village 3",
+      "point": [
+        27.472443,
+        89.0038659
+      ],
+      "sourceNames": {
+        "name:en": "Langmarpo village 3",
+        "name": "朗玛浦村3号点"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9916059776",
+      "name": "Langmarpo village 4",
+      "point": [
+        27.4678226,
+        88.9991285
+      ],
+      "sourceNames": {
+        "name:en": "Langmarpo village 4",
+        "name": "朗玛浦村4号点"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9921463530",
+      "name": "Lharigang",
+      "point": [
+        27.3861496,
+        88.9938859
+      ],
+      "sourceNames": {
+        "name:en": "Lharigang",
+        "name": "Lharigang"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9921463531",
+      "name": "Nakthang",
+      "point": [
+        27.3956464,
+        88.9988575
+      ],
+      "sourceNames": {
+        "name:en": "Nakthang",
+        "name": "Nakthang"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9956644230",
+      "name": "憋嘎查",
+      "point": [
+        27.4420137,
+        88.9763664
+      ],
+      "sourceNames": {
+        "name": "憋嘎查"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9956644231",
+      "name": "盆青",
+      "point": [
+        27.4394138,
+        89.0036519
+      ],
+      "sourceNames": {
+        "name": "盆青"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9956644232",
+      "name": "切钦",
+      "point": [
+        27.448141,
+        89.0026093
+      ],
+      "sourceNames": {
+        "name": "切钦"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9994477007",
+      "name": "马家塘新村",
+      "point": [
+        27.9785667,
+        90.9232956
+      ],
+      "sourceNames": {
+        "name": "马家塘新村"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9994477008",
+      "name": "边久奇",
+      "point": [
+        27.9769516,
+        90.9553294
+      ],
+      "sourceNames": {
+        "name": "边久奇"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:9994477009",
+      "name": "扎嘎波",
+      "point": [
+        27.9856675,
+        90.9806537
+      ],
+      "sourceNames": {
+        "name": "扎嘎波",
+        "alt_name": "扎嘎布"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:10172699725",
+      "name": "Bhairabkunda",
+      "point": [
+        26.8903269,
+        92.1147407
+      ],
+      "sourceNames": {
+        "name:en": "Bhairabkunda",
+        "name": "Bhairabkunda"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:11397971513",
+      "name": "贡岗",
+      "point": [
+        26.8952222,
+        92.1170503
+      ],
+      "sourceNames": {
+        "name": "贡岗"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:12229605910",
+      "name": "Langmarpo",
+      "point": [
+        27.4775313,
+        89.0124538
+      ],
+      "sourceNames": {
+        "name:en": "Langmarpo",
+        "name": "朗玛浦村",
+        "official_name": "朗玛浦村",
+        "alt_name": "朗玛普村，朗马普村，朗马浦村"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:12229629974",
+      "name": "哈热",
+      "point": [
+        27.3887105,
+        88.9902383
+      ],
+      "sourceNames": {
+        "name": "哈热"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:12229629975",
+      "name": "波络卡",
+      "point": [
+        27.3675113,
+        88.9715479
+      ],
+      "sourceNames": {
+        "name": "波络卡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:12229629976",
+      "name": "迷茹",
+      "point": [
+        27.3743778,
+        88.9526634
+      ],
+      "sourceNames": {
+        "name": "迷茹"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:12794094902",
+      "name": "Qujielong",
+      "point": [
+        27.9892121,
+        91.012248
+      ],
+      "sourceNames": {
+        "name:en": "Qujielong",
+        "name": "曲杰龙村",
+        "official_name": "曲杰龙村",
+        "alt_name": "曲杰龙"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:12794094906",
+      "name": "洞也采嘎贡",
+      "point": [
+        27.9952945,
+        90.88514
+      ],
+      "sourceNames": {
+        "name": "洞也采嘎贡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:12861809479",
+      "name": "Semalong",
+      "point": [
+        27.9890535,
+        90.9947508
+      ],
+      "sourceNames": {
+        "name:en": "Semalong",
+        "name": "色玛龙村",
+        "official_name": "色玛龙村",
+        "alt_name": "色玛龙"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857934",
+      "name": "哑拉赤",
+      "point": [
+        27.3327784,
+        88.9372294
+      ],
+      "sourceNames": {
+        "name": "哑拉赤"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857935",
+      "name": "学特塘",
+      "point": [
+        27.3166445,
+        88.9494383
+      ],
+      "sourceNames": {
+        "name": "学特塘"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857937",
+      "name": "必管",
+      "point": [
+        27.3071068,
+        88.9509327
+      ],
+      "sourceNames": {
+        "name": "必管"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857938",
+      "name": "赤午卡",
+      "point": [
+        27.3095767,
+        88.9463149
+      ],
+      "sourceNames": {
+        "name": "赤午卡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857939",
+      "name": "尼雨",
+      "point": [
+        27.2998305,
+        88.9489343
+      ],
+      "sourceNames": {
+        "name": "尼雨"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857940",
+      "name": "郭沙",
+      "point": [
+        27.3002937,
+        88.9594098
+      ],
+      "sourceNames": {
+        "name": "郭沙"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857941",
+      "name": "色布",
+      "point": [
+        27.3018994,
+        88.9678213
+      ],
+      "sourceNames": {
+        "name": "色布"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857943",
+      "name": "洞达",
+      "point": [
+        27.2935542,
+        88.9690199
+      ],
+      "sourceNames": {
+        "name": "洞达"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857944",
+      "name": "帮雄",
+      "point": [
+        27.2904332,
+        88.9577911
+      ],
+      "sourceNames": {
+        "name": "帮雄"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857945",
+      "name": "切塘",
+      "point": [
+        27.288679,
+        88.9564623
+      ],
+      "sourceNames": {
+        "name": "切塘"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857946",
+      "name": "龙眼岗",
+      "point": [
+        27.3044574,
+        88.9364544
+      ],
+      "sourceNames": {
+        "name": "龙眼岗"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857947",
+      "name": "冬郎",
+      "point": [
+        27.2959507,
+        88.9302412
+      ],
+      "sourceNames": {
+        "name": "冬郎"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194857948",
+      "name": "扎登",
+      "point": [
+        27.2738984,
+        88.9369857
+      ],
+      "sourceNames": {
+        "name": "扎登"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194875689",
+      "name": "蔗草场",
+      "point": [
+        27.2748424,
+        88.9193352
+      ],
+      "sourceNames": {
+        "name": "蔗草场"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194903121",
+      "name": "冬登",
+      "point": [
+        27.2774689,
+        88.9502104
+      ],
+      "sourceNames": {
+        "name": "冬登"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194903122",
+      "name": "阿塘穷",
+      "point": [
+        27.2813767,
+        88.9551649
+      ],
+      "sourceNames": {
+        "name": "阿塘穷"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13194903123",
+      "name": "土沙阿克巴依套",
+      "point": [
+        27.2932511,
+        88.9804498
+      ],
+      "sourceNames": {
+        "name": "土沙阿克巴依套"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13197008031",
+      "name": "打靶堂",
+      "point": [
+        28.0029524,
+        90.9603887
+      ],
+      "sourceNames": {
+        "name": "打靶堂",
+        "alt_name": "打靶塘"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13197015711",
+      "name": "洞巴",
+      "point": [
+        28.0165386,
+        90.8796563
+      ],
+      "sourceNames": {
+        "name": "洞巴"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13197015712",
+      "name": "贡巴",
+      "point": [
+        27.9791201,
+        90.8795988
+      ],
+      "sourceNames": {
+        "name": "贡巴"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13197302514",
+      "name": "塔皮",
+      "point": [
+        27.383224,
+        92.0553223
+      ],
+      "sourceNames": {
+        "name": "塔皮"
+      },
+      "insideIndia": true,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13239171223",
+      "name": "青切",
+      "point": [
+        27.4221392,
+        89.0256897
+      ],
+      "sourceNames": {
+        "name": "青切"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13239171224",
+      "name": "则吾岗拉",
+      "point": [
+        27.4424657,
+        89.0569262
+      ],
+      "sourceNames": {
+        "name": "则吾岗拉"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13239171227",
+      "name": "打浦",
+      "point": [
+        27.3991738,
+        89.1109028
+      ],
+      "sourceNames": {
+        "name": "打浦"
+      },
+      "insideIndia": false,
+      "insideNationalGap": true
+    },
+    {
+      "identity": "node:13239171230",
+      "name": "曲马",
+      "point": [
+        27.4529707,
+        89.0939518
+      ],
+      "sourceNames": {
+        "name": "曲马"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13239171231",
+      "name": "朗甲",
+      "point": [
+        27.4472105,
+        89.0930289
+      ],
+      "sourceNames": {
+        "name": "朗甲"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13239171232",
+      "name": "塘恋",
+      "point": [
+        27.4428432,
+        89.0747492
+      ],
+      "sourceNames": {
+        "name": "塘恋"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13239246375",
+      "name": "基伍拉嘎",
+      "point": [
+        27.6034077,
+        89.1347135
+      ],
+      "sourceNames": {
+        "name": "基伍拉嘎"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13310042194",
+      "name": "查巴卡",
+      "point": [
+        27.4792628,
+        89.0092222
+      ],
+      "sourceNames": {
+        "name": "查巴卡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13310042195",
+      "name": "莎嘎鲁",
+      "point": [
+        27.4879941,
+        89.0007522
+      ],
+      "sourceNames": {
+        "name": "莎嘎鲁"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13310042196",
+      "name": "曲勒匈",
+      "point": [
+        27.4915412,
+        89.0061035
+      ],
+      "sourceNames": {
+        "name": "曲勒匈"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13310042197",
+      "name": "邦嘎曲塘",
+      "point": [
+        27.5022203,
+        88.9983576
+      ],
+      "sourceNames": {
+        "name": "邦嘎曲塘"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13310042203",
+      "name": "森果",
+      "point": [
+        27.5385635,
+        89.0274956
+      ],
+      "sourceNames": {
+        "name": "森果"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13310042263",
+      "name": "桑恩",
+      "point": [
+        27.3961793,
+        88.9656884
+      ],
+      "sourceNames": {
+        "name": "桑恩"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13310042264",
+      "name": "索尔姆松",
+      "point": [
+        27.3890251,
+        88.9621329
+      ],
+      "sourceNames": {
+        "name": "索尔姆松"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13324047185",
+      "name": "当姆塘克巴",
+      "point": [
+        27.5230856,
+        89.0472121
+      ],
+      "sourceNames": {
+        "name": "当姆塘克巴"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13324047186",
+      "name": "勒日岗",
+      "point": [
+        27.5325945,
+        89.0418007
+      ],
+      "sourceNames": {
+        "name": "勒日岗"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13324047187",
+      "name": "Serub",
+      "point": [
+        27.532267,
+        89.0265591
+      ],
+      "sourceNames": {
+        "name:en": "Serub",
+        "name": "塞如布"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13324047197",
+      "name": "龙卡米卡",
+      "point": [
+        27.6035091,
+        89.0690675
+      ],
+      "sourceNames": {
+        "name": "龙卡米卡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13324047198",
+      "name": "错拉昌果",
+      "point": [
+        27.61495,
+        89.0930955
+      ],
+      "sourceNames": {
+        "name": "错拉昌果"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13324047199",
+      "name": "丁古玛",
+      "point": [
+        27.6135663,
+        89.0847399
+      ],
+      "sourceNames": {
+        "name": "丁古玛"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13324067736",
+      "name": "速保那喀",
+      "point": [
+        27.5266556,
+        89.0156202
+      ],
+      "sourceNames": {
+        "name": "速保那喀"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13328223558",
+      "name": "嘎姆隆",
+      "point": [
+        27.5078407,
+        89.0696588
+      ],
+      "sourceNames": {
+        "name": "嘎姆隆"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13359425608",
+      "name": "那拉菜加",
+      "point": [
+        27.3745302,
+        88.9699603
+      ],
+      "sourceNames": {
+        "name": "那拉菜加"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13386308456",
+      "name": "采弄",
+      "point": [
+        27.5883076,
+        89.1079398
+      ],
+      "sourceNames": {
+        "name": "采弄"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13977909569",
+      "name": "当果",
+      "point": [
+        27.279284,
+        88.9639792
+      ],
+      "sourceNames": {
+        "name": "当果"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13977909571",
+      "name": "巴夏尔乃",
+      "point": [
+        27.3442401,
+        88.9918681
+      ],
+      "sourceNames": {
+        "name": "巴夏尔乃"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13977909572",
+      "name": "错那",
+      "point": [
+        27.3829852,
+        88.9712384
+      ],
+      "sourceNames": {
+        "name": "错那"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13977909577",
+      "name": "冬熊",
+      "point": [
+        27.5514112,
+        89.0244466
+      ],
+      "sourceNames": {
+        "name": "冬熊"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:13977909583",
+      "name": "那曲买",
+      "point": [
+        27.6014326,
+        89.0522094
+      ],
+      "sourceNames": {
+        "name": "那曲买"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14058125900",
+      "name": "Dongqu",
+      "point": [
+        27.3067718,
+        89.0075876
+      ],
+      "sourceNames": {
+        "name:en": "Dongqu",
+        "name": "洞曲乡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14058141842",
+      "name": "Jieluobu",
+      "point": [
+        27.9808557,
+        90.8943552
+      ],
+      "sourceNames": {
+        "name:en": "Jieluobu",
+        "name": "杰罗布镇"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14058146001",
+      "name": "Baxia",
+      "point": [
+        27.3222773,
+        89.0064886
+      ],
+      "sourceNames": {
+        "name:en": "Baxia",
+        "name": "巴夏乡",
+        "alt_name:en": "Pasha"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14058146003",
+      "name": "Bangga",
+      "point": [
+        27.4972737,
+        89.010532
+      ],
+      "sourceNames": {
+        "name:en": "Bangga",
+        "name": "邦嘎乡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14058146004",
+      "name": "Chama",
+      "point": [
+        27.5320893,
+        89.0298424
+      ],
+      "sourceNames": {
+        "name:en": "Chama",
+        "name": "查玛乡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14058146005",
+      "name": "Jiwu",
+      "point": [
+        27.5707027,
+        89.0812972
+      ],
+      "sourceNames": {
+        "name:en": "Jiwu",
+        "name": "基伍乡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14058146006",
+      "name": "Qutang",
+      "point": [
+        27.604906,
+        89.1035374
+      ],
+      "sourceNames": {
+        "name:en": "Qutang",
+        "name": "曲塘乡"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14058923195",
+      "name": "勒那",
+      "point": [
+        27.6043703,
+        89.1069151
+      ],
+      "sourceNames": {
+        "name": "勒那"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14175170491",
+      "name": "阿桑桥",
+      "point": [
+        27.396278,
+        88.9727021
+      ],
+      "sourceNames": {
+        "name": "阿桑桥"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14394876141",
+      "name": "加那",
+      "point": [
+        27.4302076,
+        89.0638121
+      ],
+      "sourceNames": {
+        "name": "加那"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14394876142",
+      "name": "帕贝多",
+      "point": [
+        27.432074,
+        89.0686043
+      ],
+      "sourceNames": {
+        "name": "帕贝多"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14394876143",
+      "name": "载木姐",
+      "point": [
+        27.4366701,
+        89.060479
+      ],
+      "sourceNames": {
+        "name": "载木姐"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14480853660",
+      "name": "扁扁",
+      "point": [
+        27.2911119,
+        88.9677404
+      ],
+      "sourceNames": {
+        "name": "扁扁"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "node:14501262806",
+      "name": "鲁林地区",
+      "point": [
+        27.3038038,
+        89.0268551
+      ],
+      "sourceNames": {
+        "name": "鲁林地区"
+      },
+      "insideIndia": false,
+      "insideNationalGap": true
+    },
+    {
+      "identity": "way:566377847",
+      "name": "洞朗草场营地",
+      "point": [
+        27.29649726930615,
+        88.93695704661354
+      ],
+      "sourceNames": {
+        "name": "洞朗草场营地"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    },
+    {
+      "identity": "way:860860868",
+      "name": "Menchuma",
+      "point": [
+        28.03702800141105,
+        91.26749338295977
+      ],
+      "sourceNames": {
+        "name:en": "Menchuma",
+        "name": "民玖玛村"
+      },
+      "insideIndia": false,
+      "insideNationalGap": false
+    }
+  ],
+  "invalidSettlements": [
+    {
+      "identity": "relation:14110880",
+      "name": "Sengphu Village",
+      "reason": "inner rings unsupported by schema-v3"
+    }
+  ],
+  "pointOnlyExceptions": [],
+  "provisionalNames": [
+    {
+      "identity": "node:6160456182",
+      "name": "ལུང་གཉིས་Kyichu",
+      "point": [
+        27.4393548,
+        89.3798219
+      ],
+      "packIds": [
+        "BT-11"
+      ],
+      "placeType": "town",
+      "sourceNames": {
+        "name": "ལུང་གཉིས་Kyichu"
+      },
+      "insideIndia": false,
+      "romanization": "Lungnyi Kyichu",
+      "reviewStatus": "provisional Dzongkha Romanization; Kyichu is source Latin",
+      "displayName": "Lungnyi Kyichu (ལུང་གཉིས་Kyichu)"
+    },
+    {
+      "identity": "node:6610015648",
+      "name": "扎西朗木宗",
+      "point": [
+        27.8548871,
+        90.9552147
+      ],
+      "packIds": [
+        "BT-44"
+      ],
+      "placeType": "locality",
+      "sourceNames": {
+        "name": "扎西朗木宗"
+      },
+      "insideIndia": false,
+      "romanization": "Zhaxi Langmuzong",
+      "reviewStatus": "Chinese pinyin only; local identity and geographic scope unresolved",
+      "displayName": "Zhaxi Langmuzong (扎西朗木宗)"
+    },
+    {
+      "identity": "node:13197008032",
+      "name": "松卡尔",
+      "point": [
+        27.8423245,
+        91.1222702
+      ],
+      "packIds": [
+        "BT-44"
+      ],
+      "placeType": "village",
+      "sourceNames": {
+        "name": "松卡尔"
+      },
+      "insideIndia": false,
+      "romanization": "Songka'er",
+      "reviewStatus": "Chinese pinyin only; local identity and geographic scope unresolved",
+      "displayName": "Songka'er (松卡尔)"
+    },
+    {
+      "identity": "way:969628578",
+      "name": "ཁྲིལ་སི་སྦིས།",
+      "point": [
+        27.364332124595375,
+        90.5729457278929
+      ],
+      "packIds": [
+        "BT-32"
+      ],
+      "placeType": "village",
+      "sourceNames": {
+        "name": "ཁྲིལ་སི་སྦིས།"
+      },
+      "insideIndia": false,
+      "romanization": "Khril Si Sbis",
+      "reviewStatus": "letter-preserving Tibetan-script transliteration; pronunciation requires local review",
+      "displayName": "Khril Si Sbis (ཁྲིལ་སི་སྦིས།)"
+    }
+  ],
+  "lookups": [
+    {
+      "label": "former overlap BT-12/WB",
+      "lat": 26.722874400000002,
+      "lon": 89.64139414999994,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-22/AS",
+      "lat": 26.72671485,
+      "lon": 89.86189427094709,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-22/WB",
+      "lat": 26.716090156779924,
+      "lon": 89.76158567320383,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-43/AS",
+      "lat": 26.813583,
+      "lon": 91.18799955112914,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-45/AR",
+      "lat": 27.0475891,
+      "lon": 92.063222525,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-45/AS",
+      "lat": 26.792674050000002,
+      "lon": 91.50233151657449,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-14/SK",
+      "lat": 27.15057913372201,
+      "lon": 88.75307660996802,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-14/WB",
+      "lat": 27.114751,
+      "lon": 88.83463354572406,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-31/AS",
+      "lat": 26.859222250000002,
+      "lon": 90.23959497531115,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-41/AR",
+      "lat": 27.472424099999998,
+      "lon": 91.91649013999995,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-TY/AR",
+      "lat": 27.46971309971962,
+      "lon": 91.73467463647165,
+      "expectedPackId": null
+    },
+    {
+      "label": "unassigned national/district gap",
+      "lat": 27.3349414,
+      "lon": 89.10199531497148,
+      "expectedPackId": null
+    },
+    {
+      "label": "BT-11",
+      "lat": 27.486577099999998,
+      "lon": 89.37286905574244,
+      "expectedPackId": "BT-11"
+    },
+    {
+      "label": "BT-12",
+      "lat": 27.0162851,
+      "lon": 89.54605775563428,
+      "expectedPackId": "BT-12"
+    },
+    {
+      "label": "BT-13",
+      "lat": 27.3029352,
+      "lon": 89.23579671599542,
+      "expectedPackId": "BT-13"
+    },
+    {
+      "label": "BT-14",
+      "lat": 27.0403642,
+      "lon": 88.99249062369083,
+      "expectedPackId": "BT-14"
+    },
+    {
+      "label": "BT-15",
+      "lat": 27.573701550000003,
+      "lon": 89.58276643923487,
+      "expectedPackId": "BT-15"
+    },
+    {
+      "label": "BT-21",
+      "lat": 27.00590655,
+      "lon": 90.15777935525182,
+      "expectedPackId": "BT-21"
+    },
+    {
+      "label": "BT-22",
+      "lat": 26.99160325,
+      "lon": 89.92539988336696,
+      "expectedPackId": "BT-22"
+    },
+    {
+      "label": "BT-23",
+      "lat": 27.66667675,
+      "lon": 89.85862564994392,
+      "expectedPackId": "BT-23"
+    },
+    {
+      "label": "BT-24",
+      "lat": 27.57963875,
+      "lon": 90.15385806883188,
+      "expectedPackId": "BT-24"
+    },
+    {
+      "label": "BT-31",
+      "lat": 26.97690845,
+      "lon": 90.45160620501164,
+      "expectedPackId": "BT-31"
+    },
+    {
+      "label": "BT-32",
+      "lat": 27.4638833,
+      "lon": 90.43050169809663,
+      "expectedPackId": "BT-32"
+    },
+    {
+      "label": "BT-33",
+      "lat": 27.707913249999997,
+      "lon": 90.76974352912633,
+      "expectedPackId": "BT-33"
+    },
+    {
+      "label": "BT-34",
+      "lat": 27.08211485,
+      "lon": 90.84089839206902,
+      "expectedPackId": "BT-34"
+    },
+    {
+      "label": "BT-41",
+      "lat": 27.25082275,
+      "lon": 91.73427794716531,
+      "expectedPackId": "BT-41"
+    },
+    {
+      "label": "BT-42",
+      "lat": 27.27060865,
+      "lon": 91.21240123536498,
+      "expectedPackId": "BT-42"
+    },
+    {
+      "label": "BT-43",
+      "lat": 26.97995615,
+      "lon": 91.31743725590712,
+      "expectedPackId": "BT-43"
+    },
+    {
+      "label": "BT-44",
+      "lat": 27.7287448,
+      "lon": 91.13636238901876,
+      "expectedPackId": "BT-44"
+    },
+    {
+      "label": "BT-45",
+      "lat": 27.0211122,
+      "lon": 91.80347154487592,
+      "expectedPackId": "BT-45"
+    },
+    {
+      "label": "BT-GA",
+      "lat": 27.98469465,
+      "lon": 89.84712964181213,
+      "expectedPackId": "BT-GA"
+    },
+    {
+      "label": "BT-TY",
+      "lat": 27.6774297,
+      "lon": 91.47178319772786,
+      "expectedPackId": "BT-TY"
+    }
+  ],
+  "databases": {
+    "BT-11": {
+      "settlements": 31,
+      "geometryRows": 2,
+      "logicalSha256": "9cd105a6051c2672a20cd9fa6d6eb7ab0b1157c4a97c27f138d51678b59d5119"
+    },
+    "BT-12": {
+      "settlements": 75,
+      "geometryRows": 4,
+      "logicalSha256": "a15c506d619020b2d447a3157bf0f8ced7e76bebdcdfe5ae03681738ddec9919"
+    },
+    "BT-13": {
+      "settlements": 59,
+      "geometryRows": 1,
+      "logicalSha256": "c71ab64f3c72ef538183df4b4dcd0909956cbeb88d33c84fb99dc8ff2fe22a79"
+    },
+    "BT-14": {
+      "settlements": 166,
+      "geometryRows": 1,
+      "logicalSha256": "cd06d9b5c81f2ebee81eb1167826a17360bffa4f8f3f283ac4ef03b211ce7c04"
+    },
+    "BT-15": {
+      "settlements": 114,
+      "geometryRows": 32,
+      "logicalSha256": "5eb07ff1f8e729d5c33f60900a0895bc7d712ef14d82ba9cc073abe56de4d9a9"
+    },
+    "BT-21": {
+      "settlements": 12,
+      "geometryRows": 1,
+      "logicalSha256": "8b2ac806efa6e14829f45faa49255d84131d1185cd02e9cc2a01c499cc310088"
+    },
+    "BT-22": {
+      "settlements": 46,
+      "geometryRows": 3,
+      "logicalSha256": "54ae75c5d249c73645f9c26893276b9d5ec5c8fa952872e9b7c996f5ec86e029"
+    },
+    "BT-23": {
+      "settlements": 22,
+      "geometryRows": 1,
+      "logicalSha256": "9297a46cd5e91052263ccca4626fb5e33424e894f2c7ed60af212055dc049c4c"
+    },
+    "BT-24": {
+      "settlements": 59,
+      "geometryRows": 5,
+      "logicalSha256": "7db9ea11fedf88b7074365712d810b9577d191ea9103b7a60accd6cceeb0be6b"
+    },
+    "BT-31": {
+      "settlements": 14,
+      "geometryRows": 1,
+      "logicalSha256": "f7f40b07bc80f52549ef0debf52257e4a83c13d820a8ccdef71455bdf70a40f1"
+    },
+    "BT-32": {
+      "settlements": 84,
+      "geometryRows": 10,
+      "logicalSha256": "ff93b909b9bcd35b927fd53059fc577c9204ff59d0967b40f0bbab1943a36397"
+    },
+    "BT-33": {
+      "settlements": 30,
+      "geometryRows": 1,
+      "logicalSha256": "d1307de82d81f8b4da456c512a5ff74d12557666d55a46392fd010528047ceca"
+    },
+    "BT-34": {
+      "settlements": 53,
+      "geometryRows": 20,
+      "logicalSha256": "e243c0a8206837b54e85ba1a066d46514ac784effd1571c77ead344236aa04b3"
+    },
+    "BT-41": {
+      "settlements": 38,
+      "geometryRows": 1,
+      "logicalSha256": "8cbd73550649c1a545b311c7f08aed80937e4a258bab3d7312c564d0b83c67fb"
+    },
+    "BT-42": {
+      "settlements": 85,
+      "geometryRows": 6,
+      "logicalSha256": "5eaa8c247e8b99818465ce5816342b99f01de211c23a0c078769c5312a5e99c1"
+    },
+    "BT-43": {
+      "settlements": 101,
+      "geometryRows": 27,
+      "logicalSha256": "792d9868b63b6753439b577119ac245c6720f89ffbc1e85d2e6f4a47cf9a5b64"
+    },
+    "BT-44": {
+      "settlements": 93,
+      "geometryRows": 1,
+      "logicalSha256": "261736483752f50357692e1335d446f84d11700685bfa3470e167a539d65fe8d"
+    },
+    "BT-45": {
+      "settlements": 46,
+      "geometryRows": 10,
+      "logicalSha256": "e4d12b13077fc3e9f80d820aca1329ae575d1f13c6356c17bf0ea3194eb456b1"
+    },
+    "BT-GA": {
+      "settlements": 15,
+      "geometryRows": 3,
+      "logicalSha256": "ef03e060015c1b3a31a7617eec5d180bf44085eca72a4ec9812cea726bba22db"
+    },
+    "BT-TY": {
+      "settlements": 51,
+      "geometryRows": 2,
+      "logicalSha256": "24835ac76ce5c4c917edaeec09288153f91858333446b8e439e0a3175832ba4f"
+    }
+  }
+}

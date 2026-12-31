@@ -15,6 +15,8 @@ def load_country(path=None, *, allow_draft=False):
         raise ValueError("India must use its existing independent pipeline")
     if data.get("countryCode") == "BD" and data.get("status") != "draft":
         raise ValueError("Bangladesh requires the dedicated reviewed-candidate release pipeline; generic build disabled")
+    if data.get("countryCode") == "BT" and data.get("status") != "draft":
+        raise ValueError("Bhutan remains review-only; generic build disabled")
     if data.get("countryCode") == "NP":
         if data.get("status") not in {"draft", "finalized"}:
             raise ValueError("Nepal configuration must explicitly be draft or finalized")

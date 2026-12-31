@@ -45,14 +45,14 @@ def km2(geometry):
     return geometry.area * 111.195**2 * math.cos(math.radians(geometry.centroid.y))
 
 
-def read_india(manifest_path, assets):
+def read_india(manifest_path, assets, *, pack_codes=INDIA_BORDER_PACKS):
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     entries = {entry["id"]: entry for entry in manifest["packs"]}
     if len(entries) != len(manifest["packs"]):
         raise ValueError("duplicate India manifest IDs")
     extents, references = {}, {}
     with tempfile.TemporaryDirectory() as temp:
-        for code in INDIA_BORDER_PACKS:
+        for code in pack_codes:
             entry = entries[code]
             archived = assets / (code + ".db.gz")
             if archived.stat().st_size != entry["compressedBytes"] or sha256(archived) != entry["sha256"]:

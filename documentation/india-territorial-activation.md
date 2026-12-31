@@ -1,13 +1,25 @@
 # India territorial v1 activation handoff
 
 The published release `cell-data-v3-territorial-v1` is a separate, checksum-pinned
-schema-v3 release. This candidate adds an optional paired India base and names
+schema-v3 release. The reviewed activation candidate contains an optional paired India base and names
 manifest pointer. It does not replace the old manifest, old names catalog or
 announcement. The earlier production Android client ignores the optional fields.
 The compatible app must recognize the territorial archive filenames and must
 select the two pointers together.
 
-## Gate before merging this activation candidate
+## Merge and activation are separate
+
+The complete reviewed implementation, alternate names catalog and review history
+are integrated into master without enabling the paired territorial pointers while
+the Android instrumentation gate is pending. The live country catalog remains
+byte-identical to the pre-activation catalog; existing app users and other
+countries are unaffected. After successful validation, reapply **only** the two
+reviewed India pointer fields from commit `67adf8b64eb1eb30e630441c5f03704234fbd2a1`
+in a separate activation commit. Recheck the pinned manifests and current catalog
+before modifying production. Do not cherry-pick unrelated changes or regress
+newly published offers.
+
+## Gate before enabling the territorial pointers
 
 Require a successful Android feature validation workflow for LocalTell commit
 `b5e78edc3c4befed6554272a20ad89541006167d` (or a subsequently reviewed successor).

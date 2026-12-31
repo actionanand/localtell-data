@@ -96,3 +96,7 @@ PY
 ```
 
 Do not merge/publish/activate until the maintainer has reviewed the conservative coverage policy, the remaining two unresolved localities, source-use terms for the single reference village coordinate and names, and final release/Android validation. The v2 candidate is deliberately not a production bundle.
+
+## Approved Haa reference policy and production-format preparation
+
+The maintainer selected **Haa District – Unassigned Border Area (Disputed)** as a Bhutan geographic-reference designation. All 20 approved v2 runtime footprints stay unchanged; neither a new pack nor a nearest-place guess in the area is allowed. The [production preparation and source-use/device gates](bhutan-release-preparation.md) supersede the earlier pending coverage-policy decision. Public release and catalog activation are still separate steps.

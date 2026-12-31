@@ -45,7 +45,8 @@ class LocalizedNamesCatalogTests(unittest.TestCase):
         legacy = copy.deepcopy(self.catalog)
         for item in legacy["countries"]:
             item.pop("localizedNamesManifestUrl", None)
-        self.assertEqual(["IN", "LK", "NP"], validate_catalog(legacy))
+        self.assertEqual([item["countryCode"] for item in self.catalog["countries"] if item["enabled"]],
+                         validate_catalog(legacy))
         self.assertEqual(validate_catalog(legacy), validate_catalog(self.catalog))
         # The original empty API is a test fixture, not a permanent assertion
         # about the live manifest. Future publications use --base-manifest.
@@ -53,8 +54,12 @@ class LocalizedNamesCatalogTests(unittest.TestCase):
             root = Path(temp)
             folder = root / "catalog/localized-names"
             folder.mkdir(parents=True)
-            (folder / "IN.json").write_text('{"schemaVersion":1,"countryCode":"IN","packs":[]}')
-            self.assertEqual({"IN": 0}, validate_catalog_language_manifests(self.catalog, root))
+            referenced = [item["countryCode"] for item in self.catalog["countries"]
+                          if "localizedNamesManifestUrl" in item]
+            for code in referenced:
+                (folder / f"{code}.json").write_text(
+                    json.dumps({"schemaVersion": 1, "countryCode": code, "packs": []}), encoding="utf-8")
+            self.assertEqual(dict.fromkeys(referenced, 0), validate_catalog_language_manifests(self.catalog, root))
 
     def test_country_pointer_exactly_bound_to_country(self):
         for wrong in (None, "", LOCALIZED_MANIFEST_ROOT + "LK.json",

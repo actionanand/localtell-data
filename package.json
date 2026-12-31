@@ -43,6 +43,8 @@
     "data:bd:stage": "python scripts/countries/stage_bangladesh_candidate.py",
     "data:bd:verify-candidate": "python scripts/countries/verify_bangladesh_candidate.py",
     "data:bd:prepare": "python scripts/countries/prepare_bangladesh_release.py",
-    "data:bd:verify-release": "python scripts/countries/prepare_bangladesh_release.py"
+    "data:bd:verify-release": "python scripts/countries/prepare_bangladesh_release.py",
+    "data:bt:prepare": "python scripts/countries/prepare_bhutan_release.py",
+    "data:bt:verify-release": "python scripts/countries/prepare_bhutan_release.py"
   }
 }

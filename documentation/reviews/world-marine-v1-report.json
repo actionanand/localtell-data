@@ -1,0 +1,372 @@
+{
+  "coastAllowanceMetres": 500,
+  "draftLabels": 38,
+  "eligibleNames": 266,
+  "featureLabels": {
+    "OCEAN:Arctic Ocean": 103,
+    "OCEAN:Indian Ocean": 137,
+    "OCEAN:North Atlantic Ocean": 144,
+    "OCEAN:North Pacific Ocean": 142,
+    "OCEAN:South Atlantic Ocean": 86,
+    "OCEAN:South Pacific Ocean": 254,
+    "OCEAN:Southern Ocean": 106,
+    "SEA:Andaman Sea": 19,
+    "SEA:Arabian Sea": 13,
+    "SEA:Baltic Sea": 13,
+    "SEA:Bay of Bengal": 11,
+    "SEA:Bering Sea": 26,
+    "SEA:Black Sea": 13,
+    "SEA:Caribbean Sea": 57,
+    "SEA:Coral Sea": 52,
+    "SEA:East China Sea": 26,
+    "SEA:Gulf of Aden": 5,
+    "SEA:Gulf of Khambhat": 1,
+    "SEA:Gulf of Kutch": 5,
+    "SEA:Gulf of Mannar": 3,
+    "SEA:Gulf of Mexico": 31,
+    "SEA:Gulf of Oman": 4,
+    "SEA:Gulf of Thailand": 11,
+    "SEA:Java Sea": 11,
+    "SEA:Laccadive Sea": 38,
+    "SEA:Mediterranean Sea": 16,
+    "SEA:North Sea": 32,
+    "SEA:Palk Strait": 4,
+    "SEA:Persian Gulf": 18,
+    "SEA:Philippine Sea": 35,
+    "SEA:Red Sea": 72,
+    "SEA:Sea of Japan": 12,
+    "SEA:South China Sea": 65,
+    "SEA:Strait of Malacca": 9,
+    "SEA:Strait of Singapore": 4,
+    "SEA:Tasman Sea": 18,
+    "SEA:Yellow Sea": 28,
+    "SEA:generic": 2367
+  },
+  "features": 3991,
+  "finalPositiveCells": 16172489,
+  "gridCells": 11782,
+  "gridResolutionDegrees": 0.05,
+  "invalidFeaturesWithheld": 0,
+  "labelInfo": {
+    "1": [
+      "SEA",
+      null
+    ],
+    "10": [
+      "SEA",
+      [
+        "Philippine Sea",
+        "பிலிப்பைன் கடல்",
+        "फिलिप्पीन्-सागरः"
+      ]
+    ],
+    "11": [
+      "SEA",
+      [
+        "Tasman Sea",
+        "தாஸ்மான் கடல்",
+        "टास्मन्-सागरः"
+      ]
+    ],
+    "12": [
+      "SEA",
+      [
+        "Arabian Sea",
+        "அரபிக்கடல்",
+        "अरबसागरः"
+      ]
+    ],
+    "13": [
+      "SEA",
+      [
+        "Coral Sea",
+        "பவளக் கடல்",
+        "प्रवालसागरः"
+      ]
+    ],
+    "14": [
+      "SEA",
+      [
+        "Bering Sea",
+        "பெரிங் கடல்",
+        "बेरिङ्-सागरः"
+      ]
+    ],
+    "15": [
+      "SEA",
+      [
+        "South China Sea",
+        "தென்சீனக் கடல்",
+        "दक्षिणचीनसागरः"
+      ]
+    ],
+    "16": [
+      "SEA",
+      [
+        "Caribbean Sea",
+        "கரிபியக் கடல்",
+        "कैरिबियन्-सागरः"
+      ]
+    ],
+    "17": [
+      "SEA",
+      [
+        "Bay of Bengal",
+        "வங்காள விரிகுடா",
+        "वङ्गालस्य उपसागरः"
+      ]
+    ],
+    "18": [
+      "SEA",
+      [
+        "Mediterranean Sea",
+        "நடுநிலக் கடல்",
+        "भूमध्यसागरः"
+      ]
+    ],
+    "19": [
+      "SEA",
+      [
+        "Gulf of Mexico",
+        "மெக்சிகோ வளைகுடா",
+        "मेक्सिको-समुद्रकुक्षिः"
+      ]
+    ],
+    "2": [
+      "OCEAN",
+      null
+    ],
+    "20": [
+      "SEA",
+      [
+        "Sea of Japan",
+        "ஜப்பான் கடல்",
+        "जपान्-सागरः"
+      ]
+    ],
+    "21": [
+      "SEA",
+      [
+        "North Sea",
+        "வடகடல்",
+        "उत्तरसागरः"
+      ]
+    ],
+    "22": [
+      "SEA",
+      [
+        "East China Sea",
+        "கிழக்கு சீனக்கடல்",
+        "पूर्वचीनसागरः"
+      ]
+    ],
+    "23": [
+      "SEA",
+      [
+        "Laccadive Sea",
+        "இலட்சத்தீவுக் கடல்",
+        "लक्षद्वीपसागरः"
+      ]
+    ],
+    "24": [
+      "SEA",
+      [
+        "Andaman Sea",
+        "அந்தமான் கடல்",
+        "अण्डमान्-सागरः"
+      ]
+    ],
+    "25": [
+      "SEA",
+      [
+        "Black Sea",
+        "கருங்கடல்",
+        "कृष्णसागरः"
+      ]
+    ],
+    "26": [
+      "SEA",
+      [
+        "Java Sea",
+        "ஜாவா கடல்",
+        "जावा-सागरः"
+      ]
+    ],
+    "27": [
+      "SEA",
+      [
+        "Red Sea",
+        "செங்கடல்",
+        "रक्तसागरः"
+      ]
+    ],
+    "28": [
+      "SEA",
+      [
+        "Yellow Sea",
+        "மஞ்சள் கடல்",
+        "पीतसागरः"
+      ]
+    ],
+    "29": [
+      "SEA",
+      [
+        "Baltic Sea",
+        "பால்டிக் கடல்",
+        "बाल्टिक्-सागरः"
+      ]
+    ],
+    "3": [
+      "OCEAN",
+      [
+        "South Pacific Ocean",
+        "தென் பசிபிக் பெருங்கடல்",
+        "दक्षिणप्रशान्तमहासागरः"
+      ]
+    ],
+    "30": [
+      "SEA",
+      [
+        "Gulf of Thailand",
+        "தாய்லாந்து வளைகுடா",
+        "थाइलैण्ड्-समुद्रकुक्षिः"
+      ]
+    ],
+    "31": [
+      "SEA",
+      [
+        "Persian Gulf",
+        "பாரசீக வளைகுடா",
+        "पारसीकसमुद्रकुक्षिः"
+      ]
+    ],
+    "32": [
+      "SEA",
+      [
+        "Gulf of Aden",
+        "ஏடன் வளைகுடா",
+        "एडन्-समुद्रकुक्षिः"
+      ]
+    ],
+    "33": [
+      "SEA",
+      [
+        "Strait of Malacca",
+        "மலாக்கா நீரிணை",
+        "मलक्का-जलसन्धिः"
+      ]
+    ],
+    "34": [
+      "SEA",
+      [
+        "Gulf of Oman",
+        "ஓமான் வளைகுடா",
+        "ओमान्-समुद्रकुक्षिः"
+      ]
+    ],
+    "35": [
+      "SEA",
+      [
+        "Gulf of Mannar",
+        "மன்னார் வளைகுடா",
+        "मन्नार्-समुद्रकुक्षिः"
+      ]
+    ],
+    "36": [
+      "SEA",
+      [
+        "Gulf of Khambhat",
+        "கம்பாத் வளைகுடா",
+        "खम्भातसमुद्रकुक्षिः"
+      ]
+    ],
+    "37": [
+      "SEA",
+      [
+        "Palk Strait",
+        "பாக்கு நீரிணை",
+        "पाल्क्-जलसन्धिः"
+      ]
+    ],
+    "38": [
+      "SEA",
+      [
+        "Gulf of Kutch",
+        "கட்சு வளைகுடா",
+        "कच्छसमुद्रकुक्षिः"
+      ]
+    ],
+    "39": [
+      "SEA",
+      [
+        "Strait of Singapore",
+        "சிங்கப்பூர் நீரிணை",
+        "सिङ्गापुर्-जलसन्धिः"
+      ]
+    ],
+    "4": [
+      "OCEAN",
+      [
+        "Indian Ocean",
+        "இந்தியப் பெருங்கடல்",
+        "भारतीयमहासागरः"
+      ]
+    ],
+    "40": [
+      "SEA",
+      [
+        "Strait of Gibraltar",
+        "ஜிப்ரால்ட்டர் நீரிணை",
+        "जिब्राल्टर्-जलसन्धिः"
+      ]
+    ],
+    "5": [
+      "OCEAN",
+      [
+        "North Pacific Ocean",
+        "வட பசிபிக் பெருங்கடல்",
+        "उत्तरप्रशान्तमहासागरः"
+      ]
+    ],
+    "6": [
+      "OCEAN",
+      [
+        "South Atlantic Ocean",
+        "தென் அத்திலாந்திக் பெருங்கடல்",
+        "दक्षिण-अटलाण्टिक्-महासागरः"
+      ]
+    ],
+    "7": [
+      "OCEAN",
+      [
+        "Arctic Ocean",
+        "ஆர்க்டிக் பெருங்கடல்",
+        "आर्क्टिक्-महासागरः"
+      ]
+    ],
+    "8": [
+      "OCEAN",
+      [
+        "Southern Ocean",
+        "தென்முனைப் பெருங்கடல்",
+        "दक्षिणध्रुवीयमहासागरः"
+      ]
+    ],
+    "9": [
+      "OCEAN",
+      [
+        "North Atlantic Ocean",
+        "வட அத்திலாந்திக் பெருங்கடல்",
+        "उत्तर-अटलाण्टिक्-महासागरः"
+      ]
+    ]
+  },
+  "nameSource": "Natural Earth geography marine polygons 1:10m; labels broadly generalized",
+  "positiveCells": 16214200,
+  "reviewOnly": true,
+  "sourceFeatures": 53339,
+  "sourceNameRows": 306,
+  "validFeatures": 53339,
+  "vertices": 397501,
+  "waterSource": "OpenStreetMap coastline water polygons, full-detail WGS84, ODbL 1.0"
+}

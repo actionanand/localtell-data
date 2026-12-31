@@ -1,0 +1,45 @@
+{
+  "status": "review-only",
+  "sources": {
+    "water-polygons-split-4326.zip": {
+      "url": "https://osmdata.openstreetmap.de/download/water-polygons-split-4326.zip",
+      "sha256": "8f063e75ee01577f2adabc33ebc670776269f2d9158955bdf5e73d6b57eb1f28",
+      "sourceTimestamp": "2026-12-30T13:00:00Z",
+      "license": "ODbL-1.0; © OpenStreetMap contributors",
+      "role": "positive seawater proof; full-detail geographic polygons"
+    },
+    "ne_10m_geography_marine_polys.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_marine_polys.zip",
+      "sha256": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+      "version": "5.1.0",
+      "license": "public domain",
+      "role": "indicative marine names, not coastline or territorial evidence"
+    },
+    "ne_10m_ocean.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_ocean.zip",
+      "sha256": "db626fcd5d50b096b156c78a2cc95011b39f32a61b4e47d147e3f7a77b8b2719",
+      "version": "5.1.1",
+      "license": "public domain",
+      "role": "secondary restrictive ocean mask"
+    },
+    "ne_10m_minor_islands.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_minor_islands.zip",
+      "sha256": "47c0b3ce26df7b4dbabdbb251023918cb2f5c83462a426288f1f253da7284db2",
+      "version": "4.1.0",
+      "license": "public domain",
+      "role": "exclude islands omitted at smaller map scales"
+    },
+    "ne_10m_reefs.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_reefs.zip",
+      "sha256": "b29cce160628a9aa243ab9c88d2234d79af97aded495137248059230e36f508c",
+      "version": "4.0.0",
+      "license": "public domain",
+      "role": "conservative reef exclusion for island and atoll safety"
+    }
+  },
+  "wikidata": {
+    "description": "Labels from wbgetentities, en/ta/sa, collected 2026-12-31. Crowdsourced evidence, not independent Sanskrit attestation.",
+    "snapshotSha256": "2971f3bbd72b715bf25229817eca9afeded3e72d9ff70037027f3f8ff0f278d6",
+    "license": "CC0"
+  }
+}

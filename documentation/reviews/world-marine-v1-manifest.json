@@ -1,0 +1,16 @@
+{
+  "asset": "world-marine-v1.ltwz",
+  "attribution": "© OpenStreetMap contributors (ODbL 1.0); Natural Earth (public domain); Wikidata (CC0) name evidence",
+  "compressedBytes": 291649,
+  "format": "LTW1",
+  "id": "WORLD-MARINE",
+  "languages": [
+    "en",
+    "ta",
+    "sa"
+  ],
+  "reviewOnly": true,
+  "schemaVersion": 1,
+  "sha256": "3fac8a00f1c74e9e06c0b498b7346002cc358cf51db18177968a0f4a3a3683c4",
+  "version": 1
+}

@@ -1,0 +1,269 @@
+[
+  {
+    "name": "Arabian Sea offshore",
+    "latitude": 15.35,
+    "longitude": 65.35,
+    "expect": "Arabian Sea",
+    "actual": "Arabian Sea"
+  },
+  {
+    "name": "Bay of Bengal offshore",
+    "latitude": 14.35,
+    "longitude": 88.35,
+    "expect": "Bay of Bengal",
+    "actual": "Bay of Bengal"
+  },
+  {
+    "name": "Indian Ocean offshore",
+    "latitude": -19.35,
+    "longitude": 76.35,
+    "expect": "Indian Ocean",
+    "actual": "Indian Ocean"
+  },
+  {
+    "name": "Andaman Sea offshore",
+    "latitude": 10.35,
+    "longitude": 96.35,
+    "expect": "Andaman Sea",
+    "actual": "Andaman Sea"
+  },
+  {
+    "name": "Laccadive Sea offshore",
+    "latitude": 7.35,
+    "longitude": 76.35,
+    "expect": "Laccadive Sea",
+    "actual": "Laccadive Sea"
+  },
+  {
+    "name": "Gulf of Mannar offshore",
+    "latitude": 8.75,
+    "longitude": 78.75,
+    "expect": "Gulf of Mannar",
+    "actual": "Gulf of Mannar"
+  },
+  {
+    "name": "Palk Strait offshore",
+    "latitude": 9.65,
+    "longitude": 79.45,
+    "expect": "Palk Strait",
+    "actual": "Palk Strait"
+  },
+  {
+    "name": "Chennai Marina Beach",
+    "latitude": 13.051,
+    "longitude": 80.282,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Mumbai Gateway of India",
+    "latitude": 18.922,
+    "longitude": 72.8347,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Kanyakumari shore",
+    "latitude": 8.079,
+    "longitude": 77.55,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Colombo",
+    "latitude": 6.927,
+    "longitude": 79.861,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Male Maldives",
+    "latitude": 4.175,
+    "longitude": 73.509,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Gan Maldives",
+    "latitude": -0.694,
+    "longitude": 73.155,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Minicoy island",
+    "latitude": 8.281,
+    "longitude": 73.051,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Port Blair",
+    "latitude": 11.624,
+    "longitude": 92.73,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Chilika Lake",
+    "latitude": 19.72,
+    "longitude": 85.31,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Pulicat Lake",
+    "latitude": 13.52,
+    "longitude": 80.15,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Vembanad Lake",
+    "latitude": 9.66,
+    "longitude": 76.39,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Kolleru Lake",
+    "latitude": 16.67,
+    "longitude": 81.22,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Loktak Lake",
+    "latitude": 24.55,
+    "longitude": 93.8,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Dal Lake",
+    "latitude": 34.11,
+    "longitude": 74.87,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Wular Lake",
+    "latitude": 34.34,
+    "longitude": 74.58,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Pangong Lake",
+    "latitude": 33.75,
+    "longitude": 78.75,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Ganga Varanasi",
+    "latitude": 25.3,
+    "longitude": 83.013,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Hooghly Kolkata",
+    "latitude": 22.57,
+    "longitude": 88.32,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Brahmaputra Guwahati",
+    "latitude": 26.19,
+    "longitude": 91.73,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Cauvery Kallanai",
+    "latitude": 10.83,
+    "longitude": 78.81,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Caspian Sea interior",
+    "latitude": 42.35,
+    "longitude": 50.35,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Lake Superior",
+    "latitude": 47.65,
+    "longitude": -87.45,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Lake Victoria",
+    "latitude": -1.35,
+    "longitude": 33.35,
+    "expect": "land",
+    "actual": null
+  },
+  {
+    "name": "Mediterranean offshore",
+    "latitude": 35.35,
+    "longitude": 17.35,
+    "expect": "marine",
+    "actual": "Mediterranean Sea"
+  },
+  {
+    "name": "North Atlantic",
+    "latitude": 25.35,
+    "longitude": -45.35,
+    "expect": "North Atlantic Ocean",
+    "actual": "North Atlantic Ocean"
+  },
+  {
+    "name": "South Atlantic",
+    "latitude": -25.35,
+    "longitude": -20.35,
+    "expect": "South Atlantic Ocean",
+    "actual": "South Atlantic Ocean"
+  },
+  {
+    "name": "North Pacific",
+    "latitude": 25.35,
+    "longitude": -150.35,
+    "expect": "North Pacific Ocean",
+    "actual": "North Pacific Ocean"
+  },
+  {
+    "name": "South Pacific",
+    "latitude": -25.35,
+    "longitude": -130.35,
+    "expect": "South Pacific Ocean",
+    "actual": "South Pacific Ocean"
+  },
+  {
+    "name": "Arctic offshore",
+    "latitude": 82.35,
+    "longitude": -15.35,
+    "expect": "marine",
+    "actual": "SEA"
+  },
+  {
+    "name": "Southern offshore",
+    "latitude": -65.35,
+    "longitude": -110.35,
+    "expect": "marine",
+    "actual": "Southern Ocean"
+  },
+  {
+    "name": "Uncertain GPS at offshore Bay of Bengal",
+    "latitude": 14.35,
+    "longitude": 88.35,
+    "accuracy": 300,
+    "expect": "land",
+    "actual": null
+  }
+]

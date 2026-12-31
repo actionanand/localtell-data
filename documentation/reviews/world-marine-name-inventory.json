@@ -1,0 +1,4149 @@
+[
+  {
+    "class": "ocean",
+    "eligible": true,
+    "id": "1159115017",
+    "name": "Arctic Ocean",
+    "previewLabels": [
+      "Arctic Ocean",
+      "ஆர்க்டிக் பெருங்கடல்",
+      "आर्क्टिक्-महासागरः"
+    ],
+    "sourceEnglish": "Arctic Ocean",
+    "sourceLabelCandidates": {
+      "en": "Arctic Ocean",
+      "sa": "आर्कटिक महासागरः",
+      "ta": "ஆர்க்டிக் பெருங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q788"
+  },
+  {
+    "class": "ocean",
+    "eligible": true,
+    "id": "1159115037",
+    "name": "SOUTHERN OCEAN",
+    "previewLabels": [
+      "Southern Ocean",
+      "தென்முனைப் பெருங்கடல்",
+      "दक्षिणध्रुवीयमहासागरः"
+    ],
+    "sourceEnglish": "Southern Ocean",
+    "sourceLabelCandidates": {
+      "en": "Southern Ocean",
+      "sa": "दक्षिणध्रुवीयमहासागरः",
+      "ta": "தென்முனைப் பெருங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q7354"
+  },
+  {
+    "class": "ocean",
+    "eligible": true,
+    "id": "1159115057",
+    "name": "North Atlantic Ocean",
+    "previewLabels": [
+      "North Atlantic Ocean",
+      "வட அத்திலாந்திக் பெருங்கடல்",
+      "उत्तर-अटलाण्टिक्-महासागरः"
+    ],
+    "sourceEnglish": "Atlantic Ocean",
+    "sourceLabelCandidates": {
+      "en": "Atlantic Ocean",
+      "sa": "अटलाण्टिकमहासागरः",
+      "ta": "அத்திலாந்திக்குப் பெருங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q97"
+  },
+  {
+    "class": "ocean",
+    "eligible": true,
+    "id": "1159115079",
+    "name": "North Pacific Ocean",
+    "previewLabels": [
+      "North Pacific Ocean",
+      "வட பசிபிக் பெருங்கடல்",
+      "उत्तरप्रशान्तमहासागरः"
+    ],
+    "sourceEnglish": "Pacific Ocean",
+    "sourceLabelCandidates": {
+      "en": "Pacific Ocean",
+      "sa": "प्रशान्तमहासागरः",
+      "ta": "அமைதிப் பெருங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q98"
+  },
+  {
+    "class": "ocean",
+    "eligible": true,
+    "id": "1159115099",
+    "name": "South Pacific Ocean",
+    "previewLabels": [
+      "South Pacific Ocean",
+      "தென் பசிபிக் பெருங்கடல்",
+      "दक्षिणप्रशान्तमहासागरः"
+    ],
+    "sourceEnglish": "Pacific Ocean",
+    "sourceLabelCandidates": {
+      "en": "Pacific Ocean",
+      "sa": "प्रशान्तमहासागरः",
+      "ta": "அமைதிப் பெருங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q98"
+  },
+  {
+    "class": "ocean",
+    "eligible": true,
+    "id": "1159115123",
+    "name": "INDIAN OCEAN",
+    "previewLabels": [
+      "Indian Ocean",
+      "இந்தியப் பெருங்கடல்",
+      "भारतीयमहासागरः"
+    ],
+    "sourceEnglish": "Indian Ocean",
+    "sourceLabelCandidates": {
+      "en": "Indian Ocean",
+      "sa": "दक्षिणजलनिधिः",
+      "ta": "இந்தியப் பெருங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q1239"
+  },
+  {
+    "class": "ocean",
+    "eligible": true,
+    "id": "1159115149",
+    "name": "South Atlantic Ocean",
+    "previewLabels": [
+      "South Atlantic Ocean",
+      "தென் அத்திலாந்திக் பெருங்கடல்",
+      "दक्षिण-अटलाण्टिक्-महासागरः"
+    ],
+    "sourceEnglish": "Atlantic Ocean",
+    "sourceLabelCandidates": {
+      "en": "Atlantic Ocean",
+      "sa": "अटलाण्टिकमहासागरः",
+      "ta": "அத்திலாந்திக்குப் பெருங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q97"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115171",
+    "name": "Black Sea",
+    "previewLabels": [
+      "Black Sea",
+      "கருங்கடல்",
+      "कृष्णसागरः"
+    ],
+    "sourceEnglish": "Black Sea",
+    "sourceLabelCandidates": {
+      "en": "Black Sea",
+      "ta": "கருங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q166"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115197",
+    "name": "Philippine Sea",
+    "previewLabels": [
+      "Philippine Sea",
+      "பிலிப்பைன் கடல்",
+      "फिलिप्पीन्-सागरः"
+    ],
+    "sourceEnglish": "Philippine Sea",
+    "sourceLabelCandidates": {
+      "en": "Philippine Sea",
+      "ta": "பிலிப்பைன் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q159183"
+  },
+  {
+    "class": "reef",
+    "eligible": false,
+    "id": "1159117285",
+    "name": "Great Barrier Reef",
+    "sourceEnglish": "Great Barrier Reef",
+    "sourceLabelCandidates": {
+      "en": "Great Barrier Reef",
+      "ta": "பெரும் தடுப்புப் பவளத்திட்டு"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q7343"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115233",
+    "name": "Tasman Sea",
+    "previewLabels": [
+      "Tasman Sea",
+      "தாஸ்மான் கடல்",
+      "टास्मन्-सागरः"
+    ],
+    "sourceEnglish": "Tasman Sea",
+    "sourceLabelCandidates": {
+      "en": "Tasman Sea",
+      "ta": "தாஸ்மான் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q33254"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159115253",
+    "name": "Bay of Bengal",
+    "previewLabels": [
+      "Bay of Bengal",
+      "வங்காள விரிகுடா",
+      "वङ्गालस्य उपसागरः"
+    ],
+    "sourceEnglish": "Bay of Bengal",
+    "sourceLabelCandidates": {
+      "en": "Bay of Bengal",
+      "ta": "வங்காள விரிகுடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q38684"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115273",
+    "name": "South China Sea",
+    "previewLabels": [
+      "South China Sea",
+      "தென்சீனக் கடல்",
+      "दक्षिणचीनसागरः"
+    ],
+    "sourceEnglish": "South China Sea",
+    "sourceLabelCandidates": {
+      "en": "South China Sea",
+      "ta": "தென்சீனக் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q37660"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115343",
+    "name": "Arabian Sea",
+    "previewLabels": [
+      "Arabian Sea",
+      "அரபிக்கடல்",
+      "अरबसागरः"
+    ],
+    "sourceEnglish": "Arabian Sea",
+    "sourceLabelCandidates": {
+      "en": "Arabian Sea",
+      "ta": "அரபிக்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q58705"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115359",
+    "name": "Beaufort Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Beaufort Sea",
+    "sourceLabelCandidates": {
+      "en": "Beaufort Sea",
+      "ta": "பியூஃபர்ட் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q131274"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115379",
+    "name": "Caribbean Sea",
+    "previewLabels": [
+      "Caribbean Sea",
+      "கரிபியக் கடல்",
+      "कैरिबियन्-सागरः"
+    ],
+    "sourceEnglish": "Caribbean Sea",
+    "sourceLabelCandidates": {
+      "en": "Caribbean Sea",
+      "ta": "கரிபியக் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q1247"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159115399",
+    "name": "Gulf of Mexico",
+    "previewLabels": [
+      "Gulf of Mexico",
+      "மெக்சிகோ வளைகுடா",
+      "मेक्सिको-समुद्रकुक्षिः"
+    ],
+    "sourceEnglish": "Gulf of Mexico",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Mexico",
+      "ta": "மெக்சிகோ வளைகுடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q12630"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115419",
+    "name": "Labrador Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Labrador Sea",
+    "sourceLabelCandidates": {
+      "en": "Labrador Sea",
+      "ta": "லாப்ரடார் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q184189"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159115441",
+    "name": "Hudson Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Hudson Bay",
+    "sourceLabelCandidates": {
+      "en": "Hudson Bay",
+      "ta": "அட்சன் விரிகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q3040"
+  },
+  {
+    "class": "sea",
+    "eligible": false,
+    "id": "1159115461",
+    "name": "Caspian Sea",
+    "sourceEnglish": "Caspian Sea",
+    "sourceLabelCandidates": {
+      "en": "Caspian Sea",
+      "ta": "காசுப்பியன் கடல்"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q5484"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159115483",
+    "name": "Baffin Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Baffin Bay",
+    "sourceLabelCandidates": {
+      "en": "Baffin Bay",
+      "ta": "பாஃபின் விரிகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q37040"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159115503",
+    "name": "Gulf of Alaska",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Alaska",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Alaska",
+      "ta": "அலாஸ்கா வளைகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q180531"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115521",
+    "name": "Red Sea",
+    "previewLabels": [
+      "Red Sea",
+      "செங்கடல்",
+      "रक्तसागरः"
+    ],
+    "sourceEnglish": "Red Sea",
+    "sourceLabelCandidates": {
+      "en": "Red Sea",
+      "ta": "செங்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q23406"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115541",
+    "name": "Sea of Okhotsk",
+    "previewLabels": null,
+    "sourceEnglish": "Sea of Okhotsk",
+    "sourceLabelCandidates": {
+      "en": "Sea of Okhotsk",
+      "ta": "ஒக்கோத்ஸ்க் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q41602"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115579",
+    "name": "Weddell Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Weddell Sea",
+    "sourceLabelCandidates": {
+      "en": "Weddell Sea",
+      "ta": "வெட்டல் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q173343"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159115597",
+    "name": "Persian Gulf",
+    "previewLabels": [
+      "Persian Gulf",
+      "பாரசீக வளைகுடா",
+      "पारसीकसमुद्रकुक्षिः"
+    ],
+    "sourceEnglish": "Persian Gulf",
+    "sourceLabelCandidates": {
+      "en": "Persian Gulf",
+      "ta": "பாரசீக வளைகுடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q34675"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115635",
+    "name": "Celebes Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Celebes Sea",
+    "sourceLabelCandidates": {
+      "en": "Celebes Sea",
+      "ta": "செலேபெஸ் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q19270"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115655",
+    "name": "Sulu Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Sulu Sea",
+    "sourceLabelCandidates": {
+      "en": "Sulu Sea",
+      "ta": "சுலு கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q160194"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115675",
+    "name": "Norwegian Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Norwegian Sea",
+    "sourceLabelCandidates": {
+      "en": "Norwegian Sea",
+      "ta": "நோர்வீயக் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q47545"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115695",
+    "name": "Greenland Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Greenland Sea",
+    "sourceLabelCandidates": {
+      "en": "Greenland Sea",
+      "ta": "கிரீன்லாந்து கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q132868"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115717",
+    "name": "Banda Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Banda Sea",
+    "sourceLabelCandidates": {
+      "en": "Banda Sea",
+      "ta": "பண்டா கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q171510"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159115729",
+    "name": "Luzon Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Luzon Strait",
+    "sourceLabelCandidates": {
+      "en": "Luzon Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q908741"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159115749",
+    "name": "Bay of Biscay",
+    "previewLabels": null,
+    "sourceEnglish": "Bay of Biscay",
+    "sourceLabelCandidates": {
+      "en": "Bay of Biscay",
+      "ta": "பிஸ்கே விரிகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q41573"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159115771",
+    "name": "Mozambique Channel",
+    "previewLabels": null,
+    "sourceEnglish": "Mozambique Channel",
+    "sourceLabelCandidates": {
+      "en": "Mozambique Channel",
+      "ta": "மொசாம்பிக் கால்வாய்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q165100"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159115791",
+    "name": "Gulf of Guinea",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Guinea",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Guinea",
+      "ta": "கினி வளைகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q41430"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115811",
+    "name": "Scotia Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Scotia Sea",
+    "sourceLabelCandidates": {
+      "en": "Scotia Sea",
+      "ta": "ஸ்கோடியா கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q204703"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115831",
+    "name": "Baltic Sea",
+    "previewLabels": [
+      "Baltic Sea",
+      "பால்டிக் கடல்",
+      "बाल्टिक्-सागरः"
+    ],
+    "sourceEnglish": "Baltic Sea",
+    "sourceLabelCandidates": {
+      "en": "Baltic Sea",
+      "ta": "பால்டிக் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q545"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115861",
+    "name": "Barents Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Barents Sea",
+    "sourceLabelCandidates": {
+      "en": "Barents Sea",
+      "ta": "பேரன்ட்ஸ் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q45823"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115879",
+    "name": "North Sea",
+    "previewLabels": [
+      "North Sea",
+      "வடகடல்",
+      "उत्तरसागरः"
+    ],
+    "sourceEnglish": "North Sea",
+    "sourceLabelCandidates": {
+      "en": "North Sea",
+      "ta": "வடகடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q1693"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159115891",
+    "name": "Bristol Channel",
+    "previewLabels": null,
+    "sourceEnglish": "Bristol Channel",
+    "sourceLabelCandidates": {
+      "en": "Bristol Channel"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q188203"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115921",
+    "name": "Inner Seas",
+    "previewLabels": null,
+    "sourceEnglish": "Sea of the Hebrides",
+    "sourceLabelCandidates": {
+      "en": "Sea of the Hebrides"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1971856"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115935",
+    "name": "Irish Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Irish Sea",
+    "sourceLabelCandidates": {
+      "en": "Irish Sea",
+      "ta": "ஐரியக் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q41735"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115959",
+    "name": "Java Sea",
+    "previewLabels": [
+      "Java Sea",
+      "ஜாவா கடல்",
+      "जावा-सागरः"
+    ],
+    "sourceEnglish": "Java Sea",
+    "sourceLabelCandidates": {
+      "en": "Java Sea",
+      "ta": "ஜாவா கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q49364"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115987",
+    "name": "Andaman Sea",
+    "previewLabels": [
+      "Andaman Sea",
+      "அந்தமான் கடல்",
+      "अण्डमान्-सागरः"
+    ],
+    "sourceEnglish": "Andaman Sea",
+    "sourceLabelCandidates": {
+      "en": "Andaman Sea",
+      "ta": "அந்தமான் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q47632"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115999",
+    "name": "Yellow Sea",
+    "previewLabels": [
+      "Yellow Sea",
+      "மஞ்சள் கடல்",
+      "पीतसागरः"
+    ],
+    "sourceEnglish": "Yellow Sea",
+    "sourceLabelCandidates": {
+      "en": "Yellow Sea",
+      "ta": "மஞ்சள் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q37960"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116027",
+    "name": "East China Sea",
+    "previewLabels": [
+      "East China Sea",
+      "கிழக்கு சீனக்கடல்",
+      "पूर्वचीनसागरः"
+    ],
+    "sourceEnglish": "East China Sea",
+    "sourceLabelCandidates": {
+      "en": "East China Sea",
+      "ta": "கிழக்கு சீனக்கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q45341"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116037",
+    "name": "Chukchi Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Chukchi Sea",
+    "sourceLabelCandidates": {
+      "en": "Chukchi Sea",
+      "ta": "சுக்கி கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q159252"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159116059",
+    "name": "Bahía de Campeche",
+    "previewLabels": null,
+    "sourceEnglish": "Bay of Campeche",
+    "sourceLabelCandidates": {
+      "en": "Bay of Campeche"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q61304"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116081",
+    "name": "Arafura Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Arafura Sea",
+    "sourceLabelCandidates": {
+      "en": "Arafura Sea",
+      "ta": "அரஃபூரா கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q128880"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116101",
+    "name": "Timor Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Timor Sea",
+    "sourceLabelCandidates": {
+      "en": "Timor Sea",
+      "ta": "திமோர் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q131418"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116123",
+    "name": "Gulf of Thailand",
+    "previewLabels": [
+      "Gulf of Thailand",
+      "தாய்லாந்து வளைகுடா",
+      "थाइलैण्ड्-समुद्रकुक्षिः"
+    ],
+    "sourceEnglish": "Gulf of Thailand",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Thailand",
+      "ta": "தாய்லாந்து வளைகுடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q131217"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116143",
+    "name": "Laccadive Sea",
+    "previewLabels": [
+      "Laccadive Sea",
+      "இலட்சத்தீவுக் கடல்",
+      "लक्षद्वीपसागरः"
+    ],
+    "sourceEnglish": "Laccadive Sea",
+    "sourceLabelCandidates": {
+      "en": "Laccadive Sea",
+      "ta": "லட்சத்தீவுக் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q544914"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116169",
+    "name": "Bellingshausen Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Bellingshausen Sea",
+    "sourceLabelCandidates": {
+      "en": "Bellingshausen Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q183455"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116181",
+    "name": "Amundsen Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Amundsen Sea",
+    "sourceLabelCandidates": {
+      "en": "Amundsen Sea",
+      "ta": "அமுண்ட்சென் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q72154"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159116205",
+    "name": "Davis Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Davis Strait",
+    "sourceLabelCandidates": {
+      "en": "Davis Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q189262"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116231",
+    "name": "Kara Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Kara Sea",
+    "sourceLabelCandidates": {
+      "en": "Kara Sea",
+      "ta": "காராக் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q33629"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116253",
+    "name": "Laptev Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Laptev Sea",
+    "sourceLabelCandidates": {
+      "en": "Laptev Sea",
+      "ta": "லாப்டேவ் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q7988"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159116269",
+    "name": "Drake Passage",
+    "previewLabels": null,
+    "sourceEnglish": "Drake Passage",
+    "sourceLabelCandidates": {
+      "en": "Drake Passage",
+      "ta": "டிரேக் கடல் பெருவழி"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q143650"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116315",
+    "name": "Great Australian Bight",
+    "previewLabels": null,
+    "sourceEnglish": "Great Australian Bight",
+    "sourceLabelCandidates": {
+      "en": "Great Australian Bight",
+      "ta": "பெரும் ஆஸ்திரேலிய விரிகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q186733"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116333",
+    "name": "Gulf of Aden",
+    "previewLabels": [
+      "Gulf of Aden",
+      "ஏடன் வளைகுடா",
+      "एडन्-समुद्रकुक्षिः"
+    ],
+    "sourceEnglish": "Gulf of Aden",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Aden",
+      "ta": "ஏடன் வளைகுடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q41837"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116359",
+    "name": "Gulf of Oman",
+    "previewLabels": [
+      "Gulf of Oman",
+      "ஓமான் வளைகுடா",
+      "ओमान्-समुद्रकुक्षिः"
+    ],
+    "sourceEnglish": "Gulf of Oman",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Oman",
+      "ta": "ஓமான் குடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q79948"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116377",
+    "name": "Tyrrhenian Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Tyrrhenian Sea",
+    "sourceLabelCandidates": {
+      "en": "Tyrrhenian Sea",
+      "ta": "திர்ரேனியக் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q38882"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116395",
+    "name": "White Sea",
+    "previewLabels": null,
+    "sourceEnglish": "White Sea",
+    "sourceLabelCandidates": {
+      "en": "White Sea",
+      "ta": "வெள்ளைக் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q44133"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116409",
+    "name": "Sea of Azov",
+    "previewLabels": null,
+    "sourceEnglish": "Sea of Azov",
+    "sourceLabelCandidates": {
+      "en": "Sea of Azov",
+      "ta": "அசோவ் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q35000"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159116431",
+    "name": "James Bay",
+    "previewLabels": null,
+    "sourceEnglish": "James Bay",
+    "sourceLabelCandidates": {
+      "en": "James Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q223810"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116451",
+    "name": "Gulf of Carpentaria",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Carpentaria",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Carpentaria",
+      "ta": "கார்பெண்டாரியா வளைகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q180844"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116479",
+    "name": "Golfo de California",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of California",
+    "sourceLabelCandidates": {
+      "en": "Gulf of California",
+      "ta": "கலிபோர்னியா வளைகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q132811"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159116501",
+    "name": "Hudson Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Hudson Strait",
+    "sourceLabelCandidates": {
+      "en": "Hudson Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q207702"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116517",
+    "name": "Gulf of Finland",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Finland",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Finland",
+      "ta": "பின்லாந்து வளைகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q14686"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159116535",
+    "name": "English Channel",
+    "previewLabels": null,
+    "sourceEnglish": "English Channel",
+    "sourceLabelCandidates": {
+      "en": "English Channel",
+      "ta": "ஆங்கிலக் கால்வாய்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q34640"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116553",
+    "name": "Gulf of Honduras",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Honduras",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Honduras"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q795608"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116571",
+    "name": "Golfe du Lion",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Lion",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Lion"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q210118"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116589",
+    "name": "Gulf of Bothnia",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Bothnia",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Bothnia",
+      "ta": "பொத்னியாக் குடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q122574"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116607",
+    "name": "Adriatic Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Adriatic Sea",
+    "sourceLabelCandidates": {
+      "en": "Adriatic Sea",
+      "ta": "ஏட்ரியாட்டிக் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q13924"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159116625",
+    "name": "Straits of Florida",
+    "previewLabels": null,
+    "sourceEnglish": "Florida Strait",
+    "sourceLabelCandidates": {
+      "en": "Florida Strait",
+      "ta": "புளோரிடா நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q232912"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159116643",
+    "name": "Bay of Plenty",
+    "previewLabels": null,
+    "sourceEnglish": "Bay of Plenty",
+    "sourceLabelCandidates": {
+      "en": "Bay of Plenty",
+      "sa": "महोदधिः"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q140290"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159116661",
+    "name": "The North Western Passages",
+    "previewLabels": null,
+    "sourceEnglish": "Northwest Passage",
+    "sourceLabelCandidates": {
+      "en": "Northwest Passage",
+      "ta": "வடமேற்குப் பெருவழி"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q81136"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159116679",
+    "name": "Queen Charlotte Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Queen Charlotte Sound",
+    "sourceLabelCandidates": {
+      "en": "Queen Charlotte Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2565098"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116697",
+    "name": "Ionian Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Ionian Sea",
+    "sourceLabelCandidates": {
+      "en": "Ionian Sea",
+      "ta": "அயோனியன் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q37495"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116715",
+    "name": "Gulf of Saint Lawrence",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Saint Lawrence",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Saint Lawrence",
+      "ta": "புனித லாரன்சு வளைகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q169523"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116731",
+    "name": "Molucca Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Molucca Sea",
+    "sourceLabelCandidates": {
+      "en": "Molucca Sea",
+      "ta": "மொலக்கா கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q185291"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116735",
+    "name": "Bismarck Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Bismarck Sea",
+    "sourceLabelCandidates": {
+      "en": "Bismarck Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q199436"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116767",
+    "name": "Solomon Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Solomon Sea",
+    "sourceLabelCandidates": {
+      "en": "Solomon Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q199479"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159116787",
+    "name": "Gulf of Tonkin",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Tonkin",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Tonkin",
+      "ta": "தொன்கின் வளைகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q212428"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159116797",
+    "name": "Bay of Fundy",
+    "previewLabels": null,
+    "sourceEnglish": "Bay of Fundy",
+    "sourceLabelCandidates": {
+      "en": "Bay of Fundy"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q181857"
+  },
+  {
+    "class": "gulf",
+    "eligible": false,
+    "id": "1159116815",
+    "name": "Río de la Plata",
+    "sourceEnglish": "Río de la Plata",
+    "sourceLabelCandidates": {
+      "en": "Río de la Plata"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q35827"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159116835",
+    "name": "Strait of Malacca",
+    "previewLabels": [
+      "Strait of Malacca",
+      "மலாக்கா நீரிணை",
+      "मलक्का-जलसन्धिः"
+    ],
+    "sourceEnglish": "Strait of Malacca",
+    "sourceLabelCandidates": {
+      "en": "Strait of Malacca",
+      "ta": "மலாக்கா நீரிணை"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q48359"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159116861",
+    "name": "Strait of Singapore",
+    "previewLabels": [
+      "Strait of Singapore",
+      "சிங்கப்பூர் நீரிணை",
+      "सिङ्गापुर्-जलसन्धिः"
+    ],
+    "sourceEnglish": "Singapore Strait",
+    "sourceLabelCandidates": {
+      "en": "Singapore Strait",
+      "ta": "சிங்கப்பூர் நீரிணை"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q205655"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159116881",
+    "name": "Makassar Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Makassar Strait",
+    "sourceLabelCandidates": {
+      "en": "Makassar Strait",
+      "ta": "மாக்காசார் நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q194477"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116897",
+    "name": "Ceram Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Ceram Sea",
+    "sourceLabelCandidates": {
+      "en": "Seram Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q210855"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159116927",
+    "name": "Inner Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Seto Inland Sea",
+    "sourceLabelCandidates": {
+      "en": "Seto Inland Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q231312"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159116947",
+    "name": "Taiwan Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Taiwan Strait",
+    "sourceLabelCandidates": {
+      "en": "Taiwan Strait",
+      "ta": "தைவான் நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q127031"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159116967",
+    "name": "Cook Inlet",
+    "previewLabels": null,
+    "sourceEnglish": "Tikahtnu Inlet",
+    "sourceLabelCandidates": {
+      "en": "Cook Inlet"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1129590"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159116991",
+    "name": "Bristol Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Bristol Bay",
+    "sourceLabelCandidates": {
+      "en": "Bristol Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q917872"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159116999",
+    "name": "Melville Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Melville Bay",
+    "sourceLabelCandidates": {
+      "en": "Melville Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2336534"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117021",
+    "name": "Gulf of Maine",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Maine",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Maine"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q876470"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117043",
+    "name": "Chesapeake Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Chesapeake Bay",
+    "sourceLabelCandidates": {
+      "en": "Chesapeake Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q216868"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117067",
+    "name": "Strait of Gibraltar",
+    "previewLabels": [
+      "Strait of Gibraltar",
+      "ஜிப்ரால்ட்டர் நீரிணை",
+      "जिब्राल्टर्-जलसन्धिः"
+    ],
+    "sourceEnglish": "Strait of Gibraltar",
+    "sourceLabelCandidates": {
+      "en": "Strait of Gibraltar",
+      "ta": "ஜிப்ரால்ட்டர் நீரிணை"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q36124"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117077",
+    "name": "Golfo San Jorge",
+    "previewLabels": null,
+    "sourceEnglish": "San Jorge Gulf",
+    "sourceLabelCandidates": {
+      "en": "San Jorge Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1536292"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159117105",
+    "name": "Balearic Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Balearic Sea",
+    "sourceLabelCandidates": {
+      "en": "Balearic Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q200712"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159117123",
+    "name": "Aegean Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Aegean Sea",
+    "sourceLabelCandidates": {
+      "en": "Aegean Sea",
+      "ta": "ஏஜியன் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q34575"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117135",
+    "name": "Gulf of Mannar",
+    "previewLabels": [
+      "Gulf of Mannar",
+      "மன்னார் வளைகுடா",
+      "मन्नार्-समुद्रकुक्षिः"
+    ],
+    "sourceEnglish": "Gulf of Mannar",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Mannar",
+      "ta": "மன்னார் வளைகுடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q622811"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117159",
+    "name": "Shelikhova Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Shelikhov Gulf",
+    "sourceLabelCandidates": {
+      "en": "Shelikhov Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q639399"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159117171",
+    "name": "Bo Hai",
+    "previewLabels": null,
+    "sourceEnglish": "Bohai Sea",
+    "sourceLabelCandidates": {
+      "en": "Bohai Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q181969"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117185",
+    "name": "Gulf of Kutch",
+    "previewLabels": [
+      "Gulf of Kutch",
+      "கட்சு வளைகுடா",
+      "कच्छसमुद्रकुक्षिः"
+    ],
+    "sourceEnglish": "Gulf of Kutch",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Kutch",
+      "sa": "कच्छसमुद्रकुक्षिः",
+      "ta": "கட்சு வளைகுடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q844917"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117203",
+    "name": "Golfo de Panamá",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Panama",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Panama"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q645012"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117223",
+    "name": "Amundsen Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Amundsen Gulf",
+    "sourceLabelCandidates": {
+      "en": "Amundsen Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1974744"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159117247",
+    "name": "Viscount Melville Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Viscount Melville Sound",
+    "sourceLabelCandidates": {
+      "en": "Viscount Melville Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q5605258"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117265",
+    "name": "Ungava Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Ungava Bay",
+    "sourceLabelCandidates": {
+      "en": "Ungava Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1165951"
+  },
+  {
+    "class": "reef",
+    "eligible": false,
+    "id": "1159117285",
+    "name": "Great Barrier Reef",
+    "sourceEnglish": "Great Barrier Reef",
+    "sourceLabelCandidates": {
+      "en": "Great Barrier Reef",
+      "ta": "பெரும் தடுப்புப் பவளத்திட்டு"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q7343"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159117301",
+    "name": "Yucatan Channel",
+    "previewLabels": null,
+    "sourceEnglish": "Yucatán Channel",
+    "sourceLabelCandidates": {
+      "en": "Yucatán Channel"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q193260"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159117319",
+    "name": "Bering Sea",
+    "previewLabels": [
+      "Bering Sea",
+      "பெரிங் கடல்",
+      "बेरिङ्-सागरः"
+    ],
+    "sourceEnglish": "Bering Sea",
+    "sourceLabelCandidates": {
+      "en": "Bering Sea",
+      "ta": "பெரிங் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q44725"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159117337",
+    "name": "East Siberian Sea",
+    "previewLabels": null,
+    "sourceEnglish": "East Siberian Sea",
+    "sourceLabelCandidates": {
+      "en": "East Siberian Sea",
+      "ta": "கிழக்கு சைபீரியக் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q163434"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159117355",
+    "name": "Lincoln Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Lincoln Sea",
+    "sourceLabelCandidates": {
+      "en": "Lincoln Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q243125"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117373",
+    "name": "Bass Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Bass Strait",
+    "sourceLabelCandidates": {
+      "en": "Bass Strait",
+      "ta": "பாஸ் நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q171846"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117391",
+    "name": "Franklin Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Franklin Bay",
+    "sourceLabelCandidates": {
+      "en": "Franklin Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q5491299"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159117409",
+    "name": "Dixon Entrance",
+    "previewLabels": null,
+    "sourceEnglish": "Dixon Entrance",
+    "sourceLabelCandidates": {
+      "en": "Dixon Entrance"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1231779"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117427",
+    "name": "M'Clure Strait",
+    "previewLabels": null,
+    "sourceEnglish": "M'Clure Strait",
+    "sourceLabelCandidates": {
+      "en": "M’Clure Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1135336"
+  },
+  {
+    "class": "bay",
+    "eligible": false,
+    "id": "1159117445",
+    "name": "Boca Grande",
+    "sourceEnglish": "Boca Grande",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "bay",
+    "eligible": false,
+    "id": "1159117463",
+    "name": "Baía de Marajó",
+    "sourceEnglish": "Marajó Bay",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117475",
+    "name": "Golfo San Matías",
+    "previewLabels": null,
+    "sourceEnglish": "San Matías Gulf",
+    "sourceLabelCandidates": {
+      "en": "San Matías Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1459954"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117489",
+    "name": "Golfo Corcovado",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Corcovado",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Corcovado"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2328243"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117505",
+    "name": "Wrigley Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Wrigley Gulf",
+    "sourceLabelCandidates": {
+      "en": "Wrigley Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q281638"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117531",
+    "name": "Sulzberger Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Sulzberger Bay",
+    "sourceLabelCandidates": {
+      "en": "Sulzberger Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q281737"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159117543",
+    "name": "Ronne Entrance",
+    "previewLabels": null,
+    "sourceEnglish": "Ronne Entrance",
+    "sourceLabelCandidates": {
+      "en": "Ronne Entrance"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q281730"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117561",
+    "name": "Bransfield Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Bransfield Strait",
+    "sourceLabelCandidates": {
+      "en": "Bransfield Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q898839"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159117579",
+    "name": "McMurdo Sound",
+    "previewLabels": null,
+    "sourceEnglish": "McMurdo Sound",
+    "sourceLabelCandidates": {
+      "en": "McMurdo Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1056751"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117597",
+    "name": "Baía de São Marcos",
+    "previewLabels": null,
+    "sourceEnglish": "Baía de São Marcos",
+    "sourceLabelCandidates": {
+      "en": "Baía de São Marcos"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2060432"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159117615",
+    "name": "Cumberland Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Cumberland Sound",
+    "sourceLabelCandidates": {
+      "en": "Cumberland Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q938327"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117633",
+    "name": "Frobisher Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Frobisher Bay",
+    "sourceLabelCandidates": {
+      "en": "Frobisher Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1004067"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117651",
+    "name": "Disko Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Disko Bay",
+    "sourceLabelCandidates": {
+      "en": "Disko Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1135227"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117665",
+    "name": "Hamilton Inlet",
+    "previewLabels": null,
+    "sourceEnglish": "Hamilton Inlet",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "fjord",
+    "eligible": true,
+    "id": "1159117683",
+    "name": "Storfjorden",
+    "previewLabels": null,
+    "sourceEnglish": "Storfjorden",
+    "sourceLabelCandidates": {
+      "en": "Storfjorden"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2097444"
+  },
+  {
+    "class": "fjord",
+    "eligible": true,
+    "id": "1159117697",
+    "name": "Vestfjorden",
+    "previewLabels": null,
+    "sourceEnglish": "Vestfjorden",
+    "sourceLabelCandidates": {
+      "en": "Vestfjorden"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1753121"
+  },
+  {
+    "class": "fjord",
+    "eligible": true,
+    "id": "1159117723",
+    "name": "Skagerrak",
+    "previewLabels": null,
+    "sourceEnglish": "Skagerrak",
+    "sourceLabelCandidates": {
+      "en": "Skagerrak",
+      "ta": "ஸ்காகெராக்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1695"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117755",
+    "name": "Karskiye Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Kara Strait",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117771",
+    "name": "Vil'kitskogo Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Vilkitsky Strait",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "fjord",
+    "eligible": true,
+    "id": "1159117781",
+    "name": "Sognefjorden",
+    "previewLabels": null,
+    "sourceEnglish": "Sognefjord",
+    "sourceLabelCandidates": {
+      "en": "Sognefjord"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q208495"
+  },
+  {
+    "class": "fjord",
+    "eligible": true,
+    "id": "1159117797",
+    "name": "Trondheimsfjorden",
+    "previewLabels": null,
+    "sourceEnglish": "Trondheimsfjord",
+    "sourceLabelCandidates": {
+      "en": "Trondheimsfjord"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q279579"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159117819",
+    "name": "Kattegat",
+    "previewLabels": null,
+    "sourceEnglish": "Kattegat",
+    "sourceLabelCandidates": {
+      "en": "Kattegat",
+      "ta": "கட்டேகாட்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q131716"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117827",
+    "name": "Gulf of Khambhät",
+    "previewLabels": [
+      "Gulf of Khambhat",
+      "கம்பாத் வளைகுடா",
+      "खम्भातसमुद्रकुक्षिः"
+    ],
+    "sourceEnglish": "Gulf of Khambhat",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Khambhat",
+      "sa": "खम्भातसमुद्रकुक्षिः",
+      "ta": "காம்பத் வளைகுடா"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q654010"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117845",
+    "name": "Palk Strait",
+    "previewLabels": [
+      "Palk Strait",
+      "பாக்கு நீரிணை",
+      "पाल्क्-जलसन्धिः"
+    ],
+    "sourceEnglish": "Palk Strait",
+    "sourceLabelCandidates": {
+      "en": "Palk Strait",
+      "ta": "பாக்கு நீரிணை"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q186299"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117867",
+    "name": "Kronotskiy Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Kronotsky Gulf",
+    "sourceLabelCandidates": {
+      "en": "Kronotsky Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2326240"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117883",
+    "name": "Uda Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Uda Gulf",
+    "sourceLabelCandidates": {
+      "en": "Uda Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1141758"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117901",
+    "name": "Uchiura Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Uchiura Bay",
+    "sourceLabelCandidates": {
+      "en": "Uchiura Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1036267"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117919",
+    "name": "Tsugaru Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Tsugaru Strait",
+    "sourceLabelCandidates": {
+      "en": "Tsugaru Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q271521"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159117937",
+    "name": "Tatar Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Strait of Tartary",
+    "sourceLabelCandidates": {
+      "en": "Strait of Tartary"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q110802"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117955",
+    "name": "Shark Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Shark Bay",
+    "sourceLabelCandidates": {
+      "en": "Shark Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q217487"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159117973",
+    "name": "Gulf of Gabès",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Gabès",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Gabès"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q323760"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159117989",
+    "name": "Mackenzie Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Mackenzie Bay",
+    "sourceLabelCandidates": {
+      "en": "Mackenzie Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q4275770"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159118005",
+    "name": "Norton Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Norton Sound",
+    "sourceLabelCandidates": {
+      "en": "Norton Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1973692"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159118029",
+    "name": "Kotzebue Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Kotzebue Sound",
+    "sourceLabelCandidates": {
+      "en": "Kotzebue Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q943234"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118085",
+    "name": "Gulf of Boothia",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Boothia",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Boothia"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q919520"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118099",
+    "name": "Kane Basin",
+    "previewLabels": null,
+    "sourceEnglish": "Kane Basin",
+    "sourceLabelCandidates": {
+      "en": "Kane Basin"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1510928"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118111",
+    "name": "Foxe Basin",
+    "previewLabels": null,
+    "sourceEnglish": "Foxe Basin",
+    "sourceLabelCandidates": {
+      "en": "Foxe Basin"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q845217"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118133",
+    "name": "Golfo de Tehuantepec",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Tehuantepec",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Tehuantepec"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2272405"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118151",
+    "name": "Golfo de Guayaquil",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Guayaquil",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Guayaquil"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1138929"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118175",
+    "name": "Gulf of Masira",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Masirah",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118193",
+    "name": "Gulf of Yana",
+    "previewLabels": null,
+    "sourceEnglish": "Yana Bay",
+    "sourceLabelCandidates": {
+      "en": "Yana Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2363133"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118213",
+    "name": "Dmitriy Laptev Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Dmitry Laptev Strait",
+    "sourceLabelCandidates": {
+      "en": "Dmitry Laptev Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1149827"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118231",
+    "name": "La Pérouse Strait",
+    "previewLabels": null,
+    "sourceEnglish": "La Pérouse Strait",
+    "sourceLabelCandidates": {
+      "en": "La Pérouse Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q208054"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118247",
+    "name": "East Korea Bay",
+    "previewLabels": null,
+    "sourceEnglish": "East Korea Bay",
+    "sourceLabelCandidates": {
+      "en": "East Korea Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q52060"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118261",
+    "name": "Qiongzhou Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Qiongzhou Strait",
+    "sourceLabelCandidates": {
+      "en": "Qiongzhou Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1075679"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118281",
+    "name": "Cook Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Cook Strait",
+    "sourceLabelCandidates": {
+      "en": "Cook Strait",
+      "ta": "குக் நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q5023"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118303",
+    "name": "Torres Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Torres Strait",
+    "sourceLabelCandidates": {
+      "en": "Torres Strait",
+      "ta": "டொரெஸ் நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q179188"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118321",
+    "name": "Geographe Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Geographe Bay",
+    "sourceLabelCandidates": {
+      "en": "Geographe Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1503116"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118329",
+    "name": "Gulf of Papua",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Papua",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Papua"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1254743"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118351",
+    "name": "Gulf of Olen‘k",
+    "previewLabels": null,
+    "sourceEnglish": "Olenyok Gulf",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118365",
+    "name": "Gulf of Riga",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Riga",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Riga"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q174731"
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159118385",
+    "name": "Waddenzee",
+    "sourceEnglish": "Wadden Sea",
+    "sourceLabelCandidates": {
+      "en": "Wadden Sea"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q26080"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118407",
+    "name": "Gulf of Sidra",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Sidra",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Sidra"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q187274"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159118425",
+    "name": "Sea of Crete",
+    "previewLabels": null,
+    "sourceEnglish": "Sea of Crete",
+    "sourceLabelCandidates": {
+      "en": "Sea of Crete",
+      "ta": "கிரீட் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q193149"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159118439",
+    "name": "Ligurian Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Ligurian Sea",
+    "sourceLabelCandidates": {
+      "en": "Ligurian Sea",
+      "ta": "லிகூரியன் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q42820"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159118457",
+    "name": "Alboran Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Alboran Sea",
+    "sourceLabelCandidates": {
+      "en": "Alboran Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q199408"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118475",
+    "name": "Bight of Benin",
+    "previewLabels": null,
+    "sourceEnglish": "Bight of Benin",
+    "sourceLabelCandidates": {
+      "en": "Bight of Benin"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q47530"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118493",
+    "name": "Bight of Biafra",
+    "previewLabels": null,
+    "sourceEnglish": "Bight of Biafra",
+    "sourceLabelCandidates": {
+      "en": "Bight of Biafra"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q999031"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118511",
+    "name": "Strait of Belle Isle",
+    "previewLabels": null,
+    "sourceEnglish": "Strait of Belle Isle",
+    "sourceLabelCandidates": {
+      "en": "Strait of Belle Isle"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q815831"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159118537",
+    "name": "Prince William Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Prince William Sound",
+    "sourceLabelCandidates": {
+      "en": "Prince William Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q631282"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118553",
+    "name": "Estrecho de Magellanes",
+    "previewLabels": null,
+    "sourceEnglish": "Strait of Magellan",
+    "sourceLabelCandidates": {
+      "en": "Strait of Magellan",
+      "ta": "மகெல்லன் நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q48365"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118573",
+    "name": "Bahía Blanca",
+    "previewLabels": null,
+    "sourceEnglish": "Bahía Blanca",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118589",
+    "name": "Golfo de Penas",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Penas",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Penas"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1536356"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118629",
+    "name": "Bahía Grande",
+    "previewLabels": null,
+    "sourceEnglish": "Bahía Grande",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118651",
+    "name": "Marguerite Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Marguerite Bay",
+    "sourceLabelCandidates": {
+      "en": "Marguerite Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q141727"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118669",
+    "name": "Prydz Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Prydz Bay",
+    "sourceLabelCandidates": {
+      "en": "Prydz Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q156116"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118683",
+    "name": "Vincennes Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Vincennes Bay",
+    "sourceLabelCandidates": {
+      "en": "Vincennes Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q281808"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118705",
+    "name": "Porpoise Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Porpoise Bay",
+    "sourceLabelCandidates": {
+      "en": "Porpoise Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q7230362"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159118715",
+    "name": "Davis Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Davis Sea",
+    "sourceLabelCandidates": {
+      "en": "Davis Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q509321"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118743",
+    "name": "Lützow-Holm Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Lützow-Holm Bay",
+    "sourceLabelCandidates": {
+      "en": "Lützow-Holm Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q156123"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118761",
+    "name": "Antongila Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Antongil Bay",
+    "sourceLabelCandidates": {
+      "en": "Antongil Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q803725"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118783",
+    "name": "Hangzhou Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Hangzhouwan",
+    "sourceLabelCandidates": {
+      "en": "Hangzhou Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q700024"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118803",
+    "name": "Karaginskiy Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Karaginsky Gulf",
+    "sourceLabelCandidates": {
+      "en": "Karaginsky Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2391874"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118817",
+    "name": "Gulf of Kamchatka",
+    "previewLabels": null,
+    "sourceEnglish": "Kamchatka Gulf",
+    "sourceLabelCandidates": {
+      "en": "Kamchatka Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2450069"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118835",
+    "name": "Bosporus",
+    "previewLabels": null,
+    "sourceEnglish": "Bosporus",
+    "sourceLabelCandidates": {
+      "en": "Bosporus Strait",
+      "ta": "பொசுபோரசு"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q35958"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159118853",
+    "name": "Bab el Mandeb",
+    "previewLabels": null,
+    "sourceEnglish": "Bab-el-Mandeb",
+    "sourceLabelCandidates": {
+      "en": "Bab-el-Mandeb",
+      "ta": "பாபுல் மந்தபு"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q83318"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118871",
+    "name": "Gulf St. Vincent",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf St Vincent",
+    "sourceLabelCandidates": {
+      "en": "Gulf St. Vincent"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1323629"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118877",
+    "name": "Golfo de Urabá",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Urabá",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Urabá"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q761784"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118905",
+    "name": "Baia de Maputo",
+    "previewLabels": null,
+    "sourceEnglish": "Maputo Bay",
+    "sourceLabelCandidates": {
+      "en": "Maputo Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1134899"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159118925",
+    "name": "St. Helena Bay",
+    "previewLabels": null,
+    "sourceEnglish": "St. Helena Bay",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "fjord",
+    "eligible": true,
+    "id": "1159118943",
+    "name": "Boknafjorden",
+    "previewLabels": null,
+    "sourceEnglish": "Boknafjord",
+    "sourceLabelCandidates": {
+      "en": "Boknafjord"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q225004"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118959",
+    "name": "Joseph Bonaparte Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Joseph Bonaparte Gulf",
+    "sourceLabelCandidates": {
+      "en": "Joseph Bonaparte Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1706655"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118975",
+    "name": "Gulf of Martaban",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Martaban",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Martaban"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q138708"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159118989",
+    "name": "Gulf of Sakhalin",
+    "previewLabels": null,
+    "sourceEnglish": "Sakhalin Gulf",
+    "sourceLabelCandidates": {
+      "en": "Sakhalin Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q715484"
+  },
+  {
+    "class": "fjord",
+    "eligible": true,
+    "id": "1159119013",
+    "name": "Kangertittivaq",
+    "previewLabels": null,
+    "sourceEnglish": "Scoresby Sound",
+    "sourceLabelCandidates": {
+      "en": "Scoresby Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q426453"
+  },
+  {
+    "class": "channel",
+    "eligible": false,
+    "id": "1159119037",
+    "name": "Saint Lawrence River",
+    "sourceEnglish": "Saint Lawrence River",
+    "sourceLabelCandidates": {
+      "en": "St. Lawrence River",
+      "sa": "सैंट लारेन्स् नदी",
+      "ta": "செயின்ட் இலாரன்சு ஆறு"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q134750"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119047",
+    "name": "Chaun Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Chaunskaya Bay",
+    "sourceLabelCandidates": {
+      "en": "Chaunskaya Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q915250"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159119075",
+    "name": "Khatanga Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Khatanga Gulf",
+    "sourceLabelCandidates": {
+      "en": "Khatanga Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q939905"
+  },
+  {
+    "class": "bay",
+    "eligible": false,
+    "id": "1159119095",
+    "name": "Garabogaz Bay",
+    "sourceEnglish": "Garabogazköl",
+    "sourceLabelCandidates": {
+      "en": "Garabogazköl"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q239379"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159119103",
+    "name": "Gulf of Suez",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Suez",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Suez"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q168277"
+  },
+  {
+    "class": "gulf",
+    "eligible": false,
+    "id": "1159119119",
+    "name": "Gulf of Ob",
+    "sourceEnglish": "Gulf of Ob",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Ob"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q745945"
+  },
+  {
+    "class": "gulf",
+    "eligible": false,
+    "id": "1159119141",
+    "name": "Yenisey Gulf",
+    "sourceEnglish": "Yenisei Gulf",
+    "sourceLabelCandidates": {
+      "en": "Yenisei Gulf"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q1338198"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159119155",
+    "name": "Dardanelles",
+    "previewLabels": null,
+    "sourceEnglish": "Dardanelles",
+    "sourceLabelCandidates": {
+      "en": "Dardanelles",
+      "ta": "தார்தனெல்சு நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q6514"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159119181",
+    "name": "Sea of Marmara",
+    "previewLabels": null,
+    "sourceEnglish": "Sea of Marmara",
+    "sourceLabelCandidates": {
+      "en": "Sea of Marmara",
+      "ta": "மர்மரா கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q35367"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159119199",
+    "name": "Gulf of Aqaba",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Aqaba",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Aqaba",
+      "ta": "அக்காபா வளைகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q81611"
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159119215",
+    "name": "Lago de Maracaibo",
+    "sourceEnglish": "Lake Maracaibo",
+    "sourceLabelCandidates": {
+      "en": "Lake Maracaibo"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q182137"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159119235",
+    "name": "Denmark Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Denmark Strait",
+    "sourceLabelCandidates": {
+      "en": "Denmark Strait",
+      "ta": "டென்மார்க் நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q152058"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119247",
+    "name": "Massachusetts Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Massachusetts Bay",
+    "sourceLabelCandidates": {
+      "en": "Massachusetts Bay",
+      "ta": "மாசச்சூசெட்சு விரிகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q959127"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119271",
+    "name": "Delaware Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Delaware Bay",
+    "sourceLabelCandidates": {
+      "en": "Delaware Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q738808"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159119293",
+    "name": "Long Island Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Long Island Sound",
+    "sourceLabelCandidates": {
+      "en": "Long Island Sound",
+      "ta": "நீள் தீவு இடைக்கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q867460"
+  },
+  {
+    "class": "sound",
+    "eligible": false,
+    "id": "1159119313",
+    "name": "Albemarle Sound",
+    "sourceEnglish": "Albemarle Sound",
+    "sourceLabelCandidates": {
+      "en": "Albemarle Sound"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q1441345"
+  },
+  {
+    "class": "sound",
+    "eligible": false,
+    "id": "1159119327",
+    "name": "Pamlico Sound",
+    "sourceEnglish": "Pamlico Sound",
+    "sourceLabelCandidates": {
+      "en": "Pamlico Sound"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q2033236"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159119343",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159119367",
+    "name": "Smith Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Smith Sound",
+    "sourceLabelCandidates": {
+      "en": "Smith Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q7545320"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159119383",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159119407",
+    "name": "Queen Charlotte Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Queen Charlotte Strait",
+    "sourceLabelCandidates": {
+      "en": "Queen Charlotte Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1796011"
+  },
+  {
+    "class": "inlet",
+    "eligible": true,
+    "id": "1159119417",
+    "name": "Baird Inlet",
+    "previewLabels": null,
+    "sourceEnglish": "Baird Inlet",
+    "sourceLabelCandidates": {
+      "en": "Baird Inlet"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q4848613"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159119435",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159119455",
+    "name": "Husky Lakes",
+    "sourceEnglish": "Husky Lakes",
+    "sourceLabelCandidates": {
+      "en": "Eskimo Lakes"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q22423345"
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159119471",
+    "name": "Lake Pontchartrain",
+    "sourceEnglish": "Lake Pontchartrain",
+    "sourceLabelCandidates": {
+      "en": "Lake Pontchartrain"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q1331750"
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159119491",
+    "name": "Stettiner Haff",
+    "sourceEnglish": "Szczecin Lagoon",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119511",
+    "name": "Darnley Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Darnley Bay",
+    "sourceLabelCandidates": {
+      "en": "Darnley Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1166530"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159119523",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159119555",
+    "name": "Prince of Wales Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Prince of Wales Strait",
+    "sourceLabelCandidates": {
+      "en": "Prince of Wales Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q156271"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159119565",
+    "name": "Minto Inlet",
+    "previewLabels": null,
+    "sourceEnglish": "Minto Inlet",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119583",
+    "name": "Richard Collinson Inlet",
+    "previewLabels": null,
+    "sourceEnglish": "Richard Collinson Inlet",
+    "sourceLabelCandidates": {
+      "en": "Richard Collinson Inlet"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q7324843"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159119599",
+    "name": "Prince ALbert Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Prince Albert Sound",
+    "sourceLabelCandidates": {
+      "en": "Prince Albert Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q7243787"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159119625",
+    "name": "Liddon Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Liddon Gulf",
+    "sourceLabelCandidates": {
+      "en": "Liddon Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q6543624"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119635",
+    "name": "Wynniatt Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Wynniatt Bay",
+    "sourceLabelCandidates": {
+      "en": "Wynniatt Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q8040226"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119663",
+    "name": "Hadley Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Hadley Bay",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119669",
+    "name": "Bathurst Inlet",
+    "previewLabels": null,
+    "sourceEnglish": "Bathurst Inlet",
+    "sourceLabelCandidates": {
+      "en": "Kiluhiqtuq"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q810805"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159119689",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159119707",
+    "name": "Goldsmith Channel",
+    "previewLabels": null,
+    "sourceEnglish": "Goldsmith Channel",
+    "sourceLabelCandidates": {
+      "en": "Goldsmith Channel"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1550455"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119727",
+    "name": "Sherman Basin",
+    "previewLabels": null,
+    "sourceEnglish": "Sherman Basin",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119745",
+    "name": "Wager Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Wager Bay",
+    "sourceLabelCandidates": {
+      "en": "Wager Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2539134"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159119761",
+    "name": "Fury and Hecla Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Fury and Hecla Strait",
+    "sourceLabelCandidates": {
+      "en": "Fury and Hecla Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q691945"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159119777",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159119795",
+    "name": "Jones Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Jones Sound",
+    "sourceLabelCandidates": {
+      "en": "Jones Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1703405"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159119813",
+    "name": "Eclipse Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Eclipse Sound",
+    "sourceLabelCandidates": {
+      "en": "Tasiujaq"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q5333028"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159119831",
+    "name": "Hall Basin",
+    "previewLabels": null,
+    "sourceEnglish": "Hall Basin",
+    "sourceLabelCandidates": {
+      "en": "Hall Basin"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1457158"
+  },
+  {
+    "class": "fjord",
+    "eligible": true,
+    "id": "1159119849",
+    "name": "Uummannaq Fjord",
+    "previewLabels": null,
+    "sourceEnglish": "Uummannaq fjord",
+    "sourceLabelCandidates": {
+      "en": "Uummannaq fjord"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q384323"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159119867",
+    "name": "Peacock Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Peacock Sound",
+    "sourceLabelCandidates": {
+      "en": "Peacock Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1618810"
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159119885",
+    "name": "George VI Sound",
+    "previewLabels": null,
+    "sourceEnglish": "George VI Sound",
+    "sourceLabelCandidates": {
+      "en": "George VI Sound"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2831049"
+  },
+  {
+    "class": "sound",
+    "eligible": false,
+    "id": "1159119901",
+    "name": "Seno de Skyring",
+    "sourceEnglish": "Seno Skyring",
+    "sourceLabelCandidates": {
+      "en": "Seno Skyring"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q7450889"
+  },
+  {
+    "class": "sound",
+    "eligible": false,
+    "id": "1159119915",
+    "name": "Seno Otway",
+    "sourceEnglish": "Seno Otway",
+    "sourceLabelCandidates": {
+      "en": "Seno Otway"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q4169149"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159119925",
+    "name": "Bay Inútil",
+    "previewLabels": null,
+    "sourceEnglish": "Inútil Bay",
+    "sourceLabelCandidates": {
+      "en": "Inútil Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q750763"
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159119943",
+    "name": "Lagoa dos Patos",
+    "sourceEnglish": "Patos Lagoon",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "river",
+    "eligible": false,
+    "id": "1159119967",
+    "name": "Amazon River",
+    "sourceEnglish": "Amazon",
+    "sourceLabelCandidates": {
+      "en": "Amazon River",
+      "sa": "ऍमज़ॉन नदी",
+      "ta": "அமேசான் ஆறு"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q3783"
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159119983",
+    "name": "Bras d'Or Lake",
+    "sourceEnglish": "Bras d'Or Lake",
+    "sourceLabelCandidates": {
+      "en": "Bras d'Or Lake"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q898989"
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159120003",
+    "name": "Kaliningrad",
+    "sourceEnglish": "Kaliningrad",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159120015",
+    "name": "Matochkin Shar Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Matochkin Strait",
+    "sourceLabelCandidates": {
+      "en": "Matochkin Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q908356"
+  },
+  {
+    "class": "lagoon",
+    "eligible": false,
+    "id": "1159120037",
+    "name": "Ozero Mogotoyevo",
+    "sourceEnglish": "Lake Mogotoyevo",
+    "sourceLabelCandidates": {
+      "en": "Mogotoyevo Lake"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q2639916"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159120055",
+    "name": "Guba Gusinaya",
+    "previewLabels": null,
+    "sourceEnglish": "Guba Gusinaya",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120073",
+    "name": "Bali Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Bali Sea",
+    "sourceLabelCandidates": {
+      "en": "Bali Sea",
+      "ta": "பாலி கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q277014"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159120091",
+    "name": "Davao Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Davao Gulf",
+    "sourceLabelCandidates": {
+      "en": "Davao Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1536317"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120109",
+    "name": "Halmahera Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Halmahera Sea",
+    "sourceLabelCandidates": {
+      "en": "Halmahera Sea",
+      "ta": "அல்மகிரா கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q212083"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159120135",
+    "name": "Selat Bali",
+    "previewLabels": null,
+    "sourceEnglish": "Bali Strait",
+    "sourceLabelCandidates": {
+      "en": "Bali Strait",
+      "ta": "பாலி நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q604492"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159120147",
+    "name": "Gulf of Tomini",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Tomini",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Tomini"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1507546"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120167",
+    "name": "Flores Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Flores Sea",
+    "sourceLabelCandidates": {
+      "en": "Flores Sea",
+      "ta": "புளோரஸ் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q150370"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120183",
+    "name": "Sibuyan Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Sibuyan Sea",
+    "sourceLabelCandidates": {
+      "en": "Sibuyan Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q594834"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159120201",
+    "name": "Selat Dampier",
+    "previewLabels": null,
+    "sourceEnglish": "Dampier Strait",
+    "sourceLabelCandidates": {
+      "en": "Dampier Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q3233971"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159120217",
+    "name": "Gulf of Buli",
+    "previewLabels": null,
+    "sourceEnglish": "Buli Bay",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159120235",
+    "name": "Gulf of Kau",
+    "previewLabels": null,
+    "sourceEnglish": "Kao Bay",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120253",
+    "name": "Bohol Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Bohol Sea",
+    "sourceLabelCandidates": {
+      "en": "Bohol Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q242326"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159120271",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159120289",
+    "name": "Surigao Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Surigao Strait",
+    "sourceLabelCandidates": {
+      "en": "Surigao Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1632248"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159120309",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159120315",
+    "name": "Ragay Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Ragay Gulf",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120335",
+    "name": "Samar Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Samar Sea",
+    "sourceLabelCandidates": {
+      "en": "Samar Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q392623"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159120353",
+    "name": "Tayabas Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Tayabas Bay",
+    "sourceLabelCandidates": {
+      "en": "Tayabas Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q999060"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159120375",
+    "name": "Leyte Gulf",
+    "previewLabels": null,
+    "sourceEnglish": "Leyte Gulf",
+    "sourceLabelCandidates": {
+      "en": "Leyte Gulf"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q240753"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120401",
+    "name": "Visayan Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Visayan Sea",
+    "sourceLabelCandidates": {
+      "en": "Visayan Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q474708"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120417",
+    "name": "Savu Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Savu Sea",
+    "sourceLabelCandidates": {
+      "en": "Savu Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q193465"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159120441",
+    "name": "Hecate Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Hecate Strait",
+    "sourceLabelCandidates": {
+      "en": "Hecate Strait"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1592911"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159120451",
+    "name": "Cordova Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Cordova Bay",
+    "sourceLabelCandidates": {
+      "en": "Cordova Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q5170043"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159120473",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159120493",
+    "name": "Murchison Sound",
+    "previewLabels": null,
+    "sourceEnglish": "Murchison Sound",
+    "sourceLabelCandidates": {},
+    "status": "label review pending; generic water display",
+    "wikidata": ""
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159120501",
+    "name": "Robeson Channel",
+    "previewLabels": null,
+    "sourceEnglish": "Robeson Channel",
+    "sourceLabelCandidates": {
+      "en": "Robeson Channel"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q1152327"
+  },
+  {
+    "class": "channel",
+    "eligible": true,
+    "id": "1159120519",
+    "name": "Kennedy Channel",
+    "previewLabels": null,
+    "sourceEnglish": "Kennedy Channel",
+    "sourceLabelCandidates": {
+      "en": "Kennedy Channel"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q908591"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159120537",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "channel",
+    "eligible": false,
+    "id": "1159120555",
+    "name": "Canal Perigoso",
+    "sourceEnglish": "Canal Perigoso",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "channel",
+    "eligible": false,
+    "id": "1159120573",
+    "name": "Canal do Sul",
+    "sourceEnglish": "Canal do Sul",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "channel",
+    "eligible": false,
+    "id": "1159120591",
+    "name": "Canal do Norte",
+    "sourceEnglish": "Canal do Norte",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "sound",
+    "eligible": true,
+    "id": "1159120609",
+    "name": "Øresund",
+    "previewLabels": null,
+    "sourceEnglish": "Øresund",
+    "sourceLabelCandidates": {
+      "en": "Øresund",
+      "ta": "ஒரிசவுண்ட்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q104662"
+  },
+  {
+    "class": "generic",
+    "eligible": false,
+    "id": "1159120631",
+    "name": "",
+    "sourceEnglish": "",
+    "sourceLabelCandidates": {},
+    "status": "excluded or unnamed",
+    "wikidata": ""
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159120643",
+    "name": "Mecklenburger Bucht",
+    "previewLabels": null,
+    "sourceEnglish": "Bay of Mecklenburg",
+    "sourceLabelCandidates": {
+      "en": "Bay of Mecklenburg"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q317006"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120667",
+    "name": "Sargasso Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Sargasso Sea",
+    "sourceLabelCandidates": {
+      "en": "Sargasso Sea",
+      "ta": "சர்காசோக் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q169274"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159120685",
+    "name": "San Francisco Bay",
+    "previewLabels": null,
+    "sourceEnglish": "San Francisco Bay",
+    "sourceLabelCandidates": {
+      "en": "San Francisco Bay",
+      "ta": "சான் பிரான்சிஸ்கோ விரிகுடா"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q232264"
+  },
+  {
+    "class": "bay",
+    "eligible": true,
+    "id": "1159120705",
+    "name": "Monterey Bay",
+    "previewLabels": null,
+    "sourceEnglish": "Monterey Bay",
+    "sourceLabelCandidates": {
+      "en": "Monterey Bay"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q584588"
+  },
+  {
+    "class": "river",
+    "eligible": false,
+    "id": "1159120729",
+    "name": "Yangtze River",
+    "sourceEnglish": "Yangtze",
+    "sourceLabelCandidates": {
+      "en": "Yangtze River",
+      "ta": "யாங்சே"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q5413"
+  },
+  {
+    "class": "river",
+    "eligible": false,
+    "id": "1159120745",
+    "name": "Columbia River",
+    "sourceEnglish": "Columbia River",
+    "sourceLabelCandidates": {
+      "en": "Columbia River",
+      "ta": "கொலம்பியா ஆறு"
+    },
+    "status": "excluded or unnamed",
+    "wikidata": "Q2251"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159120759",
+    "name": "Salish Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Salish Sea",
+    "sourceLabelCandidates": {
+      "en": "Salish Sea"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q2097617"
+  },
+  {
+    "class": "gulf",
+    "eligible": true,
+    "id": "1159120779",
+    "name": "Gulf of Anadyr'",
+    "previewLabels": null,
+    "sourceEnglish": "Gulf of Anadyr",
+    "sourceLabelCandidates": {
+      "en": "Gulf of Anadyr"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q483824"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115321",
+    "name": "Mediterranean Sea",
+    "previewLabels": [
+      "Mediterranean Sea",
+      "நடுநிலக் கடல்",
+      "भूमध्यसागरः"
+    ],
+    "sourceEnglish": "Mediterranean Sea",
+    "sourceLabelCandidates": {
+      "en": "Mediterranean Sea",
+      "ta": "நடுநிலக் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q4918"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115615",
+    "name": "Ross Sea",
+    "previewLabels": null,
+    "sourceEnglish": "Ross Sea",
+    "sourceLabelCandidates": {
+      "en": "Ross Sea",
+      "ta": "ரோஸ் கடல்"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q164466"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115219",
+    "name": "Coral Sea",
+    "previewLabels": [
+      "Coral Sea",
+      "பவளக் கடல்",
+      "प्रवालसागरः"
+    ],
+    "sourceEnglish": "Coral Sea",
+    "sourceLabelCandidates": {
+      "en": "Coral Sea",
+      "ta": "பவளக் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q82931"
+  },
+  {
+    "class": "sea",
+    "eligible": true,
+    "id": "1159115305",
+    "name": "Sea of Japan",
+    "previewLabels": [
+      "Sea of Japan",
+      "ஜப்பான் கடல்",
+      "जपान्-सागरः"
+    ],
+    "sourceEnglish": "Sea of Japan",
+    "sourceLabelCandidates": {
+      "en": "Sea of Japan",
+      "ta": "யப்பான் கடல்"
+    },
+    "status": "draft three-language label",
+    "wikidata": "Q27092"
+  },
+  {
+    "class": "strait",
+    "eligible": true,
+    "id": "1159116907",
+    "name": "Korea Strait",
+    "previewLabels": null,
+    "sourceEnglish": "Korea Strait",
+    "sourceLabelCandidates": {
+      "en": "Korea Strait",
+      "ta": "கொரியா நீரிணை"
+    },
+    "status": "label review pending; generic water display",
+    "wikidata": "Q52052"
+  }
+]

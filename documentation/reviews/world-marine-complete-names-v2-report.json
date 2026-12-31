@@ -1,0 +1,67 @@
+{
+  "base": {
+    "bytes": 315622,
+    "features": 4705,
+    "sha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+    "vertices": 410037
+  },
+  "detector": {
+    "bytes": 271492,
+    "features": 3733,
+    "sha256": "7600474f629278d96e5a091a15266a44dbb16efe2f74d19940a9bd64aefa4250",
+    "vertices": 377102
+  },
+  "inventorySha256": "59bed4474190fde2edee2d9eae02d77643453b7d8be913db779e341cf3c603f1",
+  "languageStatus": "Every named ID present in both languages. Modern Sanskrit attestations where recorded; other names are phonetic or descriptive candidates, pronunciation review pending.",
+  "linguisticStatus": {
+    "sa": {
+      "attested_root_with_directional_qualifier": 4,
+      "modern_sanskrit_attestation": 5,
+      "retained_prior_candidate": 24,
+      "sanskrit_phonetic_or_descriptive_draft": 220
+    },
+    "ta": {
+      "phonetic_or_descriptive_draft": 178,
+      "retained_prior_candidate": 75
+    }
+  },
+  "nameReviewVersion": 2,
+  "names": {
+    "sa": {
+      "baseSha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+      "bytes": 19419,
+      "sha256": "03bc9a19770b285cf5d69f155e2838eedf9c7aa519a988e5451194c896a2052e",
+      "url": "https://github.com/actionanand/localtell-data/releases/download/world-marine-v2/world-marine-sa-v2.json",
+      "version": 2
+    },
+    "ta": {
+      "baseSha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+      "bytes": 18056,
+      "sha256": "99ac52de8036fcbae4cdc108d599baf4f110bdea1f04ce4187ccadb7088cdf1f",
+      "url": "https://github.com/actionanand/localtell-data/releases/download/world-marine-v2/world-marine-ta-v2.json",
+      "version": 2
+    }
+  },
+  "positiveCells": 16172489,
+  "previousNames": {
+    "sa": {
+      "changedExisting": 10,
+      "count": 37,
+      "newLabels": 216,
+      "sha256": "b221098673c3f506efe8bf21397e783d7cb1e604bcace9c5868408a2f10658ef"
+    },
+    "ta": {
+      "changedExisting": 28,
+      "count": 103,
+      "newLabels": 150,
+      "sha256": "a22ad31f0a58efde2ff7e65c3ffd7b86efde5c80c5e0a57de558bae8d1b495ff"
+    }
+  },
+  "priorBaseSha256": "3fac8a00f1c74e9e06c0b498b7346002cc358cf51db18177968a0f4a3a3683c4",
+  "representedEnglishAreas": 253,
+  "reviewOnly": true,
+  "sanskritCandidates": 253,
+  "sourceEligibleAreas": 266,
+  "tamilCandidates": 253,
+  "witnessCount": 38
+}

@@ -28,6 +28,9 @@ def verify(candidate,prior):
     expected=int((old_cells>0).sum())
     assert compare_cells(features,cells["labels"],info)==expected
     assert compare_cells(detector,cells["detection"],{1:("SEA",None),2:("OCEAN",None)})==expected
+    versions={offer["version"] for offer in manifest["names"].values()}
+    assert versions in ({1},{2}), "Unexpected language revision"
+    version=next(iter(versions))
     names={}
     identities={}
     for kind,labels,_,_ in features:
@@ -37,14 +40,19 @@ def verify(candidate,prior):
     assert len(identities)==253
     for lang in ("ta","sa"):
         offer=manifest["names"][lang]
-        p=candidate/f"world-marine-{lang}-v1.json"
+        p=candidate/f"world-marine-{lang}-v{version}.json"
         assert sha256(p)==offer["sha256"] and p.stat().st_size==offer["bytes"]
         value=json.loads(p.read_text())
         assert value["id"]==PACK_ID and value["language"]==lang and value["schemaVersion"]==1
         assert value["baseSha256"]==offer["baseSha256"]==base["sha256"] and value["version"]==offer["version"]
         names[lang]=value["names"]
         assert set(names[lang])<=set(identities) and all(valid_label(v,lang) for v in names[lang].values())
-    assert len(names["ta"])==103 and len(names["sa"])==37
+    if version==1:
+        assert len(names["ta"])==103 and len(names["sa"])==37
+    else:
+        from verify_complete_marine_names import verify as verify_complete
+        assert set(names["ta"])==set(names["sa"])==set(identities)
+        verify_complete(candidate,quiet=True)
     evidence=json.loads((candidate/"names-evidence.json").read_text())
     assert len(evidence)==len(identities) and len({row["id"] for row in evidence})==len(identities)
     for row in evidence:
@@ -64,7 +72,7 @@ def verify(candidate,prior):
         if w["expect"]=="land":assert r is None
         elif w["expect"]=="marine":assert r is not None
         elif w["expect"]!="observe":assert w["actual"]==w["expect"]
-    print(f"PASS: {expected:,} unchanged water cells; 253 English areas; 103 Tamil and 37 Sanskrit candidates; 38 witnesses; no activation")
+    print(f"PASS: {expected:,} unchanged water cells; 253 English areas; {len(names['ta'])} Tamil and {len(names['sa'])} Sanskrit candidates; 38 witnesses; no activation")
 
 if __name__=="__main__":
     if not __debug__: raise RuntimeError("Do not use Python -O")

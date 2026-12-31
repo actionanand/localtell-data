@@ -1,0 +1,254 @@
+id	english	tamil	sanskrit	tamilStatus	sanskritStatus	evidenceUrl	evidenceNote
+NE-1159115017	Arctic Ocean	ஆர்க்டிக் பெருங்கடல்	उत्तरध्रुवमहासागरः	retained_prior_candidate	modern_sanskrit_attestation	https://sanskrit.nic.in/books_archive/023_Bhuvana_Kosha_Vimarsha_of_Dr_Devi_Prasad_Tripathi.pdf#page=190	Modern Sanskrit author uses उत्तर-ध्रुवमहासागर; normalized compound and nominative.
+NE-1159115037	Southern Ocean	தென்முனைப் பெருங்கடல்	दक्षिणध्रुवमहासागरः	retained_prior_candidate	modern_sanskrit_attestation	https://sanskrit.nic.in/books_archive/023_Bhuvana_Kosha_Vimarsha_of_Dr_Devi_Prasad_Tripathi.pdf#page=190	Exact दक्षिणध्रुवमहासागरः in modern Sanskrit geographic text.
+NE-1159115057	North Atlantic Ocean	வட அத்திலாந்திக் பெருங்கடல்	उत्तर-अटलाण्टिकमहासागरः	retained_prior_candidate	attested_root_with_directional_qualifier	https://www.ncert.nic.in/textbook/pdf/fskes102.pdf#page=5	Attested अटलाण्टिकमहासागरः root; explicit north qualifier added.
+NE-1159115079	North Pacific Ocean	வட பசிபிக் பெருங்கடல்	उत्तरप्रशान्तमहासागरः	retained_prior_candidate	attested_root_with_directional_qualifier	https://www.ncert.nic.in/textbook/pdf/fskes102.pdf#page=5	Attested प्रशान्तमहासागरः root; explicit north qualifier added.
+NE-1159115099	South Pacific Ocean	தென் பசிபிக் பெருங்கடல்	दक्षिणप्रशान्तमहासागरः	retained_prior_candidate	attested_root_with_directional_qualifier	https://www.ncert.nic.in/textbook/pdf/fskes102.pdf#page=5	Attested प्रशान्तमहासागरः root; explicit south qualifier added.
+NE-1159115123	Indian Ocean	இந்தியப் பெருங்கடல்	हिन्दमहासागरः	retained_prior_candidate	modern_sanskrit_attestation	https://www.ncert.nic.in/textbook/pdf/fskes102.pdf#page=5	Exact हिन्दमहासागरः in Sanskrit NCERT geography textbook.
+NE-1159115149	South Atlantic Ocean	தென் அத்திலாந்திக் பெருங்கடல்	दक्षिण-अटलाण्टिकमहासागरः	retained_prior_candidate	attested_root_with_directional_qualifier	https://www.ncert.nic.in/textbook/pdf/fskes102.pdf#page=5	Attested अटलाण्टिकमहासागरः root; explicit south qualifier added.
+NE-1159115171	Black Sea	கருங்கடல்	कृष्णसागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115197	Philippine Sea	பிலிப்பைன் கடல்	फिलिपीन्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115233	Tasman Sea	டாஸ்மன் கடல்	टैज्मन्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115253	Bay of Bengal	வங்காள விரிகுடா	वङ्गोपसागरः	retained_prior_candidate	modern_sanskrit_attestation	https://www.ncert.nic.in/textbook/pdf/fskes102.pdf#page=7	Exact वङ्गोपसागरः in Sanskrit NCERT geography textbook.
+NE-1159115273	South China Sea	தென்சீனக் கடல்	दक्षिणचीनसागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115343	Arabian Sea	அரபிக்கடல்	अरबसागरः	retained_prior_candidate	modern_sanskrit_attestation	https://www.ncert.nic.in/textbook/pdf/fskes102.pdf#page=7	NCERT body text uses अरब सागरः; compound normalized without space. Glossary has variant अरव-सागरः.
+NE-1159115359	Beaufort Sea	போஃபர்ட் கடல்	बोफर्ट्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft	https://geonames.nrcan.gc.ca/search-place-names/unique?id=LACKU	Canadian official name record confirms the marine entity; rendering is an approximate phonetic draft, not a pronunciation citation.
+NE-1159115379	Caribbean Sea	கரிபியக் கடல்	कैरिबियन्-सागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115399	Gulf of Mexico	மெக்சிகோ வளைகுடா	मेक्सिको-समुद्रकुक्षिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115419	Labrador Sea	லாப்ரடார் கடல்	लैब्रडोर्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115441	Hudson Bay	ஹட்சன் விரிகுடா	हड्सन्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115483	Baffin Bay	பாஃபின் விரிகுடா	बैफिन्-उपसागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115503	Gulf of Alaska	அலாஸ்கா வளைகுடா	अलास्का-समुद्रकुक्षिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115521	Red Sea	செங்கடல்	रक्तसागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115541	Sea of Okhotsk	ஒஹோத்ஸ்க் கடல்	ओखोत्स्क्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115579	Weddell Sea	வெடல் கடல்	वेडल्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115597	Persian Gulf	பாரசீக வளைகுடா	पारसीकसमुद्रकुक्षिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115635	Celebes Sea	செலெபெஸ் கடல்	सेलेबेस्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115655	Sulu Sea	சுலு கடல்	सुलु-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115675	Norwegian Sea	நோர்வே கடல்	नोर्वे-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115695	Greenland Sea	கிரீன்லாந்து கடல்	ग्रीन्लैण्ड्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115717	Banda Sea	பண்டா கடல்	बाण्डा-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115749	Bay of Biscay	பிஸ்கே விரிகுடா	बिस्के-उपसागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115771	Mozambique Channel	மொசாம்பிக் கடல்வழி	मोजाम्बीक्-समुद्रमार्गः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115791	Gulf of Guinea	கினி வளைகுடா	गिनी-समुद्रकुक्षिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115811	Scotia Sea	ஸ்கோஷியா கடல்	स्कोशिया-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115831	Baltic Sea	பால்டிக் கடல்	बाल्टिक्-सागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115861	Barents Sea	பாரெண்ட்ஸ் கடல்	बारेंट्स्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115879	North Sea	வடகடல்	उत्तरसागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115891	Bristol Channel	பிரிஸ்டல் கடல்வழி	ब्रिस्टल्-समुद्रमार्गः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115921	Sea of the Hebrides	ஹெப்ரிடீஸ் கடல்	हेब्रिडीज्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115935	Irish Sea	ஐரியக் கடல்	ऐरिश्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115959	Java Sea	ஜாவா கடல்	जावा-सागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115987	Andaman Sea	அந்தமான் கடல்	अण्डमान्-सागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115999	Yellow Sea	மஞ்சள் கடல்	पीतसागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159116027	East China Sea	கிழக்குச் சீனக் கடல்	पूर्वचीनसागरः	phonetic_or_descriptive_draft	retained_prior_candidate		
+NE-1159116037	Chukchi Sea	சுக்ச்சி கடல்	चुक्चि-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116059	Bay of Campeche	கம்பெச்சே விரிகுடா	काम्पेचे-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116081	Arafura Sea	அரஃபூரா கடல்	आराफुरा-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116101	Timor Sea	திமோர் கடல்	तिमोर्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116123	Gulf of Thailand	தாய்லாந்து வளைகுடா	थाइलैण्ड्-समुद्रकुक्षिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159116143	Laccadive Sea	இலட்சத்தீவுக் கடல்	लक्षद्वीपसागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159116169	Bellingshausen Sea	பெல்லிங்ஸ்ஹவுசன் கடல்	बेलिङ्ग्स्हाउजन्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116181	Amundsen Sea	அமுண்ட்சென் கடல்	आमुन्ड्सेन्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116205	Davis Strait	டேவிஸ் நீரிணை	डेविस्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116231	Kara Sea	காராக் கடல்	कारा-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116253	Laptev Sea	லாப்தெவ் கடல்	लाप्तेव्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116315	Great Australian Bight	பெரும் ஆஸ்திரேலிய விரிகுடா	आस्ट्रेलिया-विशालसमुद्रकुक्षिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116333	Gulf of Aden	ஏடன் வளைகுடா	एडन्-समुद्रकुक्षिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159116359	Gulf of Oman	ஓமான் வளைகுடா	ओमान्-समुद्रकुक्षिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159116377	Tyrrhenian Sea	திர்ரேனியக் கடல்	तिर्रेनीया-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116395	White Sea	வெள்ளைக் கடல்	श्वेतसागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116409	Sea of Azov	அசோவ் கடல்	अजोव्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116431	James Bay	ஜேம்ஸ் விரிகுடா	जेम्स्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116451	Gulf of Carpentaria	கார்பெண்டாரியா வளைகுடா	कार्पेन्टारिया-समुद्रकुक्षिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116479	Gulf of California	கலிபோர்னியா வளைகுடா	कैलिफोर्निया-समुद्रकुक्षिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116501	Hudson Strait	ஹட்சன் நீரிணை	हड्सन्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116517	Gulf of Finland	பின்லாந்து வளைகுடா	फिन्लैण्ड्-समुद्रकुक्षिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116535	English Channel	ஆங்கிலக் கால்வாய்	आङ्ग्ल-समुद्रमार्गः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116553	Gulf of Honduras	ஒண்டுராஸ் வளைகுடா	ओन्दुरास्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116571	Gulf of Lion	லியோன் வளைகுடா	लियोन्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116589	Gulf of Bothnia	போத்னியா வளைகுடா	बोथ्निया-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116607	Adriatic Sea	அட்ரியாட்டிக் கடல்	आड्रियाटिक्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116625	Florida Strait	புளோரிடா நீரிணை	फ्लोरिडा-जलसन्धिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116643	Bay of Plenty	பிளென்டி விரிகுடா	प्लेन्टि-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116661	Northwest Passage	வடமேற்குப் பெருவழி	वायव्यसमुद्रमार्गः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116679	Queen Charlotte Sound	அரசி ஷார்லட் இடைக்கடல்	राज्ञी शार्लट्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116697	Ionian Sea	அயோனியன் கடல்	आयोनियन्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116715	Gulf of Saint Lawrence	புனித லாரன்ஸ் வளைகுடா	सेन्ट्-लारेन्स्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116731	Molucca Sea	மொலுக்கா கடல்	मोलुक्का-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116735	Bismarck Sea	பிஸ்மார்க் கடல்	बिस्मार्क्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116767	Solomon Sea	சாலமன் கடல்	सालमन्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116787	Gulf of Tonkin	தொன்கின் வளைகுடா	तोङ्किन्-समुद्रकुक्षिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116797	Bay of Fundy	ஃபண்டி விரிகுடா	फण्डि-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116835	Strait of Malacca	மலாக்கா நீரிணை	मलक्का-जलसन्धिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159116861	Strait of Singapore	சிங்கப்பூர் நீரிணை	सिङ्गापुर्-जलसन्धिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159116881	Makassar Strait	மக்காசார் நீரிணை	मकास्सार्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116897	Ceram Sea	செராம் கடல்	सेराम्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116927	Seto Inland Sea	செதோ உள்கடல்	सेतो-अन्तःसमुद्रः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116947	Taiwan Strait	தைவான் நீரிணை	तैवान्-जलसन्धिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116967	Tikahtnu Inlet	டிகாஹ்ட்னு கடற்குடா	टिकाह्ट्नु-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft	https://www.uaf.edu/anla/collections/map/names/	Alaska Native Language Archive confirms Tikahtnu as Dena’ina name for Cook Inlet; phonetic approximation from spelling, not native audio.
+NE-1159116991	Bristol Bay	பிரிஸ்டல் விரிகுடா	ब्रिस्टल्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159116999	Melville Bay	மெல்வில் விரிகுடா	मेल्विल्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117021	Gulf of Maine	மேன் வளைகுடா	मेन्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117043	Chesapeake Bay	செசபீக் விரிகுடா	चेसपीक्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117077	San Jorge Gulf	சான் ஹோர்ஹே வளைகுடா	सान्-होर्हे-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117105	Balearic Sea	பலேயரிக் கடல்	बालेआरिक्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117123	Aegean Sea	ஏஜியன் கடல்	ईजियन्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117135	Gulf of Mannar	மன்னார் வளைகுடா	मन्नार्-समुद्रकुक्षिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159117159	Shelikhov Gulf	ஷெலிகோவ் வளைகுடா	शेलिखोव्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117171	Bohai Sea	போஹாய் கடல்	बोहाइ-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117185	Gulf of Kutch	கச்ச் வளைகுடா	कच्छ्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117203	Gulf of Panama	பனாமா வளைகுடா	पनामा-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117223	Amundsen Gulf	அமுண்ட்சென் வளைகுடா	आमुन्ड्सेन्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117247	Viscount Melville Sound	வைஸ்கவுண்ட் மெல்வில் இடைக்கடல்	वाइकौन्ट् मेल्विल्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117265	Ungava Bay	உங்காவா விரிகுடா	उङ्गावा-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117319	Bering Sea	பேரிங் கடல்	बेरिङ्-सागरः	phonetic_or_descriptive_draft	retained_prior_candidate		
+NE-1159117337	East Siberian Sea	கிழக்கு சைபீரியக் கடல்	पूर्व-साइबेरिया-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117355	Lincoln Sea	லிங்கன் கடல்	लिङ्कन्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117373	Bass Strait	பாஸ் நீரிணை	बैस्-जलसन्धिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117391	Franklin Bay	பிராங்க்ளின் விரிகுடா	फ्रैङ्क्लिन्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117409	Dixon Entrance	டிக்சன் கடல்வாயில்	डिक्सन्-समुद्रप्रवेशः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117427	M'Clure Strait	மக்ளூர் நீரிணை	मक्लूर्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117475	San Matías Gulf	சான் மதீயாஸ் வளைகுடா	सान्-मातीयास्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117489	Gulf of Corcovado	கோர்கொவாதோ வளைகுடா	कोर्कोवादो-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117505	Wrigley Gulf	ரிக்லி வளைகுடா	रिग्लि-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117531	Sulzberger Bay	சுல்ஸ்பெர்கர் விரிகுடா	सुल्त्स्बर्गर्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117543	Ronne Entrance	ரோனே கடல்வாயில்	रोने-समुद्रप्रवेशः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117561	Bransfield Strait	பிரான்ஸ்ஃபீல்ட் நீரிணை	ब्रैन्स्फील्ड्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117579	McMurdo Sound	மக்மர்டோ இடைக்கடல்	मक्मर्डो-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117597	Baía de São Marcos	சாங் மார்கோஸ் விரிகுடா	साउं मार्कोस्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117615	Cumberland Sound	கம்பர்லாந்து இடைக்கடல்	कम्बर्लैण्ड्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117633	Frobisher Bay	ஃப்ரோபிஷர் விரிகுடா	फ्रोबिशर्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117651	Disko Bay	டிஸ்கோ விரிகுடா	डिस्को-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117665	Hamilton Inlet	ஹாமில்டன் கடற்குடா	हैमिल्टन्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117683	Storfjorden	ஸ்டோர்ஃபியோர்டன்	स्तोर्फ्योर्डन्	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117697	Vestfjorden	வெஸ்ட்ஃபியோர்டன்	वेस्त्फ्योर्डन्	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117723	Skagerrak	ஸ்காகெராக்	स्कागेराक्	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117771	Vilkitsky Strait	வில்கிட்ஸ்கி நீரிணை	विल्कित्स्कि-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117781	Sognefjord	சோக்னெஃபியோர்டு	सोग्नेफ्योर्ड्	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117797	Trondheimsfjord	ட்ரோன்ஹைம்ஸ் ஃபியோர்டு	त्रोन्हैम्स्फ्योर्ड्	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117819	Kattegat	கட்டேகாட்	कैटिगैट्	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117827	Gulf of Khambhat	கம்பாத் வளைகுடா	खम्भात्-समुद्रकुक्षिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117845	Palk Strait	பாக்கு நீரிணை	पाल्क्-जलसन्धिः	retained_prior_candidate	retained_prior_candidate		
+NE-1159117867	Kronotsky Gulf	க்ரோனோட்ஸ்கி வளைகுடா	क्रोनोत्स्कि-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117883	Uda Gulf	உதா வளைகுடா	उदा-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117901	Uchiura Bay	உச்சியுரா விரிகுடா	उचिउरा-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117919	Tsugaru Strait	ட்சுகாரு நீரிணை	त्सुगारु-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117937	Strait of Tartary	தாத்தார் நீரிணை	तातार्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117955	Shark Bay	ஷார்க் விரிகுடா	शार्क्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117973	Gulf of Gabès	காபெஸ் வளைகுடா	गाबेस्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159117989	Mackenzie Bay	மக்கென்சி விரிகுடா	मकेन्जि-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118005	Norton Sound	நார்டன் இடைக்கடல்	नार्टन्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118029	Kotzebue Sound	கோட்சிபியூ இடைக்கடல்	कोत्सेब्यू-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118085	Gulf of Boothia	பூத்தியா வளைகுடா	बूथिया-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118099	Kane Basin	கேன் கடற்பள்ளம்	केन्-समुद्रद्रोणी	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118111	Foxe Basin	ஃபாக்ஸ் கடற்பள்ளம்	फाक्स्-समुद्रद्रोणी	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118133	Gulf of Tehuantepec	தெவான்தெபெக் வளைகுடா	तेवान्तेपेक्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118151	Gulf of Guayaquil	குவாயாகில் வளைகுடா	ग्वायाकील्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118175	Gulf of Masirah	மசீரா வளைகுடா	मसीरा-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118193	Yana Bay	யானா விரிகுடா	याना-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118213	Dmitry Laptev Strait	திமித்ரி லாப்தெவ் நீரிணை	द्मित्रि लाप्तेव्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118247	East Korea Bay	கிழக்குக் கொரியா விரிகுடா	पूर्व-कोरिया-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118261	Qiongzhou Strait	சியோங்சோவ் நீரிணை	छ्योङ्चौ-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118281	Cook Strait	குக் நீரிணை	कुक्-जलसन्धिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118303	Torres Strait	டோரஸ் நீரிணை	टोरेस्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118321	Geographe Bay	ஜியோக்ராஃப் விரிகுடா	जीओग्राफ्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118329	Gulf of Papua	பப்புவா வளைகுடா	पापुआ-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118351	Olenyok Gulf	ஒலென்யோக் வளைகுடா	ओलेन्योक्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118365	Gulf of Riga	ரீகா வளைகுடா	रीगा-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118407	Gulf of Sidra	சித்ரா வளைகுடா	सिद्रा-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118425	Sea of Crete	கிரீட் கடல்	क्रीट्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118439	Ligurian Sea	லிகூரியக் கடல்	लिगूरिया-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118457	Alboran Sea	அல்போரான் கடல்	अल्बोरान्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118475	Bight of Benin	பெனின் பெருவளைகுடா	बेनिन्-विशालसमुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118493	Bight of Biafra	பியாஃப்ரா பெருவளைகுடா	बियाफ्रा-विशालसमुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118511	Strait of Belle Isle	பெல் ஐல் நீரிணை	बेल्-आइल्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118537	Prince William Sound	இளவரசர் வில்லியம் இடைக்கடல்	राजकुमार विलियम्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118553	Strait of Magellan	மகெல்லன் நீரிணை	मगेलन्-जलसन्धिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118573	Bahía Blanca	பிளாங்கா விரிகுடா	ब्लाङ्का-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118589	Gulf of Penas	பெனாஸ் வளைகுடா	पेनास्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118629	Bahía Grande	கிராண்டே விரிகுடா	ग्रान्दे-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118651	Marguerite Bay	மார்கரீட் விரிகுடா	मार्गरीत्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118669	Prydz Bay	பிரிட்ஸ் விரிகுடா	प्रिड्ज्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118683	Vincennes Bay	வின்சென்ஸ் விரிகுடா	विन्सेन्स्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118705	Porpoise Bay	போர்பாய்ஸ் விரிகுடா	पोर्पोइस्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118715	Davis Sea	டேவிஸ் கடல்	डेविस्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118743	Lützow-Holm Bay	லுட்சோவ் ஹோல்ம் விரிகுடா	लुत्सो-होल्म्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118761	Antongil Bay	அன்டோங்கில் விரிகுடா	अन्तोङ्गिल्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118783	Hangzhouwan	ஹாங்சோவ் விரிகுடா	हाङ्चौ-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118803	Karaginsky Gulf	கராகின்ஸ்கி வளைகுடா	कारागिन्स्कि-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118817	Kamchatka Gulf	கம்சட்கா வளைகுடா	काम्चात्का-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118871	Gulf St Vincent	புனித வின்சென்ட் வளைகுடா	सेन्ट्-विन्सेन्ट्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118877	Gulf of Urabá	உராபா வளைகுடா	उराबा-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118943	Boknafjord	போக்னாஃபியோர்டு	बोक्नाफ्योर्ड्	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118959	Joseph Bonaparte Gulf	ஜோசப் போனபார்ட் வளைகுடா	जोसेफ् बोनापार्ट्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118975	Gulf of Martaban	மார்த்தபான் வளைகுடா	मार्तबान्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159118989	Sakhalin Gulf	சகாலின் வளைகுடா	साखालिन्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119013	Scoresby Sound	ஸ்கோர்ஸ்பி இடைக்கடல்	स्कोर्स्बि-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119047	Chaunskaya Bay	சாவ்ன்ஸ்கயா விரிகுடா	चाउन्स्काया-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119075	Khatanga Gulf	கத்தாங்கா வளைகுடா	खाताङ्गा-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119103	Gulf of Suez	சூயஸ் வளைகுடா	सूएज्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119181	Sea of Marmara	மர்மரா கடல்	मार्मारा-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119199	Gulf of Aqaba	அகபா வளைகுடா	अकबा-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119235	Denmark Strait	டென்மார்க் நீரிணை	डेन्मार्क्-जलसन्धिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119247	Massachusetts Bay	மாசச்சூசெட்ஸ் விரிகுடா	मैसचूसेट्स्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119271	Delaware Bay	டெலவேர் விரிகுடா	डेलवेर्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119293	Long Island Sound	லாங் ஐலண்ட் இடைக்கடல்	लाङ्-आइलैण्ड्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119367	Smith Sound	ஸ்மித் இடைக்கடல்	स्मिथ्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119407	Queen Charlotte Strait	அரசி ஷார்லட் நீரிணை	राज्ञी शार्लट्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119417	Baird Inlet	பேர்ட் கடற்குடா	बेर्ड्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119511	Darnley Bay	டார்ன்லி விரிகுடா	डार्न्लि-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119555	Prince of Wales Strait	வேல்ஸ் இளவரசர் நீரிணை	वेल्स्-राजकुमार-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119565	Minto Inlet	மின்டோ கடற்குடா	मिन्टो-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119583	Richard Collinson Inlet	ரிச்சர்ட் காலின்சன் கடற்குடா	रिचर्ड् कालिन्सन्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119599	Prince Albert Sound	இளவரசர் ஆல்பர்ட் இடைக்கடல்	राजकुमार आल्बर्ट्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119625	Liddon Gulf	லிடன் வளைகுடா	लिडन्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119635	Wynniatt Bay	வின்னியட் விரிகுடா	विन्नियट्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119663	Hadley Bay	ஹாட்லி விரிகுடா	हैड्लि-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119669	Bathurst Inlet	பாதர்ஸ்ட் கடற்குடா	बैथर्स्ट्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119707	Goldsmith Channel	கோல்ட்ஸ்மித் கடல்வழி	गोल्ड्स्मिथ्-समुद्रमार्गः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119727	Sherman Basin	ஷெர்மன் கடற்பள்ளம்	शर्मन्-समुद्रद्रोणी	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119745	Wager Bay	வேஜர் விரிகுடா	वेजर्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119761	Fury and Hecla Strait	ஃபியூரி மற்றும் ஹெக்லா நீரிணை	फ्यूरि-हेक्ला-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119795	Jones Sound	ஜோன்ஸ் இடைக்கடல்	जोन्स्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119813	Eclipse Sound	எக்ளிப்ஸ் இடைக்கடல்	इक्लिप्स्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119831	Hall Basin	ஹால் கடற்பள்ளம்	हाल्-समुद्रद्रोणी	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119849	Uummannaq fjord	ஊம்மன்னாக் ஃபியோர்டு	ऊम्मन्नाक्-फ्योर्ड्	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119885	George VI Sound	ஆறாம் ஜார்ஜ் இடைக்கடல்	षष्ठ-जार्ज्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159119925	Inútil Bay	இனூதில் விரிகுடா	इनूतिल्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120055	Guba Gusinaya	குசினாயா வளைகுடா	गुसिनाया-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120073	Bali Sea	பாலி கடல்	बालि-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120091	Davao Gulf	தாவாவ் வளைகுடா	दावाव्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120109	Halmahera Sea	ஹல்மஹேரா கடல்	हल्महेरा-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120135	Bali Strait	பாலி நீரிணை	बालि-जलसन्धिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120147	Gulf of Tomini	தொமினி வளைகுடா	तोमिनि-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120167	Flores Sea	ஃப்ளோரெஸ் கடல்	फ्लोरेस्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120183	Sibuyan Sea	சிபுயான் கடல்	सिबुयान्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120201	Dampier Strait	டாம்பியர் நீரிணை	डैम्पियर्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120217	Buli Bay	புலி விரிகுடா	बुलि-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120235	Kao Bay	காவோ விரிகுடா	काओ-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120253	Bohol Sea	போஹோல் கடல்	बोहोल्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120289	Surigao Strait	சுரிகாவோ நீரிணை	सुरिगाओ-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120315	Ragay Gulf	ராகாய் வளைகுடா	रागाय्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120335	Samar Sea	சமார் கடல்	सामार्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120353	Tayabas Bay	தயாபாஸ் விரிகுடா	तायाबास्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120375	Leyte Gulf	லெய்தே வளைகுடா	लेय्ते-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120401	Visayan Sea	விசாயன் கடல்	विसायन्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120417	Savu Sea	சாவு கடல்	सावु-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120441	Hecate Strait	ஹெகட் நீரிணை	हेकट्-जलसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120451	Cordova Bay	கோர்டோவா விரிகுடா	कोर्डोवा-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120493	Murchison Sound	மர்ச்சிசன் இடைக்கடல்	मर्चिसन्-समुद्रसन्धिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120501	Robeson Channel	ரோபிசன் கடல்வழி	रोबिसन्-समुद्रमार्गः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120519	Kennedy Channel	கென்னடி கடல்வழி	केनेडि-समुद्रमार्गः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120609	Øresund	ஓரசுன்	ओरसुन्	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft	https://www.collinsdictionary.com/dictionary/english/oresund	Approximation of Danish pronunciation; lacks final d in Danish. Tamil and Sanskrit cannot represent all Danish vowels exactly.
+NE-1159120643	Bay of Mecklenburg	மெக்லென்பர்க் விரிகுடா	मेक्लेन्बुर्ग्-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120667	Sargasso Sea	சர்காசோக் கடல்	सार्गासो-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120685	San Francisco Bay	சான் பிரான்சிஸ்கோ விரிகுடா	सान् फ्रान्सिस्को-उपसागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120705	Monterey Bay	மான்டெரே விரிகுடா	मान्टेरे-उपसागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120759	Salish Sea	சாலிஷ் கடல்	सेलिश्-सागरः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159120779	Gulf of Anadyr	அனாதிர் வளைகுடா	अनादिर्-समुद्रकुक्षिः	phonetic_or_descriptive_draft	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115321	Mediterranean Sea	நடுநிலக் கடல்	भूमध्यसागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115615	Ross Sea	ரோஸ் கடல்	रोस्-सागरः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		
+NE-1159115219	Coral Sea	பவளக் கடல்	प्रवालसागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159115305	Sea of Japan	ஜப்பான் கடல்	जपान्-सागरः	retained_prior_candidate	retained_prior_candidate		
+NE-1159116907	Korea Strait	கொரியா நீரிணை	कोरिया-जलसन्धिः	retained_prior_candidate	sanskrit_phonetic_or_descriptive_draft		

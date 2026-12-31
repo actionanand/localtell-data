@@ -1,0 +1,28 @@
+{
+  "attribution": "© OpenStreetMap contributors (ODbL 1.0); Natural Earth (public domain); Wikidata (CC0) name evidence",
+  "base": {
+    "bytes": 315622,
+    "sha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+    "url": "https://github.com/actionanand/localtell-data/releases/download/world-marine-v2/world-marine-v2.ltwz",
+    "version": 2
+  },
+  "id": "WORLD-MARINE",
+  "names": {
+    "sa": {
+      "baseSha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+      "bytes": 19419,
+      "sha256": "03bc9a19770b285cf5d69f155e2838eedf9c7aa519a988e5451194c896a2052e",
+      "url": "https://github.com/actionanand/localtell-data/releases/download/world-marine-v2/world-marine-sa-v2.json",
+      "version": 2
+    },
+    "ta": {
+      "baseSha256": "294f8449b4a664475c40d7455527f35cd4d5cdec66222402f7f246f31df69aba",
+      "bytes": 18056,
+      "sha256": "99ac52de8036fcbae4cdc108d599baf4f110bdea1f04ce4187ccadb7088cdf1f",
+      "url": "https://github.com/actionanand/localtell-data/releases/download/world-marine-v2/world-marine-ta-v2.json",
+      "version": 2
+    }
+  },
+  "reviewOnly": true,
+  "schemaVersion": 2
+}

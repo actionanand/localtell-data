@@ -1,0 +1,343 @@
+{
+  "status": "review-only; publication blocked",
+  "baselineInputsSha256": "ab1bcbd5c89d975c5a4039dbeccf583fbb63634559d100a6036c459017b61421",
+  "sourceSha256": "4f61d437c5e2f94275c3d2aa573f34b1909ba2803e1927a2a54c922086df4d8d",
+  "indiaManifestSha256": "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173",
+  "followupEvidenceSha256": "90597248428422ea2a5704e63036c9213879002b2492f52d21d1d4b7d22875d6",
+  "districtCount": 20,
+  "settlements": 1193,
+  "renamed": 2,
+  "withheld": 2,
+  "restoredPointOnly": 1,
+  "changedPacks": [
+    "BT-11",
+    "BT-32",
+    "BT-44",
+    "BT-TY"
+  ],
+  "unchangedPacks": [
+    "BT-12",
+    "BT-13",
+    "BT-14",
+    "BT-15",
+    "BT-21",
+    "BT-22",
+    "BT-23",
+    "BT-24",
+    "BT-31",
+    "BT-33",
+    "BT-34",
+    "BT-41",
+    "BT-42",
+    "BT-43",
+    "BT-45",
+    "BT-GA"
+  ],
+  "zeroStoredIndiaOverlap": true,
+  "zeroStoredDistrictOverlap": true,
+  "unassignedNationalAreaKm2Approx": 189.49977203975718,
+  "districtGeometryUnchanged": true,
+  "lookups": [
+    {
+      "label": "former overlap BT-12/WB",
+      "lat": 26.722874400000002,
+      "lon": 89.64139414999994,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-22/AS",
+      "lat": 26.72671485,
+      "lon": 89.86189427094709,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-22/WB",
+      "lat": 26.716090156779924,
+      "lon": 89.76158567320383,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-43/AS",
+      "lat": 26.813583,
+      "lon": 91.18799955112914,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-45/AR",
+      "lat": 27.0475891,
+      "lon": 92.063222525,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-45/AS",
+      "lat": 26.792674050000002,
+      "lon": 91.50233151657449,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-14/SK",
+      "lat": 27.15057913372201,
+      "lon": 88.75307660996802,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-14/WB",
+      "lat": 27.114751,
+      "lon": 88.83463354572406,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-31/AS",
+      "lat": 26.859222250000002,
+      "lon": 90.23959497531115,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-41/AR",
+      "lat": 27.472424099999998,
+      "lon": 91.91649013999995,
+      "expectedPackId": null
+    },
+    {
+      "label": "former overlap BT-TY/AR",
+      "lat": 27.46971309971962,
+      "lon": 91.73467463647165,
+      "expectedPackId": null
+    },
+    {
+      "label": "unassigned national/district gap",
+      "lat": 27.3349414,
+      "lon": 89.10199531497148,
+      "expectedPackId": null
+    },
+    {
+      "label": "BT-11",
+      "lat": 27.486577099999998,
+      "lon": 89.37286905574244,
+      "expectedPackId": "BT-11"
+    },
+    {
+      "label": "BT-12",
+      "lat": 27.0162851,
+      "lon": 89.54605775563428,
+      "expectedPackId": "BT-12"
+    },
+    {
+      "label": "BT-13",
+      "lat": 27.3029352,
+      "lon": 89.23579671599542,
+      "expectedPackId": "BT-13"
+    },
+    {
+      "label": "BT-14",
+      "lat": 27.0403642,
+      "lon": 88.99249062369083,
+      "expectedPackId": "BT-14"
+    },
+    {
+      "label": "BT-15",
+      "lat": 27.573701550000003,
+      "lon": 89.58276643923487,
+      "expectedPackId": "BT-15"
+    },
+    {
+      "label": "BT-21",
+      "lat": 27.00590655,
+      "lon": 90.15777935525182,
+      "expectedPackId": "BT-21"
+    },
+    {
+      "label": "BT-22",
+      "lat": 26.99160325,
+      "lon": 89.92539988336696,
+      "expectedPackId": "BT-22"
+    },
+    {
+      "label": "BT-23",
+      "lat": 27.66667675,
+      "lon": 89.85862564994392,
+      "expectedPackId": "BT-23"
+    },
+    {
+      "label": "BT-24",
+      "lat": 27.57963875,
+      "lon": 90.15385806883188,
+      "expectedPackId": "BT-24"
+    },
+    {
+      "label": "BT-31",
+      "lat": 26.97690845,
+      "lon": 90.45160620501164,
+      "expectedPackId": "BT-31"
+    },
+    {
+      "label": "BT-32",
+      "lat": 27.4638833,
+      "lon": 90.43050169809663,
+      "expectedPackId": "BT-32"
+    },
+    {
+      "label": "BT-33",
+      "lat": 27.707913249999997,
+      "lon": 90.76974352912633,
+      "expectedPackId": "BT-33"
+    },
+    {
+      "label": "BT-34",
+      "lat": 27.08211485,
+      "lon": 90.84089839206902,
+      "expectedPackId": "BT-34"
+    },
+    {
+      "label": "BT-41",
+      "lat": 27.25082275,
+      "lon": 91.73427794716531,
+      "expectedPackId": "BT-41"
+    },
+    {
+      "label": "BT-42",
+      "lat": 27.27060865,
+      "lon": 91.21240123536498,
+      "expectedPackId": "BT-42"
+    },
+    {
+      "label": "BT-43",
+      "lat": 26.97995615,
+      "lon": 91.31743725590712,
+      "expectedPackId": "BT-43"
+    },
+    {
+      "label": "BT-44",
+      "lat": 27.7287448,
+      "lon": 91.13636238901876,
+      "expectedPackId": "BT-44"
+    },
+    {
+      "label": "BT-45",
+      "lat": 27.0211122,
+      "lon": 91.80347154487592,
+      "expectedPackId": "BT-45"
+    },
+    {
+      "label": "BT-GA",
+      "lat": 27.98469465,
+      "lon": 89.84712964181213,
+      "expectedPackId": "BT-GA"
+    },
+    {
+      "label": "BT-TY",
+      "lat": 27.6774297,
+      "lon": 91.47178319772786,
+      "expectedPackId": "BT-TY"
+    },
+    {
+      "label": "Sengphu standardized village point",
+      "lat": 27.509976824900342,
+      "lon": 91.5823524070236,
+      "expectedPackId": "BT-TY",
+      "expectedName": "Sengphu (སེང་ཕུ།)"
+    }
+  ],
+  "databases": {
+    "BT-11": {
+      "settlements": 31,
+      "geometryRows": 2,
+      "logicalSha256": "d8d2686399f786baafbf0764c89a902e9f65ed8137829d212d2817b47f1f7d9c"
+    },
+    "BT-12": {
+      "settlements": 75,
+      "geometryRows": 4,
+      "logicalSha256": "a15c506d619020b2d447a3157bf0f8ced7e76bebdcdfe5ae03681738ddec9919"
+    },
+    "BT-13": {
+      "settlements": 59,
+      "geometryRows": 1,
+      "logicalSha256": "c71ab64f3c72ef538183df4b4dcd0909956cbeb88d33c84fb99dc8ff2fe22a79"
+    },
+    "BT-14": {
+      "settlements": 166,
+      "geometryRows": 1,
+      "logicalSha256": "cd06d9b5c81f2ebee81eb1167826a17360bffa4f8f3f283ac4ef03b211ce7c04"
+    },
+    "BT-15": {
+      "settlements": 114,
+      "geometryRows": 32,
+      "logicalSha256": "5eb07ff1f8e729d5c33f60900a0895bc7d712ef14d82ba9cc073abe56de4d9a9"
+    },
+    "BT-21": {
+      "settlements": 12,
+      "geometryRows": 1,
+      "logicalSha256": "8b2ac806efa6e14829f45faa49255d84131d1185cd02e9cc2a01c499cc310088"
+    },
+    "BT-22": {
+      "settlements": 46,
+      "geometryRows": 3,
+      "logicalSha256": "54ae75c5d249c73645f9c26893276b9d5ec5c8fa952872e9b7c996f5ec86e029"
+    },
+    "BT-23": {
+      "settlements": 22,
+      "geometryRows": 1,
+      "logicalSha256": "9297a46cd5e91052263ccca4626fb5e33424e894f2c7ed60af212055dc049c4c"
+    },
+    "BT-24": {
+      "settlements": 59,
+      "geometryRows": 5,
+      "logicalSha256": "7db9ea11fedf88b7074365712d810b9577d191ea9103b7a60accd6cceeb0be6b"
+    },
+    "BT-31": {
+      "settlements": 14,
+      "geometryRows": 1,
+      "logicalSha256": "f7f40b07bc80f52549ef0debf52257e4a83c13d820a8ccdef71455bdf70a40f1"
+    },
+    "BT-32": {
+      "settlements": 84,
+      "geometryRows": 10,
+      "logicalSha256": "14bcd32e1c958f1a7f5085ffdbf9552f38ed68cb07aa0c0c57b875b7d1a6f01f"
+    },
+    "BT-33": {
+      "settlements": 30,
+      "geometryRows": 1,
+      "logicalSha256": "d1307de82d81f8b4da456c512a5ff74d12557666d55a46392fd010528047ceca"
+    },
+    "BT-34": {
+      "settlements": 53,
+      "geometryRows": 20,
+      "logicalSha256": "e243c0a8206837b54e85ba1a066d46514ac784effd1571c77ead344236aa04b3"
+    },
+    "BT-41": {
+      "settlements": 38,
+      "geometryRows": 1,
+      "logicalSha256": "8cbd73550649c1a545b311c7f08aed80937e4a258bab3d7312c564d0b83c67fb"
+    },
+    "BT-42": {
+      "settlements": 85,
+      "geometryRows": 6,
+      "logicalSha256": "5eaa8c247e8b99818465ce5816342b99f01de211c23a0c078769c5312a5e99c1"
+    },
+    "BT-43": {
+      "settlements": 101,
+      "geometryRows": 27,
+      "logicalSha256": "792d9868b63b6753439b577119ac245c6720f89ffbc1e85d2e6f4a47cf9a5b64"
+    },
+    "BT-44": {
+      "settlements": 91,
+      "geometryRows": 1,
+      "logicalSha256": "bd122a61301e82ef6a1e45a04814a7226104fffde3ebd76495ef94e119551274"
+    },
+    "BT-45": {
+      "settlements": 46,
+      "geometryRows": 10,
+      "logicalSha256": "e4d12b13077fc3e9f80d820aca1329ae575d1f13c6356c17bf0ea3194eb456b1"
+    },
+    "BT-GA": {
+      "settlements": 15,
+      "geometryRows": 3,
+      "logicalSha256": "ef03e060015c1b3a31a7617eec5d180bf44085eca72a4ec9812cea726bba22db"
+    },
+    "BT-TY": {
+      "settlements": 52,
+      "geometryRows": 2,
+      "logicalSha256": "c069aab22250ecf83cb450278fd3850bc5ae7c3177802b8c3a280e60047cc849"
+    }
+  }
+}

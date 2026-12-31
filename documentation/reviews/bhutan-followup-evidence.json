@@ -1,0 +1,376 @@
+{
+  "policy": "bhutan-review-v2-nsdi-evidence; still disabled",
+  "date": "2026-12-31",
+  "inputsSha256": "ab1bcbd5c89d975c5a4039dbeccf583fbb63634559d100a6036c459017b61421",
+  "sourceSha256": "4f61d437c5e2f94275c3d2aa573f34b1909ba2803e1927a2a54c922086df4d8d",
+  "indiaManifestSha256": "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173",
+  "sourceAuthority": "Bhutan National Land Commission Secretariat (NSDI)",
+  "serviceBase": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/",
+  "metadata": {
+    "standardized": "https://nsdi.systems.gov.bt/portal/sharing/rest/content/items/93ef048cc0254f2ea9260950fe1b3ea8/info/metadata/metadata.xml?format=default&output=html",
+    "unstandardized": "https://nsdi.systems.gov.bt/portal/sharing/rest/content/items/06cf54d1c58a4c5cabc589509e4dfb6d/info/metadata/metadata.xml?format=default&output=html",
+    "districts": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Dzongkhag_Boundary/FeatureServer/0",
+    "blocks": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Gewog_Boundary/FeatureServer/0",
+    "villagePoints": "https://nsdi.systems.gov.bt/portal/sharing/rest/content/items/f54e89aa0b944ee0b36dadd97ad4836f/info/metadata/metadata.xml?format=default&output=html"
+  },
+  "referenceLimitations": "NSDI lists the naming datasets as Open; district item use statement describes limitations and marks it Common. The item terms warn positional accuracy may be compromised. No bulk reference geometry or tables are redistributed. Individual factual names and one approximate reference point are recorded for review only; confirm terms before public distribution.",
+  "nationalGap": {
+    "approxKm2": 189.49977203975718,
+    "sourceBoundsLonLat": [
+      89.0075004,
+      27.2282271,
+      89.179799,
+      27.4424921
+    ],
+    "officialDistrictCount": 20,
+    "officialCoveringDistrict": "Haa",
+    "officialIntersectionKm2": 189.49977203975718,
+    "officialUncoveredKm2": 0.0,
+    "districtQueryResponseSha256": "dc622beef15c94ac1f0833c9cb4d5826f138728f3488a507bca95fe24ad8e91c",
+    "resolution": "Reference confirms Haa administrative attribution in Bhutan NSDI. Leave OSM gap outside runtime pack footprints pending maintainer boundary/lookup coverage policy; no territorial conclusion."
+  },
+  "renames": [
+    {
+      "pack": "BT-11",
+      "placeId": 7,
+      "source": {
+        "identity": "node:6160456182",
+        "name": "ལུང་གཉིས་Kyichu",
+        "point": [
+          27.4393548,
+          89.3798219
+        ],
+        "packIds": [
+          "BT-11"
+        ],
+        "placeType": "town",
+        "sourceNames": {
+          "name": "ལུང་གཉིས་Kyichu"
+        },
+        "insideIndia": false,
+        "romanization": "Lungnyi Kyichu",
+        "reviewStatus": "provisional Dzongkha Romanization; Kyichu is source Latin",
+        "displayName": "Lungnyi Kyichu (ལུང་གཉིས་Kyichu)"
+      },
+      "reference": {
+        "layer": "Geographic_Names",
+        "fid": 1610,
+        "nameInEnglish": "Kichhu",
+        "dzongkha": "སྐྱིད་ཆུ།",
+        "romanized": "Kichhu",
+        "featureType": "Village",
+        "district": "paro",
+        "point": [
+          27.440741542854735,
+          89.37471009974452
+        ],
+        "responseSha256": "9662c16519ac838ba7056c007ee3fedc62248c714b7fa9339c89aedf483ec370"
+      },
+      "secondReference": {
+        "layer": "Village_Points",
+        "fid": 516,
+        "nameInEnglish": "Kichhu",
+        "dzongkha": null,
+        "romanized": null,
+        "featureType": null,
+        "district": null,
+        "point": [
+          27.44132893803483,
+          89.37743034954926
+        ],
+        "responseSha256": "2e061f1d0180b01949fdaba27d153f68dad77d36ce2a42fdaf547c85a745fd3c"
+      },
+      "distanceMetresApprox": 527,
+      "sourceGewog": "Lamgong",
+      "referenceGewog": "Lamgong",
+      "gewogResponseHashes": [
+        "18ce0db5b84c8c4d08de6bb866365a0932b2804f6f2f1c6e66515668a87a567d",
+        "18ce0db5b84c8c4d08de6bb866365a0932b2804f6f2f1c6e66515668a87a567d"
+      ],
+      "displayName": "Kichhu (སྐྱིད་ཆུ།)",
+      "decision": "Standardized village label corroborated by matching Latin root, two village references and Lamgong block; Lungnyi qualifier conflicts with block. Retain source coordinate and place type for this review; original mixed label preserved in provenance."
+    },
+    {
+      "pack": "BT-32",
+      "placeId": 80,
+      "source": {
+        "identity": "way:969628578",
+        "name": "ཁྲིལ་སི་སྦིས།",
+        "point": [
+          27.364332124595375,
+          90.5729457278929
+        ],
+        "packIds": [
+          "BT-32"
+        ],
+        "placeType": "village",
+        "sourceNames": {
+          "name": "ཁྲིལ་སི་སྦིས།"
+        },
+        "insideIndia": false,
+        "romanization": "Khril Si Sbis",
+        "reviewStatus": "letter-preserving Tibetan-script transliteration; pronunciation requires local review",
+        "displayName": "Khril Si Sbis (ཁྲིལ་སི་སྦིས།)"
+      },
+      "reference": {
+        "layer": "Geographic_Names_Unstandardized",
+        "fid": 4276,
+        "nameInEnglish": "Thrisbi",
+        "dzongkha": "ཁྲིས་སྦིས།",
+        "romanized": null,
+        "featureType": "Village",
+        "district": null,
+        "point": [
+          27.36431578766077,
+          90.57275563383482
+        ],
+        "responseSha256": "5cad1a0f0d835e87d323c422edc5584b6e5dc537fe6882da81bd40c39d298d2b"
+      },
+      "distanceMetresApprox": 19,
+      "displayName": "Thrisbi (ཁྲིལ་སི་སྦིས།)",
+      "decision": "Closest unstandardized named village record with closely related Dzongkha spelling; supported Latin spelling Thrisbi; preserve exact OSM native script and geometry, not claim standardized spelling."
+    }
+  ],
+  "withheld": [
+    {
+      "pack": "BT-44",
+      "placeId": 9,
+      "source": {
+        "identity": "node:6610015648",
+        "name": "扎西朗木宗",
+        "point": [
+          27.8548871,
+          90.9552147
+        ],
+        "packIds": [
+          "BT-44"
+        ],
+        "placeType": "locality",
+        "sourceNames": {
+          "name": "扎西朗木宗"
+        },
+        "insideIndia": false,
+        "romanization": "Zhaxi Langmuzong",
+        "reviewStatus": "Chinese pinyin only; local identity and geographic scope unresolved",
+        "displayName": "Zhaxi Langmuzong (扎西朗木宗)"
+      },
+      "queryEnvelopeHalfWidthDegrees": 0.025,
+      "queries": {
+        "Geographic_Names": {
+          "featureCount": 0,
+          "responseSha256": "8440a939a5d3ac65821d95f86c0012b727b961b2b74ffbe900429441f9120c4a"
+        },
+        "Geographic_Names_Unstandardized": {
+          "featureCount": 1,
+          "responseSha256": "52f2201dffa67bae6532b37c4460e5858ee6076bb1d08e8025877bdcc1ce06b9"
+        },
+        "Village_Points": {
+          "featureCount": 0,
+          "responseSha256": "8440a939a5d3ac65821d95f86c0012b727b961b2b74ffbe900429441f9120c4a"
+        }
+      },
+      "decision": "No confirmed same-identity local village name. Nearby distinct gazetteer entries are not synonyms. Withhold from review-v2, not on the basis of script; preserve exact original for further verification."
+    },
+    {
+      "pack": "BT-44",
+      "placeId": 82,
+      "source": {
+        "identity": "node:13197008032",
+        "name": "松卡尔",
+        "point": [
+          27.8423245,
+          91.1222702
+        ],
+        "packIds": [
+          "BT-44"
+        ],
+        "placeType": "village",
+        "sourceNames": {
+          "name": "松卡尔"
+        },
+        "insideIndia": false,
+        "romanization": "Songka'er",
+        "reviewStatus": "Chinese pinyin only; local identity and geographic scope unresolved",
+        "displayName": "Songka'er (松卡尔)"
+      },
+      "queryEnvelopeHalfWidthDegrees": 0.025,
+      "queries": {
+        "Geographic_Names": {
+          "featureCount": 34,
+          "responseSha256": "5c29ae3fbdf0666cbf569ede7fbb9205e9566f030b12810efdbcec6fa9e37c6f"
+        },
+        "Geographic_Names_Unstandardized": {
+          "featureCount": 17,
+          "responseSha256": "ebab4bfbc1f4b93cfba221488cfc6d8e203bd90e32a3f47146d4c257351156a8"
+        },
+        "Village_Points": {
+          "featureCount": 17,
+          "responseSha256": "fb5ee22680ce139caddfcd1199a54c61c0344295dba824019ba302de91cb8af0"
+        }
+      },
+      "decision": "No confirmed same-identity local village name. Nearby distinct gazetteer entries are not synonyms. Withhold from review-v2, not on the basis of script; preserve exact original for further verification."
+    }
+  ],
+  "sengphu": {
+    "pack": "BT-TY",
+    "sourceIdentity": "relation:14110880",
+    "sourceName": "Sengphu Village",
+    "sourceVersion": 4,
+    "sourceMembers": [
+      [
+        "w",
+        1057752607,
+        "outer"
+      ],
+      [
+        "w",
+        423566701,
+        "inner"
+      ],
+      [
+        "w",
+        423566703,
+        "inner"
+      ],
+      [
+        "w",
+        422591476,
+        "inner"
+      ],
+      [
+        "w",
+        422591475,
+        "inner"
+      ],
+      [
+        "w",
+        422591479,
+        "inner"
+      ],
+      [
+        "w",
+        422591472,
+        "inner"
+      ],
+      [
+        "w",
+        422591478,
+        "inner"
+      ],
+      [
+        "w",
+        422591477,
+        "inner"
+      ],
+      [
+        "w",
+        422591473,
+        "inner"
+      ],
+      [
+        "w",
+        421739300,
+        "inner"
+      ],
+      [
+        "w",
+        421739296,
+        "inner"
+      ],
+      [
+        "w",
+        421739287,
+        "inner"
+      ],
+      [
+        "w",
+        421739298,
+        "inner"
+      ],
+      [
+        "w",
+        423953279,
+        "inner"
+      ],
+      [
+        "w",
+        421739291,
+        "inner"
+      ]
+    ],
+    "outerWayTags": {
+      "natural": "wood"
+    },
+    "outerRings": 1,
+    "innerRings": 15,
+    "sourcePolygonValid": true,
+    "sourcePolygonAreaKm2Approx": 47.67379198236997,
+    "schemaV3HoleCoverPossible": true,
+    "holeCoverStoredRings": 34,
+    "officialPointInsideOuter": true,
+    "officialPointInsideWoodlandPolygon": false,
+    "officialPointInsideHole": true,
+    "reference": {
+      "layer": "Geographic_Names",
+      "fid": 3158,
+      "nameInEnglish": "Sengphu",
+      "dzongkha": "སེང་ཕུ།",
+      "romanized": "Sengphu",
+      "featureType": "Village",
+      "district": "tashi yangtse",
+      "point": [
+        27.509976824900342,
+        91.5823524070236
+      ],
+      "responseSha256": "d49e02d2f8afd166d28493869640145db29c7778a3321d7338c67b9af472b314"
+    },
+    "referenceGewog": "Toetsho",
+    "referenceGewogResponseSha256": "5c6d1f4432e49883b28f17a68085178a2d3db3e6784cc89818ac28d8d17469a8",
+    "pathCorroboration": {
+      "identity": "way:912231839",
+      "name": "Sengphu Village",
+      "sourceVersion": 4,
+      "nearestDistanceMetresApprox": 281
+    },
+    "displayName": "Sengphu (སེང་ཕུ།)",
+    "decision": "Point-only using standardized NSDI village point, not the woodland multipolygon. Preserve original source relation in evidence. No exterior polygon added."
+  },
+  "gapNameQueries": [
+    {
+      "case": "haa1",
+      "queryEnvelopeHalfWidthDegrees": 0.025,
+      "queries": {
+        "Geographic_Names": {
+          "featureCount": 0,
+          "responseSha256": "8440a939a5d3ac65821d95f86c0012b727b961b2b74ffbe900429441f9120c4a"
+        },
+        "Geographic_Names_Unstandardized": {
+          "featureCount": 0,
+          "responseSha256": "8440a939a5d3ac65821d95f86c0012b727b961b2b74ffbe900429441f9120c4a"
+        },
+        "Village_Points": {
+          "featureCount": 0,
+          "responseSha256": "8440a939a5d3ac65821d95f86c0012b727b961b2b74ffbe900429441f9120c4a"
+        }
+      }
+    },
+    {
+      "case": "haa2",
+      "queryEnvelopeHalfWidthDegrees": 0.025,
+      "queries": {
+        "Geographic_Names": {
+          "featureCount": 0,
+          "responseSha256": "8440a939a5d3ac65821d95f86c0012b727b961b2b74ffbe900429441f9120c4a"
+        },
+        "Geographic_Names_Unstandardized": {
+          "featureCount": 0,
+          "responseSha256": "8440a939a5d3ac65821d95f86c0012b727b961b2b74ffbe900429441f9120c4a"
+        },
+        "Village_Points": {
+          "featureCount": 0,
+          "responseSha256": "8440a939a5d3ac65821d95f86c0012b727b961b2b74ffbe900429441f9120c4a"
+        }
+      }
+    }
+  ]
+}

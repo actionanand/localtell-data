@@ -128,3 +128,7 @@ If either input checksum changes or a reviewed hash differs, stop rather than we
 3. Sengphu Village (relation 14110880) has inner rings that the existing generic schema-v3 collector deliberately rejects; verify its topology and preserve a correct polygon-with-holes cover or reviewed representative point. It is excluded from these review DBs, not silently published with its outer ring alone.
 4. Verify physical Android lookup and pack discovery with the final canonical base; prepare checksum-pinned production releases separately. Obtain maintainer approval before any catalog change.
 
+
+## Follow-up review (v2)
+
+The [NLCS evidence and locality follow-up](bhutan-followup-review.md) corroborates the Haa administrative reference, corrects two provisional labels, withholds two unresolved Lhuntse rows, and restores Sengphu as an approximate point-only locality. It keeps all district geometries and the v1 baseline unchanged; see the follow-up for the current publication blockers.

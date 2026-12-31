@@ -1,0 +1,476 @@
+{
+  "reviewOnly": true,
+  "priorGuidanceSha256": "cbbc81e6cc94b36bf97361046cab63e83999591e2bbccc373dd50fc4d503c9fc",
+  "radiusMetres": 50,
+  "points": [
+    {
+      "pack": "PB",
+      "placeId": 3004,
+      "name": "Garhi Nazir",
+      "type": "village",
+      "latitude": 30.1295393,
+      "longitude": 76.2034034,
+      "referenceOwners": [
+        "HR"
+      ],
+      "decision": "transfer",
+      "reason": "District government identifies Garhi Nazir in Guhla, Kaithal, Haryana; separate coordinate source matches the vicinity; reference owner HR. Preserve the published coordinate/name, correct hierarchy.",
+      "evidence": [
+        "https://kaithal.gov.in/public-utility/atal-seva-kendra-village-garhi-nazir-guhla/",
+        "https://fallingrain.com/world/IN/10/Garhi_Nazir.html"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 296,
+      "name": "મુન્દ્રા પોર્ટ (Mundra Port)",
+      "type": "suburb",
+      "latitude": 22.7422789,
+      "longitude": 69.7053769,
+      "referenceOwners": [],
+      "decision": "name",
+      "reason": "Official customs jurisdiction confirms Mundra port in Kutch; retain the source point as a port locality, not a territorial water polygon.",
+      "evidence": [
+        "https://mundracustoms.gov.in/?page_id=2848"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 312,
+      "name": "જખૌ પોર્ટ (Jakhau Port)",
+      "type": "suburb",
+      "latitude": 23.2382028,
+      "longitude": 68.6084644,
+      "referenceOwners": [],
+      "decision": "name",
+      "reason": "Gujarat Maritime Board identifies Jakhau Port in Kutch and gives approximate port coordinates; retain the published locality point.",
+      "evidence": [
+        "https://gmbports.org//jakhau-port"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 418,
+      "name": "Suvali Beach",
+      "type": "locality",
+      "latitude": 21.1644912,
+      "longitude": 72.6199695,
+      "referenceOwners": [],
+      "decision": "name",
+      "reason": "Official tourism identifies Suvali Beach in Surat, Gujarat; do not redraw the coastline.",
+      "evidence": [
+        "https://www.incredibleindia.gov.in/en/gujarat/surat/suvali-beach"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 962,
+      "name": "Dadra",
+      "type": "town",
+      "latitude": 20.3228008,
+      "longitude": 72.9652007,
+      "referenceOwners": [
+        "DH"
+      ],
+      "decision": "deduplicate",
+      "reason": "UT district administration and exact DH duplicate place ID 18 confirm Dadra; GJ admin row 3774 duplicates DH 41 including geometry.",
+      "evidence": [
+        "https://dnh.gov.in/",
+        "https://censusindia.gov.in/nada/index.php/catalog/21/download/19/AA_2011_Daman_Diu_Dadra_Nagar_Haveli.pdf"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 1084,
+      "name": "ટુના પોર્ટ (Tuna Port)",
+      "type": "locality",
+      "latitude": 22.9309816,
+      "longitude": 70.1029335,
+      "referenceOwners": [],
+      "decision": "name",
+      "reason": "Government and port operator confirm Tuna port in Kutch; maritime facility coverage is distinct from a land boundary.",
+      "evidence": [
+        "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=123265",
+        "https://www.adaniports.com/Ports-and-Terminals/Tuna-Terminal"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3171,
+      "name": "Tuna Fishing Harbour",
+      "type": "locality",
+      "latitude": 22.9685189,
+      "longitude": 70.1037651,
+      "referenceOwners": [],
+      "decision": "region",
+      "reason": "Published harbour point and OSM-derived gazetteer identify the locality; independent exact harbour identity not established; Gujarat map only, no precise name.",
+      "evidence": [
+        "https://mapcarta.com/N11738705451",
+        "https://www.deendayalport.gov.in/wp-content/uploads/2022/11/13Jul2022014109PM.pdf"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3388,
+      "name": "Padmatirth",
+      "type": "hamlet",
+      "latitude": 22.4613827,
+      "longitude": 69.0939679,
+      "referenceOwners": [],
+      "decision": "region",
+      "reason": "Published Padmatirth point is corroborated as coastal feature in the vicinity; source does not establish hamlet classification. Gujarat map only.",
+      "evidence": [
+        "https://mapcarta.com/14867506"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3402,
+      "name": "Fansa",
+      "type": "village",
+      "latitude": 20.3461917,
+      "longitude": 72.787241,
+      "referenceOwners": [],
+      "decision": "name",
+      "reason": "Central Water and Power Research Station names Fansa as a coastal protection village in Umargam, Valsad.",
+      "evidence": [
+        "https://cwprs.gov.in/storage/pdf-uploads/Technical%20Reports%202024-25.pdf"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3403,
+      "name": "Maroli",
+      "type": "village",
+      "latitude": 20.3006223,
+      "longitude": 72.7711463,
+      "referenceOwners": [],
+      "decision": "name",
+      "reason": "Central Water and Power Research Station names Maroli in Umargam, Valsad; official revenue map corroborates.",
+      "evidence": [
+        "https://cwprs.gov.in/storage/pdf-uploads/Technical%20Reports%202024-25.pdf",
+        "https://revenuedepartment.gujarat.gov.in/downloads/valsad_umbergaon.pdf"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3451,
+      "name": "Bhadu Camp Sight Poshitra",
+      "type": "hamlet",
+      "latitude": 22.3893199,
+      "longitude": 69.197078,
+      "referenceOwners": [],
+      "decision": "region",
+      "reason": "OSM-derived gazetteer places this camp name around Positra; no independent settlement identity. Preserve source, Gujarat map only.",
+      "evidence": [
+        "https://mapcarta.com/14864430"
+      ]
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3875,
+      "name": "Okhamandal Taluka",
+      "type": "administrative_boundary",
+      "latitude": 22.516830773399747,
+      "longitude": 69.34028366175282,
+      "referenceOwners": [],
+      "decision": "representative",
+      "reason": "Administrative level-6 representative lies outside land reference. Compute an interior representative of existing administrative geometry intersected with revised state and old locality gate; no boundary or name changes.",
+      "evidence": []
+    },
+    {
+      "pack": "GJ",
+      "placeId": 3979,
+      "name": "Ankleshwar Taluka",
+      "type": "administrative_boundary",
+      "latitude": 21.67547452454601,
+      "longitude": 72.8776111023959,
+      "referenceOwners": [],
+      "decision": "representative",
+      "reason": "Administrative level-6 representative lies outside land reference. Compute an interior representative of existing administrative geometry intersected with revised state and old locality gate; no boundary or name changes.",
+      "evidence": []
+    },
+    {
+      "pack": "HP",
+      "placeId": 574,
+      "name": "Kaurik",
+      "type": "village",
+      "latitude": 32.0958129,
+      "longitude": 78.6734898,
+      "referenceOwners": [],
+      "decision": "region",
+      "reason": "Kaurik is documented in Lahaul and Spiti close to the India–China boundary. Exact point and territorial layers disagree; HP source-map recommendation only, not a surveyed boundary or exact settlement identification.",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Kaurik",
+        "https://kinnaur.hptours.org/destinations/sumdo-kaurik"
+      ]
+    },
+    {
+      "pack": "HP",
+      "placeId": 700,
+      "name": "Tipra",
+      "type": "village",
+      "latitude": 30.8268892,
+      "longitude": 76.9484747,
+      "referenceOwners": [
+        "HR"
+      ],
+      "decision": "name",
+      "reason": "Government tourism directory and census-derived village listing support Tipra in Kasauli, Solan. Five-metre reference discrepancy is not grounds to transfer the settlement.",
+      "evidence": [
+        "https://nidhi.tourism.gov.in/home/directory?categoryCode=01&pageno=418&stateCode=",
+        "https://villageinfo.in/himachal-pradesh/solan/kasauli/tipra/"
+      ]
+    },
+    {
+      "pack": "HP",
+      "placeId": 14330,
+      "name": "Lepcha",
+      "type": "locality",
+      "latitude": 32.1006242,
+      "longitude": 78.6899826,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Conflicting gazetteer placement and no authoritative exact point evidence. Do not assign either country/state or name from this representative outside the corrected footprint. Preserve the original source record.",
+      "evidence": [
+        "https://mapcarta.com/N13173530327",
+        "https://kinnaur.hptours.org/destinations/sumdo-kaurik"
+      ]
+    },
+    {
+      "pack": "HP",
+      "placeId": 14570,
+      "name": "Nalagarh",
+      "type": "administrative_boundary",
+      "latitude": 30.968018999999998,
+      "longitude": 76.67649419241025,
+      "referenceOwners": [
+        "PB"
+      ],
+      "decision": "representative",
+      "reason": "Solan district confirms Nalagarh tehsil. Compute an interior representative of its existing geometry and corrected HP coverage, not a settlement relocation.",
+      "evidence": [
+        "https://hpsolan.nic.in/administrative-setup/"
+      ]
+    },
+    {
+      "pack": "UK",
+      "placeId": 766,
+      "name": "Neelang",
+      "type": "village",
+      "latitude": 31.1126554,
+      "longitude": 79.0053748,
+      "referenceOwners": [
+        "HP"
+      ],
+      "decision": "region",
+      "reason": "Uttarkashi district confirms Nelong valley; earlier review records 70 m discrepancy. Region map only because exact Neelang village point is not independently established.",
+      "evidence": [
+        "https://uttarkashi.nic.in/tourist-place/nelong-valley/"
+      ]
+    },
+    {
+      "pack": "UK",
+      "placeId": 1034,
+      "name": "Phadej",
+      "type": "village",
+      "latitude": 30.85098,
+      "longitude": 77.74338,
+      "referenceOwners": [
+        "HP"
+      ],
+      "decision": "withhold",
+      "reason": "Previous review found a boundary discrepancy, not an invalid village. The OSM-derived gazetteer is not independent confirmation of exact jurisdiction. Preserve source point; do not guess a state near it.",
+      "evidence": [
+        "https://mapcarta.com/N342115073",
+        "documentation/india-pack-screening-2026-12-27.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 195,
+      "name": "Likabali",
+      "type": "village",
+      "latitude": 27.6588306,
+      "longitude": 94.6977781,
+      "referenceOwners": [
+        "AS"
+      ],
+      "decision": "name",
+      "reason": "Arunachal state statistical publication identifies Likabali as Lower Siang district headquarters; keep source coordinate and names, not Assam.",
+      "evidence": [
+        "https://ecostatistics.arunachal.gov.in/vali_admin/images/state_publication/508535Arunachal%20Pradesh%20at%20a%20Glance%202021.pdf"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 251,
+      "name": "Lamang",
+      "type": "hamlet",
+      "latitude": 28.7563232,
+      "longitude": 93.9594228,
+      "referenceOwners": [],
+      "decision": "region",
+      "reason": "Local reporting places Lamang in Shi Yomi district; not corroborated as a civilian hamlet at this exact point. AR map only.",
+      "evidence": [
+        "https://archive.arunachaltimes.in/index.php/2021/03/24/natung-visits-border-outpost-in-shi-yomi/"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 356,
+      "name": "Chumi Gyatse (N)",
+      "type": "locality",
+      "latitude": 27.7762466,
+      "longitude": 91.9828562,
+      "referenceOwners": [],
+      "decision": "region",
+      "reason": "District tourism confirms Chumi Gyatse waterfalls; north/south source labels are not independently established settlement identities. AR map only.",
+      "evidence": [
+        "https://cdn.s3waas.gov.in/s39b70e8fe62e40c570a322f1b0b659098/uploads/2025/09/17575684108548.pdf",
+        "documentation/india-pack-screening-2026-12-27.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 635,
+      "name": "Ishneya",
+      "type": "village",
+      "latitude": 28.4397601,
+      "longitude": 93.1851781,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Original published locality retained. No sufficiently precise independent evidence for the source representative outside the territorial reference; do not guess a name or state at this point.",
+      "evidence": [
+        "documentation/india-priority-border-review.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 642,
+      "name": "Juga",
+      "type": "hamlet",
+      "latitude": 28.4467134,
+      "longitude": 93.1498404,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Original published locality retained. No sufficiently precise independent evidence for the source representative outside the territorial reference; do not guess a name or state at this point.",
+      "evidence": [
+        "documentation/india-priority-border-review.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 797,
+      "name": "Administrative area: Taksing Circle",
+      "type": "locality",
+      "latitude": 28.4385439,
+      "longitude": 93.1699375,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Prior placeholder audit established only an administrative fallback, explicitly not a specific locality. Outside revised reference, withhold instead of claiming a geographic assignment.",
+      "evidence": [
+        "documentation/reviews/IN-AR-administrative-area-fallbacks.csv"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 817,
+      "name": "Drakshung",
+      "type": "locality",
+      "latitude": 28.5667421,
+      "longitude": 96.5735734,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Original published locality retained. No sufficiently precise independent evidence for the source representative outside the territorial reference; do not guess a name or state at this point.",
+      "evidence": [
+        "documentation/india-priority-border-review.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 819,
+      "name": "Taklung",
+      "type": "locality",
+      "latitude": 28.4631117,
+      "longitude": 96.5630739,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Original published locality retained. No sufficiently precise independent evidence for the source representative outside the territorial reference; do not guess a name or state at this point.",
+      "evidence": [
+        "documentation/india-priority-border-review.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 1460,
+      "name": "Yangtse sector",
+      "type": "locality",
+      "latitude": 27.769815,
+      "longitude": 92.0240021,
+      "referenceOwners": [],
+      "decision": "region",
+      "reason": "Previous detailed Tawang review explicitly recorded the coverage gap; sector label is not a specific settlement. AR map only as prior source coverage.",
+      "evidence": [
+        "documentation/india-pack-screening-2026-12-27.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 1462,
+      "name": "Chumi Gyatse (S)",
+      "type": "locality",
+      "latitude": 27.7754227,
+      "longitude": 91.983663,
+      "referenceOwners": [],
+      "decision": "region",
+      "reason": "District tourism confirms Chumi Gyatse waterfalls; north/south source labels are not independently established settlement identities. AR map only.",
+      "evidence": [
+        "https://cdn.s3waas.gov.in/s39b70e8fe62e40c570a322f1b0b659098/uploads/2025/09/17575684108548.pdf",
+        "documentation/india-pack-screening-2026-12-27.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 1620,
+      "name": "Ahu Cheko",
+      "type": "locality",
+      "latitude": 28.7371152,
+      "longitude": 96.6028925,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Original published locality retained. No sufficiently precise independent evidence for the source representative outside the territorial reference; do not guess a name or state at this point.",
+      "evidence": [
+        "documentation/india-priority-border-review.md"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 2077,
+      "name": "Administrative area: Etalin Circle",
+      "type": "locality",
+      "latitude": 29.0691062,
+      "longitude": 96.26637,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Prior placeholder audit established only an administrative fallback, explicitly not a specific locality. Outside revised reference, withhold instead of claiming a geographic assignment.",
+      "evidence": [
+        "documentation/reviews/IN-AR-administrative-area-fallbacks.csv"
+      ]
+    },
+    {
+      "pack": "AR",
+      "placeId": 2078,
+      "name": "Administrative area: Etalin Circle",
+      "type": "locality",
+      "latitude": 29.0843093,
+      "longitude": 96.3087553,
+      "referenceOwners": [],
+      "decision": "withhold",
+      "reason": "Prior placeholder audit established only an administrative fallback, explicitly not a specific locality. Outside revised reference, withhold instead of claiming a geographic assignment.",
+      "evidence": [
+        "documentation/reviews/IN-AR-administrative-area-fallbacks.csv"
+      ]
+    }
+  ]
+}

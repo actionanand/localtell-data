@@ -1,0 +1,183 @@
+{
+  "reviewOnly": true,
+  "referenceSha256": "4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b",
+  "exclusionSha256": "8c78e029ea9d145f25d850cab3f0afd050ee8dc20b443ae9d471a2167fe343b3",
+  "countries": {
+    "NP": {
+      "manifestSha256": "d0f503e3c37d9eb5fa5434bd1f9fa7fb790e3033cd2cb331523f9fadb3fba33c",
+      "packs": [
+        {
+          "packId": "NP-P1",
+          "archiveSha256": "d86ae554c286d19b335ec413a2cabf7ea8626815d253eff76fe3b90f05138e21",
+          "referenceOverlapKm2": 6.803219,
+          "conservativeExclusionOverlapKm2": 7.214473
+        },
+        {
+          "packId": "NP-P2",
+          "archiveSha256": "5fc95d4e88d4766621e5f3a9c10e399032d0cbd042b6e24289b40833ffd9a530",
+          "referenceOverlapKm2": 4.382417,
+          "conservativeExclusionOverlapKm2": 4.67644
+        },
+        {
+          "packId": "NP-P3",
+          "archiveSha256": "ea37c689460fd0b8a0fe21c739f2dd5e16c11ecc7253db15b94d6e0a7298b393",
+          "referenceOverlapKm2": 0.929642,
+          "conservativeExclusionOverlapKm2": 0.957588
+        },
+        {
+          "packId": "NP-P4",
+          "archiveSha256": "bcd552cd5cd97db13eb1afc189df8add01060a4061a80623206ba14e7e692608",
+          "referenceOverlapKm2": 0.685446,
+          "conservativeExclusionOverlapKm2": 0.685446
+        },
+        {
+          "packId": "NP-P5",
+          "archiveSha256": "eed96b440a6dbe696f3a2bab1e7bf0a3a20159745a703f7c416d7930a250ab5e",
+          "referenceOverlapKm2": 14.503112,
+          "conservativeExclusionOverlapKm2": 14.916602
+        },
+        {
+          "packId": "NP-P6",
+          "archiveSha256": "533a63e17b1c9313c8942c5ab2b174df2a562231e8155bd7d3123eac7a9736b8",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "NP-P7",
+          "archiveSha256": "6bb4c3953ace3974db2d9aa1ddf8dd1bd886b0f172c1f1531d5cf56bb09f519d",
+          "referenceOverlapKm2": 9.166459,
+          "conservativeExclusionOverlapKm2": 9.393151
+        }
+      ],
+      "referenceUnionOverlapKm2": 36.470295,
+      "conservativeExclusionUnionOverlapKm2": 37.843704
+    },
+    "BT": {
+      "manifestSha256": "fe0d2b18e19aebd6fd6ea18e005a4a3ff268807723cac564e555ce43ee1ed2cd",
+      "packs": [
+        {
+          "packId": "BT-11",
+          "archiveSha256": "decb37e64c713203d0e3198d7dfd454dc577fb23a1ca783b583ed112d2386927",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-12",
+          "archiveSha256": "edb6b85e3cb3ad65d4170705b57ca9c70b7cff9364730624194f9754ac6ff790",
+          "referenceOverlapKm2": 1.414325,
+          "conservativeExclusionOverlapKm2": 1.414325
+        },
+        {
+          "packId": "BT-13",
+          "archiveSha256": "73013e48f638a4f72faebe50a4fe28529000f79e6f30840a61fd8f3cc2e79bd8",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-14",
+          "archiveSha256": "2f5e3486e0deb2f58a4568ac724fa98210e74c0e3470a49b46c5df0597169cff",
+          "referenceOverlapKm2": 3.4332,
+          "conservativeExclusionOverlapKm2": 3.4332
+        },
+        {
+          "packId": "BT-15",
+          "archiveSha256": "a9d7340781d29a1992f71ae4f493751a7878e73b055e3db0b89a1a81e134302e",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-21",
+          "archiveSha256": "5e2626f88d36e8e9ac92e1cee834efbbf5262dabf6435d0ea31e34267c6db999",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-22",
+          "archiveSha256": "a795a8592e1bfeaf9e9cf451bdd2b38d4a983cfa96f8c4b9be18f83783e3bb48",
+          "referenceOverlapKm2": 2.299772,
+          "conservativeExclusionOverlapKm2": 2.299772
+        },
+        {
+          "packId": "BT-23",
+          "archiveSha256": "4e552c701b068cc934fd3b71d8bb2fc178ecc6a2ef44253d1113927012d1d7e3",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-24",
+          "archiveSha256": "ddb763c16d31fdab5edbee7ade206c44a2664643b669805b8edd5e397528cbb6",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-31",
+          "archiveSha256": "acc692fa019e8639f66d3127fb060489abde26390c424107361f3ebce433eac6",
+          "referenceOverlapKm2": 2.003227,
+          "conservativeExclusionOverlapKm2": 2.003227
+        },
+        {
+          "packId": "BT-32",
+          "archiveSha256": "e2564f2580601505beb94eed465df950aa62e7648dbdb837bd80043f65c2c0d7",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-33",
+          "archiveSha256": "f5c17e9239869fe893ee615caa446c2b749ee5629048ed5a247fedc7e581cd2b",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-34",
+          "archiveSha256": "14cfec9e5b78c3b499ca80e62e85a9f0b47ae6d2b7366768f940309eee330027",
+          "referenceOverlapKm2": 0.477565,
+          "conservativeExclusionOverlapKm2": 0.477565
+        },
+        {
+          "packId": "BT-41",
+          "archiveSha256": "ec4490c2b1849cbce4bbf124d1910d9c51be0eaf6ec7e0dec50f316fad4704f3",
+          "referenceOverlapKm2": 1.293949,
+          "conservativeExclusionOverlapKm2": 1.293949
+        },
+        {
+          "packId": "BT-42",
+          "archiveSha256": "b2488e65129b977a7943ec24fd289b49bdb7f10985fa62be7aa58a0f1f295408",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-43",
+          "archiveSha256": "72d1fd23034b9561f5eca5cbbde230f14eb2284971230e885927da6c94f1a0dc",
+          "referenceOverlapKm2": 1.355409,
+          "conservativeExclusionOverlapKm2": 1.355409
+        },
+        {
+          "packId": "BT-44",
+          "archiveSha256": "21d7dfa078101de9a6a80d0fb8958b4927e3eb203552b2d487db5b3e8b8b7642",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-45",
+          "archiveSha256": "276f6ccb13a6f3af3746ffc682fffee8ab6cad0154ebd599c9944ada72a32fab",
+          "referenceOverlapKm2": 1.3036,
+          "conservativeExclusionOverlapKm2": 1.3036
+        },
+        {
+          "packId": "BT-GA",
+          "archiveSha256": "1bbd8c3cce63d39cb97d2c0d874b07ca7344b2bf0cb4932cbd0a4842b5bbaea2",
+          "referenceOverlapKm2": 0.0,
+          "conservativeExclusionOverlapKm2": 0.0
+        },
+        {
+          "packId": "BT-TY",
+          "archiveSha256": "7dc24578ce85fc9c5105a42de6a3bb337bb09c978b45f765659a1a9b4a810c39",
+          "referenceOverlapKm2": 1.909407,
+          "conservativeExclusionOverlapKm2": 1.909407
+        }
+      ],
+      "referenceUnionOverlapKm2": 15.490454,
+      "conservativeExclusionUnionOverlapKm2": 15.490454
+    }
+  }
+}

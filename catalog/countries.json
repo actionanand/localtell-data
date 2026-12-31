@@ -8,6 +8,8 @@
       "layout": "regions",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/manifest.json",
       "localizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/IN.json",
+      "indiaTerritorialManifestUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/manifest.json",
+      "indiaTerritorialLocalizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/IN-territorial-v1.json",
       "enabled": true
     },
     {

@@ -9,15 +9,20 @@ select the two pointers together.
 
 ## Merge and activation are separate
 
-The complete reviewed implementation, alternate names catalog and review history
-are integrated into master without enabling the paired territorial pointers while
-the Android instrumentation gate is pending. The live country catalog remains
-byte-identical to the pre-activation catalog; existing app users and other
-countries are unaffected. After successful validation, reapply **only** the two
-reviewed India pointer fields from commit `67adf8b64eb1eb30e630441c5f03704234fbd2a1`
-in a separate activation commit. Recheck the pinned manifests and current catalog
-before modifying production. Do not cherry-pick unrelated changes or regress
-newly published offers.
+The Android instrumentation gate passed in [workflow 52966000950](https://github.com/actionanand/local-tell/actions/runs/52966000950) for
+LocalTell commit `66b1dc336af35a49f4ec4689b96549f80dc7aef3`. The workflow verified
+all 75 downloaded archives, the exact packaged test APK fixtures, the 41 existing
+instrumentation tests, both exact territorial installation/overlap tests, three
+encrypted-policy tests, lint and unit tests, and release APK/AAB compilation and
+packaged assets. The public territorial prerelease has 35 assets, including 34
+checksum-listed assets matching GitHub's recorded release-asset digests.
+
+This activation reapplies **only** the two reviewed India pointer fields from
+commit `67adf8b64eb1eb30e630441c5f03704234fbd2a1`. The legacy India manifest and
+names URL, other countries, and announcements are unchanged. Older clients
+continue using the legacy files. The compatible app must be installed before
+users can select the territorial map release; merely activating the catalog does
+not distribute an Android app update.
 
 ## Gate before enabling the territorial pointers
 

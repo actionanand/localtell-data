@@ -42,6 +42,14 @@
       "layout": "flat",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-bd-v1/manifest-BD.json",
       "enabled": true
+    },
+    {
+      "countryCode": "BT",
+      "countryName": "Bhutan",
+      "packType": "district",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-bt-v1/manifest-BT.json",
+      "enabled": true
     }
   ]
 }

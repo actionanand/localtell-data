@@ -1,0 +1,427 @@
+{
+  "releaseTag": "cell-data-v3-territorial-v1",
+  "productionFormat": true,
+  "activationAuthorized": false,
+  "legacyCatalogUnchanged": true,
+  "dataReviewRevision": "2dd4210614e0cd62d9bfbc25c4cd0723f4c59c3c",
+  "appCompatibilityRevision": "90f18d872f212f91d5bd0ceefe493450c106db82",
+  "androidValidationRun": 52950655933,
+  "registrySha256": "818d5131f727db371b3f31eec6b0276ed81bfcc986128a9e2d2acedbf9627029",
+  "referenceSha256": "4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b",
+  "sourceBaseManifestSha256": "935945b2e9772709dca8ce32ea04495256c888ee56633d93131c27cd34cc4173",
+  "sourceNamesCatalogSha256": "cddea759c764b772cb86b4f7f6ce509e2a1cdcb642b1265437b87722bd262ddc",
+  "sourceAreaReviewSha256": "1128ce7968b18c38f05f2b0d99d00eb12543617d1a773ff277da6ee50af0ef58",
+  "canonicalRows": 89717,
+  "localizedFields": 715636,
+  "changedBaseCount": 10,
+  "changedNamesCount": 20,
+  "unchangedBaseCount": 26,
+  "unchangedNamesCount": 52,
+  "pendingActivationGates": [
+    "Review existing Nepal/Bhutan overlaps",
+    "Validate exact production-format artifacts in compatible app and upgrade",
+    "Activate only paired territorial catalog pointers; preserve legacy pointers"
+  ],
+  "changes": [
+    {
+      "packId": "AR",
+      "base": {
+        "id": "AR",
+        "name": "Arunachal Pradesh",
+        "version": 8,
+        "region": "northeast",
+        "displayOrder": 2,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/AR-territorial-v8.db.gz",
+        "sha256": "701284e60c7dde1ca90c619521bc503a42a0d60d490da0fb4ee722a57f9cb282",
+        "compressedBytes": 547186,
+        "uncompressedBytes": 1683456
+      },
+      "names": [
+        {
+          "packId": "AR",
+          "language": "sa",
+          "version": 2,
+          "basePackVersion": 8,
+          "basePackSha256": "701284e60c7dde1ca90c619521bc503a42a0d60d490da0fb4ee722a57f9cb282",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/AR-sa-territorial-base-v8-names-v2.db.gz",
+          "sha256": "c8921735384b8b2ee60da9c04e2481b9163494260587476be8972bcbde964479",
+          "compressedBytes": 196388,
+          "uncompressedBytes": 1081344
+        },
+        {
+          "packId": "AR",
+          "language": "ta",
+          "version": 2,
+          "basePackVersion": 8,
+          "basePackSha256": "701284e60c7dde1ca90c619521bc503a42a0d60d490da0fb4ee722a57f9cb282",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/AR-ta-territorial-base-v8-names-v2.db.gz",
+          "sha256": "21f883126d07b9b47acca1686f43de99817d1d77b3b11563a6f6843c70724e06",
+          "compressedBytes": 196378,
+          "uncompressedBytes": 1126400
+        }
+      ],
+      "canonical": 2779,
+      "localized": 22222
+    },
+    {
+      "packId": "GJ",
+      "base": {
+        "id": "GJ",
+        "name": "Gujarat",
+        "version": 9,
+        "region": "west",
+        "displayOrder": 2,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/GJ-territorial-v9.db.gz",
+        "sha256": "b323a6ba753a77dc2e72fca16069a44cbbcad6f6b476df88e5eee75594208420",
+        "compressedBytes": 2189313,
+        "uncompressedBytes": 6475776
+      },
+      "names": [
+        {
+          "packId": "GJ",
+          "language": "sa",
+          "version": 4,
+          "basePackVersion": 9,
+          "basePackSha256": "b323a6ba753a77dc2e72fca16069a44cbbcad6f6b476df88e5eee75594208420",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/GJ-sa-territorial-base-v9-names-v4.db.gz",
+          "sha256": "b8dd6479248c0b680baa3cd3c8b6e42d74359e0975795086a72cf98455f9f37f",
+          "compressedBytes": 289099,
+          "uncompressedBytes": 1429504
+        },
+        {
+          "packId": "GJ",
+          "language": "ta",
+          "version": 4,
+          "basePackVersion": 9,
+          "basePackSha256": "b323a6ba753a77dc2e72fca16069a44cbbcad6f6b476df88e5eee75594208420",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/GJ-ta-territorial-base-v9-names-v4.db.gz",
+          "sha256": "e4a7b03f6b6e1015b9584b8990f75586bf5d673af3248d95557433d90a9b2024",
+          "compressedBytes": 284333,
+          "uncompressedBytes": 1474560
+        }
+      ],
+      "canonical": 4058,
+      "localized": 32398
+    },
+    {
+      "packId": "HP",
+      "base": {
+        "id": "HP",
+        "name": "Himachal Pradesh",
+        "version": 8,
+        "region": "north",
+        "displayOrder": 4,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/HP-territorial-v8.db.gz",
+        "sha256": "5a94ac16e03cec925d1bc2ceb76c48101369b67f34b36f936a968fba1fc3ce3f",
+        "compressedBytes": 992805,
+        "uncompressedBytes": 3018752
+      },
+      "names": [
+        {
+          "packId": "HP",
+          "language": "sa",
+          "version": 3,
+          "basePackVersion": 8,
+          "basePackSha256": "5a94ac16e03cec925d1bc2ceb76c48101369b67f34b36f936a968fba1fc3ce3f",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/HP-sa-territorial-base-v8-names-v3.db.gz",
+          "sha256": "a4fa3149a1983b7605956924db233ba4ead696f23d12a62ea1a14fa619dced32",
+          "compressedBytes": 898252,
+          "uncompressedBytes": 4980736
+        },
+        {
+          "packId": "HP",
+          "language": "ta",
+          "version": 3,
+          "basePackVersion": 8,
+          "basePackSha256": "5a94ac16e03cec925d1bc2ceb76c48101369b67f34b36f936a968fba1fc3ce3f",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/HP-ta-territorial-base-v8-names-v3.db.gz",
+          "sha256": "096ed14a0df029034d8c202eddc4993214a5434f59b89fd16dde9c74084bfc74",
+          "compressedBytes": 896366,
+          "uncompressedBytes": 5074944
+        }
+      ],
+      "canonical": 14585,
+      "localized": 116680
+    },
+    {
+      "packId": "HR",
+      "base": {
+        "id": "HR",
+        "name": "Haryana",
+        "version": 6,
+        "region": "north",
+        "displayOrder": 3,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/HR-territorial-v6.db.gz",
+        "sha256": "5ec89eec0d10cf650bdd4931b8b054bc729278ce1a42a1abf7906e3706a8a234",
+        "compressedBytes": 642037,
+        "uncompressedBytes": 1925120
+      },
+      "names": [
+        {
+          "packId": "HR",
+          "language": "sa",
+          "version": 2,
+          "basePackVersion": 6,
+          "basePackSha256": "5ec89eec0d10cf650bdd4931b8b054bc729278ce1a42a1abf7906e3706a8a234",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/HR-sa-territorial-base-v6-names-v2.db.gz",
+          "sha256": "f03adabe7f321b0aa246c1b65f3af1f0f9f65adb0f24b54eb1536be1c5b51194",
+          "compressedBytes": 180449,
+          "uncompressedBytes": 901120
+        },
+        {
+          "packId": "HR",
+          "language": "ta",
+          "version": 2,
+          "basePackVersion": 6,
+          "basePackSha256": "5ec89eec0d10cf650bdd4931b8b054bc729278ce1a42a1abf7906e3706a8a234",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/HR-ta-territorial-base-v6-names-v2.db.gz",
+          "sha256": "ef17d21bfa1a451cf9f06edcc3bb388c1adbd25103a95eb48f4b43ca07323077",
+          "compressedBytes": 179506,
+          "uncompressedBytes": 901120
+        }
+      ],
+      "canonical": 2684,
+      "localized": 21472
+    },
+    {
+      "packId": "JK",
+      "base": {
+        "id": "JK",
+        "name": "Jammu and Kashmir",
+        "version": 6,
+        "region": "north",
+        "displayOrder": 7,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/JK-territorial-v6.db.gz",
+        "sha256": "88f379441e3eb1dac8131d8124d73c49ee990ae0c4e756466c0b4e23d5f90d6b",
+        "compressedBytes": 611698,
+        "uncompressedBytes": 1888256
+      },
+      "names": [
+        {
+          "packId": "JK",
+          "language": "sa",
+          "version": 2,
+          "basePackVersion": 6,
+          "basePackSha256": "88f379441e3eb1dac8131d8124d73c49ee990ae0c4e756466c0b4e23d5f90d6b",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/JK-sa-territorial-base-v6-names-v2.db.gz",
+          "sha256": "35446c8582bdb88a10d18f88d2e3e5c09360d9db167b62a54686b0322c593418",
+          "compressedBytes": 320977,
+          "uncompressedBytes": 1703936
+        },
+        {
+          "packId": "JK",
+          "language": "ta",
+          "version": 2,
+          "basePackVersion": 6,
+          "basePackSha256": "88f379441e3eb1dac8131d8124d73c49ee990ae0c4e756466c0b4e23d5f90d6b",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/JK-ta-territorial-base-v6-names-v2.db.gz",
+          "sha256": "9f2f792b3d4c72f5f8e37958df1ffa85da0bd6f310f7a24c5bcff81b24c4703b",
+          "compressedBytes": 321793,
+          "uncompressedBytes": 1826816
+        }
+      ],
+      "canonical": 4825,
+      "localized": 38398
+    },
+    {
+      "packId": "LA",
+      "base": {
+        "id": "LA",
+        "name": "Ladakh",
+        "version": 6,
+        "region": "north",
+        "displayOrder": 8,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/LA-territorial-v6.db.gz",
+        "sha256": "b3d1138c78de5585718d303d94f289a67ba5b703e26ba98a84605e8c0bb58586",
+        "compressedBytes": 248118,
+        "uncompressedBytes": 684032
+      },
+      "names": [
+        {
+          "packId": "LA",
+          "language": "sa",
+          "version": 2,
+          "basePackVersion": 6,
+          "basePackSha256": "b3d1138c78de5585718d303d94f289a67ba5b703e26ba98a84605e8c0bb58586",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/LA-sa-territorial-base-v6-names-v2.db.gz",
+          "sha256": "21165fa91b1963504c16181e6cd05c0239c2dc744c6ff4dac0fee4abccad206a",
+          "compressedBytes": 80444,
+          "uncompressedBytes": 372736
+        },
+        {
+          "packId": "LA",
+          "language": "ta",
+          "version": 2,
+          "basePackVersion": 6,
+          "basePackSha256": "b3d1138c78de5585718d303d94f289a67ba5b703e26ba98a84605e8c0bb58586",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/LA-ta-territorial-base-v6-names-v2.db.gz",
+          "sha256": "ccb7e15b8686bd57e561ca67e3adfb497e503dfd874f3dcbf7ce3c64027cbd55",
+          "compressedBytes": 79846,
+          "uncompressedBytes": 368640
+        }
+      ],
+      "canonical": 1285,
+      "localized": 8458
+    },
+    {
+      "packId": "PB",
+      "base": {
+        "id": "PB",
+        "name": "Punjab",
+        "version": 8,
+        "region": "north",
+        "displayOrder": 2,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/PB-territorial-v8.db.gz",
+        "sha256": "37e7e37b2d068c002c542f6c529ad43a22b650d8514740ed6162537b8ae976de",
+        "compressedBytes": 1065654,
+        "uncompressedBytes": 3121152
+      },
+      "names": [
+        {
+          "packId": "PB",
+          "language": "sa",
+          "version": 3,
+          "basePackVersion": 8,
+          "basePackSha256": "37e7e37b2d068c002c542f6c529ad43a22b650d8514740ed6162537b8ae976de",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/PB-sa-territorial-base-v8-names-v3.db.gz",
+          "sha256": "f95e0344b09849144c852a46c1f20e8981c547462be47ca97d1c431482a14b05",
+          "compressedBytes": 533075,
+          "uncompressedBytes": 2924544
+        },
+        {
+          "packId": "PB",
+          "language": "ta",
+          "version": 3,
+          "basePackVersion": 8,
+          "basePackSha256": "37e7e37b2d068c002c542f6c529ad43a22b650d8514740ed6162537b8ae976de",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/PB-ta-territorial-base-v8-names-v3.db.gz",
+          "sha256": "fadad6abf85bbbefde12e0241b2e2127b84a2e31da3c00bcd0e0e7c3f98a433d",
+          "compressedBytes": 530122,
+          "uncompressedBytes": 2953216
+        }
+      ],
+      "canonical": 8057,
+      "localized": 64456
+    },
+    {
+      "packId": "RJ",
+      "base": {
+        "id": "RJ",
+        "name": "Rajasthan",
+        "version": 7,
+        "region": "north",
+        "displayOrder": 1,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/RJ-territorial-v7.db.gz",
+        "sha256": "66b8f1479510e61b782617f3d8034d179c7df74515c8021fc33e214fe20c6279",
+        "compressedBytes": 3423746,
+        "uncompressedBytes": 10084352
+      },
+      "names": [
+        {
+          "packId": "RJ",
+          "language": "sa",
+          "version": 2,
+          "basePackVersion": 7,
+          "basePackSha256": "66b8f1479510e61b782617f3d8034d179c7df74515c8021fc33e214fe20c6279",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/RJ-sa-territorial-base-v7-names-v2.db.gz",
+          "sha256": "8aedcda897d4e3db417a882802666fdd6aae4f832da0fa2d049b1fc98ed0c8ce",
+          "compressedBytes": 2363096,
+          "uncompressedBytes": 13471744
+        },
+        {
+          "packId": "RJ",
+          "language": "ta",
+          "version": 2,
+          "basePackVersion": 7,
+          "basePackSha256": "66b8f1479510e61b782617f3d8034d179c7df74515c8021fc33e214fe20c6279",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/RJ-ta-territorial-base-v7-names-v2.db.gz",
+          "sha256": "884efe7bda792470779d6901338ef34f8fe81bad89a4e416afe70b4934ce6068",
+          "compressedBytes": 2345340,
+          "uncompressedBytes": 13332480
+        }
+      ],
+      "canonical": 36802,
+      "localized": 294416
+    },
+    {
+      "packId": "SK",
+      "base": {
+        "id": "SK",
+        "name": "Sikkim",
+        "version": 5,
+        "region": "northeast",
+        "displayOrder": 7,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/SK-territorial-v5.db.gz",
+        "sha256": "d78d7a70e0d748c6ccb56a8b8bc15f2e6f0d739862d475b3aee1219b04bcdb46",
+        "compressedBytes": 140716,
+        "uncompressedBytes": 438272
+      },
+      "names": [
+        {
+          "packId": "SK",
+          "language": "sa",
+          "version": 2,
+          "basePackVersion": 5,
+          "basePackSha256": "d78d7a70e0d748c6ccb56a8b8bc15f2e6f0d739862d475b3aee1219b04bcdb46",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/SK-sa-territorial-base-v5-names-v2.db.gz",
+          "sha256": "5b6b3d7389f67afa44779f1a9706d5f7f1df1978d5b1cdbbf829c8c0d2ee5d98",
+          "compressedBytes": 12802,
+          "uncompressedBytes": 69632
+        },
+        {
+          "packId": "SK",
+          "language": "ta",
+          "version": 2,
+          "basePackVersion": 5,
+          "basePackSha256": "d78d7a70e0d748c6ccb56a8b8bc15f2e6f0d739862d475b3aee1219b04bcdb46",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/SK-ta-territorial-base-v5-names-v2.db.gz",
+          "sha256": "6124a7ae0fcdb8b453d76e31b4c9ff208d84e10faf2aa6ea873ab58c901b4206",
+          "compressedBytes": 12771,
+          "uncompressedBytes": 69632
+        }
+      ],
+      "canonical": 134,
+      "localized": 1072
+    },
+    {
+      "packId": "UK",
+      "base": {
+        "id": "UK",
+        "name": "Uttarakhand",
+        "version": 5,
+        "region": "central",
+        "displayOrder": 4,
+        "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/UK-territorial-v5.db.gz",
+        "sha256": "9ebf5613d63025553554c15f647a74d64f99165c85324df0670e5716b421d5aa",
+        "compressedBytes": 1042001,
+        "uncompressedBytes": 3063808
+      },
+      "names": [
+        {
+          "packId": "UK",
+          "language": "sa",
+          "version": 3,
+          "basePackVersion": 5,
+          "basePackSha256": "9ebf5613d63025553554c15f647a74d64f99165c85324df0670e5716b421d5aa",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/UK-sa-territorial-base-v5-names-v3.db.gz",
+          "sha256": "c221374288172720612008300145bf2288956f98884930463c32e80ac27f8229",
+          "compressedBytes": 923331,
+          "uncompressedBytes": 5120000
+        },
+        {
+          "packId": "UK",
+          "language": "ta",
+          "version": 3,
+          "basePackVersion": 5,
+          "basePackSha256": "9ebf5613d63025553554c15f647a74d64f99165c85324df0670e5716b421d5aa",
+          "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/UK-ta-territorial-base-v5-names-v3.db.gz",
+          "sha256": "4bca1c3147fb74e81c6fdc9144e7a491bf1f3bcf7f43f8ff9eec3bfde1c42ccb",
+          "compressedBytes": 916485,
+          "uncompressedBytes": 5312512
+        }
+      ],
+      "canonical": 14508,
+      "localized": 116064
+    }
+  ]
+}

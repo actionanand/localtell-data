@@ -1,0 +1,181 @@
+{
+  "stateWitnesses": 36,
+  "samples": 576,
+  "counts": {
+    "uncertain": 100,
+    "state": 277,
+    "India-country-only": 199
+  },
+  "states": {
+    "AN": {
+      "uncertain": 10,
+      "state": 6
+    },
+    "AP": {
+      "state": 8,
+      "India-country-only": 6,
+      "uncertain": 2
+    },
+    "AR": {
+      "state": 8,
+      "uncertain": 5,
+      "India-country-only": 3
+    },
+    "AS": {
+      "state": 7,
+      "India-country-only": 9
+    },
+    "BR": {
+      "state": 8,
+      "India-country-only": 6,
+      "uncertain": 2
+    },
+    "CG": {
+      "state": 7,
+      "India-country-only": 9
+    },
+    "CH": {
+      "state": 8,
+      "India-country-only": 8
+    },
+    "DH": {
+      "India-country-only": 10,
+      "state": 6
+    },
+    "DL": {
+      "state": 8,
+      "India-country-only": 8
+    },
+    "GA": {
+      "state": 8,
+      "uncertain": 3,
+      "India-country-only": 5
+    },
+    "GJ": {
+      "state": 8,
+      "uncertain": 5,
+      "India-country-only": 3
+    },
+    "HP": {
+      "state": 8,
+      "India-country-only": 8
+    },
+    "HR": {
+      "state": 7,
+      "India-country-only": 9
+    },
+    "JH": {
+      "state": 8,
+      "India-country-only": 8
+    },
+    "JK": {
+      "state": 8,
+      "uncertain": 3,
+      "India-country-only": 5
+    },
+    "KA": {
+      "state": 8,
+      "uncertain": 1,
+      "India-country-only": 7
+    },
+    "KL": {
+      "state": 8,
+      "uncertain": 3,
+      "India-country-only": 5
+    },
+    "LA": {
+      "state": 8,
+      "uncertain": 6,
+      "India-country-only": 2
+    },
+    "LD": {
+      "state": 4,
+      "uncertain": 12
+    },
+    "MH": {
+      "state": 8,
+      "uncertain": 2,
+      "India-country-only": 6
+    },
+    "ML": {
+      "state": 8,
+      "uncertain": 3,
+      "India-country-only": 5
+    },
+    "MN": {
+      "state": 8,
+      "India-country-only": 5,
+      "uncertain": 3
+    },
+    "MP": {
+      "state": 8,
+      "India-country-only": 8
+    },
+    "MZ": {
+      "state": 8,
+      "India-country-only": 3,
+      "uncertain": 5
+    },
+    "NL": {
+      "state": 8,
+      "India-country-only": 7,
+      "uncertain": 1
+    },
+    "OD": {
+      "state": 8,
+      "India-country-only": 7,
+      "uncertain": 1
+    },
+    "PB": {
+      "state": 8,
+      "uncertain": 4,
+      "India-country-only": 4
+    },
+    "PY": {
+      "state": 8,
+      "India-country-only": 7,
+      "uncertain": 1
+    },
+    "RJ": {
+      "state": 8,
+      "uncertain": 2,
+      "India-country-only": 6
+    },
+    "SK": {
+      "state": 8,
+      "uncertain": 7,
+      "India-country-only": 1
+    },
+    "TN": {
+      "state": 8,
+      "India-country-only": 5,
+      "uncertain": 3
+    },
+    "TR": {
+      "state": 8,
+      "uncertain": 7,
+      "India-country-only": 1
+    },
+    "TS": {
+      "state": 8,
+      "India-country-only": 8
+    },
+    "UK": {
+      "state": 8,
+      "India-country-only": 5,
+      "uncertain": 3
+    },
+    "UP": {
+      "state": 8,
+      "India-country-only": 8
+    },
+    "WB": {
+      "state": 8,
+      "India-country-only": 2,
+      "uncertain": 6
+    }
+  },
+  "registrySha256": "818d5131f727db371b3f31eec6b0276ed81bfcc986128a9e2d2acedbf9627029",
+  "referenceArchiveSha256": "34c88f9a8d142975fff0fc0a640e85ad4851c8a26e367098fc4fed1c8ecd8a30",
+  "method": "8 seeded interior and 8 edge points on largest polygon per state; app Python asset reader, 20 m accuracy; sampling is not exhaustive"
+}

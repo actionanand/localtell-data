@@ -1,0 +1,623 @@
+{
+  "reviewOnly": true,
+  "publicationBlocked": true,
+  "priorReportSha256": "cf1607d2f79a48b1945936d28cda9c3f19d3ff7f08d4c5d36612ded13e41115a",
+  "jklaReportSha256": "1a1e60df374ee1b5a8a54b31fecbf4370e6c7f3cbbe52b4ef6a52cd7c7359f7b",
+  "referenceSha256": "4de6e915a208e8dd04691737dc9095792298f18f37af9780d56adc67e9a0f93b",
+  "archives": [
+    {
+      "file": "AR-review-v8.db.gz",
+      "sha256": "d82a5355effd2414ef96db1faab175fdb20b81b9453435555b9441b65fde15e3",
+      "compressedBytes": 547170
+    },
+    {
+      "file": "AR-ta-review-base-v8-names-v2.db.gz",
+      "sha256": "becff29c403ebf52e76bbd9187031c2b65075cec500367c7803300c1b59fa509",
+      "compressedBytes": 196376
+    },
+    {
+      "file": "AR-sa-review-base-v8-names-v2.db.gz",
+      "sha256": "4269b09323b04b27c0b115d74c770f13586a3ad34002ad23289a6b768e035a7d",
+      "compressedBytes": 196382
+    },
+    {
+      "file": "GJ-review-v9.db.gz",
+      "sha256": "514ac6997d73642cbf97ca0b1b3e1ec1999fd4bf49e29310394e3d2ea079747c",
+      "compressedBytes": 2189299
+    },
+    {
+      "file": "GJ-ta-review-base-v9-names-v4.db.gz",
+      "sha256": "d3469774cbb296f3c0c9638858017d7c68b985361deedcee2ecb74a35fd59cd1",
+      "compressedBytes": 284336
+    },
+    {
+      "file": "GJ-sa-review-base-v9-names-v4.db.gz",
+      "sha256": "456a282a5a6a7768fae075681e3ee76bcd03a46ed187b5746da4ce718face1fb",
+      "compressedBytes": 289103
+    },
+    {
+      "file": "HP-review-v8.db.gz",
+      "sha256": "e9735edd45366f2b3461adf98faa032e25a079e8389333eb5488cfaf2bedd854",
+      "compressedBytes": 992790
+    },
+    {
+      "file": "HP-ta-review-base-v8-names-v3.db.gz",
+      "sha256": "e9805c17cf06159754d0c522a73a55fd59f8dcc6aea321101a17f496afc66357",
+      "compressedBytes": 896365
+    },
+    {
+      "file": "HP-sa-review-base-v8-names-v3.db.gz",
+      "sha256": "2fff189c2aeb0f0ddf25ab82edaf81e22a053d0d80ee0a3714ce0a23d299a941",
+      "compressedBytes": 898250
+    },
+    {
+      "file": "HR-review-v6.db.gz",
+      "sha256": "e6d7233a7ab92c8c5724ebe8ef56e1f7c7fe514094aef5382450c894269fe78b",
+      "compressedBytes": 642037
+    },
+    {
+      "file": "HR-ta-review-base-v6-names-v2.db.gz",
+      "sha256": "e398db464c72bdb3a22f6a6b54229900dc7809b6ae2dadecd84a33ef0d6544d3",
+      "compressedBytes": 179501
+    },
+    {
+      "file": "HR-sa-review-base-v6-names-v2.db.gz",
+      "sha256": "2eca6ec2f5ed6499a79b0ab0b453c3a95527447b49eb4a60bf5c3c3c8fce7afd",
+      "compressedBytes": 180446
+    },
+    {
+      "file": "JK-review-v6.db.gz",
+      "sha256": "6b83c8c356767303e03c46fd70defd55908710d9d3ec93388e4e83155e961e9b",
+      "compressedBytes": 611688
+    },
+    {
+      "file": "JK-ta-review-base-v6-names-v2.db.gz",
+      "sha256": "dfc71c30b7efe17133b5f65bc28c5e4c11e7010a6782ecb233f81ba31e56bea2",
+      "compressedBytes": 321811
+    },
+    {
+      "file": "JK-sa-review-base-v6-names-v2.db.gz",
+      "sha256": "0589cb4f3fba062989dbb1a99fb514a159178d7583babf518595404d79d1c627",
+      "compressedBytes": 320976
+    },
+    {
+      "file": "LA-review-v6.db.gz",
+      "sha256": "4df7483f831fb0aa6fe74367a217bad7fbf90cdcb76e7fff072c4d0b925af0bc",
+      "compressedBytes": 248108
+    },
+    {
+      "file": "LA-ta-review-base-v6-names-v2.db.gz",
+      "sha256": "baf55562772203bb821f380a3eede429eeb900c70128f3befaf0b3e8f992e03a",
+      "compressedBytes": 79847
+    },
+    {
+      "file": "LA-sa-review-base-v6-names-v2.db.gz",
+      "sha256": "33f8b7082a4b516eef2bf17cef20ce5e135470f406f73106f7d8a8cea8cc232d",
+      "compressedBytes": 80443
+    },
+    {
+      "file": "PB-review-v8.db.gz",
+      "sha256": "2ac5f5b184b1fce938c8bafad8ed28e796d847832ccb8f944d39a2fd30d7f9c3",
+      "compressedBytes": 1065637
+    },
+    {
+      "file": "PB-ta-review-base-v8-names-v3.db.gz",
+      "sha256": "10402ee917941d3338230a884f13e414d87e24e43aa9ac89d2b7ed4c300aa4a6",
+      "compressedBytes": 530126
+    },
+    {
+      "file": "PB-sa-review-base-v8-names-v3.db.gz",
+      "sha256": "fa502e6cb9b18f3047d02e39ac0648af63597090f9dec52dc55bcedc19804187",
+      "compressedBytes": 533069
+    },
+    {
+      "file": "RJ-review-v7.db.gz",
+      "sha256": "3397ea64068458ff50facde2ede96bb61badf4d361aec4699a6d2dac54986b38",
+      "compressedBytes": 3423719
+    },
+    {
+      "file": "RJ-ta-review-base-v7-names-v2.db.gz",
+      "sha256": "8f136a253599760530c4a436b2643dd187d4745ff5510de3ac1d62836a3b4aa0",
+      "compressedBytes": 2345339
+    },
+    {
+      "file": "RJ-sa-review-base-v7-names-v2.db.gz",
+      "sha256": "2e567fa8741cb275a96dc01254c3fbb95e610333a15c8d7858008badbcfbe00e",
+      "compressedBytes": 2363095
+    },
+    {
+      "file": "SK-review-v5.db.gz",
+      "sha256": "37fb54f6b1b3e0e36bb564190dcd0f3ead8b88869a27082384862fbe3c1ab9cb",
+      "compressedBytes": 140702
+    },
+    {
+      "file": "SK-ta-review-base-v5-names-v2.db.gz",
+      "sha256": "052292c9db8bc37fcda178efc2ca0d33b0c651f2199533bd534db316d6789a72",
+      "compressedBytes": 12772
+    },
+    {
+      "file": "SK-sa-review-base-v5-names-v2.db.gz",
+      "sha256": "950398515f80069fef26e6bbfd6ad42d226237c92f66db0bf8a46dd2f64bd8e7",
+      "compressedBytes": 12804
+    },
+    {
+      "file": "UK-review-v5.db.gz",
+      "sha256": "536de341da2c00e675d65d6cbc9bd106020dd831fe55a77ceb12a09c8661fe1a",
+      "compressedBytes": 1041979
+    },
+    {
+      "file": "UK-ta-review-base-v5-names-v3.db.gz",
+      "sha256": "af1af66741db6b56fba631c7488993bd7863fb5069131a668948f6f4c436d928",
+      "compressedBytes": 916479
+    },
+    {
+      "file": "UK-sa-review-base-v5-names-v3.db.gz",
+      "sha256": "2d026a77c18eb0844af1011dd4221dbb7a9412836965b9fc8dc1b395ebc4c31b",
+      "compressedBytes": 923324
+    }
+  ],
+  "records": [
+    {
+      "pack": "HP",
+      "id": 14330,
+      "status": "area-only",
+      "evidence": [
+        "https://censusindia.gov.in/nada/index.php/catalog/478/download/1560/DH_2011_0203_PART_A_DCHB_LAHUL_SPITI.pdf#page=315",
+        "https://mapcarta.com/N13173530327"
+      ],
+      "reason": "Census confirms the nearby Kaurik/Spiti administrative context; the exact Lepcha source point has conflicting country attribution and is outside the pinned reference. Do not present it as a civilian settlement or assert country membership.",
+      "originalName": "Lepcha",
+      "sourceDistrict": "Lahaul and Spiti",
+      "sourceSubDistrict": "Spiti",
+      "sourceState": "Himachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 2063,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Spiti, Lahaul and Spiti, Himachal Pradesh",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: ஸ்பிதி, லஹௌல் மற்றும் ஸ்பிதி, இமாச்சல பிரதேசம்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: स्पिति, लहौल् एवं स्पिति, हिमाचलप्रदेशः"
+      }
+    },
+    {
+      "pack": "UK",
+      "id": 1034,
+      "status": "area-only",
+      "evidence": [
+        "https://dehradun.nic.in/tehsils/",
+        "https://mapcarta.com/N342115073"
+      ],
+      "reason": "Official list confirms Tyuni in Dehradun. The Phadej gazetteer derives from OSM and is not independent proof; pinned reference places the point in HP, original UK district and subdistrict polygons contain it. UK is the source map, not a proven owner.",
+      "originalName": "Phadej",
+      "sourceDistrict": "Dehradun",
+      "sourceSubDistrict": "Tyuni",
+      "sourceState": "Uttarakhand",
+      "referenceOwners": [
+        "HP"
+      ],
+      "distanceFromOwnReferenceMetres": 206,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Tyuni, Dehradun, Uttarakhand",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: த்யுனி, டேராடூன், உத்தராகண்ட்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: त्युनि, देहरादून्, उत्तराखण्डम्"
+      }
+    },
+    {
+      "pack": "AR",
+      "id": 635,
+      "status": "attested-area",
+      "evidence": [
+        "https://censusindia.gov.in/nada/index.php/catalog/9547",
+        "https://uppersubansiri.nic.in/circles/"
+      ],
+      "reason": "Census lists Ishneya (Isnia) I and II in Taksing; it does not identify which village the source coordinate represents. Use Ishneya area with exact location unconfirmed, not an asserted village identity.",
+      "originalName": "Ishneya",
+      "sourceDistrict": "Upper Subansiri",
+      "sourceSubDistrict": "Taksing Circle",
+      "sourceState": "Arunachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 151,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Ishneya area (exact location unconfirmed) — source map area: Taksing Circle, Upper Subansiri, Arunachal Pradesh",
+        "ta": "இஷ்நெய பகுதி (துல்லியமான இடம் உறுதியாகவில்லை) — மூல வரைபடப் பகுதி: தக்ஸிங் வட்டம், மேல் ஸுபன்ஸிரி, அருணாச்சலப் பிரதேசம்",
+        "sa": "इश्नेय क्षेत्रम् (यथार्थस्थानम् अप्रमाणितम्) — मूलमानचित्रस्य क्षेत्रम्: तक्सिङ् मण्डलम्, ऊर्ध्व सुबन्सिरि, अरुणाचल प्रदेशः"
+      }
+    },
+    {
+      "pack": "AR",
+      "id": 642,
+      "status": "area-only",
+      "evidence": [
+        "https://censusindia.gov.in/nada/index.php/catalog/9547",
+        "https://uppersubansiri.nic.in/circles/"
+      ],
+      "reason": "Census records Ojugu, but the spelling alone does not prove identity with Juga. Taksing and Upper Subansiri context is attested, exact point is not.",
+      "originalName": "Juga",
+      "sourceDistrict": "Upper Subansiri",
+      "sourceSubDistrict": "Taksing Circle",
+      "sourceState": "Arunachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 3273,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Taksing Circle, Upper Subansiri, Arunachal Pradesh",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: தக்ஸிங் வட்டம், மேல் ஸுபன்ஸிரி, அருணாச்சலப் பிரதேசம்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: तक्सिङ् मण्डलम्, ऊर्ध्व सुबन्सिरि, अरुणाचल प्रदेशः"
+      }
+    },
+    {
+      "pack": "AR",
+      "id": 797,
+      "status": "area-only",
+      "evidence": [
+        "https://uppersubansiri.nic.in/circles/"
+      ],
+      "reason": "Official Taksing circle exists; prior source row is administrative fallback, not a named settlement.",
+      "originalName": "Administrative area: Taksing Circle",
+      "sourceDistrict": "Upper Subansiri",
+      "sourceSubDistrict": "Taksing Circle",
+      "sourceState": "Arunachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 1107,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Taksing Circle, Upper Subansiri, Arunachal Pradesh",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: தக்ஸிங் வட்டம், மேல் ஸுபன்ஸிரி, அருணாச்சலப் பிரதேசம்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: तक्सिङ् मण्डलम्, ऊर्ध्व सुबन्सिरि, अरुणाचल प्रदेशः"
+      }
+    },
+    {
+      "pack": "AR",
+      "id": 817,
+      "status": "area-only",
+      "evidence": [
+        "https://anjaw.nic.in/about-district/",
+        "https://anjaw.nic.in/tourist-place/chaglagam/"
+      ],
+      "reason": "Official district confirms Chaglagam circle. Exact Drakshung identity and ownership not independently corroborated.",
+      "originalName": "Drakshung",
+      "sourceDistrict": "Anjaw district",
+      "sourceSubDistrict": "Chaglagam Circle",
+      "sourceState": "Arunachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 11215,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Chaglagam Circle, Anjaw district, Arunachal Pradesh",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: சக்லகம் வட்டம், அஞ்ஜவ் மாவட்டம், அருணாச்சலப் பிரதேசம்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: चग्लगम् मण्डलम्, अञ्जव् जनपदः, अरुणाचल प्रदेशः"
+      }
+    },
+    {
+      "pack": "AR",
+      "id": 819,
+      "status": "area-only",
+      "evidence": [
+        "https://anjaw.nic.in/about-district/",
+        "https://anjaw.nic.in/tourist-place/chaglagam/"
+      ],
+      "reason": "Official district confirms Chaglagam circle. Exact Taklung identity and ownership not independently corroborated.",
+      "originalName": "Taklung",
+      "sourceDistrict": "Anjaw district",
+      "sourceSubDistrict": "Chaglagam Circle",
+      "sourceState": "Arunachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 1419,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Chaglagam Circle, Anjaw district, Arunachal Pradesh",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: சக்லகம் வட்டம், அஞ்ஜவ் மாவட்டம், அருணாச்சலப் பிரதேசம்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: चग्लगम् मण्डलम्, अञ्जव् जनपदः, अरुणाचल प्रदेशः"
+      }
+    },
+    {
+      "pack": "AR",
+      "id": 1620,
+      "status": "area-only",
+      "evidence": [
+        "https://dibangvalley.nic.in/administrative-setup/"
+      ],
+      "reason": "Official Etalin administrative context confirmed; exact Ahu Cheko identity and coordinate not independently corroborated.",
+      "originalName": "Ahu Cheko",
+      "sourceDistrict": "Dibang Valley",
+      "sourceSubDistrict": "Etalin Circle",
+      "sourceState": "Arunachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 260,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Etalin Circle, Dibang Valley, Arunachal Pradesh",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: எதலின் வட்டம், திபங் பள்ளத்தாக்கு, அருணாச்சலப் பிரதேசம்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: एतलिन् मण्डलम्, दिबङ् उपत्यका, अरुणाचल प्रदेशः"
+      }
+    },
+    {
+      "pack": "AR",
+      "id": 2077,
+      "status": "area-only",
+      "evidence": [
+        "https://dibangvalley.nic.in/administrative-setup/",
+        "https://dibangvalley.nic.in/subdivision-blocks/"
+      ],
+      "reason": "Official Etalin circle exists. Old placeholder does not name a settlement or independently confirm territorial assignment.",
+      "originalName": "Administrative area: Etalin Circle",
+      "sourceDistrict": "Dibang Valley",
+      "sourceSubDistrict": "Etalin Circle",
+      "sourceState": "Arunachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 7168,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Etalin Circle, Dibang Valley, Arunachal Pradesh",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: எதலின் வட்டம், திபங் பள்ளத்தாக்கு, அருணாச்சலப் பிரதேசம்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: एतलिन् मण्डलम्, दिबङ् उपत्यका, अरुणाचल प्रदेशः"
+      }
+    },
+    {
+      "pack": "AR",
+      "id": 2078,
+      "status": "area-only",
+      "evidence": [
+        "https://dibangvalley.nic.in/administrative-setup/",
+        "https://dibangvalley.nic.in/subdivision-blocks/"
+      ],
+      "reason": "Separate source representative of the same administrative area. Preserve both coordinates; do not invent two village names.",
+      "originalName": "Administrative area: Etalin Circle",
+      "sourceDistrict": "Dibang Valley",
+      "sourceSubDistrict": "Etalin Circle",
+      "sourceState": "Arunachal Pradesh",
+      "referenceOwners": [],
+      "distanceFromOwnReferenceMetres": 6404,
+      "sourcePolygonContext": [
+        "district",
+        "sub_district"
+      ],
+      "labels": {
+        "en": "Unconfirmed locality — source map area: Etalin Circle, Dibang Valley, Arunachal Pradesh",
+        "ta": "உறுதிப்படுத்தப்படாத இடம் — மூல வரைபடப் பகுதி: எதலின் வட்டம், திபங் பள்ளத்தாக்கு, அருணாச்சலப் பிரதேசம்",
+        "sa": "अप्रमाणितं स्थानम् — मूलमानचित्रस्य क्षेत्रम्: एतलिन् मण्डलम्, दिबङ् उपत्यका, अरुणाचल प्रदेशः"
+      }
+    },
+    {
+      "pack": "LA",
+      "id": 11,
+      "status": "attested-boundary",
+      "evidence": [
+        "https://www.incredibleindia.gov.in/en/trips/trip-listing/srinagar-to-manali-via-ladakh",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2117332&lang=1&reg=37"
+      ],
+      "reason": "Official tourism and PIB attest Zoji La as a pass linking Kashmir and Ladakh. The source LA pack point is within JK in the pinned reference. Show named inter-UT boundary area and LA source map; do not present Drass as a verified district or reassign a coordinate.",
+      "originalName": "Zoji La",
+      "sourceDistrict": "Drass",
+      "sourceSubDistrict": null,
+      "sourceState": "Ladakh",
+      "referenceOwners": [
+        "JK"
+      ],
+      "distanceFromOwnReferenceMetres": 9,
+      "sourcePolygonContext": [
+        "district"
+      ],
+      "labels": {
+        "en": "Zoji La — Jammu and Kashmir / Ladakh boundary area; source map: Ladakh",
+        "ta": "ஜோஜி ல — ஜம்மு காஷ்மீர் / லடாக் எல்லைப் பகுதி; மூல வரைபடம்: லடாக்",
+        "sa": "जोजि ल — जम्मू-कश्मीर / लद्दाख् सीमाक्षेत्रम्; मूलमानचित्रम्: लद्दाखः"
+      }
+    }
+  ],
+  "stateWitnesses": [
+    {
+      "pack": "AN",
+      "latitude": 12.6115016,
+      "longitude": 92.8689965
+    },
+    {
+      "pack": "AP",
+      "latitude": 15.8954617,
+      "longitude": 79.6218947
+    },
+    {
+      "pack": "AR",
+      "latitude": 28.0582582,
+      "longitude": 94.9978895
+    },
+    {
+      "pack": "AS",
+      "latitude": 26.0538136,
+      "longitude": 90.7597527
+    },
+    {
+      "pack": "BR",
+      "latitude": 25.9040573,
+      "longitude": 86.1225808
+    },
+    {
+      "pack": "CG",
+      "latitude": 20.9443875,
+      "longitude": 81.5056389
+    },
+    {
+      "pack": "CH",
+      "latitude": 30.7308541,
+      "longitude": 76.7842207
+    },
+    {
+      "pack": "DH",
+      "latitude": 20.204326,
+      "longitude": 73.0066532
+    },
+    {
+      "pack": "DL",
+      "latitude": 28.6438458,
+      "longitude": 77.1238653
+    },
+    {
+      "pack": "GA",
+      "latitude": 15.3507172,
+      "longitude": 74.1021936
+    },
+    {
+      "pack": "GJ",
+      "latitude": 22.4158822,
+      "longitude": 71.9917433
+    },
+    {
+      "pack": "HP",
+      "latitude": 31.8169519,
+      "longitude": 77.3549911
+    },
+    {
+      "pack": "HR",
+      "latitude": 29.2910114,
+      "longitude": 76.0519086
+    },
+    {
+      "pack": "JH",
+      "latitude": 23.6597514,
+      "longitude": 85.1690204
+    },
+    {
+      "pack": "JK",
+      "latitude": 33.7029598,
+      "longitude": 74.9311028
+    },
+    {
+      "pack": "KA",
+      "latitude": 15.02661,
+      "longitude": 75.5349974
+    },
+    {
+      "pack": "KL",
+      "latitude": 10.5444261,
+      "longitude": 76.427621
+    },
+    {
+      "pack": "LA",
+      "latitude": 34.7165114,
+      "longitude": 77.6621399
+    },
+    {
+      "pack": "LD",
+      "latitude": 10.811652,
+      "longitude": 73.6767165
+    },
+    {
+      "pack": "MH",
+      "latitude": 18.8181875,
+      "longitude": 75.4275513
+    },
+    {
+      "pack": "ML",
+      "latitude": 25.5735794,
+      "longitude": 91.2647379
+    },
+    {
+      "pack": "MN",
+      "latitude": 24.7624294,
+      "longitude": 93.8657321
+    },
+    {
+      "pack": "MP",
+      "latitude": 23.9700756,
+      "longitude": 79.3949407
+    },
+    {
+      "pack": "MZ",
+      "latitude": 23.2305383,
+      "longitude": 92.8665068
+    },
+    {
+      "pack": "NL",
+      "latitude": 26.116772,
+      "longitude": 94.5556594
+    },
+    {
+      "pack": "OD",
+      "latitude": 20.1899836,
+      "longitude": 84.4791231
+    },
+    {
+      "pack": "PB",
+      "latitude": 31.0271293,
+      "longitude": 75.5839869
+    },
+    {
+      "pack": "PY",
+      "latitude": 10.9156132,
+      "longitude": 79.8063445
+    },
+    {
+      "pack": "RJ",
+      "latitude": 26.6287983,
+      "longitude": 73.8266083
+    },
+    {
+      "pack": "SK",
+      "latitude": 27.603964,
+      "longitude": 88.4579042
+    },
+    {
+      "pack": "TN",
+      "latitude": 10.8212444,
+      "longitude": 78.3491646
+    },
+    {
+      "pack": "TR",
+      "latitude": 23.735099,
+      "longitude": 91.6520077
+    },
+    {
+      "pack": "TS",
+      "latitude": 17.8763956,
+      "longitude": 79.2975929
+    },
+    {
+      "pack": "UK",
+      "latitude": 30.0924849,
+      "longitude": 79.3224589
+    },
+    {
+      "pack": "UP",
+      "latitude": 27.1380359,
+      "longitude": 80.7789977
+    },
+    {
+      "pack": "WB",
+      "latitude": 24.3891646,
+      "longitude": 88.0617362
+    }
+  ],
+  "canonicalRows": 89717,
+  "localizedFields": 715636,
+  "archiveCount": 30,
+  "registrySha256": "818d5131f727db371b3f31eec6b0276ed81bfcc986128a9e2d2acedbf9627029"
+}

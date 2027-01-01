@@ -15,8 +15,8 @@ from pathlib import Path
 from shapely.geometry import Point, Polygon, shape
 from shapely.prepared import prep
 
-REFERENCE_SHA256 = "8c78e029ea9d145f25d850cab3f0afd050ee8dc20b443ae9d471a2167fe343b3"
-REFERENCE_TAG = "india-territorial-preview-v1"
+REFERENCE_SHA256 = "f9e7ebfc949ccd57a93942c6e093d71b21bc6510ccc74afe735ea5f02a597f27"
+REFERENCE_TAG = "cell-data-v3-border-soi-v1"
 REFERENCE_ROLE = "conservative-exclusion-not-sovereignty"
 MAX_SAMPLES = 100
 PACK_ID = re.compile(r"[A-Za-z0-9._-]{1,64}")

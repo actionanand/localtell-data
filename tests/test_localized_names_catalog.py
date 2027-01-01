@@ -105,6 +105,23 @@ class LocalizedNamesCatalogTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_localized_names_manifest(doc, "LK", base)
 
+    def test_soi_pair_and_archive_are_strict(self):
+        catalog = copy.deepcopy(self.catalog)
+        india = catalog["countries"][0]
+        india[TERRITORIAL_FIELDS[0]] = "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-border-soi-v1/manifest.json"
+        india[TERRITORIAL_FIELDS[1]] = "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/IN-soi-v1.json"
+        self.assertEqual(validate_catalog(self.catalog), validate_catalog(catalog))
+        india[TERRITORIAL_FIELDS[1]] = TERRITORIAL_NAMES_URL
+        with self.assertRaises(ValueError):
+            validate_catalog(catalog)
+        doc, base = example()
+        row = doc["packs"][0]
+        row["downloadUrl"] = row["downloadUrl"].replace("localized-names-in-v1", "localized-names-in-border-soi-v1")
+        self.assertEqual(1, validate_localized_names_manifest(doc, "IN", base))
+        row["downloadUrl"] += "?x=1"
+        with self.assertRaises(ValueError):
+            validate_localized_names_manifest(doc, "IN", base)
+
     def test_country_pointer_exactly_bound_to_country(self):
         for wrong in (None, "", LOCALIZED_MANIFEST_ROOT + "LK.json",
                       LOCALIZED_MANIFEST_ROOT + "IN.json?x=1",

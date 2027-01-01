@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "countries": [
+    {
+      "countryCode": "IN",
+      "countryName": "India",
+      "packType": "state_ut",
+      "layout": "regions",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3/manifest.json",
+      "localizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/IN.json",
+      "indiaTerritorialManifestUrl": "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-border-soi-v1/manifest.json",
+      "indiaTerritorialLocalizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/IN-soi-v1.json",
+      "enabled": true
+    },
+    {
+      "countryCode": "LK",
+      "countryName": "Sri Lanka",
+      "packType": "province",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-lk-v1/manifest-LK.json",
+      "enabled": true,
+      "localizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/LK.json"
+    },
+    {
+      "countryCode": "NP",
+      "countryName": "Nepal",
+      "packType": "province",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v2/manifest-NP.json",
+      "enabled": true
+    },
+    {
+      "countryCode": "MV",
+      "countryName": "Maldives",
+      "packType": "atoll",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mv-v1/manifest-MV.json",
+      "enabled": true
+    },
+    {
+      "countryCode": "BD",
+      "countryName": "Bangladesh",
+      "packType": "division",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-bd-v2/manifest-BD.json",
+      "enabled": true
+    },
+    {
+      "countryCode": "BT",
+      "countryName": "Bhutan",
+      "packType": "district",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-bt-v2/manifest-BT.json",
+      "enabled": true
+    },
+    {
+      "countryCode": "PK",
+      "countryName": "Pakistan",
+      "packType": "province",
+      "layout": "flat",
+      "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-pk-v1/manifest-PK.json",
+      "enabled": true
+    }
+  ]
+}

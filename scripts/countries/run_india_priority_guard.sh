@@ -16,11 +16,11 @@ trap 'rm -rf -- "$WORK"' EXIT
 
 REFERENCE="$WORK/india-priority-exclusion.geojson.gz"
 curl --fail --location --silent --show-error --retry 3 \
-  https://github.com/actionanand/localtell-data/releases/download/india-territorial-preview-v1/india-priority-exclusion.geojson.gz \
+  https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-border-soi-v1/india-priority-exclusion.geojson.gz \
   -o "$REFERENCE"
 
 printf '%s  %s\n' \
-  "8c78e029ea9d145f25d850cab3f0afd050ee8dc20b443ae9d471a2167fe343b3" \
+  "f9e7ebfc949ccd57a93942c6e093d71b21bc6510ccc74afe735ea5f02a597f27" \
   "$REFERENCE" | sha256sum -c -
 
 "${PYTHON:-python3}" "$SCRIPT_DIR/check_india_priority_overlap.py" \

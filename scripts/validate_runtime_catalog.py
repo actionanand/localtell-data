@@ -15,6 +15,8 @@ SHA256 = re.compile(r"[0-9a-f]{64}")
 LOCALIZED_MANIFEST_ROOT = "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/"
 TERRITORIAL_BASE_URL = "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-territorial-v1/manifest.json"
 TERRITORIAL_NAMES_URL = LOCALIZED_MANIFEST_ROOT + "IN-territorial-v1.json"
+SOI_BASE_URL = "https://github.com/actionanand/localtell-data/releases/download/cell-data-v3-border-soi-v1/manifest.json"
+SOI_NAMES_URL = LOCALIZED_MANIFEST_ROOT + "IN-soi-v1.json"
 TERRITORIAL_FIELDS = ("indiaTerritorialManifestUrl", "indiaTerritorialLocalizedNamesManifestUrl")
 
 
@@ -47,8 +49,7 @@ def validate_catalog(doc):
             if item["localizedNamesManifestUrl"] != expected:
                 raise ValueError(f"untrusted localized names manifest URL: {code}")
         if any(field in item for field in TERRITORIAL_FIELDS):
-            if (code != "IN" or item.get(TERRITORIAL_FIELDS[0]) != TERRITORIAL_BASE_URL
-                    or item.get(TERRITORIAL_FIELDS[1]) != TERRITORIAL_NAMES_URL
+            if (code != "IN" or (item.get(TERRITORIAL_FIELDS[0]), item.get(TERRITORIAL_FIELDS[1])) not in ((TERRITORIAL_BASE_URL, TERRITORIAL_NAMES_URL), (SOI_BASE_URL, SOI_NAMES_URL))
                     or "localizedNamesManifestUrl" not in item):
                 raise ValueError(f"invalid territorial manifest pair: {code}")
         if code == "IN":
@@ -128,7 +129,7 @@ def validate_localized_names_manifest(doc, country_code, base_manifest=None):
                                + r"cell-data-v3-territorial-v[1-9][0-9]{0,18}/"
                                + re.escape(f"{pack_id}-{language}-territorial-base-v{item['basePackVersion']}-names-v{item['version']}.db.gz"))
         trusted = isinstance(url, str) and (re.fullmatch(pattern, url) or
-                   (country_code == "IN" and re.fullmatch(territorial_pattern, url)))
+                   (country_code == "IN" and (re.fullmatch(territorial_pattern, url) or url == "https://github.com/actionanand/localtell-data/releases/download/localized-names-in-border-soi-v1/" + filename)))
         if not trusted or url in urls:
             raise ValueError(f"untrusted or duplicate localized names download URL: {identity}")
         urls.add(url)
@@ -150,7 +151,8 @@ def validate_catalog_language_manifests(doc, root, base_manifests=None):
         counts[code] = validate_localized_names_manifest(
             json.loads(path.read_text(encoding="utf-8")), code, base_manifests.get(code))
     if any(TERRITORIAL_FIELDS[0] in item for item in doc["countries"]):
-        code = "IN-territorial-v1"
+        india = next(item for item in doc["countries"] if item["countryCode"] == "IN")
+        code = "IN-soi-v1" if india[TERRITORIAL_FIELDS[1]] == SOI_NAMES_URL else "IN-territorial-v1"
         path = root / "catalog/localized-names" / f"{code}.json"
         if not path.is_file() or path.stat().st_size > LOCALIZED_MANIFEST_LIMIT:
             raise ValueError("missing or oversized territorial localized names manifest")
@@ -206,14 +208,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-manifest", metavar="CC=PATH", action="append", default=[],
                         help="verified base manifest for a country with published localized packs; repeat as needed")
+    parser.add_argument("--catalog", choices=("countries.json", "countries-soi-v1.json"), default="countries.json")
     args = parser.parse_args()
     bases = {}
     for spec in args.base_manifest:
         code, sep, filename = spec.partition("=")
-        if not sep or (not re.fullmatch(r"[A-Z]{2}", code) and code != "IN-territorial-v1") or code in bases or not filename:
+        if not sep or (not re.fullmatch(r"[A-Z]{2}", code) and code not in ("IN-territorial-v1", "IN-soi-v1")) or code in bases or not filename:
             parser.error("use a unique --base-manifest CC=PATH for each country")
         bases[code] = json.loads(Path(filename).read_text(encoding="utf-8"))
-    path = ROOT / "catalog/countries.json"
+    path = ROOT / "catalog" / args.catalog
     if path.stat().st_size > 64 * 1024:
         raise ValueError("catalog exceeds client limit")
     doc = json.loads(path.read_text(encoding="utf-8"))

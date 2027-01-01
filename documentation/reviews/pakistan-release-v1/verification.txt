@@ -1,0 +1,22 @@
+PASS lookup Quetta: name: Quetta City Tehsil; PK-BA
+PASS PK-BA: 1480 settlements, 36 districts, exact database bytes, schema-v3 and RTree
+PASS lookup Islamabad: name: Islamabad; PK-IS
+PASS PK-IS: 284 settlements, 1 districts, exact database bytes, schema-v3 and RTree
+PASS lookup Peshawar: name: Peshawar; PK-KP
+PASS PK-KP: 4930 settlements, 37 districts, exact database bytes, schema-v3 and RTree
+PASS lookup Lahore: name: Lahore; PK-PB
+PASS lookup Gujranwala: name: Gujranwala; PK-PB
+PASS PK-PB: 15691 settlements, 41 districts, exact database bytes, schema-v3 and RTree
+PASS lookup Karachi: name: Artillery Maidan; PK-SD
+PASS PK-SD: 8113 settlements, 30 districts, exact database bytes, schema-v3 and RTree
+PASS coverage Quetta: PK-BA
+PASS coverage Islamabad: PK-IS
+PASS coverage Peshawar: PK-KP
+PASS coverage Lahore: PK-PB
+PASS coverage Karachi: PK-SD
+PASS coverage Gujranwala: PK-PB
+PASS coverage Gilgit: outside all Pakistan packs
+PASS coverage Skardu: outside all Pakistan packs
+PASS coverage Mirpur: outside all Pakistan packs
+PASS coverage Muzaffarabad: outside all Pakistan packs
+PASS all five archives, 30,498 settlements, 145 districts, 10 reference coordinates; no publication

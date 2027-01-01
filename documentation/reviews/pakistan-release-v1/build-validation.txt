@@ -1,0 +1,13 @@
+Building PK-BA
+PASS PK-BA {'settlements': 1480, 'districts': 36, 'rows': 1517, 'geometryRows': 81, 'pointOnlyGeometryExceptions': 0, 'sha256': '2e813daf7832b4b90931d2d202ea18038c3d7144c09491c505b012eaabbf17ea', 'rawSha256': '75c605938a9ba3d85546a50d92c5e45af1b56d6aada4740ae60ddd1d9704d091'}
+Building PK-IS
+PASS PK-IS {'settlements': 284, 'districts': 1, 'rows': 286, 'geometryRows': 51, 'pointOnlyGeometryExceptions': 0, 'sha256': 'e16f06ade878034d5f3ca38451b9b165734c98a131a9baf112244bba08320d60', 'rawSha256': 'ead5d35b5fd31aac0db130f932ff0295a131edf045fdf878f05028764a2ef0c9'}
+Building PK-KP
+PASS PK-KP {'settlements': 4930, 'districts': 37, 'rows': 4968, 'geometryRows': 153, 'pointOnlyGeometryExceptions': 2, 'sha256': '5ab28f3340c652ab3148dfa68729fb17369d4221dcaf93b5640e39e62a699fec', 'rawSha256': 'f18e4f8827f969c601dfc7b8c89e364cb8b93e45bcd2d6b17a2522f01ad86bd3'}
+Building PK-PB
+Warning 1: Ring Self-intersection at or near point 70.423232900000002 28.329108000000002
+PASS PK-PB {'settlements': 15691, 'districts': 41, 'rows': 15733, 'geometryRows': 863, 'pointOnlyGeometryExceptions': 3, 'sha256': '45bab431f37579fbb8dbf7a221dda86e32241e01c93a5c9c4a5b2e29ac33e347', 'rawSha256': 'fb0b0e558af0f5954eae5dd124803561b0ca8e3dfa810af9618d9013b1fe9f4c'}
+Building PK-SD
+Warning 1: Self-intersection at or near point 67.068508058516457 24.844204833246099
+PASS PK-SD {'settlements': 8113, 'districts': 30, 'rows': 8144, 'geometryRows': 690, 'pointOnlyGeometryExceptions': 37, 'sha256': '891f98b3ac281d2eeac80cecc60d78b7e675ed4f5d5447998e6f0dc3bd248c0d', 'rawSha256': 'bf8727e2f019fabf6aab28cb561323f4f8517a5ffcce5e177ce00c293105b2bf'}
+PASS all stored pack footprint checks; local assets only

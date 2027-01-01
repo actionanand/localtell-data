@@ -1,0 +1,26 @@
+{
+  "status": "review-only; not publication-ready",
+  "sourceSha256": "e2f81be71ad5300838dbebbf85e1ea86804eb91be18b31f0610b30980e03195c",
+  "inputs": {
+    "pakistan-review.json.gz": "9c430f4f181f13b0ee0cdba75f661a7da0d516a9db4ee1fc643435af58da8637",
+    "india-priority-exclusion.geojson.gz": "8c78e029ea9d145f25d850cab3f0afd050ee8dc20b443ae9d471a2167fe343b3",
+    "localtell-pakistan-gujranwala-review.json": "9268453ed9aa63604f49d437bcdd2a182c14714b1872e897d574b96e1d235ba4"
+  },
+  "nameDecisions": {
+    "source-latin": 78,
+    "generated-romanization": 413,
+    "hold-for-evidence": 13
+  },
+  "retainedSettlementCandidatesBeforeNameHolds": 30511,
+  "geographicDistrictCandidates": 145,
+  "districtAssignmentFixes": {
+    "PK-PB": 486,
+    "PK-IS": 284
+  },
+  "limitations": [
+    "Generated romanizations are pronunciation approximations, not official Latin forms.",
+    "Withheld labels require further evidence or a deliberate omission decision; numeric labels may be valid block identifiers.",
+    "Geometry must still be encoded in schema-v3 and checked after round-trip.",
+    "No app workflow, catalog activation, commit or publication executed."
+  ]
+}

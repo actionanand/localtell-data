@@ -1,0 +1,21 @@
+gap 2467.5446677993677 MULTIPOLYGON 98
+component 2467.5446658250908 (73.7963557, 74.5768378, 31.817606, 32.3264047)
+Gujranwala Division 7819.430005879054 outside gap 5351.885340054013 inside gap 2467.544665825091
+Gujranwala City Tehsil 147.09657240841207 outside gap 0.0 inside gap 147.09657240841528
+Kamoke Tehsil 691.6145890355854 outside gap 0.0 inside gap 691.6145890355828
+Nowshera Virkan Tehsil 877.8224700155461 outside gap 0.0 inside gap 877.8224700155461
+Wazirabad Tehsil 528.435582217789 outside gap 528.4355822177879 inside gap 0.0
+Wazirabad District 1175.227368851481 outside gap 1175.2273688514795 inside gap 0.0
+gap outside division 0.0
+Saddar area km2: 751.0110343655368
+tehsil overlap km2 0.0
+tehsil overlap km2 0.0
+tehsil overlap km2 0.0
+Gujranwala union POLYGON area 2467.544665825076 valid True
+union outside gap 0.0 gap outside union 0.0
+union excluded India 0.0
+Missing Punjab points assigned 486 of 486
+unmatched []
+Islamabad assigned 284 of 284
+Gujranwala intersection with existing districts 0.0
+remaining all Punjab gap 0.0

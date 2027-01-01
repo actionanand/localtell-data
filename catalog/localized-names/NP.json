@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "NP",
+  "packs": [
+    {
+      "packId": "NP-P1",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "09a5b7c148b39bdc4b6cef8551fe6b1d68803c4b4bf1f65e1dd58c3a56c7b74f",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P1-ta-base-v2-names-v1.db.gz",
+      "sha256": "bf1b1120d07b4e316cecdc21f1a454705b236c2ae2f2bf8a87637fbdb53bfbd4",
+      "compressedBytes": 110572,
+      "uncompressedBytes": 585728
+    },
+    {
+      "packId": "NP-P1",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "09a5b7c148b39bdc4b6cef8551fe6b1d68803c4b4bf1f65e1dd58c3a56c7b74f",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P1-sa-base-v2-names-v1.db.gz",
+      "sha256": "46c9cf053dd69896d19e4e730e77dfccb5859949076df60eeebe910cbf56e755",
+      "compressedBytes": 111751,
+      "uncompressedBytes": 585728
+    },
+    {
+      "packId": "NP-P2",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "6cfadee9d1b70ed3212babd05cc7b3a291fd00c9d448f8e05957f7f630314bf9",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P2-ta-base-v2-names-v1.db.gz",
+      "sha256": "52f65442cea792be1da4d0de2a9421da56ae9e06796ef69e80e53714f863e57e",
+      "compressedBytes": 59106,
+      "uncompressedBytes": 311296
+    },
+    {
+      "packId": "NP-P2",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "6cfadee9d1b70ed3212babd05cc7b3a291fd00c9d448f8e05957f7f630314bf9",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P2-sa-base-v2-names-v1.db.gz",
+      "sha256": "f36929e7b5bc9e90531e86cb361727a324a1637d0210521a8171df8494ea1dea",
+      "compressedBytes": 59471,
+      "uncompressedBytes": 311296
+    },
+    {
+      "packId": "NP-P3",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "b2e65742c018f5992d145dd13cc54927c959269f90e7d33e7daafaea53f6869e",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P3-ta-base-v2-names-v1.db.gz",
+      "sha256": "6b43a8118d2686c19b3cb7e5adad202ddb936f5db8742cd98ca5e42ae2d9fd11",
+      "compressedBytes": 157835,
+      "uncompressedBytes": 864256
+    },
+    {
+      "packId": "NP-P3",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "b2e65742c018f5992d145dd13cc54927c959269f90e7d33e7daafaea53f6869e",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P3-sa-base-v2-names-v1.db.gz",
+      "sha256": "bb014382885fd8bd35c08c0ae4f0237f2dac97afb927c25080dcad1c216669ed",
+      "compressedBytes": 159511,
+      "uncompressedBytes": 851968
+    },
+    {
+      "packId": "NP-P4",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "b481efecfeb4cae037fb6aea556e2baa73c6a6117e510e2ee052f137aa7e7a75",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P4-ta-base-v2-names-v1.db.gz",
+      "sha256": "d90262161bf484ff1e4e5e2671f711165064f7b87bf74277db218acffc7ff00e",
+      "compressedBytes": 92353,
+      "uncompressedBytes": 475136
+    },
+    {
+      "packId": "NP-P4",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "b481efecfeb4cae037fb6aea556e2baa73c6a6117e510e2ee052f137aa7e7a75",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P4-sa-base-v2-names-v1.db.gz",
+      "sha256": "d1f936670a7e20ec8ff011abe0347e4c51d451dcdeb48c42b93dac926c05e0b0",
+      "compressedBytes": 92924,
+      "uncompressedBytes": 475136
+    },
+    {
+      "packId": "NP-P5",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "a08f1753dcccb1a872635081e31709d3118739ff3d26dd845d901b7e59978a18",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P5-ta-base-v2-names-v1.db.gz",
+      "sha256": "c89c18e7b5d968f5292edb17cd249827a95e80c5346a5e03515f041c135b1020",
+      "compressedBytes": 213728,
+      "uncompressedBytes": 1163264
+    },
+    {
+      "packId": "NP-P5",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "a08f1753dcccb1a872635081e31709d3118739ff3d26dd845d901b7e59978a18",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P5-sa-base-v2-names-v1.db.gz",
+      "sha256": "f3d3dcadc51b9a5fa33f847c718768fba787346aa0008bffad1a50070e941c7e",
+      "compressedBytes": 215485,
+      "uncompressedBytes": 1163264
+    },
+    {
+      "packId": "NP-P6",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "533a63e17b1c9313c8942c5ab2b174df2a562231e8155bd7d3123eac7a9736b8",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P6-ta-base-v1-names-v1.db.gz",
+      "sha256": "9abd3753389b1c283ec587dea2ea6cdfb7f59af670f42286e8352e9b5d99cb57",
+      "compressedBytes": 157957,
+      "uncompressedBytes": 864256
+    },
+    {
+      "packId": "NP-P6",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 1,
+      "basePackSha256": "533a63e17b1c9313c8942c5ab2b174df2a562231e8155bd7d3123eac7a9736b8",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P6-sa-base-v1-names-v1.db.gz",
+      "sha256": "a8607ed0a545596daf4c244058c4c52cc5fcfc8496b7b330b048ef4725c33ee3",
+      "compressedBytes": 159225,
+      "uncompressedBytes": 860160
+    },
+    {
+      "packId": "NP-P7",
+      "language": "ta",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "7471f84c3114ad666372b59a5751255e1545a763f0a0df6f9fa771ff1eef5036",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P7-ta-base-v2-names-v1.db.gz",
+      "sha256": "76bb57c0bbd9b12d2bedbc539abe687122b1bb7b2b941bde7b78e97de0892a86",
+      "compressedBytes": 178619,
+      "uncompressedBytes": 1040384
+    },
+    {
+      "packId": "NP-P7",
+      "language": "sa",
+      "version": 1,
+      "basePackVersion": 2,
+      "basePackSha256": "7471f84c3114ad666372b59a5751255e1545a763f0a0df6f9fa771ff1eef5036",
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/localized-names-np-v1/NP-P7-sa-base-v2-names-v1.db.gz",
+      "sha256": "c00776061f86009aca465f821b53bd92e3b14ec7c187cd8f237ec22f2dacb5bd",
+      "compressedBytes": 179385,
+      "uncompressedBytes": 1028096
+    }
+  ]
+}

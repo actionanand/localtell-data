@@ -27,7 +27,8 @@
       "packType": "province",
       "layout": "flat",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-np-v2/manifest-NP.json",
-      "enabled": true
+      "enabled": true,
+      "localizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/NP.json"
     },
     {
       "countryCode": "MV",
@@ -35,7 +36,8 @@
       "packType": "atoll",
       "layout": "flat",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mv-v1/manifest-MV.json",
-      "enabled": true
+      "enabled": true,
+      "localizedNamesManifestUrl": "https://raw.githubusercontent.com/actionanand/localtell-data/master/catalog/localized-names/MV.json"
     },
     {
       "countryCode": "BD",

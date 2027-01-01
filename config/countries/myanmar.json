@@ -1,0 +1,32 @@
+{
+  "countryCode": "MM",
+  "countryName": "Myanmar",
+  "packType": "state_region",
+  "status": "draft",
+  "strictGeometry": true,
+  "requiredPackIds": [],
+  "packs": [],
+  "workspace": "~/localtell-osm-work/countries/myanmar",
+  "source": {
+    "url": "https://download.geofabrik.de/asia/myanmar/myanmar-latest.osm.pbf",
+    "checksumUrl": "https://download.geofabrik.de/asia/myanmar/myanmar-latest.osm.pbf.md5",
+    "fileName": "myanmar-latest.osm.pbf",
+    "checksumFileName": "myanmar-latest.osm.pbf.md5"
+  },
+  "hierarchy": {
+    "packBoundaryAdminLevel": "4",
+    "districtAdminLevel": "6",
+    "subDistrictAdminLevel": null
+  },
+  "discoveryAdminLevels": ["2", "3", "4", "5", "6", "7", "8", "9"],
+  "naming": {
+    "requireLatin": true,
+    "administrative": ["name:en", "int_name", "name", "official_name:en", "name:latin", "alt_name:en"],
+    "settlement": ["name:en", "int_name", "name", "official_name:en", "name:latin", "alt_name:en"]
+  },
+  "release": {
+    "repository": "actionanand/localtell-data",
+    "tag": "country-mm-v1",
+    "manifestName": "manifest-MM.json"
+  }
+}

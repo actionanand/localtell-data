@@ -1,0 +1,330 @@
+{
+  "baseManifestSha256": {
+    "NP": "34346ba8ab3821aceb4e67f621ef1269668c37c44345ddbe681c46fc8932de81",
+    "MV": "f422521538bdd722735a84b832717bb54e72c21efae086e7ab6e53d5627a6546"
+  },
+  "priorCountryCatalogSha256": "bddd56759dfe699f1a0b63b27f86e677d7bdba834e4bbeafb642ae9ca9de7ab1",
+  "proposedCountryCatalogSha256": "e0368d32945ff89c763fad1c7460c7f7a5cf24eae9f001d8e95783f66e7c9c8f",
+  "packs": [
+    {
+      "countryCode": "NP",
+      "packId": "NP-P1",
+      "language": "ta",
+      "baseVersion": 2,
+      "places": 2162,
+      "fields": 6486,
+      "archiveSha256": "bf1b1120d07b4e316cecdc21f1a454705b236c2ae2f2bf8a87637fbdb53bfbd4"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P1",
+      "language": "sa",
+      "baseVersion": 2,
+      "places": 2162,
+      "fields": 6486,
+      "archiveSha256": "46c9cf053dd69896d19e4e730e77dfccb5859949076df60eeebe910cbf56e755"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P2",
+      "language": "ta",
+      "baseVersion": 2,
+      "places": 1104,
+      "fields": 3312,
+      "archiveSha256": "52f65442cea792be1da4d0de2a9421da56ae9e06796ef69e80e53714f863e57e"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P2",
+      "language": "sa",
+      "baseVersion": 2,
+      "places": 1104,
+      "fields": 3312,
+      "archiveSha256": "f36929e7b5bc9e90531e86cb361727a324a1637d0210521a8171df8494ea1dea"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P3",
+      "language": "ta",
+      "baseVersion": 2,
+      "places": 3047,
+      "fields": 9141,
+      "archiveSha256": "6b43a8118d2686c19b3cb7e5adad202ddb936f5db8742cd98ca5e42ae2d9fd11"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P3",
+      "language": "sa",
+      "baseVersion": 2,
+      "places": 3047,
+      "fields": 9141,
+      "archiveSha256": "bb014382885fd8bd35c08c0ae4f0237f2dac97afb927c25080dcad1c216669ed"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P4",
+      "language": "ta",
+      "baseVersion": 2,
+      "places": 1726,
+      "fields": 5178,
+      "archiveSha256": "d90262161bf484ff1e4e5e2671f711165064f7b87bf74277db218acffc7ff00e"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P4",
+      "language": "sa",
+      "baseVersion": 2,
+      "places": 1726,
+      "fields": 5178,
+      "archiveSha256": "d1f936670a7e20ec8ff011abe0347e4c51d451dcdeb48c42b93dac926c05e0b0"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P5",
+      "language": "ta",
+      "baseVersion": 2,
+      "places": 4330,
+      "fields": 12990,
+      "archiveSha256": "c89c18e7b5d968f5292edb17cd249827a95e80c5346a5e03515f041c135b1020"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P5",
+      "language": "sa",
+      "baseVersion": 2,
+      "places": 4330,
+      "fields": 12990,
+      "archiveSha256": "f3d3dcadc51b9a5fa33f847c718768fba787346aa0008bffad1a50070e941c7e"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P6",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 3156,
+      "fields": 9468,
+      "archiveSha256": "9abd3753389b1c283ec587dea2ea6cdfb7f59af670f42286e8352e9b5d99cb57"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P6",
+      "language": "sa",
+      "baseVersion": 1,
+      "places": 3156,
+      "fields": 9468,
+      "archiveSha256": "a8607ed0a545596daf4c244058c4c52cc5fcfc8496b7b330b048ef4725c33ee3"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P7",
+      "language": "ta",
+      "baseVersion": 2,
+      "places": 3562,
+      "fields": 10686,
+      "archiveSha256": "76bb57c0bbd9b12d2bedbc539abe687122b1bb7b2b941bde7b78e97de0892a86"
+    },
+    {
+      "countryCode": "NP",
+      "packId": "NP-P7",
+      "language": "sa",
+      "baseVersion": 2,
+      "places": 3562,
+      "fields": 10686,
+      "archiveSha256": "c00776061f86009aca465f821b53bd92e3b14ec7c187cd8f237ec22f2dacb5bd"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-07",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 38,
+      "fields": 76,
+      "archiveSha256": "8f0fcf887d381b8d79f2083e3354c6ecd88146cae9c86335554e8c3dc9dd7d60"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-23",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 28,
+      "fields": 56,
+      "archiveSha256": "3b4f30d394f69ebc255f2369705bfea74ff7ebe1225626c01118223569cabeb8"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-25",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 35,
+      "fields": 70,
+      "archiveSha256": "5223ae091a3510558f9f0b47b79698be9a78ed233e6381d9c641ba36bee9bda5"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-24",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 30,
+      "fields": 60,
+      "archiveSha256": "9cfb106759a68a0e09f301e5358a7a19e392542fb4a2a3c163748473189b79a1"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-03",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 37,
+      "fields": 74,
+      "archiveSha256": "f2968271b9e262a06aec74066f70e66bbbac276188135c197ec33041b31a1a8a"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-13",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 65,
+      "fields": 130,
+      "archiveSha256": "b801ff1ca94df64eeec8c5aea5e210a275e79154f65f561015459e46f2fe98c6"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-20",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 68,
+      "fields": 136,
+      "archiveSha256": "28f61e97b08c596b9e544b04734ad7bb5dd27a55684a1e86692d63019d1d553d"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-MLE",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 11,
+      "fields": 30,
+      "archiveSha256": "e3aa1fae6746976cdde26692d575022b5bda694bf79e3982a272c2cccd0919b8"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-02",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 38,
+      "fields": 80,
+      "archiveSha256": "faec8365fffd6a5e24e4a63d256b40eec2ecf69593a575c43a36a27122d4570e"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-00",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 40,
+      "fields": 82,
+      "archiveSha256": "a61c29f74703ae369320d46edd3d7e92cadd8ddb9f52df6ed651e0022962e773"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-12",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 16,
+      "fields": 32,
+      "archiveSha256": "bcbbdbdc1e63bf949ca4ebba70b3cb8c3277054e5b1ca4125a95bd57ee7194fa"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-17",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 27,
+      "fields": 54,
+      "archiveSha256": "ee99272e2845d672159627dd8b3b182c44ed86e53fe4d710a08a4502b3578744"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-14",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 13,
+      "fields": 26,
+      "archiveSha256": "36d289fcc8f2d7e613c07d6c38e43cfedc019f0ec31ccdfeb0de72d5f032885e"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-08",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 48,
+      "fields": 96,
+      "archiveSha256": "81a7b9404c2613081661dad91f9fae7d73d6f24c28cdd250a9aceab55983e369"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-05",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 41,
+      "fields": 82,
+      "archiveSha256": "8b2cf244cfc8758b590e77710ad27392d750c84eb7aad64c6615472fc1e4ad2d"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-27",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 21,
+      "fields": 42,
+      "archiveSha256": "65b4b98d4b7e8eb71a8497ff3600504f0dc8155db5640306562fd360e282d0ff"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-28",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 27,
+      "fields": 54,
+      "archiveSha256": "902b3eeeb5966e5c5818154f9e659c8e7b81f23d7b8a2f64608b385b34c2933d"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-29",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 3,
+      "fields": 6,
+      "archiveSha256": "09e2bd3eada8a42aeebaa253a6419f645eefd715da7604e1662457428e87a7f5"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-01",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 28,
+      "fields": 59,
+      "archiveSha256": "24723810663630f29e563574b38bb19b958941651af7c729a24d70bf89800373"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-26",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 94,
+      "fields": 188,
+      "archiveSha256": "78f1aea060e528165c2b0a399906d8fdadcaa5c426fae127ae173fc8cabc8123"
+    },
+    {
+      "countryCode": "MV",
+      "packId": "MV-04",
+      "language": "ta",
+      "baseVersion": 1,
+      "places": 18,
+      "fields": 36,
+      "archiveSha256": "4e3f6cb9055eeeb57fe9bae9ecf97d3e57d7aa28020e6c4ded28cf4cc71039bb"
+    }
+  ],
+  "generatedFields": 115991,
+  "missingFields": 0,
+  "baseDatabasesModified": false,
+  "manualLinguisticReviewPending": true,
+  "published": false
+}

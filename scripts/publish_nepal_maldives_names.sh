@@ -21,7 +21,42 @@ mkdir "$WORK/NP" "$WORK/MV"
 cp "$BUNDLE/input/countries-soi-v1.json" "$WORK/"
 for CC in NP MV; do
   case "$CC" in NP) BASE=country-np-v2;; MV) BASE=country-mv-v1;; esac
-  gh release download "$BASE" --repo "$REPO" --dir "$WORK/$CC" --pattern "manifest-$CC.json" --pattern "$CC-*.db.gz"
+  gh release download "$BASE" --repo "$REPO" --dir "$WORK/$CC" --pattern "manifest-$CC.json"
+  # A current manifest may reuse an unchanged archive from an older tag.
+  # Pin the manifest BEFORE using any of its URLs and download only its offers.
+  cmp "$WORK/$CC/manifest-$CC.json" "$BUNDLE/input/$CC/manifest-$CC.json"
+  python3 - "$WORK/$CC/manifest-$CC.json" "$CC" > "$WORK/$CC-packs.tsv" <<'PY'
+import json
+import re
+import sys
+from pathlib import Path
+
+doc = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+country = sys.argv[2]
+if doc["countryCode"] != country:
+    raise ValueError("Country mismatch")
+seen = set()
+for pack in doc["packs"]:
+    code = pack["id"]
+    if not re.fullmatch(re.escape(country) + r"-[A-Z0-9]+", code) or code in seen:
+        raise ValueError("Unexpected or duplicate pack ID")
+    seen.add(code)
+    filename = code + ".db.gz"
+    pattern = (r"https://github\.com/actionanand/localtell-data/releases/download/"
+               + r"(country-" + country.lower() + r"-v[1-9][0-9]*)/"
+               + re.escape(filename))
+    match = re.fullmatch(pattern, pack["downloadUrl"])
+    if not match:
+        raise ValueError("Untrusted archive URL")
+    digest = pack["sha256"]
+    if not re.fullmatch(r"[0-9a-f]{64}", digest):
+        raise ValueError("Invalid digest")
+    print(match[1], filename, digest, sep="\t")
+PY
+  while IFS=$'\t' read -r ASSET_TAG ASSET_FILENAME ASSET_SHA; do
+    gh release download "$ASSET_TAG" --repo "$REPO" --dir "$WORK/$CC" --pattern "$ASSET_FILENAME"
+    printf '%s  %s\n' "$ASSET_SHA" "$WORK/$CC/$ASSET_FILENAME" | sha256sum -c -
+  done < "$WORK/$CC-packs.tsv"
   PYTHON=python3 bash scripts/countries/run_india_priority_guard.sh "$WORK/$CC/manifest-$CC.json" "$WORK/$CC" "$WORK/guard-$CC.json"
 done
 python3 scripts/stage_nepal_maldives_languages.py --base-dir "$WORK" --prior-catalog "$WORK/countries-soi-v1.json" --verify-dir "$CAND"

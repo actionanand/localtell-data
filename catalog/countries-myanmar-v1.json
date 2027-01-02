@@ -69,7 +69,7 @@
       "packType": "state_region",
       "layout": "flat",
       "manifestUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/manifest-MM.json",
-      "enabled": false
+      "enabled": true
     }
   ]
 }

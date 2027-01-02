@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "countryCode": "MM",
+  "countryName": "Myanmar",
+  "packType": "state_region",
+  "packs": [
+    {
+      "id": "MM-01",
+      "name": "Sagaing Region",
+      "adminCode": "MM-01",
+      "version": 1,
+      "displayOrder": 1,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-01.db.gz",
+      "sha256": "f22c7f255638229e778d00cb2949e4c52cc285c87e28a8e466795c8ef020daa7",
+      "compressedBytes": 834745,
+      "uncompressedBytes": 2719744
+    },
+    {
+      "id": "MM-02",
+      "name": "Bago Region",
+      "adminCode": "MM-02",
+      "version": 1,
+      "displayOrder": 2,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-02.db.gz",
+      "sha256": "d7733ec3fcbe24102b8edcec438d8358e6b040cf2f3767f92d73623a10c98819",
+      "compressedBytes": 487777,
+      "uncompressedBytes": 1667072
+    },
+    {
+      "id": "MM-03",
+      "name": "Magway",
+      "adminCode": "MM-03",
+      "version": 1,
+      "displayOrder": 3,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-03.db.gz",
+      "sha256": "5cb8a7b30eb4476f7e51b690f76c7d7cd5fc69bb1d2d1db61a687d8a4217d4b2",
+      "compressedBytes": 940603,
+      "uncompressedBytes": 2797568
+    },
+    {
+      "id": "MM-04",
+      "name": "Mandalay",
+      "adminCode": "MM-04",
+      "version": 1,
+      "displayOrder": 4,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-04.db.gz",
+      "sha256": "369d130fd53c4eff52b07dac59f7d9d272b764add0c199dc4529211ebafbef3c",
+      "compressedBytes": 595991,
+      "uncompressedBytes": 1871872
+    },
+    {
+      "id": "MM-05",
+      "name": "Tanintharyi Region",
+      "adminCode": "MM-05",
+      "version": 1,
+      "displayOrder": 5,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-05.db.gz",
+      "sha256": "0d39363ba6deea9876b1b3929ab907203d6df033fc91972d167f0b3be206548b",
+      "compressedBytes": 3245317,
+      "uncompressedBytes": 10719232
+    },
+    {
+      "id": "MM-06",
+      "name": "Yangon",
+      "adminCode": "MM-06",
+      "version": 1,
+      "displayOrder": 6,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-06.db.gz",
+      "sha256": "b4667d5eed4c58649ccf18bff77567cf5fb33a99604867ef54a6560ea0e14d5b",
+      "compressedBytes": 241445,
+      "uncompressedBytes": 823296
+    },
+    {
+      "id": "MM-07",
+      "name": "Ayeyarwady",
+      "adminCode": "MM-07",
+      "version": 1,
+      "displayOrder": 7,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-07.db.gz",
+      "sha256": "a63f38d7209acaf30a5aab3908e0289c8e9fc91aa519f0bd02acfc6798aee962",
+      "compressedBytes": 991034,
+      "uncompressedBytes": 3272704
+    },
+    {
+      "id": "MM-11",
+      "name": "Kachin State",
+      "adminCode": "MM-11",
+      "version": 1,
+      "displayOrder": 8,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-11.db.gz",
+      "sha256": "6d86c47303abe5a0da5c2a5f342dc9cfa0e06d3886e6ad77b4e875fbb602f4d0",
+      "compressedBytes": 375764,
+      "uncompressedBytes": 1196032
+    },
+    {
+      "id": "MM-12",
+      "name": "Kayah State",
+      "adminCode": "MM-12",
+      "version": 1,
+      "displayOrder": 9,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-12.db.gz",
+      "sha256": "54c0943f59513fb698614d4ca21563e4cc285ec4bc6b1d98db499bdef76c2b4b",
+      "compressedBytes": 114613,
+      "uncompressedBytes": 409600
+    },
+    {
+      "id": "MM-13",
+      "name": "Kayin State",
+      "adminCode": "MM-13",
+      "version": 1,
+      "displayOrder": 10,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-13.db.gz",
+      "sha256": "64b94fcccde3a5c616462534f761a0f46be29d915217791523fc64f5ef53f218",
+      "compressedBytes": 360750,
+      "uncompressedBytes": 1175552
+    },
+    {
+      "id": "MM-14",
+      "name": "Chin",
+      "adminCode": "MM-14",
+      "version": 1,
+      "displayOrder": 11,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-14.db.gz",
+      "sha256": "6c1bf8c6bf2e517af33cf282e56f0567b8dbaad23bf791992fa1ab3813069a22",
+      "compressedBytes": 410295,
+      "uncompressedBytes": 1376256
+    },
+    {
+      "id": "MM-15",
+      "name": "Mon State",
+      "adminCode": "MM-15",
+      "version": 1,
+      "displayOrder": 12,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-15.db.gz",
+      "sha256": "8a91286e75111ea4873aa5588698ba63a42efed5aa56af3465a5178a42b5389a",
+      "compressedBytes": 405062,
+      "uncompressedBytes": 1306624
+    },
+    {
+      "id": "MM-16",
+      "name": "Rakhine",
+      "adminCode": "MM-16",
+      "version": 1,
+      "displayOrder": 13,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-16.db.gz",
+      "sha256": "d9341360b29a5f8a5c59badf85aa1bc5168f49f16d7c770e038b540e782efc08",
+      "compressedBytes": 2698073,
+      "uncompressedBytes": 8925184
+    },
+    {
+      "id": "MM-17",
+      "name": "Shan State",
+      "adminCode": "MM-17",
+      "version": 1,
+      "displayOrder": 14,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-17.db.gz",
+      "sha256": "276c27a1b9d80c75feacaf36ffaced3bdbfc43a8f664185fdfac943e291d5e2b",
+      "compressedBytes": 1311870,
+      "uncompressedBytes": 4177920
+    },
+    {
+      "id": "MM-18",
+      "name": "Naypyitaw Union Territory",
+      "adminCode": "MM-18",
+      "version": 1,
+      "displayOrder": 15,
+      "downloadUrl": "https://github.com/actionanand/localtell-data/releases/download/country-mm-v1/MM-18.db.gz",
+      "sha256": "8c2df056ffc5ed575e60f229c1b4d0f093ec1c54e661e06cbc1738db2f39abad",
+      "compressedBytes": 95603,
+      "uncompressedBytes": 352256
+    }
+  ]
+}

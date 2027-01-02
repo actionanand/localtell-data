@@ -1,0 +1,9 @@
+{
+  "polygons": 2299,
+  "vertices": 551569,
+  "bytes": 1497658,
+  "sha256": "feb7a5f6481574b4caf5b4379b22e004bc8068eb8eac62050d6149c2c66de192",
+  "uncertaintyMetres": 20,
+  "sourceSha256": "7a97ba5f0c9098d6c8c8f8793d8e1f3a5afac3db14b8153b4201c347e6d99c59",
+  "status": "review-only"
+}

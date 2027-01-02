@@ -1,0 +1,330 @@
+{
+  "status": "NON-INSTALLABLE REVIEW ONLY; never publish",
+  "sourceSha256": "e71b9f96a89602f4cc0bed19560285aa2a633aeff935c8927b91e60868652cde",
+  "inputs": {
+    "source": "dc14532062a85d7bd33bc36fb970c613dcb366fff9b63dd3f2cbd21898e4674e",
+    "regions": "7a97ba5f0c9098d6c8c8f8793d8e1f3a5afac3db14b8153b4201c347e6d99c59",
+    "districts": "bf1e0a0da2ea16f269e8ba2e75d5d8a42b2c399cb6bd8764cee4ae7142cb3f13",
+    "assignments": "e98e0a675a354fedcf5ee2c77c374eb789503f65fd33d872b49e0283587e06b4",
+    "names": "1a02f92ab00dac7e4deaa5b1e1e23e095353213fa3261c6b56b5f9dc55a9166e",
+    "reference": "f9e7ebfc949ccd57a93942c6e093d71b21bc6510ccc74afe735ea5f02a597f27"
+  },
+  "packs": {
+    "MM-01": {
+      "settlements": 6248,
+      "districtUnknown": 0,
+      "pointOnlyGeometryExceptions": 8,
+      "withheld": [],
+      "rows": 6260,
+      "geometryRows": 337,
+      "districts": 11,
+      "archiveSha256": "7a3ac16e6e24d614aa4c62c5b4bf2220f800b4b0e74634839aa9d2234bbc4b90",
+      "bytes": 834398
+    },
+    "MM-02": {
+      "settlements": 5948,
+      "districtUnknown": 1533,
+      "withheld": [],
+      "rows": 5952,
+      "geometryRows": 100,
+      "districts": 3,
+      "archiveSha256": "4d1572016488bb982794823b85a837260a4b54e94b9a93b924377e5bc006eb00",
+      "bytes": 480409
+    },
+    "MM-03": {
+      "settlements": 6736,
+      "districtUnknown": 0,
+      "pointOnlyGeometryExceptions": 3,
+      "withheld": [
+        {
+          "id": "node:12794984521",
+          "point": [
+            22.6249445,
+            94.0770167
+          ],
+          "originalName": "??? ရွာ",
+          "reason": "source label contains uncertainty or corruption"
+        },
+        {
+          "id": "node:12855376235",
+          "point": [
+            20.3630288,
+            94.799372
+          ],
+          "originalName": "ကမ်းဗြူ (? နေရာလွဲ)",
+          "reason": "source label contains uncertainty or corruption"
+        },
+        {
+          "id": "node:12894879115",
+          "point": [
+            19.8476835,
+            94.5000182
+          ],
+          "originalName": "ဝက်စာကျင်း ???",
+          "reason": "source label contains uncertainty or corruption"
+        },
+        {
+          "id": "way:1382026159",
+          "point": [
+            22.625167766949215,
+            94.07600797196547
+          ],
+          "originalName": "??? ရွာ",
+          "reason": "source label contains uncertainty or corruption"
+        }
+      ],
+      "rows": 6742,
+      "geometryRows": 1881,
+      "districts": 5,
+      "archiveSha256": "bb8da094a3e855ea0631c0e35196ded784a93a48bd231f29dac7fb2d46f00c40",
+      "bytes": 939981
+    },
+    "MM-04": {
+      "settlements": 5366,
+      "districtUnknown": 0,
+      "pointOnlyGeometryExceptions": 12,
+      "withheld": [
+        {
+          "id": "way:256941634",
+          "point": [
+            22.767372051618608,
+            96.02112436929396
+          ],
+          "originalName": "ေက်ာက္ျဖဴ႐ြာ၊သပိတ္က်င္း",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        }
+      ],
+      "rows": 5378,
+      "geometryRows": 604,
+      "districts": 11,
+      "archiveSha256": "544957e25afd50056ab315a24ab3189145d9d56ae7d1f6751847047fee0f9e1d",
+      "bytes": 595520
+    },
+    "MM-05": {
+      "settlements": 1459,
+      "districtUnknown": 0,
+      "pointOnlyGeometryExceptions": 5,
+      "withheld": [],
+      "rows": 1464,
+      "geometryRows": 3301,
+      "districts": 4,
+      "archiveSha256": "dc184a3bbeaf053914d315cc1283a67f93ee4ad63fff145610cd089980b6ad1b",
+      "bytes": 3245063
+    },
+    "MM-06": {
+      "settlements": 1992,
+      "districtUnknown": 7,
+      "pointOnlyGeometryExceptions": 3,
+      "withheld": [],
+      "rows": 2006,
+      "geometryRows": 75,
+      "districts": 13,
+      "archiveSha256": "f3f062316a0ac9dba1abfb42538a2a29e2ada93109c66d9d371cc3aca7e196ae",
+      "bytes": 241155
+    },
+    "MM-07": {
+      "settlements": 10199,
+      "districtUnknown": 0,
+      "pointOnlyGeometryExceptions": 2,
+      "withheld": [],
+      "rows": 10208,
+      "geometryRows": 157,
+      "districts": 8,
+      "archiveSha256": "21734b3f774f75f52af7c262a5ccd44256c3792b61d574e42cfe751ee040911d",
+      "bytes": 990853
+    },
+    "MM-11": {
+      "settlements": 1687,
+      "districtUnknown": 1,
+      "withheld": [],
+      "rows": 1694,
+      "geometryRows": 76,
+      "districts": 6,
+      "archiveSha256": "8fc2a3c5d2fd2a48cefb8014c637e37ef9b772473fa076eb5928abeb69453377",
+      "bytes": 375420
+    },
+    "MM-12": {
+      "settlements": 491,
+      "districtUnknown": 0,
+      "withheld": [],
+      "rows": 496,
+      "geometryRows": 9,
+      "districts": 4,
+      "archiveSha256": "bdea46687f66194e18b2e24ed8a0bfa6fe3ec1bf8b43eb3e616a10fae5aa8f9c",
+      "bytes": 114287
+    },
+    "MM-13": {
+      "settlements": 1591,
+      "districtUnknown": 0,
+      "withheld": [
+        {
+          "id": "node:5064306963",
+          "point": [
+            16.6345902,
+            97.9172246
+          ],
+          "originalName": "ကအ်ၜါန်",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        },
+        {
+          "id": "node:5067039320",
+          "point": [
+            15.2738678,
+            98.2557341
+          ],
+          "originalName": "ဗဒိုပ်စိၚ်",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        },
+        {
+          "id": "node:5931509772",
+          "point": [
+            16.0769161,
+            97.8886113
+          ],
+          "originalName": "နာန်ႋမျစိင်",
+          "reason": "unconverted script"
+        },
+        {
+          "id": "node:7454513482",
+          "point": [
+            15.2776858,
+            98.294729
+          ],
+          "originalName": "ခလံက်ခနဳ",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        }
+      ],
+      "rows": 1598,
+      "geometryRows": 11,
+      "districts": 6,
+      "archiveSha256": "4d2ba8616d09a3c34edb6c850dff2cd2b31e3e4299f5304d1aada4990494dee2",
+      "bytes": 360210
+    },
+    "MM-14": {
+      "settlements": 1343,
+      "districtUnknown": 0,
+      "withheld": [
+        {
+          "id": "way:1291767818",
+          "point": [
+            21.275040886365016,
+            94.09385335179424
+          ],
+          "originalName": "ချင်းလက်မွန် ??",
+          "reason": "source label contains uncertainty or corruption"
+        }
+      ],
+      "rows": 1350,
+      "geometryRows": 23,
+      "districts": 6,
+      "archiveSha256": "7dd7bb1064b650b2a21724b5a0cc9a3e4cff327081f9ef0eefadad0fb965a8e1",
+      "bytes": 409879
+    },
+    "MM-15": {
+      "settlements": 1030,
+      "districtUnknown": 0,
+      "withheld": [
+        {
+          "id": "node:5022947175",
+          "point": [
+            15.0991216,
+            98.1021127
+          ],
+          "originalName": "ပၞၚ်ဗိုန်",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        },
+        {
+          "id": "node:5064118787",
+          "point": [
+            15.2502222,
+            98.0727728
+          ],
+          "originalName": "ပါၚ်မြာၚ်",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        },
+        {
+          "id": "node:5064120320",
+          "point": [
+            15.2045284,
+            98.0674587
+          ],
+          "originalName": "ခနဳ",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        },
+        {
+          "id": "node:5895113011",
+          "point": [
+            16.1404329,
+            97.7300526
+          ],
+          "originalName": "ကၟာဝက်",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        },
+        {
+          "id": "node:7279859524",
+          "point": [
+            15.6418447,
+            97.7605276
+          ],
+          "originalName": "ပလိုၚ်မှုဟ်",
+          "reason": "unsupported non-Burmese Myanmar-script language"
+        }
+      ],
+      "rows": 1035,
+      "geometryRows": 89,
+      "districts": 4,
+      "archiveSha256": "87e93f891bd6ebca6f8ad3d679f4d75d205a0d6f04888fcb13ddaac4a462965d",
+      "bytes": 404424
+    },
+    "MM-16": {
+      "settlements": 3780,
+      "districtUnknown": 0,
+      "pointOnlyGeometryExceptions": 2,
+      "withheld": [],
+      "rows": 3788,
+      "geometryRows": 1114,
+      "districts": 7,
+      "archiveSha256": "52e7752ca61eb6301ad64005a3a79b3051c28e18e4b25c9f321249a2e05b0735",
+      "bytes": 2697614
+    },
+    "MM-17": {
+      "settlements": 10539,
+      "districtUnknown": 452,
+      "withheld": [
+        {
+          "id": "node:4427841615",
+          "point": [
+            21.830802,
+            97.911143
+          ],
+          "originalName": "ဝၢၼ်ႈ",
+          "reason": "generic name"
+        },
+        {
+          "id": "way:457196972",
+          "point": [
+            21.779097364795266,
+            97.32111677438282
+          ],
+          "originalName": "ဝၢၼ်ႈ",
+          "reason": "generic name"
+        }
+      ],
+      "rows": 10570,
+      "geometryRows": 406,
+      "districts": 30,
+      "archiveSha256": "10cccd12a9694e409c9146c526d0ed52fa8d68e8b894700ab58dbbe4af5bb39a",
+      "bytes": 1305959
+    },
+    "MM-18": {
+      "settlements": 839,
+      "districtUnknown": 0,
+      "withheld": [],
+      "rows": 844,
+      "geometryRows": 15,
+      "districts": 4,
+      "archiveSha256": "b02c8d427c99529fb040b82ed8ece4574348632e7648835d689a0bcb426b295a",
+      "bytes": 95292
+    }
+  }
+}

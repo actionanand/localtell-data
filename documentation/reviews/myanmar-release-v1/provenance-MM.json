@@ -1,0 +1,179 @@
+{
+  "status": "candidate; requires Android compatibility CI before release",
+  "contract": "myanmar-reviewed-locality-v1",
+  "sourceSha256": "e71b9f96a89602f4cc0bed19560285aa2a633aeff935c8927b91e60868652cde",
+  "inputs": {
+    "source": "dc14532062a85d7bd33bc36fb970c613dcb366fff9b63dd3f2cbd21898e4674e",
+    "regions": "7a97ba5f0c9098d6c8c8f8793d8e1f3a5afac3db14b8153b4201c347e6d99c59",
+    "districts": "bf1e0a0da2ea16f269e8ba2e75d5d8a42b2c399cb6bd8764cee4ae7142cb3f13",
+    "assignments": "e98e0a675a354fedcf5ee2c77c374eb789503f65fd33d872b49e0283587e06b4",
+    "names": "1a02f92ab00dac7e4deaa5b1e1e23e095353213fa3261c6b56b5f9dc55a9166e",
+    "reference": "f9e7ebfc949ccd57a93942c6e093d71b21bc6510ccc74afe735ea5f02a597f27"
+  },
+  "reviewReportSha256": "e83b5aed0ae3993f90694b0bdd9091fe8f99e9e7793d31a56b0d57dc563c17b4",
+  "townshipEvidenceSha256": "299df25a7f6b3f9a4ca582cb07f0a566bdd86162f5d3add2790fdbc57ccc8959",
+  "settlements": 59248,
+  "districtCount": 122,
+  "districtUnknown": 1993,
+  "townshipEvidence": 1861,
+  "withheldNames": 17,
+  "packs": {
+    "MM-01": {
+      "reviewSha256": "7a3ac16e6e24d614aa4c62c5b4bf2220f800b4b0e74634839aa9d2234bbc4b90",
+      "sha256": "f22c7f255638229e778d00cb2949e4c52cc285c87e28a8e466795c8ef020daa7",
+      "rawSha256": "3625c7999e396ba5280186c8d46778bc849d6bf7bb4bc50d180416acec07f4f0",
+      "settlements": 6248,
+      "districts": 11,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 0
+    },
+    "MM-02": {
+      "reviewSha256": "4d1572016488bb982794823b85a837260a4b54e94b9a93b924377e5bc006eb00",
+      "sha256": "d7733ec3fcbe24102b8edcec438d8358e6b040cf2f3767f92d73623a10c98819",
+      "rawSha256": "b6ff515f5047ff752a99a97d032047b3571321b3a15894b0f03eefc17de4365f",
+      "settlements": 5948,
+      "districts": 3,
+      "districtUnknown": 1533,
+      "townshipEvidence": 1533,
+      "withheld": 0
+    },
+    "MM-03": {
+      "reviewSha256": "bb8da094a3e855ea0631c0e35196ded784a93a48bd231f29dac7fb2d46f00c40",
+      "sha256": "5cb8a7b30eb4476f7e51b690f76c7d7cd5fc69bb1d2d1db61a687d8a4217d4b2",
+      "rawSha256": "dd4b41995980c38306328bd67320b7d43455e435caf31de4acc00b394875b816",
+      "settlements": 6736,
+      "districts": 5,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 4
+    },
+    "MM-04": {
+      "reviewSha256": "544957e25afd50056ab315a24ab3189145d9d56ae7d1f6751847047fee0f9e1d",
+      "sha256": "369d130fd53c4eff52b07dac59f7d9d272b764add0c199dc4529211ebafbef3c",
+      "rawSha256": "a12a66e30199c3aa01244223b9cd8dbe1e474359f74b24a41d6cfce1787e6e63",
+      "settlements": 5366,
+      "districts": 11,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 1
+    },
+    "MM-05": {
+      "reviewSha256": "dc184a3bbeaf053914d315cc1283a67f93ee4ad63fff145610cd089980b6ad1b",
+      "sha256": "0d39363ba6deea9876b1b3929ab907203d6df033fc91972d167f0b3be206548b",
+      "rawSha256": "7ec4bfe4802ca546f2bf48cb9b1f71f584a56d17adc62e66126e044ef6f3010e",
+      "settlements": 1459,
+      "districts": 4,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 0
+    },
+    "MM-06": {
+      "reviewSha256": "f3f062316a0ac9dba1abfb42538a2a29e2ada93109c66d9d371cc3aca7e196ae",
+      "sha256": "b4667d5eed4c58649ccf18bff77567cf5fb33a99604867ef54a6560ea0e14d5b",
+      "rawSha256": "83fb089ae82f147ec36a555c956fa77e83129dc05b62b2e8a78c26863887c244",
+      "settlements": 1992,
+      "districts": 13,
+      "districtUnknown": 7,
+      "townshipEvidence": 0,
+      "withheld": 0
+    },
+    "MM-07": {
+      "reviewSha256": "21734b3f774f75f52af7c262a5ccd44256c3792b61d574e42cfe751ee040911d",
+      "sha256": "a63f38d7209acaf30a5aab3908e0289c8e9fc91aa519f0bd02acfc6798aee962",
+      "rawSha256": "65e42de166618a3966e60521fe343cd45b2a09fc9f88db752b8fcae5bb2c02ec",
+      "settlements": 10199,
+      "districts": 8,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 0
+    },
+    "MM-11": {
+      "reviewSha256": "8fc2a3c5d2fd2a48cefb8014c637e37ef9b772473fa076eb5928abeb69453377",
+      "sha256": "6d86c47303abe5a0da5c2a5f342dc9cfa0e06d3886e6ad77b4e875fbb602f4d0",
+      "rawSha256": "6a7aed058e7fb3f9ba989d8367c983d7718d669d1dcaffeba2e6eae5a8dae55d",
+      "settlements": 1687,
+      "districts": 6,
+      "districtUnknown": 1,
+      "townshipEvidence": 0,
+      "withheld": 0
+    },
+    "MM-12": {
+      "reviewSha256": "bdea46687f66194e18b2e24ed8a0bfa6fe3ec1bf8b43eb3e616a10fae5aa8f9c",
+      "sha256": "54c0943f59513fb698614d4ca21563e4cc285ec4bc6b1d98db499bdef76c2b4b",
+      "rawSha256": "c72cd5f385bb6421d0a952d3416eb0ff90f356cc944a6116c25a3a8e99bb4e7b",
+      "settlements": 491,
+      "districts": 4,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 0
+    },
+    "MM-13": {
+      "reviewSha256": "4d2ba8616d09a3c34edb6c850dff2cd2b31e3e4299f5304d1aada4990494dee2",
+      "sha256": "64b94fcccde3a5c616462534f761a0f46be29d915217791523fc64f5ef53f218",
+      "rawSha256": "bc283804b77689f0ef28b6bd8abe90a325a89a4179015a27f4d35bf655227b04",
+      "settlements": 1591,
+      "districts": 6,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 4
+    },
+    "MM-14": {
+      "reviewSha256": "7dd7bb1064b650b2a21724b5a0cc9a3e4cff327081f9ef0eefadad0fb965a8e1",
+      "sha256": "6c1bf8c6bf2e517af33cf282e56f0567b8dbaad23bf791992fa1ab3813069a22",
+      "rawSha256": "13947d86ff3e232d080c15c8441ac1734db3ef6c0f7f5c6a5123081222acf734",
+      "settlements": 1343,
+      "districts": 6,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 1
+    },
+    "MM-15": {
+      "reviewSha256": "87e93f891bd6ebca6f8ad3d679f4d75d205a0d6f04888fcb13ddaac4a462965d",
+      "sha256": "8a91286e75111ea4873aa5588698ba63a42efed5aa56af3465a5178a42b5389a",
+      "rawSha256": "2f837ef1ddba09d83b43ca1c269d7bf135e56550cbead8bc3769d4244f901ccb",
+      "settlements": 1030,
+      "districts": 4,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 5
+    },
+    "MM-16": {
+      "reviewSha256": "52e7752ca61eb6301ad64005a3a79b3051c28e18e4b25c9f321249a2e05b0735",
+      "sha256": "d9341360b29a5f8a5c59badf85aa1bc5168f49f16d7c770e038b540e782efc08",
+      "rawSha256": "0e90c74e4fdfa454b9d13053ec950f9d8bed15d6a2be9701d65ca5aadc215a50",
+      "settlements": 3780,
+      "districts": 7,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 0
+    },
+    "MM-17": {
+      "reviewSha256": "10cccd12a9694e409c9146c526d0ed52fa8d68e8b894700ab58dbbe4af5bb39a",
+      "sha256": "276c27a1b9d80c75feacaf36ffaced3bdbfc43a8f664185fdfac943e291d5e2b",
+      "rawSha256": "84b6a864c1accbead75593cac832a34eab7a33ff267992106fc1f6dd8f152856",
+      "settlements": 10539,
+      "districts": 30,
+      "districtUnknown": 452,
+      "townshipEvidence": 328,
+      "withheld": 2
+    },
+    "MM-18": {
+      "reviewSha256": "b02c8d427c99529fb040b82ed8ece4574348632e7648835d689a0bcb426b295a",
+      "sha256": "8c2df056ffc5ed575e60f229c1b4d0f093ec1c54e661e06cbc1738db2f39abad",
+      "rawSha256": "2cf25b3b9517c676b2eab47ab650b736d0ecf81d9bf549acd4e161925750ec3e",
+      "settlements": 839,
+      "districts": 4,
+      "districtUnknown": 0,
+      "townshipEvidence": 0,
+      "withheld": 0
+    }
+  },
+  "sourceAttribution": [
+    "OpenStreetMap contributors (ODbL)",
+    "GeoNames (CC BY 4.0)",
+    "ICU 76 / Unicode CLDR",
+    "BGN/PCGN-inspired Shan romanization"
+  ],
+  "notes": "Romanized proposals are not all attested; withheld names intentionally never returned as named settlements. Township labels may be shown only at matching source points."
+}
